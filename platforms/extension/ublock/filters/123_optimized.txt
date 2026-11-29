@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: p19j8xwf+95HsF+5b+2K0g
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1795913587-14400.patch
+! Checksum: dxiZVrTGKIbKOqoa+vGawQ
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1795927091-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.73.2
-! TimeUpdated: 2026-11-29T00:50:53+00:00
+! Version: 2.1.73.3
+! TimeUpdated: 2026-11-29T04:35:16+00:00
 ! Expires: 5 days (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -506,7 +506,6 @@ _social-bar/
 ###social-links-facebook
 ###social-links-twitter
 ###social-media-header
-###social-media-navigation
 ###social-media-wrapper
 ###social-nav
 ###social-nav-holder
@@ -532,7 +531,6 @@ _social-bar/
 ###social-tabs
 ###social-tools-panel
 ###social-widget
-###social-widgets
 ###social-wrap
 ###social-wrapper
 ###social-youtube
@@ -861,7 +859,6 @@ _social-bar/
 ##.article__shares
 ##.article__sharing
 ##.article__social
-##.article__social-icons
 ##.article__social-links
 ##.article__social-share
 ##.article__socials
@@ -998,6 +995,7 @@ _social-bar/
 ##.c-footer__socials-list
 ##.c-global-header__social
 ##.c-header__social
+##.c-header_social
 ##.c-list--social
 ##.c-nav-social
 ##.c-navbar-primary__social
@@ -1246,7 +1244,6 @@ _social-bar/
 ##.fix-share
 ##.fixed-share
 ##.fixed-social
-##.fixed-social-share
 ##.fl-social-icons
 ##.flare-button-icon
 ##.flare-follow
@@ -1262,7 +1259,6 @@ _social-bar/
 ##.fluid_share_container
 ##.fluid_share_wrapper
 ##.fly-text-share
-##.fn-article-social-share
 ##.fn-header-social-links
 ##.fo-Footer_Container_Social
 ##.follow-bar
@@ -1710,6 +1706,7 @@ _social-bar/
 ##.lf-facebook
 ##.like-box-wrap
 ##.like-fb
+##.like-layer
 ##.like-share
 ##.like_block
 ##.like_block_rendered
@@ -1893,7 +1890,6 @@ _social-bar/
 ##.nv-post-share
 ##.o-footer__social
 ##.o-footer__socials
-##.o-mobile-share-footer
 ##.o-shareBooster__item
 ##.o-social-icon
 ##.oSocial
@@ -2081,6 +2077,7 @@ _social-bar/
 ##.select-share
 ##.selectionSharer
 ##.selfPromo__box--social
+##.sequex-social-icons
 ##.sf-sharing
 ##.sf-social
 ##.sfmsb-follow-social-buttons
@@ -2545,7 +2542,6 @@ _social-bar/
 ##.single-post-share
 ##.single-post-sharing-button
 ##.single-post-social
-##.single-post-socials
 ##.single-share
 ##.single-share-bar
 ##.single-sharing-btns
@@ -3039,6 +3035,8 @@ _social-bar/
 ##.sticky-social
 ##.sticky-social-share
 ##.stickysocial
+##.stm-socials
+##.stm-socials__icon
 ##.story-share
 ##.story-tool-share
 ##.story__share
@@ -3712,7 +3710,6 @@ adguard.com##.footer__socials
 indiatoday.in##.footer__socialshare
 pravda.com.ua##.footer_social
 blog.mozilla.org##.ft-c-post-share
-gematsu.com##.gematsu-footer__social
 news18.com##.gglebtn
 ghacks.net##.ghacks_share_widget
 usps.com##.global-footer--social
@@ -3812,7 +3809,6 @@ support.microsoft.com##.ocArticleFooterShareContainer
 support.microsoft.com##.ocArticleFooterShareLinksWrapper
 omgubuntu.co.uk##.omg-hero-button__link
 omgubuntu.co.uk##.omg-socials
-designboom.com##.page--byline--icons
 latimes.com##.page-actions
 operawire.com##.page-social-share
 pcguide.com##.pcg-follow
@@ -3889,7 +3885,6 @@ archaeology.org##.site-socials
 buyee.jp##.sns_list
 firstpost.com##.so-ics
 macrumors.com##.social--159R8SRB
-freepressjournal.in##.social-account
 noticias.perfil.com,vaticannews.va##.social-btn
 rte.ie##.social-btn-container
 gfinityesports.com,stealthoptional.com##.social-follow-unit
@@ -3991,7 +3986,6 @@ vice.com##.wp-block-jetpack-sharing-buttons-wrapper
 publichealthpolicyjournal.com,theonion.com##.wp-block-outermost-social-sharing
 techcrunch.com##.wp-block-tc23-author-card-social
 techcrunch.com##.wp-block-techcrunch-social-share
-freepressjournal.in##.wrap_cont
 w3schools.com##.ws-share
 firstpost.com##.yt-ch
 ecohustler.com##.zine-share-sidebar
@@ -4017,7 +4011,6 @@ bbc.com##[data-testid="social-follow-us-container"]
 nytimes.com##[data-testid="social-group"]
 dw.com##[data-tracking-name="footer-section-social-media"]
 dw.com##[data-tracking-name^="sharing-icons-"]
-axios.com##[data-vars-event-name="share_view"]
 dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,mothership.sg##[href^="https://www.google.com/preferences/source"]
 nine.com.au##button[data-ui-testid="header-share-button"]
 theguardian.com##div > gu-island[name="ShareButton"]
@@ -4214,7 +4207,6 @@ people.com.cn##.section-common-share-wrap
 mingpao.com##.ssm
 ifeng.com##div[class^="index_share_box_"]
 idnes.cz,lidovky.cz,metro.cz##.artsum-social
-irozhlas.cz##.m-follow
 dr.dk##.dre-sticky-share-band
 telegraaf.nl##.SocialButtons
 bright.nl,gpblog.com,voetbalnieuws.nl,voetbalprimeur.nl##div[class^="ShareBlock_"]
@@ -4248,7 +4240,6 @@ iodonna.it##.eltdf-woo-social-share-holder
 alfredopedulla.com##.fb-banner
 spaziogames.it##.flex.gap-x-2.mx-auto.my-4
 ansa.it##.fonti-preferite
-24plus.ilsole24ore.com##.icon-send
 ilfattoquotidiano.it##.ifq-news-meta__share
 ilfattoquotidiano.it##.ifq-post__share
 alfredopedulla.com##.ig-banner
@@ -4329,7 +4320,6 @@ ebc.com.br##.redes-sociais-header
 sicnoticias.pt##.share-toggle-wrapper
 cnnbrasil.com.br##.single-editorial__follow
 cnnbrasil.com.br##.single-sharer
-assinecarta.com.br,b3.com.br##.sociais
 publico.pt##.social-tools
 cnnbrasil.com.br##.social__footer
 tvi.iol.pt##.social_media_links
@@ -4543,7 +4533,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@/wp-content/plugins/wp-rocket/*$image,~3p
 @@||arcgis.com/apps/Nearby/app/components/Share/$~3p
 @@||assets.msn.com/bundles/*/social-bar-$~3p
-@@||b.hatena.ne.jp/-/webextension/
 @@||cdn.flowplayer.com^*/share.min.js
 @@||gen.jut.su/jcdn/minify?charset=*/videojs-share.$script,stylesheet,domain=jut.su
 @@||iconfinder.com/data/icons/$~3p
