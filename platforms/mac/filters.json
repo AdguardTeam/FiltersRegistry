@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.7.94",
-			"timeUpdated": "2026-11-29T09:08:10+0000",
+			"version": "2.5.7.95",
+			"timeUpdated": "2026-11-29T10:07:23+0000",
 			"languages": []
 		},
 		{
