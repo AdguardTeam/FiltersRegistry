@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/ios/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.7.90",
-			"timeUpdated": "2026-11-29T05:07:47+0000",
+			"version": "2.5.7.91",
+			"timeUpdated": "2026-11-29T06:11:50+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
