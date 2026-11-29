@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.7.85",
-			"timeUpdated": "2026-11-29T00:19:06+0000",
+			"version": "2.5.7.86",
+			"timeUpdated": "2026-11-29T01:08:50+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.43.45",
-			"timeUpdated": "2026-11-28T23:08:17+0000",
+			"version": "2.1.43.46",
+			"timeUpdated": "2026-11-29T01:09:41+0000",
 			"languages": [],
 			"tags": [
 				45,

@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.7.85",
-			"timeUpdated": "2026-11-29T00:19:06+0000",
+			"version": "2.5.7.86",
+			"timeUpdated": "2026-11-29T01:08:50+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
