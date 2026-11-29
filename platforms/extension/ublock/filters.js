@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.7.87",
-			"timeUpdated": "2026-11-29T02:10:33+0000",
+			"version": "2.5.7.88",
+			"timeUpdated": "2026-11-29T03:09:03+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.43.46",
-			"timeUpdated": "2026-11-29T01:09:41+0000",
+			"version": "2.1.43.47",
+			"timeUpdated": "2026-11-29T03:09:51+0000",
 			"languages": [],
 			"tags": [
 				45,
