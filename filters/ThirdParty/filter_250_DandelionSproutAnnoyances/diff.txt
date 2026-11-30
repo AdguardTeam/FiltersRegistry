@@ -4708,6 +4708,10 @@ youtube.com##+js(json-edit-fetch-response, ..adaptiveFormats.*[?.audioTrack.isAu
 dropbox.com,linkedin.com##+js(set-local-storage-item, mapslitepromosdismissed, 1)
 ! Rule "github.com##div[class^=Result-module__Result__]:has(span.search-match:has-text(/^.*(Bee going down|the tension level out here is unbelievable|Ken, could you close the window please).*$/))" converted to: "github.com#?#div[class^=Result-module__Result__]:has(span.search-match:contains(/^.*(Bee going down|the tension level out here is unbelievable|Ken, could you close the window please).*$/))"
 github.com##div[class^=Result-module__Result__]:has(span.search-match:has-text(/^.*(Bee going down|the tension level out here is unbelievable|Ken, could you close the window please).*$/))
+! Rule "reddit.com##div[slot=post-media-container]:style(border-radius:unset!important)" converted to: "reddit.com#$#div[slot=post-media-container] { border-radius:unset!important }"
+reddit.com##div[slot=post-media-container]:style(border-radius:unset!important)
+! Rule "discord.com##div:is([class^=oneByOneGrid],[class^=visualMediaItemContainer],[class^=mosaicItem],[class^="imageWrapper "]):style(border-radius:0!important)" converted to: "discord.com#$#div:is([class^=oneByOneGrid],[class^=visualMediaItemContainer],[class^=mosaicItem],[class^="imageWrapper "]) { border-radius:0!important }"
+discord.com##div:is([class^=oneByOneGrid],[class^=visualMediaItemContainer],[class^=mosaicItem],[class^="imageWrapper "]):style(border-radius:0!important)
 ! chatgpt.com#%#//scriptlet('ubo-trusted-set-cookie', 'oai-allow-ne', 'true', '', '', 'domain', '.chatgpt.com') is excluded by "#%#//scriptlet('ubo-trusted-" in exclusions-high.txt
 chatgpt.com#%#//scriptlet('ubo-trusted-set-cookie', 'oai-allow-ne', 'true', '', '', 'domain', '.chatgpt.com')
 ! !!!vimeo.com#%#AG_setConstant('vimeo.clip_page_config.continuous_play_enabled', 'false'); is excluded by "#%#" in exclusions-high.txt
@@ -6076,8 +6080,6 @@ yozgatgazetesiCOM,esgundem26.com##.namaz-vakitleri
 www.google.*,ipv6.google.com##a[data-ved][jsaction*="focus:trigger"]:remove-attr(jsaction)
 ! Error: "Unsupported pseudo-class: ':-moz-only-whitespace'" in the rule: "##p:-moz-only-whitespace"
 ##p:-moz-only-whitespace
-Error: Invalid rule in Dandelion Sprout's Annoyances List: "~google.*,~google,~goog##.gr-google-follow##.google-addus:not(html,body)" due to error: Name is expected
-~google.*,~google,~goog##.gr-google-follow##.google-addus:not(html,body)
 ! Error: "$removeparam rules are not compatible with some other modifiers" in the rule: "@@$document,removeparam=/^.*_dest_url=.*$/"
 @@$document,removeparam=/^.*_dest_url=.*$/
 ! Error: "$removeparam rules are not compatible with some other modifiers" in the rule: "@@://www.google.*/maps^$document,removeparam=/^\??utm_.*$/i"

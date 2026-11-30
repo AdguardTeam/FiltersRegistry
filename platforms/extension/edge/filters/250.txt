@@ -1,13 +1,13 @@
-! Checksum: FznkYIr0TSlgzA9n7iYdJw
-! Diff-Path: ../patches/250/250-s-1795797474-14400.patch
+! Checksum: VTip+3TJ6OhmVK0wKs8rOA
+! Diff-Path: ../patches/250/250-s-1796013626-14400.patch
 ! Title: Dandelion Sprout's Annoyances List
 ! Description: This list is made in the style of AdGuard's and Fanboy's annoyances lists. It combines many of Dandelion Sprout's proudest and most frequently maintained international lists, as a curated compilation for simplicity's sake.
-! Version: 2.0.21.25
-! TimeUpdated: 2026-11-27T16:36:03+00:00
+! Version: 2.0.21.26
+! TimeUpdated: 2026-11-30T04:38:38+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: ⚙️ Dandelion Sprout's Annoyances List
-! OriginalVersion: 18October2026v1-Compilation
+! OriginalVersion: 30November2026v1-Compilation
 ! Expires: 18 hours
 ! Description: This list is made in the style of Fanboy's and AdGuard's annoyances lists, to show that I can make a just as good such annoyances list as them. It combines many of my proudest and most frequently maintained international lists, as a proof-of-concept and as a curated list for simplicity's sake.
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
@@ -16829,7 +16829,7 @@ word-edit.officeapps.live.com,word.cloud.microsoft##.BeforePageContent
 ! Qwant (Tested with AdGuard VPN set to France Marseille; 23/04/2026)
 qwant.com##div[data-testid=containerWeb] div[class=""]:first-of-type:has(a[data-click-label^=Llm i])
 ! Title: ⛵️ Anti-"«Add as a preferred source on Google» widgets on non-Google sites" List
-! OriginalVersion: 18October2026v1-Alpha
+! OriginalVersion: 30November2026v1-Alpha
 ! Description: In late 2025, widgets to add various newssites to the user's Google account's Google News "Preferred Sources" list began showing up on those various newssites' articles. This list removes those widgets.
 ! Homepage: https://github.com/DandelionSprout/adfilt
 ! No particular examples
@@ -16862,6 +16862,8 @@ sourceforge.net###preferred-source-button
 ! 25. sep. 2026 https://www.diskpart.com/password/how-to-get-your-local-computer-password-on-windows-11-0725.html
 diskpart.com##.theme-side
 ! 25. sep. 2026 https://geekrewind.com/how-to-set-up-ssh-key-login-with-windows-11/
+~google.*,~google,~goog##.gr-google-follow
+~google.*,~google,~goog##.google-addus:not(html,body)
 ! pcgamesnCOM (30/09/2026)
 ~google.*,~google,~goog##.legion-preferred-source:not(html,body)
 ! sports•yahoo•com (02/10/2026)
@@ -16872,6 +16874,10 @@ diskpart.com##.theme-side
 ~google.*,~google,~goog##.google-follow-link:not(html,body)
 ! https://www•180•no/varsel/nummer/(...) (16/10/2026)
 ~google.*,~google,~goog##.cc-google-preferred-source:not(html,body)
+! thetechoutlookCOM (30/10/2026)
+~google.*,~google,~goog##.bottom-google-badge:not(html,body)
+~google.*,~google,~goog##.meta-google-badge:not(html,body)
+~google.*,~google,~goog##.google-news-btn:not(html,body)
 !!! !#include Android%20Scum%20Class%20%E2%80%94%20Fake%20notification%20counters.txt
 !+ NOT_OPTIMIZED
 ! Title: 💺 Anti-'IMDB ratings on other sites' List
@@ -22144,3 +22150,8 @@ $csp=upgrade-insecure-requests,domain=nongnu.org|download.nvidia.com
 qwant.com##div[class*=" "]:has(+ footer):has(a[href^="https://chromewebstore."])
 ! "The Bee Movie" spam results when searching with GitHub's main search bar
 github.com#?#div[class^=Result-module__Result__]:has(span.search-match:contains(/^.*(Bee going down|the tension level out here is unbelievable|Ken, could you close the window please).*$/))
+! Makes curved media boxes square, thus unhiding their corners.
+! https://new•reddit•com/r/soccer/comments/1xa21s8/norwegian_3rd_division_strong_winds_blow_away_the/ (19/10/2026)
+reddit.com#$#div[slot=post-media-container] { border-radius:unset!important }
+! (30/11/2026)
+discord.com#$#div:is([class^=oneByOneGrid],[class^=visualMediaItemContainer],[class^=mosaicItem],[class^="imageWrapper "]) { border-radius:0!important }

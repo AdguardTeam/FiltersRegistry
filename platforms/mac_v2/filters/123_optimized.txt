@@ -1,9 +1,9 @@
-! Checksum: hFSqG1Sg5Xa+NfYwSeH+Gw
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1796000098-14400.patch
+! Checksum: q8fGO4PrvC1PIN7Vec3oFA
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1796013641-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.73.8
-! TimeUpdated: 2026-11-30T00:52:23+00:00
+! Version: 2.1.73.9
+! TimeUpdated: 2026-11-30T04:38:01+00:00
 ! Expires: 12 hours (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -381,7 +381,6 @@ _social-bar/
 ###share-wrapper
 ###share-youtube
 ###share42
-###shareActions
 ###shareArticle
 ###shareBar
 ###shareBarTop
@@ -540,6 +539,7 @@ _social-bar/
 ###socialButtons
 ###socialConnect
 ###socialContainer
+###socialFB
 ###socialFacebook
 ###socialFollow
 ###socialFooter
@@ -619,6 +619,7 @@ _social-bar/
 ###stickySocial
 ###sticky_sharing
 ###stickyshare
+###storyShareContainer
 ###subFooterSocial
 ###subscription-box
 ###surveyshare-buttons
@@ -757,7 +758,6 @@ _social-bar/
 ##.add-this
 ##.addsSocialItem
 ##.addthis-smartlayers
-##.addthis-smartlayers-desktop
 ##.addthis:not(body)
 ##.addthis_button
 ##.addthis_button_compact
@@ -1280,6 +1280,7 @@ _social-bar/
 ##.followSocial
 ##.followTwitter
 ##.followUsLinks
+##.follow__list
 ##.followus_net
 ##.followuson
 ##.foot-share
@@ -1694,6 +1695,7 @@ _social-bar/
 ##.juiz_sps_item
 ##.jw-settings-sharing
 ##.jw-sharing-dock-btn
+##.keystone-social-author
 ##.kopa-share-post
 ##.l-footer-social
 ##.l-footer__social
@@ -1870,7 +1872,6 @@ _social-bar/
 ##.new-share
 ##.new-social
 ##.newGigyaShare
-##.newSocialBar
 ##.newSocialButtons
 ##.new_social_icon
 ##.news-body-share
@@ -1888,7 +1889,6 @@ _social-bar/
 ##.ns-social
 ##.nv-post-share
 ##.o-footer__social
-##.o-footer__socials
 ##.o-shareBooster__item
 ##.o-social-icon
 ##.oSocial
@@ -2010,7 +2010,6 @@ _social-bar/
 ##.quick-links__social
 ##.qw_social
 ##.r-footer--social
-##.r-likes-wrapper
 ##.rambler-share
 ##.rc_social
 ##.react-share__ShareButton
@@ -2135,7 +2134,6 @@ _social-bar/
 ##.share-buttons-top
 ##.share-buttons-wrapper
 ##.share-buttons__item
-##.share-buttons__text
 ##.share-column
 ##.share-component
 ##.share-container.vertical
@@ -2717,8 +2715,8 @@ _social-bar/
 ##.social-list-container
 ##.social-list-footer
 ##.social-list-icon
-##.social-media-banner
 ##.social-media-bar
+##.social-media-fixed
 ##.social-media-footer
 ##.social-media-header
 ##.social-media-li
@@ -2868,7 +2866,6 @@ _social-bar/
 ##.socialHubInnerDiv
 ##.socialHubWrapper
 ##.socialIconContainer
-##.socialIconList
 ##.socialIconsRect
 ##.socialIconsWrapper
 ##.socialIcons_link
@@ -3487,6 +3484,7 @@ _social-bar/
 ||xing-share.com^$third-party
 ||yandex.st/share/
 ||youtube.com/subscribe_embed?$third-party
+||youtube.com/subscribe_widget$third-party
 ||people.com.cn/img/2020fenxiang/
 iflscience.com###FollowOnGoogleNewsBtn
 amazon.ae,amazon.ca,amazon.cn,amazon.co.jp,amazon.co.uk,amazon.com,amazon.com.au,amazon.com.be,amazon.com.br,amazon.com.mx,amazon.com.tr,amazon.de,amazon.eg,amazon.es,amazon.fr,amazon.in,amazon.it,amazon.nl,amazon.pl,amazon.sa,amazon.se,amazon.sg###Share
@@ -3670,6 +3668,7 @@ cbc.ca##.engagement-widgets
 spectator.co.uk##.entry-meta__item--social
 arabnews.com##.entry-views
 watchhentai.net##.ep-share-toggle
+michaelwest.com.au##.et_social_icons_container
 trueachievements.com##.fa-comments
 techradar.com##.facebook-icon
 thefreedictionary.com##.fb-share
@@ -3760,7 +3759,6 @@ moneycontrol.com##.join_follow
 euronews.com##.js-c-article-partage-commentaire-share
 cheezburger.com##.js-chz-google-preferred
 buzzfeed.com##.js-inline-share-bar
-lrt.lt##.js-modal-share
 guide.michelin.com##.js-share-sticky
 myanimelist.net##.js-sns-icon-container
 4sysops.com##.kleo-quick-contact-wrapper
@@ -3780,7 +3778,6 @@ smashingmagazine.com##.meta-box--share
 businessinsider.com##.mi-logo-social-container
 news18.com##.midgprfd
 autonocion.com##.mn-share
-thehackernews.com##.mobile-share
 boxofficemojo.com##.mojo-fb-logo
 boxofficemojo.com##.mojo-tw-logo
 mozilla.org##.moz24-footer-socials
@@ -3817,6 +3814,7 @@ getcomics.org##.post-footer-shr
 wccftech.com##.post-google
 discussingfilm.net,douglasnow.com,energy-reporters.com,rockstarintel.com,thehoneypop.com,trustedreviews.com,watchinamerica.com##.post-share-float
 technastic.com##.post__share-div
+eurointegration.com.ua##.post__social
 cointelegraph.com##.post__socials-block
 pravda.com.ua##.post_social_item
 lifestyleasia.com##.pre-footer_instagram
@@ -3894,7 +3892,6 @@ knewz.com,politico.eu,revolvermag.com##.social-items
 psychologytoday.com##.social-links-bottom
 reuters.com##.social-links-module__wrap-links__Zxr2b
 complex.com##.social-links-top
-adn.com,casino.org,lrt.lt##.social-list
 knowablemagazine.org,leouve.com.br,newskarnataka.com,ric.com.br,securityaffairs.com,ucl.ac.uk##.social-media-links
 99percentinvisible.org,churchpop.com,dersonntag.at,toofab.com##.social-nav
 adrenaline.com.br,bonsfluidos.com.br,bossip.com,brasil.perfil.com,glamurama.com.br,insidehpc.com,maisnovela.com.br,manequim.com.br,marciapiovesan.com.br,mundoconectado.com.br,sportsbusinessjournal.com,vivasaudedigital.com.br##.social-networks
@@ -4028,6 +4025,7 @@ fortune.com#?#.info-surface:contains(Add Fortune on Google)
 greatist.com,healthline.com,medicalnewstoday.com,psychcentral.com##hl-share-overlay
 discord.me##li.menu-link.d-xl-inline-block
 marketscreener.com,zonebourse.com#?#.c-block.btn--action--outter:contains(Share)
+githubstatus.com##nav[aria-label="GitHub's Social Media Links"]
 gamesradar.com,guitarworld.com,pcgamer.com,techradar.com,tomsguide.com,tomshardware.com,windowscentral.com##p:has(> a[href^="https://news.google.com/publications/"])
 cyprus-mail.com##social-share-links
 galaxystore.samsung.com##span[class^="SnsPlugin_items_"]
@@ -4223,8 +4221,6 @@ index.hu,totalcar.hu,velvet.hu##.megoszt
 telex.hu##.options
 amarujala.com##.auw_event_share
 centrometeoitaliano.it,leggo.it###box-social
-ilfattoalimentare.it###custom_html-8
-ilfattoalimentare.it###custom_html-9
 liberoquotidiano.it###dropdown-trigger
 navigaweb.net###like
 navigaweb.net###social3
@@ -4311,7 +4307,6 @@ tviplayer.iol.pt##.icon-share
 uol.com.br##.jupiter-share
 omelete.com.br##.links--social
 canaltech.com.br##.mb-8.flex.flex-col.flex-wrap.justify-between.gap-3.tablet\:flex-row
-poder360.com.br##.navigation-menu__social-media
 noataque.com.br##.noticia-share
 olx.com.br##.olx-static-footer__social-container
 oantagonista.com.br##.post-interna__content__compartilhamento
