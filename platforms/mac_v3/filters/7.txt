@@ -1,9 +1,9 @@
-! Checksum: KaMrUbOfLkE9YlMKmKy30Q
-! Diff-Path: ../patches/7/7-s-1796026789-3600.patch
+! Checksum: tUJu7n3TsDLiPCK+fx6D/w
+! Diff-Path: ../patches/7/7-s-1796033530-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.78.86
-! TimeUpdated: 2026-11-30T08:16:00+00:00
+! Version: 2.0.78.87
+! TimeUpdated: 2026-11-30T10:09:13+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -477,7 +477,8 @@ onepiecelabs.tonuriaz.info#%#//scriptlet('prevent-setTimeout', '/resolve|native/
 ! fuucdayo.com anti-adb
 fuucdayo.com#%#//scriptlet('prevent-fetch', 'adsbygoogle')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241657
-fjkcircle2.cfbx.jp#%#//scriptlet('prevent-fetch', 'adm.shinobi.jp')
+fjkcircle2.cfbx.jp#%#//scriptlet('prevent-fetch', '/adm\.shinobi\.jp|i-mobile\.co\.jp/')
+@@||adm.shinobi.jp^$xmlhttprequest,domain=fjkcircle2.cfbx.jp
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241289
 ||ka-chanblog.com/wp-content/themes/kachan-tarkov-theme/assets/js/adblock-wall.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/239659
@@ -2024,6 +2025,10 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+trip-partner.jp##.bI > a[rel="nofollow noopener"] > img
+trip-partner.jp##.fQ:has(> p > a[href^="https://cv-measurement.com/ad/"])
+chaos-giga.com##.dmm_product_card
+||pics.dmm.com/mono/$domain=ftbucket.info
 ||matomeantena.com/*.json|$xmlhttprequest
 seikyuresyasokuho.com,teyvatsokuho.com##.above-single-comment-aria
 teyvatsokuho.com##.widget-footer-right
@@ -2438,6 +2443,7 @@ genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45b
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#%#//scriptlet('prevent-fetch', 'method:POST')
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#%#//scriptlet('json-prune', 'html')
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#%#//scriptlet('prevent-innerHTML')
+genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##[id^="ypc-"]
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##.rkx-product-groups
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##.ypc-product-widget
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##[class*="pdx-"]
@@ -2452,6 +2458,7 @@ genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45b
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##[href*="link.amazon" i]
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##[id*="-sale"]
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##.gs-between-ad
+yamiisoku.com##.is-pr
 yamiisoku.com##.gs-widget:has(> div > a[href^="https://amzn.to"])
 yamiisoku.com##.antt-side-ad
 matomepotal.yamiisoku.com##.ap-side-ad
@@ -5752,8 +5759,7 @@ a-502.com,johojima.com###st-header-under-widgets-box
 johojima.com###st_custom_html_widget-38
 johojima.com###st_custom_html_widget-55
 ||johojima.com/wp-content/uploads/2020/07/bnr_belt640.jpg
-mhosokuho.com,mugendaianantasokuho.com,ntesokuho.com,womanlife.online##.widget-below-comment-form
-womanlife.online##div[id^="woman-"]
+mhosokuho.com,mugendaianantasokuho.com,ntesokuho.com##.widget-below-comment-form
 ||dialyblog.com/gooddeai/$document
 numan.tokyo##.sw-Ad
 ||newsweekjapan.jp/list/ajax/newsweek/kyujinbox.json
@@ -6715,7 +6721,7 @@ naporitansushi.com##.posts-list-middle-widget
 dennosokuho.com,tousatu-club.com,naporitansushi.com##.posts-list-under-widget
 2ji.pink,tousatu-club.com,plus1world.com,panchirasan.site,kimootoko.net##.posts-list-upper-widget
 mugendaianantasokuho.com,ntesokuho.com,h-sextaiken.org,728info.com,yamakamu.net##.widget-above-single-content-title
-yamadadenkipoint.com,moez-m.com,xn--f6q12aj29i.com,shicony.com,nihongoka.com,saitamarket.com,womanlife.online##.widget-single-content-bottom
+yamadadenkipoint.com,moez-m.com,xn--f6q12aj29i.com,shicony.com,nihongoka.com,saitamarket.com##.widget-single-content-bottom
 ||mgstage.com/php/api/widget_affiliate.php
 erodouga-onaking.com,danchitsuma.bishojo-oppai.com,etude000.com,anianierosuki.work###col3
 ||dmm.co.jp/images/affiliate_banner/$third-party
@@ -6772,7 +6778,7 @@ yugioh-starlight.com##a[href^="https://www.ka-nabell.com/"]
 games.yahoo.co.jp###jack
 games.yahoo.co.jp###floating_banner
 finance.yahoo.co.jp##.NRqdNbNt
-reibuncnt.jp,oni-oroshi.com,romptn.com,moqlog.jp,dorama9.com,english-speaking.jp,fantage.co.jp,womanlife.online##.widget-single-content-middle
+reibuncnt.jp,oni-oroshi.com,romptn.com,moqlog.jp,dorama9.com,english-speaking.jp,fantage.co.jp##.widget-single-content-middle
 duellinks.doorblog.jp##.autopagerize_page_element > .latest-banner
 okinawatimes.co.jp##.u-flex--center
 okinawatimes.co.jp##.ad-bottom-banner
@@ -8105,7 +8111,7 @@ novel.prcm.jp##.side-ad-wrapper
 novel.prcm.jp##.footer__ad
 novel.prcm.jp##app-remote-ad-frame
 narutonti.com##.entry-under > div[style="margin: 0px 0px 20px 0px;"]
-fromcocoro.com,urapo.net,hhmanga.com,mihomiho0109.com,ibiza-games.jp,rittsun.com,umaroidblog.com,lifematome.blog,gadget.phileweb.com,shootingbar-ea.jp,lovinyou.site,wp-etc.navich.net,fruit01.xyz,bonjour-anne.jp,driverwork.xyz,kanonway.link,bibilab.jp,bkrb.net,boukenki.info,comicin.jp,culture-school.top,hs-math.komaro.net,katsudonrecords.com,kcsf-eco-ap.jp,m-raft.info,nana-trading.com,naruto-mon.jp,oni-on-design.com,popnews.info,senmonsyoku.top,shinise.tv,shinsengumi.link,tentacles.biz,thedebu.com,vegetables01.xyz,xn--r8jwklh769h2mc880dk1o431a.com,ikikatadatabase.com,p3fan.com,followcheck.itby.net,vapejp.net,virtualgorillaplus.com,rawdd.com,k-daidokoro.com,campify.jp,appl-y.com,l-media.tokyo,bunkai.biz###text-2
+doureview.com,fromcocoro.com,urapo.net,hhmanga.com,mihomiho0109.com,ibiza-games.jp,rittsun.com,umaroidblog.com,lifematome.blog,gadget.phileweb.com,shootingbar-ea.jp,lovinyou.site,wp-etc.navich.net,fruit01.xyz,bonjour-anne.jp,driverwork.xyz,kanonway.link,bibilab.jp,bkrb.net,boukenki.info,comicin.jp,culture-school.top,hs-math.komaro.net,katsudonrecords.com,kcsf-eco-ap.jp,m-raft.info,nana-trading.com,naruto-mon.jp,oni-on-design.com,popnews.info,senmonsyoku.top,shinise.tv,shinsengumi.link,tentacles.biz,thedebu.com,vegetables01.xyz,xn--r8jwklh769h2mc880dk1o431a.com,ikikatadatabase.com,p3fan.com,followcheck.itby.net,vapejp.net,virtualgorillaplus.com,rawdd.com,k-daidokoro.com,campify.jp,appl-y.com,l-media.tokyo,bunkai.biz###text-2
 solomon-review.net,baby-calendar.jp,faceandface.com,kimagurekizokunoadriatic.site,freelance-jak.com,kaiten-heiten-24.com,hhmanga.com,programming-se.com,cfnmroshutsucmnf.com,mens-vio.info,ogurigo.jp,movient.net,sharevideos.org,g-times.jp,56s.thick.jp,affi-convert.com,akandama.com,tentacles.biz,anotherlife.xyz,azpek.asia,blog.cgfm.jp,bridgebook.jp,bsj-k.com,eroero29.com,gosanke.net,hentai4610.com,hs-math.komaro.net,katsudonrecords.com,kyomohot.com,trendview.info,xn--u9jxj9b3c781sw80b0xxaz5s182b.com,ysk-consulting.com,dearfukui.jp,ero-doujin-blog.com,chikiyasuibuki1104.com,furugi1717.net,androplus.org,rensai.jp,l-media.tokyo,javprice.com,buhidoh.net###text-3
 j-air.jp,xox-tokyo.jp,freelance-jak.com,kaiten-heiten-24.com,kokodora.com,hhmanga.com,cfnmroshutsucmnf.com,entame-lab.com,bonjour-anne.jp,coco2i.com,g-times.jp,apprisejp.xyz,blog.imazeki-ryoga.com,bonblo.com,carmania.info,driverwork.xyz,kanonway.link,nonde-tabete.com,nozokizennkaimax.xyz,oranne.net,papamode.net,smartio.life,vivahentai4u.net,affi-convert.com,gosanke.net,xn--gutnkx91i.com,minnano-casino.com,camp-house.com,virtualgorillaplus.com,campify.jp,56s.thick.jp,l-media.tokyo###text-4
 doujin.koe-koe.com,xn--h1sr7x3bs18i9rae26d.com,vr18.jp,keisan-mondai.com,english-can.com,bluesea0925.com,gayroom.jp,hentai4daily.com,kawaii-girl.jp,theyellowmonkey-movie.jp,akiba3d.com,g-times.jp,ichitaso.com,tsugumi-life.com,wadaiwosaguru.com,nozokizennkaimax.xyz,oranne.net,affi-convert.com,amapc.p2pzen.com,gifubo-shine.com,ero-doujin-blog.com,mathwords.net,virtualgorillaplus.com,chikiyasuibuki1104.com,xn--glay-yn4c8b9a8lo661apz3h.com,alpaca76.com,l-media.tokyo###text-5
@@ -8162,7 +8168,7 @@ orenoraresne.com###text-59
 orenoraresne.com###text-60
 bakufu.jp###text-62
 toolmania.info###text-63
-eronetagazou.com,toolmania.info###text-64
+doureview.com,eronetagazou.com,toolmania.info###text-64
 toolmania.info###text-65
 sqool.net###text-67
 oreteki-design.com###text-71
@@ -8177,6 +8183,9 @@ orenoraresne.com###text-83
 orenoraresne.com###text-86
 xn--glay-yn4c8b9a8lo661apz3h.com###text-91
 manga-comic-netabare.com###text-93
+orenoraresne.com###text-96
+orenoraresne.com###text-97
+orenoraresne.com###text-100
 orenoraresne.com###text-110
 orenoraresne.com###text-111
 yugi-nippon.com,studentwalker.com,1000mg.jp###text-112
@@ -10291,7 +10300,7 @@ eroangle.club##.article > div.clear + div.clear + h3.frontTitle ~ article.excerp
 eroangle.club#?#.article > h3.frontTitle:contains(お勧めサイト[PR])
 ||telegra.ph/file/$domain=ero-shame.club|eroangle.club|erogazoo.net
 erogazoo.net,erogazoo555.com,eroangle.club,ero-shame.club##.bbsarea
-womanlife.online,anime-news.net##.afc_popup
+anime-news.net##.afc_popup
 soccer.yahoo.co.jp##.sc-lrec
 kanaloco.jp##.blk-bnr02
 kanaloco.jp##.list-ranking01-bottom
@@ -11743,8 +11752,9 @@ blog.2nt.com,blog47.fc2.com##div[class^="plugin"][class$="_outline"]:has(> div >
 blog47.fc2.com##div[class^="plugin"][class$="_outline"]:has(> div > div.plugin-freearea > ins.widget-banner)
 blog47.fc2.com##div[class^="plugin"][class$="_outline"]:has(> div > div.plugin-freearea > script[src$="/blogparts.js"])
 blog47.fc2.com##div[class^="plugin"][class$="_outline"]:has(> div > div.plugin-freearea[style="text-align:left"] > a[href^="https://al.dmm.com"][target="_blank"] > img)
-womanlife.online#?#h3:has(+ div[id^="woman-"])
-orenoraresne.com#?#.entry-content > div.wp-block-image:has(> figure > a.no-icon)
+orenoraresne.com##.entry-content > figure > a.no-icon[href^="https://www.amazon.co.jp"]
+orenoraresne.com##.entry-content > figure > a.no-icon[href^="https://px.a8.net"]
+orenoraresne.com##.entry-content > div.wp-block-image:has(> figure > a.no-icon)
 mercari.com#?#div[style^="padding-top"] > div[class^="_container_"]:has(> div[class^="_wrapped-about-ads-link"])
 googirl.jp#?#.newentry_in > li.cf:not(:has(> a))
 blog.fc2.com#?#.plg_body > div[style] > a[href^="https://www.dlsite.com/pro/dlaf"][target="_blank"] > img:upward(3)
