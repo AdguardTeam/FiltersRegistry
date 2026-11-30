@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.8.14",
-			"timeUpdated": "2026-11-30T05:09:48+0000",
+			"version": "2.5.8.15",
+			"timeUpdated": "2026-11-30T06:16:49+0000",
 			"languages": []
 		},
 		{
@@ -74,8 +74,8 @@
 			"displayNumber": 1,
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/3.txt",
-			"version": "2.1.16.69",
-			"timeUpdated": "2026-11-29T08:09:59+0000",
+			"version": "2.1.16.70",
+			"timeUpdated": "2026-11-30T06:17:14+0000",
 			"languages": []
 		},
 		{
@@ -87,8 +87,8 @@
 			"displayNumber": 1,
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/4.txt",
-			"version": "2.1.35.87",
-			"timeUpdated": "2026-11-30T05:10:17+0000",
+			"version": "2.1.35.88",
+			"timeUpdated": "2026-11-30T06:17:16+0000",
 			"languages": []
 		},
 		{
@@ -128,8 +128,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/7.txt",
-			"version": "2.0.78.84",
-			"timeUpdated": "2026-11-29T13:07:32+0000",
+			"version": "2.0.78.85",
+			"timeUpdated": "2026-11-30T06:17:21+0000",
 			"languages": [
 				"ja"
 			]
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.88.25",
-			"timeUpdated": "2026-11-30T05:10:43+0000",
+			"version": "2.2.88.26",
+			"timeUpdated": "2026-11-30T06:17:34+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.0.72",
-			"timeUpdated": "2026-11-30T05:10:51+0000",
+			"version": "2.1.0.73",
+			"timeUpdated": "2026-11-30T06:17:40+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.88.81",
-			"timeUpdated": "2026-11-30T03:11:41+0000",
+			"version": "2.0.88.82",
+			"timeUpdated": "2026-11-30T06:17:42+0000",
 			"languages": []
 		},
 		{
