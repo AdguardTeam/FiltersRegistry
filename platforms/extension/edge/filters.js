@@ -341,8 +341,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/1.txt",
 			"trustLevel": "full",
-			"version": "2.1.9.87",
-			"timeUpdated": "2026-11-27T14:07:48+0000",
+			"version": "2.1.9.88",
+			"timeUpdated": "2026-11-30T02:10:53+0000",
 			"deprecated": false,
 			"languages": [
 				"ru"
@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.10",
-			"timeUpdated": "2026-11-30T01:09:19+0000",
+			"version": "2.5.8.11",
+			"timeUpdated": "2026-11-30T02:11:08+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.35.83",
-			"timeUpdated": "2026-11-29T13:07:27+0000",
+			"version": "2.1.35.84",
+			"timeUpdated": "2026-11-30T02:11:39+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.88.22",
-			"timeUpdated": "2026-11-30T01:10:07+0000",
+			"version": "2.2.88.23",
+			"timeUpdated": "2026-11-30T02:12:13+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.0.69",
-			"timeUpdated": "2026-11-30T01:10:15+0000",
+			"version": "2.1.0.70",
+			"timeUpdated": "2026-11-30T02:12:21+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.88.79",
-			"timeUpdated": "2026-11-29T13:07:50+0000",
+			"version": "2.0.88.80",
+			"timeUpdated": "2026-11-30T02:12:24+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.70.49",
-			"timeUpdated": "2026-11-30T01:10:29+0000",
+			"version": "2.1.70.50",
+			"timeUpdated": "2026-11-30T02:12:39+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
