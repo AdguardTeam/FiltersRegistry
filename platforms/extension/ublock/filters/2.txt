@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: 4ddyC19yFmhV98PYAldx/w
-! Diff-Path: ../patches/2/2-s-1796037124-3600.patch
+! Checksum: 9qnQbmbx6pJKITvnGeYyzA
+! Diff-Path: ../patches/2/2-s-1796040910-3600.patch
 ! Title: AdGuard Base filter + EasyList
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.8.20
-! TimeUpdated: 2026-11-30T11:08:11+00:00
+! Version: 2.5.8.21
+! TimeUpdated: 2026-11-30T12:11:41+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -15442,6 +15442,11 @@ live-xo.lovable.app##+js(prevent-fetch, method:HEAD)
 ecropper.in##body:style(overflow: auto !important;)
 ecropper.in##div[aria-labelledby="adblock-modal-title"]:style(display: none !important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245401
+@@||content.st^$generichide
+||a-ads.com^$redirect=noop.txt,domain=content.st,image,media,subdocument,stylesheet,script,xhr,other
+||mc.yandex.ru/metrika/tag.js$redirect=noop.txt,domain=content.st,image,media,subdocument,stylesheet,script,xhr,other
+||content.st/dist/adscript.js$redirect=noop.txt,domain=content.st,image,media,subdocument,stylesheet,script,xhr,other
+content.st##+js(set-constant, Fingerprint, {})
 !+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245449
 app.tobari.moe##+js(no-setTimeout-if, show)
@@ -42737,6 +42742,12 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+singletrackworld.com##.stw-spot
+singletrackworld.com##.ai-sticky-widget:has(> .stw-spot)
+singletrackworld.com##.sticky-sidebar > .widget_block:has(> .stw-spot)
+singletrackworld.com##.sticky-sidebar > .widget_block:has(> .wp-block-group:empty)
+singletrackworld.com##.sticky-sidebar > .widget_block:empty
+crazygames.com##div[class^="GameInfo_adsLeaderboard__"]
 mega4upload.net##.m4ad
 mega4upload.net##.dl-side-card--ad
 appdoze.net##.ads_download_2
@@ -42948,7 +42959,7 @@ full-porn.com##.underplayer_video_page_desktop
 full-porn.com##.grits-slake-trombone
 full-porn.com##.spatter-boarder-preach
 fox11online.com,news4sanantonio.com##div[class*="_taboolaDeeperDive"]
-fox11online.com,news4sanantonio.com##div[class^="UserCommenting_commentingAd"]
+katu.com,fox11online.com,news4sanantonio.com##div[class^="UserCommenting_commentingAd"]
 justetf.com##div[data-testid="select-bank-panel_static-ad"]
 justetf.com##div[data-testid="quick-search-content-all"] table.table-instruments > tbody > tr:has(> td > div.disclaimer)
 justetf.com##div[data-testid="quick-search-default-results-content"] tr.table-active:has(> td > div.disclaimer-inbox)
@@ -70685,6 +70696,7 @@ implbits.com#@#.banner_container
 !
 ! NOTE: Specific rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248513
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247779#issuecomment-7108043963
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246968
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247139
@@ -90486,6 +90498,7 @@ browsershots.org#@#.advert_area
 ||airshedcoart.com^
 ||airshipgraphs.qpon^
 ||airtsroyalty.cyou^
+||airyfalcon.info^
 ||airyorchid.com^
 ||airzwdxnrgkte.online^
 ||aiscsaxgwwdtj.online^
@@ -91251,6 +91264,7 @@ browsershots.org#@#.advert_area
 ||aqoypamhofdah.site^
 ||aqpkokeeyyncfl.com^
 ||aqqxtdtrhzmiq.site^
+||aqrgcuvyfzfrw.website^
 ||aqrxpkilbxndv.site^
 ||aqslujcrohco.in^
 ||aqsoxbwa.in^
@@ -92426,6 +92440,7 @@ browsershots.org#@#.advert_area
 ||bdlswelled.qpon^
 ||bdnbziqcmbhnv.space^
 ||bdnstkfqsxmtv.online^
+||bdogahnepyaqc.website^
 ||bdosvvruhvhiu.site^
 ||bdpgjmobltabc.space^
 ||bdphtzfhmnfxo.space^
@@ -99636,6 +99651,7 @@ browsershots.org#@#.advert_area
 ||encrasp.qpon^
 ||encratykenelm.com^
 ||encrummage.click^
+||encrwgzuzdzni.space^
 ||encyclopaediafoodpatent.com^
 ||encyclopaediaforever.com^
 ||encyclopediaskilled.com^
@@ -100416,6 +100432,7 @@ browsershots.org#@#.advert_area
 ||eywfrgacrxglz.online^
 ||eywikbfstrckw.space^
 ||eywiwuhxrfdnb.online^
+||eyxcwfeyerubn.online^
 ||eyxerhcpptb8f2.cfd^
 ||eyyhsmsvymolw.online^
 ||ezacbjalzjvrb.online^
@@ -103211,6 +103228,7 @@ browsershots.org#@#.advert_area
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
 ||gratefulfinch.com^
+||gratefulhill.biz^
 ||gratefulmeadow.info^
 ||grateimperial.com^
 ||gratinschildre.cyou^
@@ -105400,6 +105418,7 @@ browsershots.org#@#.advert_area
 ||ifecksstotter.com^
 ||iffkhsuxcxnjv.online^
 ||ifigent.com^
+||ifizmooeusawm.space^
 ||ifjwcirallqrx.website^
 ||iflqxkawkuanc.online^
 ||ifmazzwntwnwg.site^
@@ -113446,6 +113465,7 @@ browsershots.org#@#.advert_area
 ||nzpixlsm.com^
 ||nzppxnjtwffgy.space^
 ||nzqiunmenothx.online^
+||nzqvvjeiseypk.website^
 ||nzrfwzqdeqtci.site^
 ||nzuekqn.com^
 ||nzwecadkryhup.site^
@@ -116862,6 +116882,7 @@ browsershots.org#@#.advert_area
 ||psychiatricmagnet.com^
 ||psychidwhoops.cfd^
 ||psychonsharky.qpon^
+||psychsirkarcooking.cyou^
 ||pszggsvbtzzaa.space^
 ||pt-xb.xyz^
 ||pta.wcm.pl^
@@ -131163,6 +131184,7 @@ browsershots.org#@#.advert_area
 ||zwfggkynmjymw.space^
 ||zwghopnylxsyk.online^
 ||zwgsousozhihm.space^
+||zwhtzytgsduhp.website^
 ||zwhuehapqxred.online^
 ||zwhwovyxxigtn.online^
 ||zwhxmiesycxku.com^
