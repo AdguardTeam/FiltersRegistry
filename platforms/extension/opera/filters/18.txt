@@ -1,9 +1,9 @@
-! Checksum: A/IF/Es2cPnRpoyaVSAmZw
-! Diff-Path: ../patches/18/18-s-1796051590-3600.patch
+! Checksum: vVGIimr1vY+30aRPIU++ig
+! Diff-Path: ../patches/18/18-s-1796058623-3600.patch
 ! Title: AdGuard Cookie Notices filter
 ! Description: Blocks cookie notices on web pages.
-! Version: 2.1.0.80
-! TimeUpdated: 2026-11-30T15:09:30+00:00
+! Version: 2.1.0.81
+! TimeUpdated: 2026-11-30T17:08:04+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2685,6 +2685,8 @@ centrumfotelikow.pl,ziolaioleje.pl,houseofpostcards.pl,sklep.precio.pl,kim24.pl,
 !
 ! NOTE: Regular rules
 !
+droix.net##section[data-consent-banner]
+ms-aktuell.de#%#//scriptlet('trusted-click-element', '.brlbs-cmpnt-preferences-link, #CookieBoxSaveButton')
 discoveryplus.com#%#//scriptlet('trusted-click-element', '#modal-test-id-consent-modal button:first-child')
 windowspower.de#%#//scriptlet('trusted-click-element', 'div[consent-skip-blocker] a[role="button"]:not([id])', 'containsText:Weiter ohne Einwilligung', '4000')
 mixcloud.com#%#//scriptlet('set-cookie', 'mx_consent', 'denied', '/', 'mixcloud.com')
@@ -7810,8 +7812,8 @@ manufactum.com##div[data-cookie-banner-area="true"]
 mediamarkt.nl##div:has(> [data-test="mms-search-consent-section"])
 worthaus-ac.de##[class^="pixelmate-"]
 istories.media,soulkyn.com,restaurantclub.pl#$#html.disable--interaction.show--consent:not(#style_important) { overflow-y: auto !important; }
-gapafashion.pl,redcart.pl,fanpass.net,houseflipper2.com,footymetrics.com,serelseramik.com.tr,sbahn-meldungen.de,every-foods.com,istories.media,soulkyn.com,restaurantclub.pl,zamowienia.tpizza.pl,houseflippergame.com,subiektywnieofinansach.pl,atlasbus.by,mrgugu.com,dietly.pl,avifly.pl#$##cc-main { display: none !important; }
-gapafashion.pl,redcart.pl,fanpass.net,houseflipper2.com,footymetrics.com,serelseramik.com.tr,sbahn-meldungen.de,every-foods.com,zamowienia.tpizza.pl,houseflippergame.com,subiektywnieofinansach.pl,atlasbus.by,mrgugu.com,dietly.pl,avifly.pl#$#html.disable--interaction.show--consent:not(#style_important) { overflow: auto !important; }
+novodom.pl,gapafashion.pl,redcart.pl,fanpass.net,houseflipper2.com,footymetrics.com,serelseramik.com.tr,sbahn-meldungen.de,every-foods.com,istories.media,soulkyn.com,restaurantclub.pl,zamowienia.tpizza.pl,houseflippergame.com,subiektywnieofinansach.pl,atlasbus.by,mrgugu.com,dietly.pl,avifly.pl#$##cc-main { display: none !important; }
+novodom.pl,gapafashion.pl,redcart.pl,fanpass.net,houseflipper2.com,footymetrics.com,serelseramik.com.tr,sbahn-meldungen.de,every-foods.com,zamowienia.tpizza.pl,houseflippergame.com,subiektywnieofinansach.pl,atlasbus.by,mrgugu.com,dietly.pl,avifly.pl#$#html.disable--interaction.show--consent:not(#style_important) { overflow: auto !important; }
 landingpage.dbv.de,laposte.net###privacy-overlay
 bleepingcomputer.com#%#//scriptlet('set-cookie', 'sc_cookie_consent', '0')
 thermaltake.com,smartcellular.co.uk###m-cookienotice
@@ -20232,6 +20234,9 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248549
+@@||ms-aktuell.de/wp-content/*/borlabs-cookie
+ms-aktuell.de#@##BorlabsCookieBox
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248320
 @@||sdk.privacy-center.org^$domain=backpacker.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247936
