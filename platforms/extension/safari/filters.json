@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.12",
-			"timeUpdated": "2026-11-30T03:10:34+0000",
+			"version": "2.5.8.13",
+			"timeUpdated": "2026-11-30T04:09:31+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/4_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.35.85",
-			"timeUpdated": "2026-11-30T03:11:04+0000",
+			"version": "2.1.35.86",
+			"timeUpdated": "2026-11-30T04:09:58+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
