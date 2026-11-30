@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.8.17",
-			"timeUpdated": "2026-11-30T08:15:24+0000",
+			"version": "2.5.8.18",
+			"timeUpdated": "2026-11-30T09:10:50+0000",
 			"languages": []
 		},
 		{
@@ -87,8 +87,8 @@
 			"displayNumber": 1,
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/4.txt",
-			"version": "2.1.35.88",
-			"timeUpdated": "2026-11-30T06:17:16+0000",
+			"version": "2.1.35.89",
+			"timeUpdated": "2026-11-30T09:11:10+0000",
 			"languages": []
 		},
 		{
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.88.28",
-			"timeUpdated": "2026-11-30T08:16:19+0000",
+			"version": "2.2.88.29",
+			"timeUpdated": "2026-11-30T09:11:24+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.88.84",
-			"timeUpdated": "2026-11-30T08:16:31+0000",
+			"version": "2.0.88.85",
+			"timeUpdated": "2026-11-30T09:11:30+0000",
 			"languages": []
 		},
 		{
@@ -341,8 +341,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/21.txt",
-			"version": "2.0.50.74",
-			"timeUpdated": "2026-11-29T15:07:48+0000",
+			"version": "2.0.50.75",
+			"timeUpdated": "2026-11-30T09:11:31+0000",
 			"languages": []
 		},
 		{
@@ -410,8 +410,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/27.txt",
-			"version": "2.0.1.12",
-			"timeUpdated": "2026-11-28T11:08:05+0000",
+			"version": "2.0.1.13",
+			"timeUpdated": "2026-11-30T09:11:35+0000",
 			"languages": [
 				"pl"
 			]
@@ -1204,8 +1204,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/224.txt",
-			"version": "2.1.70.51",
-			"timeUpdated": "2026-11-30T05:11:07+0000",
+			"version": "2.1.70.52",
+			"timeUpdated": "2026-11-30T09:11:38+0000",
 			"languages": [
 				"zh"
 			]

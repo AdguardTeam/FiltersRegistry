@@ -1,9 +1,9 @@
-! Checksum: 533btWTjRGHLnonlD9wLow
-! Diff-Path: ../patches/2/2-s-1796026787-3600.patch
+! Checksum: DhrSSC+z792exRrhrkbQOw
+! Diff-Path: ../patches/2/2-s-1796030024-3600.patch
 ! Title: AdGuard Base filter
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.8.17
-! TimeUpdated: 2026-11-30T08:15:24+00:00
+! Version: 2.5.8.18
+! TimeUpdated: 2026-11-30T09:10:50+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -15530,6 +15530,10 @@ youporn.com$$script:contains(/window\.[\s\S]*?_zone_[\s\S]*?{"zone_id":/)
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248285
+watchnow7.space#%#//scriptlet('prevent-constructor', 'Promise', '0===e.offsetHeight')
+watchnow7.space#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
+@@||watchnow7.space^$generichide
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248527
 vyce.cloud#%#//scriptlet('prevent-fetch', '/adsbygoogle|highrevenueformat\.com/')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248338
@@ -37800,6 +37804,8 @@ truyenqqhot.com##div[id^="ads_"]
 !
 !
 !+ NOT_OPTIMIZED
+##.adSlotCnt
+!+ NOT_OPTIMIZED
 ##.ad-lb
 !+ NOT_OPTIMIZED
 ##.ad-rect
@@ -44015,6 +44021,8 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+appdoze.net##.ads_download_2
+watchnow7.space#%#//scriptlet('prevent-addEventListener', 'pointerdown', 'Advertisement', 'elements', 'window')
 mobiledokan.com##div[id^="mobiledokan_com_"][class*="display-flex"]
 vyce.cloud##aside.w-full > div.flex:has(> span.tracking-wider)
 milffuck.fun###spotholder
@@ -56372,7 +56380,6 @@ indiaglitz.com###main_slide_row > div.sidewrap
 readwn.com###fsad-novel-bottom
 ||readwn.com/*/ad/
 film1k.com##.Main > .VideoCols > aside[role="complementary"]
-espncricinfo.com##.adSlotCnt
 nero.com##.flxAd
 embedrise.com,mangoporn.net,mangoporn.co,xxxmoviestream.xyz,watchpornfree.info,streamporn.pw###overlays
 wowgame.tv##td[width="300"][align="center"]
@@ -68050,6 +68057,8 @@ $popup,third-party,domain=dood.ws,badfilter
 !
 ! NOTE: Regular rules
 !
+! monetag.com does not store ads or tracking scripts in its own domain
+||monetag.com^$badfilter
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247729
 clarksonathletics.com#%#//scriptlet('google-ima3')
 clarksonathletics.com#%#//scriptlet('prevent-element-src-loading', 'script', 'imasdk.googleapis.com/js/sdkloader/ima3.js')
@@ -73913,7 +73922,7 @@ implbits.com#@#.banner_container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/175954
 @@||app.focusmate.com^$stealth=webrtc
 ! https://github.com/AdguardTeam/AdguardFilters/issues/175574
-@@||vixcloud.co/embed/$stealth=referrer
+@@||vixcloud.*/embed/$stealth=referrer
 ! https://github.com/AdguardTeam/AdguardFilters/issues/176190
 @@||trinitymedia.ai/player/$stealth=referrer
 ! https://github.com/AdguardTeam/AdguardFilters/issues/176109
@@ -94139,6 +94148,7 @@ browsershots.org#@#.advert_area
 ||aegipanginsengbrevets.cyou^
 ||aegmdwmvhesof.website^
 ||aehjiuheifpop.online^
+||aehpozpkiucju.online^
 ||aeiptbtyknklq.online^
 ||aekrfkxnlisls.site^
 ||aelrjtmxchqlk.site^
@@ -109969,6 +109979,7 @@ browsershots.org#@#.advert_area
 ||insignificantexam.pro^
 ||insignificantpotential.com^
 ||insistent-worker.com^
+||insistentdevil.com^
 ||insistenthistory.pro^
 ||insitepromotion.com^
 ||insnative.com^
@@ -118288,6 +118299,7 @@ browsershots.org#@#.advert_area
 ||operativebreeder.com^
 ||operatorhighsnake.com^
 ||opfourpro.org^
+||opgccxgvforoa.online^
 ||oph1y9nvizeucbw.cfd^
 ||ophcizitukjya.site^
 ||opheliadrysne.cyou^
@@ -118433,6 +118445,7 @@ browsershots.org#@#.advert_area
 ||ornafmlkuo.in^
 ||ornamentabsentlyluminous.com^
 ||orngxabtxwake.online^
+||ornnqerjtccyj.online^
 ||orozipuetosat.website^
 ||orpcmlekqqujdx.com^
 ||orphanrudimentary.com^
@@ -123834,6 +123847,7 @@ browsershots.org#@#.advert_area
 ||rwycumoq.in^
 ||rwzughyokkgua.site^
 ||rwzweheqfaqct.space^
+||rxalqfwnbitzb.space^
 ||rxanqdkkmskmw.com^
 ||rxawqfgzwnkiw.space^
 ||rxayc.com^
@@ -125087,6 +125101,7 @@ browsershots.org#@#.advert_area
 ||skatetimprojects.com^
 ||skatolecloven.com^
 ||skatolrooved.com^
+||skbczwjwwceeo.website^
 ||skbkubknjdecc.online^
 ||skcllgjwuhaeh.online^
 ||skdkvwchzjkfk.site^
@@ -130915,6 +130930,7 @@ browsershots.org#@#.advert_area
 ||vubhmskprvebn.online^
 ||vubhsoczpqfoa.space^
 ||vubmzx.com^
+||vubwogkktknsu.online^
 ||vucxfzsavoxdd.online^
 ||vudbctybnxdon.space^
 ||vudequyangktk.site^
@@ -132513,6 +132529,7 @@ browsershots.org#@#.advert_area
 ||wyojunmhapedc.site^
 ||wyprvtlugifle.site^
 ||wyrkxpdolvfeh.online^
+||wytingpuffingfattily.cyou^
 ||wyuaxwofqyyzd.space^
 ||wyujsbwlvzhqp.website^
 ||wyvcioftcidpi.space^

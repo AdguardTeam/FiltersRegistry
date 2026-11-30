@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.17",
-			"timeUpdated": "2026-11-30T08:15:24+0000",
+			"version": "2.5.8.18",
+			"timeUpdated": "2026-11-30T09:10:50+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.35.88",
-			"timeUpdated": "2026-11-30T06:17:16+0000",
+			"version": "2.1.35.89",
+			"timeUpdated": "2026-11-30T09:11:10+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -693,8 +693,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.88.84",
-			"timeUpdated": "2026-11-30T08:16:31+0000",
+			"version": "2.0.88.85",
+			"timeUpdated": "2026-11-30T09:11:30+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -737,8 +737,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.74",
-			"timeUpdated": "2026-11-29T15:07:48+0000",
+			"version": "2.0.50.75",
+			"timeUpdated": "2026-11-30T09:11:31+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -852,8 +852,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/27.txt",
 			"trustLevel": "full",
-			"version": "2.0.1.12",
-			"timeUpdated": "2026-11-28T11:08:05+0000",
+			"version": "2.0.1.13",
+			"timeUpdated": "2026-11-30T09:11:35+0000",
 			"deprecated": false,
 			"languages": [
 				"pl"
@@ -1258,8 +1258,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.70.51",
-			"timeUpdated": "2026-11-30T05:11:07+0000",
+			"version": "2.1.70.52",
+			"timeUpdated": "2026-11-30T09:11:38+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"

@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.17",
-			"timeUpdated": "2026-11-30T08:15:24+0000",
+			"version": "2.5.8.18",
+			"timeUpdated": "2026-11-30T09:10:50+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/4_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.35.88",
-			"timeUpdated": "2026-11-30T06:17:16+0000",
+			"version": "2.1.35.89",
+			"timeUpdated": "2026-11-30T09:11:10+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.88.28",
-			"timeUpdated": "2026-11-30T08:16:19+0000",
+			"version": "2.2.88.29",
+			"timeUpdated": "2026-11-30T09:11:24+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/19_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.88.84",
-			"timeUpdated": "2026-11-30T08:16:31+0000",
+			"version": "2.0.88.85",
+			"timeUpdated": "2026-11-30T09:11:30+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -799,8 +799,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/21_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.74",
-			"timeUpdated": "2026-11-29T15:07:48+0000",
+			"version": "2.0.50.75",
+			"timeUpdated": "2026-11-30T09:11:31+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -914,8 +914,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/27_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.1.12",
-			"timeUpdated": "2026-11-28T11:08:05+0000",
+			"version": "2.0.1.13",
+			"timeUpdated": "2026-11-30T09:11:35+0000",
 			"deprecated": false,
 			"languages": [
 				"pl"
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/224_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.70.51",
-			"timeUpdated": "2026-11-30T05:11:07+0000",
+			"version": "2.1.70.52",
+			"timeUpdated": "2026-11-30T09:11:38+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
