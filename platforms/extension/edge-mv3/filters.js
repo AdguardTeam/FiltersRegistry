@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.21",
-			"timeUpdated": "2026-11-30T12:11:41+0000",
+			"version": "2.5.8.22",
+			"timeUpdated": "2026-11-30T13:09:23+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.35.90",
-			"timeUpdated": "2026-11-30T12:12:04+0000",
+			"version": "2.1.35.91",
+			"timeUpdated": "2026-11-30T13:09:52+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -451,8 +451,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/6.txt",
 			"trustLevel": "full",
-			"version": "2.0.54.97",
-			"timeUpdated": "2026-11-27T18:09:46+0000",
+			"version": "2.0.54.98",
+			"timeUpdated": "2026-11-30T13:09:58+0000",
 			"deprecated": false,
 			"languages": [
 				"de"
@@ -671,8 +671,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.0.77",
-			"timeUpdated": "2026-11-30T12:12:36+0000",
+			"version": "2.1.0.78",
+			"timeUpdated": "2026-11-30T13:10:28+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -693,8 +693,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.88.86",
-			"timeUpdated": "2026-11-30T12:12:37+0000",
+			"version": "2.0.88.87",
+			"timeUpdated": "2026-11-30T13:10:30+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -737,8 +737,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.78",
-			"timeUpdated": "2026-11-30T12:12:38+0000",
+			"version": "2.0.50.79",
+			"timeUpdated": "2026-11-30T13:10:31+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
