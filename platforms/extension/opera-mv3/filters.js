@@ -341,8 +341,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/1.txt",
 			"trustLevel": "full",
-			"version": "2.1.9.92",
-			"timeUpdated": "2026-12-01T10:09:59+0000",
+			"version": "2.1.9.93",
+			"timeUpdated": "2026-12-01T16:11:33+0000",
 			"deprecated": false,
 			"languages": [
 				"ru"
@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.48",
-			"timeUpdated": "2026-12-01T15:09:42+0000",
+			"version": "2.5.8.49",
+			"timeUpdated": "2026-12-01T16:11:46+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.16.80",
-			"timeUpdated": "2026-12-01T10:10:37+0000",
+			"version": "2.1.16.81",
+			"timeUpdated": "2026-12-01T16:12:10+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -671,8 +671,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.0.92",
-			"timeUpdated": "2026-12-01T13:12:26+0000",
+			"version": "2.1.0.93",
+			"timeUpdated": "2026-12-01T16:12:46+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -737,8 +737,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.85",
-			"timeUpdated": "2026-12-01T13:12:29+0000",
+			"version": "2.0.50.86",
+			"timeUpdated": "2026-12-01T16:12:49+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -759,8 +759,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera-mv3/filters/22.txt",
 			"trustLevel": "full",
-			"version": "2.0.15.78",
-			"timeUpdated": "2026-12-01T07:17:26+0000",
+			"version": "2.0.15.79",
+			"timeUpdated": "2026-12-01T16:12:49+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
