@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.44",
-			"timeUpdated": "2026-12-01T11:09:40+0000",
+			"version": "2.5.8.45",
+			"timeUpdated": "2026-12-01T12:14:44+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -671,8 +671,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.0.90",
-			"timeUpdated": "2026-12-01T11:10:36+0000",
+			"version": "2.1.0.91",
+			"timeUpdated": "2026-12-01T12:15:42+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -737,8 +737,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.83",
-			"timeUpdated": "2026-12-01T08:14:03+0000",
+			"version": "2.0.50.84",
+			"timeUpdated": "2026-12-01T12:15:45+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
