@@ -1,9 +1,9 @@
-! Checksum: TjizWwZidVDF9+HoL4ZNkQ
-! Diff-Path: ../patches/1_optimized/1_optimized-s-1796102007-3600.patch
+! Checksum: RpTdRTj3i7vJc0xYbU6qKQ
+! Diff-Path: ../patches/1_optimized/1_optimized-s-1796120018-3600.patch
 ! Title: AdGuard Russian filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Russian language.
-! Version: 2.1.9.91
-! TimeUpdated: 2026-12-01T05:10:31+00:00
+! Version: 2.1.9.92
+! TimeUpdated: 2026-12-01T10:09:59+00:00
 ! Expires: 5 days (update frequency)
 /jackets/0/*?widgetId=banners-place-content-
 /strong/object.xml?*&mode=vast
@@ -1898,6 +1898,7 @@ $cookie=/blcrm|bltsr|zmFQeXtI|JPIqApiY|computer/,domain=dzen.ru|baby.ru|business
 ://dzen.ru^$document,replace=/Ya.\w+.\w+.render/Ya.render/
 $script,xmlhttprequest,domain=dzen.ru|dzeninfra.ru,jsonprune=\$..[direct\, "rtbAuctionInfo"\, "seatbid"]
 dzen.ru#%#//scriptlet('remove-cookie', '/blcrm|bltsr|zmFQeXtI|JPIqApiY|computer/')
+dzen.ru##div[class^="news-"] > div[id*="_R-E-"]
 dzen.ru#%#//scriptlet('abort-on-property-read', 'yaads')
 dzen.ru##div[class^="dzen-desktop--desktop-skeleton__"]
 dzen.ru##div[class^="dzen-desktop--horizontal-article-skeleton__"]
@@ -1906,6 +1907,12 @@ dzen.ru##div[class^="dzen-desktop--feed-one-column-right-skeleton__card-"]
 dzen.ru##div[class^="dzen-desktop--feed-one-column__skeletonAnchor-"]
 ://dzen.ru^$cookie=rec-tech
 dzen.ru##div[id*="MicroRoot"] > div[style] div[id][class] > div[style*="position: relative; height:"]
+sportsdzen.ru#%#//scriptlet('abort-on-property-read', 'MRGtag')
+||static.dzeninfra.ru/s3/zen-apps/$domain=sportsdzen.ru,jsonprune=\$.direct.ads
+||static.dzeninfra.ru/s3/zen-apps/$domain=sportsdzen.ru,jsonprune=\$.rtbAuctionInfo
+sportsdzen.ru##a[href*="winline.ru"]
+sportsdzen.ru##div[class^="news-"] > div[id*="_R-E-"]
+sportsdzen.ru##div[style*="static-onecloud.dzeninfra.ru/s3/zen-spec-ads/"]
 dzen.ru##.news-mt-advert
 [$path=/pogoda]dzen.ru##.adv_type_rtb
 dzen.ru##div[class^="content--article-item__advertDoc2Doc-"]
