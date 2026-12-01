@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.50",
-			"timeUpdated": "2026-12-01T17:09:53+0000",
+			"version": "2.5.8.51",
+			"timeUpdated": "2026-12-01T18:12:33+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.88.51",
-			"timeUpdated": "2026-12-01T17:10:28+0000",
+			"version": "2.2.88.52",
+			"timeUpdated": "2026-12-01T18:13:14+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v3/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.0.94",
-			"timeUpdated": "2026-12-01T17:10:33+0000",
+			"version": "2.1.0.95",
+			"timeUpdated": "2026-12-01T18:13:21+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -799,8 +799,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v3/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.86",
-			"timeUpdated": "2026-12-01T16:12:49+0000",
+			"version": "2.0.50.87",
+			"timeUpdated": "2026-12-01T18:13:24+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -821,8 +821,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v3/filters/22.txt",
 			"trustLevel": "full",
-			"version": "2.0.15.79",
-			"timeUpdated": "2026-12-01T16:12:49+0000",
+			"version": "2.0.15.80",
+			"timeUpdated": "2026-12-01T18:13:25+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
