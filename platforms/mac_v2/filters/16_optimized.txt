@@ -1,5 +1,5 @@
-! Checksum: pGwinhWpgQbZ9fzMKiO6xw
-! Diff-Path: ../patches/16_optimized/16_optimized-s-1796040917-3600.patch
+! Checksum: MllhVrMswe/VE5WVAaaBGw
+! Diff-Path: ../patches/16_optimized/16_optimized-s-1796091471-3600.patch
 ! Title: AdGuard French filter (Optimized)
 ! Description: Liste FR + AdGuard French filter. Filter list that specifically removes ads on websites in French language.
 ! Version: 2.0.58.39
@@ -438,7 +438,6 @@ nakastream.tv#%#//scriptlet('trusted-replace-argument', 'sessionStorage.getItem'
 bfmtv.com##.tead-inread-placeholder
 challenges.fr##.widget-poool-engage
 ||static.filecrypt.to/js/aaaaa*$script
-bonjour-ratp.fr###main > div:has([style*="placeholder_ad"])
 europe1.fr##.ads-inread
 europe1.fr##.content-display[class*="ban-h"]
 europe1.fr###block-europe1-pubatfsidebar
@@ -466,7 +465,6 @@ clubic.com##.ad-container:not(#style_important)
 hentaivost.fr#%#//scriptlet('remove-node-text', 'script', '__ADX_slot_id')
 hentaivost.fr$$script:contains(__ADX_slot_id)
 qwant.com#%#//scriptlet('json-prune', 'data.result.items.sidebar.[-].type.[=].advertiser_ads', 'data.search_id')
-qwant.com##.is-sidebar > div[class*=" "]:has(img[data-testid="advertiserAdsImage"])
 gamekult.com##.gk__sidebar__list  > li:has(> .g2__a-dc)
 numerama.com##.opti-kyd[data-gtm-bic]
 dexerto.fr##div[class*="bg-custom-ad-background"]
@@ -668,6 +666,7 @@ science-et-vie.com,supersoluce.com,francoischarron.com,mariefrance.fr,lephoceen.
 lcd-compare.com##.page-head-ad
 media24.fr,blog-rct.com##body .code-block
 capital.fr##img[width="300"][height="250"]
+frandroid.com##.is-tricky-cheetah
 frandroid.com###products-archive-content .is-narrow > .sidebar
 ||vod.6cloud.fr/pub/*.mp4$media,redirect=noopmp3-0.1s,domain=m6.fr
 leboncoin.fr##div[class^="styles_ad_"]
@@ -879,6 +878,7 @@ $script,third-party,domain=vipleague.im,badfilter
 $script,third-party,domain=asd.homes,badfilter
 tme.eu#@#a[href*="/www/delivery/"]
 @@||lastampa.it/embed/$subdocument,domain=lastampa.it
+@@||sonar.viously.com/*/js$domain=supersoluce.com
 $popup,domain=listeamed.net,badfilter
 $third-party,xmlhttprequest,domain=listeamed.net,badfilter
 $third-party,xmlhttprequest,domain=mivalyo.com,badfilter
@@ -1816,6 +1816,7 @@ _werbebanner_
 ||adn-performance.com^$third-party
 ||adnotbad.com^$third-party
 ||adnplay.com^$third-party
+||adnsolution.net^$third-party
 ||adnxtr.com^$third-party
 ||adoftheyear.com^$third-party
 ||adop.cc^$third-party
@@ -1845,6 +1846,7 @@ _werbebanner_
 ||adsupplyads.com^$third-party
 ||adsupplyads.net^$third-party
 ||adsurge.com^$third-party
+||adswinner.com^$third-party
 ||adsximg.com^$third-party
 ||adsxxxtraff.com^$third-party
 ||adtech.com^$third-party
@@ -1858,7 +1860,6 @@ _werbebanner_
 ||advideo.ru^$third-party
 ||adwidecenter.com^$third-party
 ||adwise.bg^$third-party
-||adzmath.com^$third-party
 ||affil4you.com^$third-party
 ||affilae.com^$third-party
 ||affiliatable.io^$third-party
@@ -1866,6 +1867,8 @@ _werbebanner_
 ||affility.com^$third-party
 ||afilio.com.br^$third-party
 ||afromessenger.com^$third-party
+||aleja.lt^$third-party
+||algocashmaster.com^$third-party
 ||alldomserv2.com^$third-party
 ||am-media.fr^$third-party
 ||apypxl.com^$third-party
@@ -1899,7 +1902,6 @@ _werbebanner_
 ||carpediem.fr^$third-party
 ||cclpub.com^$third-party
 ||cda-online.pl^$third-party
-||cdn.fail^$third-party
 ||cdn3.net^$third-party
 ||cfgr2.com^$third-party
 ||circulate.com^$third-party
@@ -2040,6 +2042,7 @@ _werbebanner_
 ||stripcdn.com^$third-party,domain=~xhamsterlive.com
 ||strpjmp.com^$third-party
 ||sunmedia.tv^$third-party
+||surfactif.fr^$third-party
 ||svonm.com^$third-party
 ||tagsrvcs.com^$third-party
 ||tapub.fr^$third-party
@@ -2654,6 +2657,7 @@ velduncinus.cfd
 ||northwestdiddived.com^
 ||nservw.net^
 ||nta1vb6cdlrl.com^
+||nutmeatdruxy.shop^
 ||nvjqm.com^
 ||nvrrnuyz87k9xcwc2o4c3x.cyou^
 ||nw1n6cycmox7f4lky5n6c38j.cyou^
@@ -2710,6 +2714,7 @@ velduncinus.cfd
 ||poniedparl.com^
 ||poolirido.com^
 ||popcorntime.com.br^
+||populartooth.com^
 ||porncrash.com^
 ||pornravage.com^
 ||possietuskar.com^
@@ -3036,6 +3041,7 @@ velduncinus.cfd
 ||getresponse.com^$popup
 ||grtyi.com^$popup,third-party
 ||gsurl.in^$popup
+||incontro-veloce.com^$popup
 ||iqoption.com^$popup
 ||jdoqocy.com^$popup,third-party
 ||jetm-tech.net^$popup
@@ -3196,7 +3202,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||msecnd.net^*.gif$domain=jeux.com
 ||mym-db.com/storage/$third-party
 ||mynudez.com^$media,script
-||netdna-ssl.com^*_banner.$domain=~www.orange.be
 ||netu.tv/js/restore_googl.js
 ||newsharecounts.s3-us-west-2.amazonaws.com/nsc.js
 ||nospartenaires.com/visuel$third-party
@@ -3252,6 +3257,7 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||teenskitten.com^$media,script
 ||themasoftware.com/images/banners/$third-party
 ||tools.prnewswire.com^$third-party
+||topadultlinks.nl/banners/
 ||torah-box.com/upl/ban/
 ||tounet.com/button.php
 ||tripadvisor.*/partner/$third-party
@@ -3464,7 +3470,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||cowcotland.com/images/habillage/$image
 ||creas.prismamediadigital.com/tv/jeux-push/300x225-michelin.gif
 ||credit-agricole.fr/IMG/mp4/
-||dealsdugamer.fr/wp-content/uploads/2020/03/encart-argentplus.jpg
 ||developpez.com/show_i.php
 ||developpez.com/template/offres.php?
 ||developpez.net/forums/anooffresdvp.php?
@@ -3626,8 +3631,8 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||tiplanet.org/forum/images/calcuso_group_2024.webp
 ||tiplanet.org/forum/images/jarrety5.webp
 ||tiplanet.org/forum/images/navbar-sprite.gif
+||tlemcen-electronic.com/dfox.gif
 ||tlemcen-electronic.com/forum/vf.gif
-||top-for-phone.fr/imgs/
 ||trovit.*/index.php/cod.get_premium/$xmlhttprequest
 ||trovitargentina.*/index.php/cod.get_premium/
 ||trucsweb.com^*/ban_$image
@@ -4637,7 +4642,6 @@ application-remuneratrice.com##.HB-Modal
 estrepublicain.fr,lalsace.fr##.Iookaz
 nouvelobs.com##.ObsBox-Ligatus
 outlook.live.com##.Ogt7j[id*="-"]
-essonneinfo.fr##.Partenaire
 radiofrance.fr##.PopSlot
 marmiton.org##.RCP__sc-i1pqes-4
 leboncoin.fr##.USmUZW_advertisingSlotAdSearchLink
@@ -4842,6 +4846,7 @@ pagesjaunes.fr##.place-reservee
 tendanceaumasculin.fr##.placeholder
 lexpress.fr##.placeholder--ban-atf-wrapper
 turf-fr.com##.pmu-block
+gamergen.com##.post-google
 leparking-moto.fr,leparking.fr##.premium
 boulanger.com##.product-list__item-sponsored-products
 lanutrition.fr##.product-shop
@@ -4985,6 +4990,7 @@ rtl.be##a[href*="://ad.doubleclick.net/"]
 fdesouche.com,forum-xiaomi.com##a[href*="://amzn.to/"]
 jeuxetcompagnie.fr##a[href*="://www.ludeek.com/"] > img
 challenges.fr,nouvelobs.com##a[href*="?partnerlinkid="]
+abcbourse.com,meteofrance.com##a[href*="?utm_source="]
 welovebuzz.com##a[href*="_adw&"]
 jds.fr##a[href*="_clic.php?"]
 bleachmx.fr##a[href*="californiansmiles.com/products/"]

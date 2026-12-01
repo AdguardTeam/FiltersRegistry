@@ -1,5 +1,5 @@
-! Checksum: ltBKKpTfbGpG0eqWBgsRqg
-! Diff-Path: ../patches/6_optimized/6_optimized-s-1796080300-3600.patch
+! Checksum: 36MxqMo7kk9TmrhKp/IeSg
+! Diff-Path: ../patches/6_optimized/6_optimized-s-1796091458-3600.patch
 ! Title: AdGuard German filter (Optimized)
 ! Description: EasyList Germany + AdGuard German filter. Filter list that specifically removes ads on websites in German language.
 ! Version: 2.0.55.1
@@ -427,6 +427,7 @@ chatgptdeutsch.info#%#//scriptlet('prevent-setTimeout', '[native code]', '1200')
 chatgptdeutsch.info#%#//scriptlet('prevent-fetch', 'adsbygoogle')
 plus.rtl.de#%#//scriptlet('prevent-xhr', 'ad-ipd.sxp.smartclip.net')
 ||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect=googletagservices-gpt,domain=mobile.de
+kinoking.cc#$#body { overflow: auto !important; }
 kinoking.cc#%#//scriptlet('prevent-setTimeout', '/adblock|\.offsetHeight === 0/')
 @@||static.classistatic.de/adv/public/js/nf/mobile-detect-adblock.js
 tarnkappe.info#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'checkAdblocker')
@@ -920,6 +921,7 @@ ad-hoc-news.de###billboardBottom
 ad-hoc-news.de##div[data-adserver]
 nzz.ch##div[data-source-element-widget]:has(> div[id^="adnz_native"]:only-child)
 t-online.de##aside[aria-label="Anzeige"]
+tarnkappe.info##div.is-multiline > div.is-one-third:has(> div.banner-post)
 i-loadzone.com##.asioppsd
 i-loadzone.com##.galaksion-ad
 der-postillon.com###HTML9
@@ -966,12 +968,14 @@ mothergrid.de,sn.at##.adbox
 digital-eliteboard.com##article[class$="debAd"]
 spiegel.de##div[x-data^="{adIndex:"]
 speedweek.com##div[class*="_bannerContainer"]
+mothergrid.de##div[class^="gb-element-"]:has(.mothe-adlabel)
 mothergrid.de##.preheader-ad
 gartenforum.de#%#//scriptlet('remove-attr', 'href', 'a[href][class^="amazon-affiliate"]')
 gartenforum.de#%#//scriptlet('remove-class', 'amazon-affiliate')
 gartenforum.de###gartenforum\.de_mr_1
 digital-eliteboard.com##div[class^="debAd-"]
 abg-net.de##.accordion-news
+amazon.de#$#div[class="react-aria-ModalOverlay"][data-rac]:has(div[data-testid="skip-message"]) { display: none !important; }
 amazon.de#$#html { overflow: auto !important; padding-right: 0 !important; }
 businessinsider.de##div[data-remove-type-no-ads]
 businessinsider.de##.piano-article__after-block
@@ -989,6 +993,7 @@ linguee.de##.lMainNavbar__left > a[href^="https://www.DeepL.com/"]
 linguee.de###DeepLAppPromoStartPage
 boomlify.com##.lg\:flex.hidden
 wg-gesucht.de###main_column #partners_wrapper
+bernau-live.de##a[href="https://www.siebenklang.de/"]
 speisekarte.de##.ad-infinite
 speisekarte.de##.h5v-placeholder
 speisekarte.de##div[id^="sk_content_"]
@@ -2059,6 +2064,7 @@ telepolis.de##section[data-component="TeaserList"] > article + div[class=""]:has
 telepolis.de,heise.de##.perf-cls-reduc-leaderboard
 tellows.de###lb_header
 /vast-client-js-master/dist/vast-client-browser.min.js$domain=pornojenny.com|hd-pornos.com|pornohirsch.net|pornotom.com
+stylebook.de,techbook.de##div[class^="affilitron-"][class*="-wrapper"]
 nw.de###nativendo-oms-infeed + .article-divider
 amazon.de###productAlert_feature_div
 synology-forum.de##div[data-xf-init="sam-unit"]
@@ -3090,6 +3096,7 @@ wetter.com#@#div[id^="div-gpt-"]
 ||mega-ad.de^$third-party
 ||mirando.de^$third-party
 ||mocafirst.at^$third-party
+||mupads.de^$third-party
 ||nativendo.de^$third-party
 ||netwayer.de^
 ||network-marketing24.com^$third-party
@@ -3157,7 +3164,6 @@ wetter.com#@#div[id^="div-gpt-"]
 ||ced.sascdn.com^
 ||communicationads.net/tb.php
 ||datingpartner.com/medien/$third-party
-||die-staemme.de/banner/$third-party
 ||dragonbox.de/img/banner/$third-party
 ||easyfind24.de/banner/$third-party
 ||erotik1.de^*.php?$subdocument,third-party
@@ -3287,6 +3293,7 @@ wetter.com#@#div[id^="div-gpt-"]
 ||deutschland.fm^*/leaseweb.gif
 ||die-beihilfe.de/media/banner/
 ||dlvr.t-online.de/static/lisa/placement/
+||docma.info/wp-content/banners/
 ||drehscheibe-online.de/ds_cms/banner/
 ||druckerchannel.de/script/dc/ofr_single.php
 ||dubisthalle.de/wp-content/uploads/*_300x300_
@@ -3678,6 +3685,7 @@ frankenpost.de,insuedthueringen.de,np-coburg.de###billboard_3_wrapper
 frankenpost.de,insuedthueringen.de,np-coburg.de###billboard_4_wrapper
 finanzen.net,fitbook.de,myhomebook.de,stylebook.de,techbook.de,travelbook.de###billboard_btf
 finanzen.net###billboard_btf_2
+radiowaf.de###billboardad
 pferdekult.de###block-17
 jungle.world###block-anzeige
 macgadget.de###block-anzeige2
@@ -3755,6 +3763,7 @@ mein-schoener-garten.de###gen_top_wrapper
 gutekueche.*###gkf-adslot-header
 gutekueche.*###gkf-adslot-recipe-above-ingredients
 androidmag.de###gridwrapper_appsbuehne
+wiener-online.at###hab-right
 immo4trans.de###halfpage-banner
 mtb-news.de###header
 archiexpo.de,directindustry.de,medicalexpo.de,nauticexpo.de,rotelaterne.de###header-banner
@@ -3804,7 +3813,6 @@ kleinanzeigen.de###my_ads-top-banner
 kleinanzeigen.de###my_wishlist-btf-billboard
 kleinanzeigen.de###my_wishlist-top-banner
 mein-schoener-garten.de###native_desktop_wrapper
-it-boltwise.de###nativendo-bottom + center
 wallstreet-online.de###newsDesktopFlag
 news.de###news_content_2
 news.de###news_content_3
@@ -3893,7 +3901,6 @@ giga.de,kino.de,watson.de###teaserheld-header
 tennisnet.com###tennisnetWidget
 eishockey-magazin.de###text-10
 nh24.de###text-13
-americaurlaub.de,motormobiles.de###text-14
 nh24.de###text-26
 rlc-gamer.de,spielesnacks.de###text-27
 cvj.ch,fahrzeuglackiererforum.de###text-4
@@ -4198,7 +4205,6 @@ elektroauto-news.net##.elementor-element-8419f6d
 report24.news##.elementor-element-ef8547e
 immobilienscout24.de##.expose-ad-placeholder
 cannabis-medic.eu##.externalURL
-mywheels.tv##.falken-banner
 spox.com##.fco-ad
 spox.com##.fco-ad-wrapper
 spox.com##.fco-openweb-ad
@@ -4868,6 +4874,7 @@ vital.de##kas[type="placement"]
 restegourmet.de##li[data-content-type="ad"]
 finanzfluss.de##li[id^="ff-suchtipp-"]
 kleinanzeigen.de##li[id^="home-teaser-ads-"]
+gmx.ch,gmx.net,web.de##list-inbox-ad-item
 nau.ch##nau-external-content-lazy
 ariva.de##span[onpointerdown^="countClickOnGAorEs("]
 ariva.de##span[onpointerup*="prgAnalyticsEvent("]
