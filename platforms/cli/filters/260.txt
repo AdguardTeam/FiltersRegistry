@@ -1,9 +1,9 @@
-! Checksum: qi1c5XXpbvg+uLKp4OyyHg
-! Diff-Path: ../patches/260/260-s-1796100365-14400.patch
+! Checksum: yOauDGnfL/Psk0v+GAHtNg
+! Diff-Path: ../patches/260/260-s-1796143405-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.53
-! TimeUpdated: 2026-12-01T04:44:11+00:00
+! Version: 2.0.3.54
+! TimeUpdated: 2026-12-01T16:41:19+00:00
 ! Expires: 12 hours (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -962,6 +962,14 @@ hub.docker.com###header-search-dialog-gordon-cta
 hub.docker.com##.MuiAccordion-root:has([id="Generative AI-content"])
 ! Machine Learning & AI section category
 hub.docker.com#?#.MuiTypography-h4:contains(Machine Learning & AI):upward(.MuiStack-root.css-1hqz9cp)
+! === Docusign ===
+! -- https://apps.docusign.com/sign/app?t_dss=%7B%7D&site=au.docusign.net&ti=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+! * A document security code is needed to access the page
+! "Summarise this agreement" floating box that pops up once/day
+apps.docusign.com##[data-qa="tools-callout-panel"]:has([data-widget-id="@shared/ai-assisted-callout"])
+! Summarise button in sidebar
+apps.docusign.com###toolbar-ai-button-label
+apps.docusign.com##button[data-qa="toolbar-ai-button"]
 ! === Drinkmate ===
 ! -- https://idrinkproducts.com/
 ! Floating chatbot icon in bottom right
