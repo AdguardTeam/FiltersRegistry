@@ -1,9 +1,9 @@
-! Checksum: L0Yomk/+z+Z4qu4c5opF0A
-! Diff-Path: ../patches/14/14-s-1796113004-3600.patch
+! Checksum: xwuEWaSmQmG9F/6/oRbjfw
+! Diff-Path: ../patches/14/14-s-1796116526-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.88.44
-! TimeUpdated: 2026-12-01T08:13:50+00:00
+! Version: 2.2.88.45
+! TimeUpdated: 2026-12-01T09:12:43+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2686,6 +2686,8 @@ dofirmy.pl,planetaklockow.pl,sklep.tuden.com,centrumfotelikow.pl,ziolaioleje.pl,
 !
 ! NOTE: Regular rules
 !
+boardriders.com#$##brd-cookie-banner { display: none !important; }
+boardriders.com#$#body { overflow: auto !important; }
 ||donemax.com/js/cookies.js
 addmotor.com###cookies_agreement
 oberpfalz-aktuell.com##div[aria-label="Cookie-Einstellungen"]
@@ -20329,6 +20331,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248633
+boardriders.com#@##cookie-popup
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248629
 @@||cdn.warclicks.com/prod/assets/scripts/cookie-js/js-cookie-master/src/js.cookie.js$domain=warclicks.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248549
@@ -29143,6 +29147,7 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+portwatch-vi.xyz##.lab-intro
 mixcloud.com#%#//scriptlet('set-local-storage-item', 'signupPromptShown:profile', 'true')
 hayatpay.com.tr###qr-modal
 hayatpay.com.tr##button[aria-controls="qr-modal"]
@@ -50006,6 +50011,7 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+modoodoc.com#%#//scriptlet('set-cookie', 'popup-banner', 'hide')
 newspicks.com##div[aria-labelledby=":r0:"][role="dialog"]:has(path[d^="M175.59 0H24.41C10.9287 0 0"])
 backmarket.com##div[role="dialog"][aria-labelledby="lead-collection-aria-title-id"]
 cozycozy.com##joli-phone-smartbanner
