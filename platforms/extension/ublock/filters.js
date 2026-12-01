@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.45",
-			"timeUpdated": "2026-12-01T12:14:44+0000",
+			"version": "2.5.8.46",
+			"timeUpdated": "2026-12-01T13:11:18+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.88.48",
-			"timeUpdated": "2026-12-01T12:15:35+0000",
+			"version": "2.2.88.49",
+			"timeUpdated": "2026-12-01T13:12:16+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.0.91",
-			"timeUpdated": "2026-12-01T12:15:42+0000",
+			"version": "2.1.0.92",
+			"timeUpdated": "2026-12-01T13:12:26+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.88.94",
-			"timeUpdated": "2026-12-01T10:11:06+0000",
+			"version": "2.0.88.95",
+			"timeUpdated": "2026-12-01T13:12:27+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -777,8 +777,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/20.txt",
 			"trustLevel": "full",
-			"version": "2.0.34.61",
-			"timeUpdated": "2026-12-01T09:12:52+0000",
+			"version": "2.0.34.62",
+			"timeUpdated": "2026-12-01T13:12:28+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -799,8 +799,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.84",
-			"timeUpdated": "2026-12-01T12:15:45+0000",
+			"version": "2.0.50.85",
+			"timeUpdated": "2026-12-01T13:12:29+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
