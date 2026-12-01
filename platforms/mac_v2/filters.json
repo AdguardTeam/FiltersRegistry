@@ -359,8 +359,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.52",
-			"timeUpdated": "2026-12-01T19:08:44+0000",
+			"version": "2.5.8.53",
+			"timeUpdated": "2026-12-01T20:10:26+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -587,8 +587,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/13.txt",
 			"trustLevel": "full",
-			"version": "2.0.70.32",
-			"timeUpdated": "2026-12-01T05:11:13+0000",
+			"version": "2.0.70.33",
+			"timeUpdated": "2026-12-01T20:11:07+0000",
 			"deprecated": false,
 			"languages": [
 				"tr"
