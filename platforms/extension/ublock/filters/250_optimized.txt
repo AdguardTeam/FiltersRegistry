@@ -1,6 +1,6 @@
 ![Adblock Plus 2.0]
-! Checksum: 7+o4GicFYa1fQxmDXB7Dig
-! Diff-Path: ../patches/250_optimized/250_optimized-s-1796013637-14400.patch
+! Checksum: iK7TEsHjaBnhKSggegWXeg
+! Diff-Path: ../patches/250_optimized/250_optimized-s-1796100384-14400.patch
 ! Title: Dandelion Sprout's Annoyances List (Optimized)
 ! Description: This list is made in the style of AdGuard's and Fanboy's annoyances lists. It combines many of Dandelion Sprout's proudest and most frequently maintained international lists, as a curated compilation for simplicity's sake.
 ! Version: 2.0.21.26
@@ -590,6 +590,7 @@ cdburnerxp.se##[href*="/downloadsetup.exe"]
 ||gadgets.agency^$all
 ||relax.agency^$all
 ||54.174.156.141^$document
+||xss.my.id^$3p
 ||85.159.213.158^$all
 ||23.170.252.196^$all
 ||23.229.68.43^$all
@@ -818,7 +819,6 @@ drvhub.net##.driver-item__install
 ||seurploges.com^$all
 ://13.36.139.59^$all
 ||admozartxml.com^$all
-||adscholars.com^$all
 ||bidmyadz.com^$all
 ||infinity-info.com^$all
 ||mainexpclkdir.com^$all
@@ -834,7 +834,6 @@ $csp=upgrade-insecure-requests,domain=apache.org|gnu.org|washington.edu|nyu.edu|
 ||ogp.me^$csp=upgrade-insecure-requests
 ||detectportal.firefox.com^$csp=upgrade-insecure-requests
 msftconnecttest.com^$csp=upgrade-insecure-requests
-www.microsoft.com##.card[data-bi-cn*= crafts i]
 ||212.27.60.108^$all
 ||oxtop.ru^
 ||fotoredactor.com^
@@ -1170,7 +1169,6 @@ google.*###rso > div[class]:has(h3:contains(/^.*(H\ow\st\o|fre{2})\s(\instal{2}|
 ~flipboard.com##a[href*="://share.flipboard.com/bookmarklet/popout?"]
 ~hatena.ne.jp##.hatena-bookmark-button:not(html,body,:empty)
 ~line.me##a[href*="/lineit/share?"]
-~linkedin.com##.addthis_button_linkedin:not(html,body,:empty)
 ~linkedin.com##.share-linkedin:not(html,body,:empty)
 ~linkedin.com##a[href*="linkedin.com/cws/share?"]
 ~linkedin.com##a[href*="linkedin.com/shareArticle?"]
@@ -1920,7 +1918,6 @@ $document,removeparam=maid
 $document,removeparam=mcid,domain=~miguvideo.*
 $document,removeparam=msid,domain=~rsc.org|~editorialmanager.com
 $removeparam=affuid
-$removeparam=icid2
 $removeparam=refclickid
 $removeparam=ad_id,domain=~olx.*
 $document,removeparam=/^affSource.*$/i
@@ -2268,7 +2265,6 @@ $removeparam=/^asc_.*$/,document,domain=amazon.*|aboutamazon.com|amzn.to
 ||amazon.$removeparam=hvocijid
 ||amazon.$removeparam=hvexpln
 ||amazon.$removeparam=/^_encoding=UTF.*$/
-||media-amazon.com^$removeparam=aicid
 ||bing.com/?$removeparam=/^form=.*$/i
 ||bing.$removeparam=sp
 $removeparam=sc,document,domain=bing.com|qvc.com|startpage.com
@@ -2634,7 +2630,6 @@ $removeparam=report_recomm_player
 ^via=toolbar^$removeparam=via,domain=user.qzone.qq.com
 $removeparam=app,domain=tiktok.com|music.apple.*
 $removeparam=c,document,domain=announcements.bybit.com|appsflyer.com|farfetch.com|glami.cz|hepsiburada.com|norton.com|onelink.me|shopee.*|tiktok.com|instabox.io
-$document,removeparam=campaign,domain=1sol.io|bdsmx.tube|blue-tomato.com|bybit.com|coinpanel.com|cybernews.com|discord.*|docs.google.com|docsend.com|eventbrite.*|forms.gle|gleam.io|goodcrypto.app|instagram.com|kasta.io|mrgay.tube|outnorth.fi|peterhahn.*|reddit.app.link|runnode.com|scmp.com|shopee.*|shutterfly.com|shutterflyinc.com|sitepoint.com|sportler.com|support.squarespace.com|t.me|twitter.com|ubereats.com|x.com|youtube.com|235.190.94.206|206.94.190.35.bc.googleusercontent.com
 $removeparam=/^pf_rd_.*$/,domain=shopbop.com|amazon.*|imdb.com|zappos.com|audible.*|6pm.com
 $removeparam=p,domain=banggood.com|sogou.com|bstn.com
 $removeparam=linkId,domain=amazon.*|cbsnews.*|disneyplus.com|espn.*|sporza.be
@@ -2759,6 +2754,7 @@ $removeparam=_ref,domain=fanatics.com|nhl.com
 ||xg4ken.com^$removeparam=kpid
 ||xg4ken.com^$removeparam=criteriaid
 ||xg4ken.com^$removeparam=locphy
+$document,removeparam=trackingid,domain=adobe.com|macys.com
 $document,removeparam=/^m_.*$/,domain=macys.com|macysinc.com
 $removeparam=CAGPSPN
 $document,removeparam=lid,domain=baidu.com|chewy.com|clickserve.dartsearch.net|flipkart.com|instagram.com|weather.com|harborfreight.com|sonypictures.com|mcdonalds.com
@@ -3131,6 +3127,10 @@ $removeparam=sub_confirmation,domain=youtube.com|35.190.94.206|206.94.190.35.bc.
 ||microsoft^$removeparam=fromcode
 $document,removeparam=curator_clanid,domain=store.steampowered.com|steamcommunity.com
 ||duckduckgo.com/extension-success$document,removeparam=atb
+||duckduckgo.com/atb.js$document,removeparam=set_atb
+||duckduckgo.com/atb.js$document,removeparam=v
+||duckduckgo.com/atb.js$document,removeparam=bv
+||duckduckgo.com/atb.js$document,removeparam=browser
 ||youtube.com/shorts/$document,removeparam=si
 ||youtube.com/@$document,removeparam=si
 ||youtube.com/post/$document,removeparam=si
@@ -3152,8 +3152,6 @@ $document,removeparam=curator_clanid,domain=store.steampowered.com|steamcommunit
 ||qobuz.com^$document,removeparam=qbzs
 $document,removeparam=lctg
 $document,removeparam=enc_em,domain=bleacherreport.com|fave.co|weather.com
-||cc.rs6.net/tn.jsp$document,removeparam=c
-||cc.rs6.net/tn.jsp$document,removeparam=ch
 ||ebay.com^$document,removeparam=tag4
 ||dbrand.com^$document,removeparam=cvg_source
 ||dbrand.com^$document,removeparam=cvg_adid
@@ -3805,7 +3803,6 @@ foodora.*##.user-wrapper + .order-components:style(top: 64px !important)
 #@#.ad-item
 ##.ad-item:not(html,body,:empty)
 #@#.ad-leaderboard
-##.ad-leaderboard:not(html,body,:empty)
 #@#.ad-native
 ##.ad-native:not(html,body,:empty)
 #@#.ad-sense

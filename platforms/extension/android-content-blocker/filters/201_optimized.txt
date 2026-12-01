@@ -1,5 +1,5 @@
-! Checksum: 0ne0gS/IRQ81ysTuRYuPaQ
-! Diff-Path: ../patches/201_optimized/201_optimized-s-1796087357-14400.patch
+! Checksum: oV6S8YP6pWkA2jC2m9qWHw
+! Diff-Path: ../patches/201_optimized/201_optimized-s-1796100366-14400.patch
 ! Title: Web Annoyances Ultralist (Optimized)
 ! Description: Blocks annoying web elements and reclaims lost screen real estate.
 ! Version: 2.0.0.50
@@ -31,8 +31,8 @@ istheservicedown.com##.section-promoted-head
 jpost.com##.OUTBRAIN, .fake-container-for-outbrain-sticky.one-row, .line-left-side-before-and-after-container, .one-row.line-one-row-before-and-after-container
 kiplinger.com##.kip-advertisement
 latimes.com,pacificsandiego.com,sandiegouniontribune.com##.google-dfp-ad-wrapper, div.GoogleDfpAd-wrapper
+lrb.co.uk##.app-cta-block
 msnbc.com,nbcnews.com,today.com##.db-m.dn[style*="height"], [class*="bannerAd"]
-newindianexpress.com##.scc
 news.sky.com###leaderboard
 newyorker.com###AMS_NYR_CONTENTPAGE_TEXTOFFER, #digital-editions, #position2_yrail, #rolloverAd, .ArticleFooter__adEndArticle___2_iy_, .DailyCartoonSection__adContainer___2M0dz, .SpotlightSection__adContainer___21KsF, .cm-footer__wrapper, .cne-interlude-container, .cns-ads-container, .ticker-view, .ticker-wrapper.ticker-row, [class^="Ad__"], [class*="ConsumerMarketingUnitThemedWrapper-"], [class*="consumer-marketing-unit--"]
 nypost.com##.ad-slot--billboard, .ad-slot, .is-sticky.d-block-lg.d-none.billboard-overlay, div[id^="outbrain_widget_"]
@@ -141,6 +141,7 @@ yahoo.com###YDC-MainCanvasLeadAd-Composite, #danafarberpromo, #defaultdestLREC, 
 ##.cookie-modal
 ##.cookie-notice-container
 ##.cookie-notice-wrapper
+##.cookie-notification
 ##.cookie-policy-message
 ##.cookie-prompt
 ##.cookie-warning
@@ -361,6 +362,7 @@ youtube.com###frosted-glass
 ###gotop:not(html):not(body)
 ###goToTop:not(html):not(body)
 ###gotoTop:not(html):not(body)
+###gototop:not(html):not(body)
 ###header-social
 ###header-social-icons
 ###indicator-north
@@ -648,7 +650,6 @@ youtube.com###frosted-glass
 ##.scrollToTop:not(html):not(body)
 ##.scrolltotop:not(html):not(body)
 ##.scrollup:not(html):not(body)
-##.sd-sharing
 ##.sd-social-icon
 ##.sdc-site-share
 ##.sh-back-to-top:not(html):not(body)
@@ -811,6 +812,7 @@ youtube.com###frosted-glass
 ##.social-share-link
 ##.social-share-links
 ##.social-share-twitter
+##.social-share-wrap
 ##.social-share-wrapper
 ##.social-share__list
 ##.social-shares
@@ -849,6 +851,7 @@ youtube.com###frosted-glass
 ##.socialbuttons
 ##.socialfooter
 ##.socialIcon
+##.socialIcons
 ##.socialicons
 ##.socialinks
 ##.socialite
@@ -922,7 +925,6 @@ youtube.com###frosted-glass
 ##.widget-share
 ##.widget_singlead
 ##.wp-embed-share
-##.zergnet-holder
 ##.zergnet-recommend
 ##.zergnet-widget
 ##[href*="facebook.com/sharer/sharer.php?"]
@@ -1048,7 +1050,6 @@ aliexpress.com###j-aliexpress-notice, ._3KrBP, .coupon-poplayer-modal, .drogue-p
 amazon.*###a-popover-lgtbox
 app.slack.com##.p-global_banner__container, .p-ia__workspace_banner.p-client__banners
 appuals.com###reading-position-indicator, .ad-popup, .tie-popup
-artsy.net,bestvpn.com,camzter.tv,change.org,cryptocompare.com,discordbots.org,economist.com,franchisehelp.com,galoremag.com,goodreads.com,justanswer.co.uk,justanswer.com,kiwico.com,konbini.com,legalist.com,seattletimes.com,thehackernews.com,thenation.com,vogue.com##.modal
 as.com,euronews.com,france24.com,marca.com,rfi.fr###didomi-host
 asus.com###cookie-policy-info-bg
 bedbathandbeyond.com,pictoa.com,realcleardefense.com,realclearpolitics.com,thehindubusinessline.com,vice.com##.overlay
@@ -1057,7 +1058,6 @@ cbc.ca##.privacyNotification
 cnbc.com##.ProgressBar-container, .bx-align, .pico-content, .pico-overlay, [style*="z-index: 100000000;"]
 dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com###exit-overlay, #exit-overlay-inline, #mb-bar, #optinform-container, #SecondaryPush, .mcwidget-overlay
 easeus.com##.iconfont.float_totop, .usernotice_pop
-fandom.com##.AgeGateDialog-module_modal__huX7o
 fanfox.net##.side-top
 flickr.com##.foot-banner-container, .hidden.footer-banner-view.view
 gamespot.com###in-page-nav
@@ -1068,6 +1068,7 @@ kaspersky.com##[data-at-selector="modal-module"]
 libreoffice.org###toTop
 linkedin.com###artdeco-global-alert-container, #artdeco-toasts__wormhole, #siteflow-widget-next, .ember-view.msg-overlay-onboarding-hovercard--minimized-list.msg-overlay-onboarding-hovercard--top.Elevation-2dp.active.msg-overlay-onboarding-hovercard.hovercard-top.msg-overlay-onboarding-hovercard--general, .ember-view.shared-modal-container.splash-modal, .toast-container
 majorgeeks.com###fanback
+newrepublic.com###highlight-overlay, #read-next-flyout, .blink-sdk-widget-container, .simplemodal-close, .site-popup
 newyorker.com##.Failsafe__tny-failsafe___3NxXj, .bx-has-close-inside, .interstitial, .paywall-bar, .paywall-modal, .paywall-registration-gate
 notepad-plus-plus.org##[href="#main"]
 npr.org###global-modal-mount
@@ -1208,9 +1209,9 @@ fark.com##.top_right_container
 flightaware.com###blockerDisclaimerContainer
 gimp.org##.headerlink
 mayoclinic.org##.mayoad
+medicalnewstoday.com##.print
 mybroadband.co.za##.next-previous-article
 openstreetmap.org,snapzu.com##.welcome
-protonmail.com##.csbtns
 repubblica.it###rep-slim-header
 revolvy.com###topper_info
 rt.com##.offers
