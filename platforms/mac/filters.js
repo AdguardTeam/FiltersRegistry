@@ -46,8 +46,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/1.txt",
-			"version": "2.1.9.95",
-			"timeUpdated": "2026-12-02T09:11:04+0000",
+			"version": "2.1.9.96",
+			"timeUpdated": "2026-12-02T23:09:17+0000",
 			"languages": [
 				"ru"
 			]
@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.8.77",
-			"timeUpdated": "2026-12-02T22:09:38+0000",
+			"version": "2.5.8.78",
+			"timeUpdated": "2026-12-02T23:09:32+0000",
 			"languages": []
 		},
 		{
@@ -74,8 +74,8 @@
 			"displayNumber": 1,
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/3.txt",
-			"version": "2.1.16.89",
-			"timeUpdated": "2026-12-02T18:12:56+0000",
+			"version": "2.1.16.90",
+			"timeUpdated": "2026-12-02T23:09:58+0000",
 			"languages": []
 		},
 		{
@@ -113,8 +113,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/6.txt",
-			"version": "2.0.55.3",
-			"timeUpdated": "2026-12-02T17:09:35+0000",
+			"version": "2.0.55.4",
+			"timeUpdated": "2026-12-02T23:10:05+0000",
 			"languages": [
 				"de"
 			]
@@ -128,8 +128,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/7.txt",
-			"version": "2.0.78.91",
-			"timeUpdated": "2026-12-02T16:11:52+0000",
+			"version": "2.0.78.92",
+			"timeUpdated": "2026-12-02T23:10:07+0000",
 			"languages": [
 				"ja"
 			]
@@ -143,8 +143,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/8.txt",
-			"version": "2.0.9.52",
-			"timeUpdated": "2026-11-13T19:07:53+0000",
+			"version": "2.0.9.53",
+			"timeUpdated": "2026-12-02T23:10:09+0000",
 			"languages": [
 				"nl"
 			]
@@ -158,8 +158,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/9.txt",
-			"version": "2.0.36.59",
-			"timeUpdated": "2026-12-02T16:11:56+0000",
+			"version": "2.0.36.60",
+			"timeUpdated": "2026-12-02T23:10:10+0000",
 			"languages": [
 				"es",
 				"pt"
@@ -187,8 +187,8 @@
 			"displayNumber": 2,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/11.txt",
-			"version": "2.0.73.80",
-			"timeUpdated": "2026-12-02T14:20:35+0000",
+			"version": "2.0.73.81",
+			"timeUpdated": "2026-12-02T23:10:12+0000",
 			"languages": []
 		},
 		{
@@ -218,8 +218,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/13.txt",
-			"version": "2.0.70.38",
-			"timeUpdated": "2026-12-02T21:10:15+0000",
+			"version": "2.0.70.39",
+			"timeUpdated": "2026-12-02T23:10:14+0000",
 			"languages": [
 				"tr"
 			]
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.88.67",
-			"timeUpdated": "2026-12-02T17:09:50+0000",
+			"version": "2.2.88.68",
+			"timeUpdated": "2026-12-02T23:10:22+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.43.89",
-			"timeUpdated": "2026-12-02T21:10:25+0000",
+			"version": "2.1.43.90",
+			"timeUpdated": "2026-12-02T23:10:24+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.89.4",
-			"timeUpdated": "2026-12-02T17:09:57+0000",
+			"version": "2.0.89.5",
+			"timeUpdated": "2026-12-02T23:10:31+0000",
 			"languages": []
 		},
 		{
@@ -367,8 +367,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/23.txt",
-			"version": "2.0.9.67",
-			"timeUpdated": "2026-12-02T08:13:20+0000",
+			"version": "2.0.9.68",
+			"timeUpdated": "2026-12-02T23:10:33+0000",
 			"languages": [
 				"uk"
 			]
@@ -1204,8 +1204,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/224.txt",
-			"version": "2.1.70.65",
-			"timeUpdated": "2026-12-02T11:11:49+0000",
+			"version": "2.1.70.66",
+			"timeUpdated": "2026-12-02T23:10:41+0000",
 			"languages": [
 				"zh"
 			]
