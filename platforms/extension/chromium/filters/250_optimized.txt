@@ -1,5 +1,5 @@
-! Checksum: et5fMRkRcf7vV4D6yXuCag
-! Diff-Path: ../patches/250_optimized/250_optimized-s-1796143409-14400.patch
+! Checksum: oLqoxDFS9XKHFNuPq09S3g
+! Diff-Path: ../patches/250_optimized/250_optimized-s-1796186762-14400.patch
 ! Title: Dandelion Sprout's Annoyances List (Optimized)
 ! Description: This list is made in the style of AdGuard's and Fanboy's annoyances lists. It combines many of Dandelion Sprout's proudest and most frequently maintained international lists, as a curated compilation for simplicity's sake.
 ! Version: 2.0.21.27
@@ -8,6 +8,7 @@
 ||loan^$document
 ||bid^$document
 .life/*/?*=*&*=*&*=*&*=*&*=$document
+.live/*/?*=*&*=*&*=*&*=*&*=$document
 .xyz/*/?*=*&*=*&*=*&*=*&*=$document
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||109.201.135.46^$document
@@ -148,7 +149,6 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 ||62.210.9.92^$document
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||167.99.249.47^$document
-||instantfwding.com^$all
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||5.8.34.26^$document
 !+ NOT_PLATFORM(windows, mac, android, cli)
@@ -810,7 +810,6 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 ||206.119.178.163^$all
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||46.101.81.149^$all
-||update-macosx.com^$all
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||52.15.34.25^$all
 !+ NOT_PLATFORM(windows, mac, android, cli)
@@ -1196,6 +1195,9 @@ cdburnerxp.se##[href*="/downloadsetup.exe"]
 ||178.63.5.120^$all
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||167.235.163.216^$all
+||eln3ax.com^$all
+||tf4srv.com^$all
+||vws4brkfst.com^$all
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||95.211.229.247^$all
 !+ NOT_PLATFORM(windows, mac, android, cli)
@@ -1395,7 +1397,6 @@ google.*#?##rso > div[class]:has(h3:contains(/^.*(H\ow\st\o|fre{2})\s(\instal{2}
 ##.shariff-button:not(html,body,:empty)
 ##.sharing-btn:not(html,body,:empty)
 ##.sharing:not(html,body,[class*=body i],[id*=body i],[class*=content i],[id*=content i])
-##.single-share:not(html,body,[class*=body i],[id*=body i],[class*=content i],[id*=content i])
 ##.sns:not(html,body,[class*=body i],[id*=body i],[class*=content i],[id*=content i])
 ##.social-footer:not(html,body,:empty)
 ##.social-icon:not(html, body, img)
@@ -1804,7 +1805,6 @@ alpresor.se#%#//scriptlet('ubo-acis', 'snowMax')
 /snow.js|$script
 /wp-content/plugins/christmasify^
 /wp-content/plugins/snow-3d^
-/addons/img/merry_christmas
 daz3d.ru#%#//scriptlet('ubo-set-constant', 'snow', 'undefined')
 /jquery.snow.js
 /let-it-snow.
@@ -2115,7 +2115,6 @@ $removeparam=wmlspartner
 $removeparam=sscid
 $removeparam=rmmds
 $removeparam=act_poa
-$removeparam=utmid
 $removeparam=msclkid
 $removeparam=litb_from
 $removeparam=ftag
@@ -2174,6 +2173,7 @@ $removeparam=mkt_tok
 @@^mkt_unsubscribe=$removeparam=mkt_tok
 $removeparam=affname
 $removeparam=MID,domain=~media-cdn.costco.*|~community.arubanetworks.com
+$removeparam=in_source
 $removeparam=srnd
 $removeparam=action_type_map
 $document,removeparam=/^bsft_.*$/
@@ -3461,6 +3461,8 @@ $document,removeparam=curator_clanid,domain=store.steampowered.com|steamcommunit
 ||youtube.com/live/$document,removeparam=is
 ||youtu.be^$document,removeparam=is
 ||donmai.us^$removeparam=z
+||photoshop.adobe.com^$removeparam=promoid
+||photoshop.adobe.com^$removeparam=mv
 ://get.microsoft.com/installer/download^$removeparam=referrer
 ://get.microsoft.com/installer/download^$removeparam=source
 ||org.downloadcenter.samsung.com/downloadfile^$removeparam=CttFileID
@@ -4131,7 +4133,6 @@ foodora.*#$#.user-wrapper + .order-components { top: 64px !important }
 ##.ad-native:not(html,body,:empty)
 #@#.ad-sense
 #@#.adBox
-##.adBox:not(html,body,:empty)
 #@#.pub_300x250
 ##.pub_300x250:not(html,body,:empty)
 #@#.pub_300x250m
