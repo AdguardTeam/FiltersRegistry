@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.74",
-			"timeUpdated": "2026-12-02T19:09:17+0000",
+			"version": "2.5.8.75",
+			"timeUpdated": "2026-12-02T20:10:18+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
