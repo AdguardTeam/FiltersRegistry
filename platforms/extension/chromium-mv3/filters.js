@@ -341,8 +341,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/1.txt",
 			"trustLevel": "full",
-			"version": "2.1.9.94",
-			"timeUpdated": "2026-12-02T08:12:15+0000",
+			"version": "2.1.9.95",
+			"timeUpdated": "2026-12-02T09:11:04+0000",
 			"deprecated": false,
 			"languages": [
 				"ru"
@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.64",
-			"timeUpdated": "2026-12-02T08:12:25+0000",
+			"version": "2.5.8.65",
+			"timeUpdated": "2026-12-02T09:11:15+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.16.85",
-			"timeUpdated": "2026-12-02T05:09:57+0000",
+			"version": "2.1.16.86",
+			"timeUpdated": "2026-12-02T09:11:36+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.36.3",
-			"timeUpdated": "2026-12-02T08:12:48+0000",
+			"version": "2.1.36.4",
+			"timeUpdated": "2026-12-02T09:11:38+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -671,8 +671,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.0.99",
-			"timeUpdated": "2026-12-02T08:13:17+0000",
+			"version": "2.1.1.0",
+			"timeUpdated": "2026-12-02T09:12:04+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1258,8 +1258,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.70.63",
-			"timeUpdated": "2026-12-02T05:10:50+0000",
+			"version": "2.1.70.64",
+			"timeUpdated": "2026-12-02T09:12:14+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
