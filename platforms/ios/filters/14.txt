@@ -1,9 +1,9 @@
-! Checksum: gW5cEP5e5rYxOo2LKMNEcw
-! Diff-Path: ../patches/14/14-s-1796181335-3600.patch
+! Checksum: mM9tO4Wv8+wvfjOX0qcs2g
+! Diff-Path: ../patches/14/14-s-1796185027-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.88.55
-! TimeUpdated: 2026-12-02T03:12:40+00:00
+! Version: 2.2.88.56
+! TimeUpdated: 2026-12-02T04:13:14+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2688,6 +2688,7 @@ wagner-polska.com.pl,dofirmy.pl,planetaklockow.pl,sklep.tuden.com,centrumfotelik
 !
 ! NOTE: Regular rules
 !
+iwanttfc.com###root > .fixed.bottom-0:has(> #cookie-policy)
 mywishboard.com#$##app-overall-modal { display: none !important; }
 mywishboard.com#%#//scriptlet('remove-class', 'app-layout--locked', 'body')
 weex.com##div[data-cookie-dialog]
@@ -50610,6 +50611,7 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+snopes.com#%#//scriptlet('trusted-set-cookie', 'app-announcement-banner-guest', 'app-promo-guest')
 yadanoo.com###pwa-android-hint
 modoodoc.com#%#//scriptlet('set-cookie', 'popup-banner', 'hide')
 newspicks.com##div[aria-labelledby=":r0:"][role="dialog"]:has(path[d^="M175.59 0H24.41C10.9287 0 0"])
@@ -55157,6 +55159,8 @@ m.tokopedia.com#$#div[data-testid="divOverlay"] { display: none!important; }
 ! Limit it to mobile versions only
 ! causes some issues: https://github.com/AdguardTeam/AdguardForMac/issues/550
 !
+hepsiburada.com#$#.sticky-default-icon-header[data-test-id="default-header"] { top: 0 !important; }
+hepsiburada.com#$#div[data-test-id="app-download-banner"] { display: none !important; }
 coolapk.com##.app-open
 epicentrk.ua#%#//scriptlet('set-cookie', 'banner-app', 'true', '/', 'epicentrk.ua')
 gumtree.com.au##.footer__app-section

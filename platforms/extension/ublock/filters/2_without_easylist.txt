@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: DVhZivn76WhPYuAw6knF2g
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1796181331-3600.patch
+! Checksum: RkksSJDTI9OsjuxqEEjsiw
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1796185022-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.8.60
-! TimeUpdated: 2026-12-02T03:11:53+00:00
+! Version: 2.5.8.61
+! TimeUpdated: 2026-12-02T04:12:15+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -15780,6 +15780,8 @@ youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248718
+iwanttfc.com##+js(json-prune, ads adsUrl)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248604
 themepluginblog.com##.smg-adblock
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248285
@@ -43170,6 +43172,9 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+imeicheck.com##a[href^="https://mobileunlocks.com/"]
+imeicheck.com##.imei-ad-shell
+||stuff.co.nz/api/ads/
 comix.to##.rpage-chap-ending__banner
 filecrypt.co###ddownload-fc-layer
 patient.info##+js(json-prune-fetch-response, [].data.pageConfig.adAuctionConfigs, 0.data.pageConfig.id)
