@@ -359,8 +359,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.69",
-			"timeUpdated": "2026-12-02T13:10:34+0000",
+			"version": "2.5.8.70",
+			"timeUpdated": "2026-12-02T14:20:00+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -403,8 +403,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.36.5",
-			"timeUpdated": "2026-12-02T11:11:04+0000",
+			"version": "2.1.36.6",
+			"timeUpdated": "2026-12-02T14:20:22+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -563,8 +563,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/11.txt",
 			"trustLevel": "full",
-			"version": "2.0.73.79",
-			"timeUpdated": "2026-12-02T11:11:18+0000",
+			"version": "2.0.73.80",
+			"timeUpdated": "2026-12-02T14:20:35+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -618,8 +618,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.88.64",
-			"timeUpdated": "2026-12-02T13:11:18+0000",
+			"version": "2.2.88.65",
+			"timeUpdated": "2026-12-02T14:20:44+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -644,8 +644,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.43.85",
-			"timeUpdated": "2026-12-02T13:11:20+0000",
+			"version": "2.1.43.86",
+			"timeUpdated": "2026-12-02T14:20:46+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -726,8 +726,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.1.4",
-			"timeUpdated": "2026-12-02T13:11:25+0000",
+			"version": "2.1.1.5",
+			"timeUpdated": "2026-12-02T14:20:51+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -748,8 +748,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.89.1",
-			"timeUpdated": "2026-12-02T11:11:38+0000",
+			"version": "2.0.89.2",
+			"timeUpdated": "2026-12-02T14:20:53+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
