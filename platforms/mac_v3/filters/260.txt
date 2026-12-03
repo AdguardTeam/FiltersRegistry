@@ -1,9 +1,9 @@
-! Checksum: a/gf1cT+i1B9wbk3dkHS7Q
-! Diff-Path: ../patches/260/260-s-1796260126-14400.patch
+! Checksum: 8nifmz9+BiMx2Hz3ygZOHw
+! Diff-Path: ../patches/260/260-s-1796273170-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.59
-! TimeUpdated: 2026-12-03T01:06:21+00:00
+! Version: 2.0.3.60
+! TimeUpdated: 2026-12-03T04:44:07+00:00
 ! Expires: 12 hours (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -3814,6 +3814,12 @@ www.startpage.com##.products-section > [href^="https://vanish.startpage.com/"]
 ! === Static.app ===
 ! Floating chat button > AI Answers
 static.app##.c-FluffyCard[href="/ai-answers"]
+! === Statistica ===
+! -- https://www.statista.com/statistics/1020957/cgi-animated-movie-production-costs-us/
+! Ask AI button
+www.statista.com##[data-gtm="statistics__ask-rai-button"]
+! Copy for AI button
+www.statista.com##[data-gtm="udv-widget__data-copy-for-ai--clicked-current_view"]
 ! === Strato Webmail ===
 ! -- https://webmail.strato.de/appsuite/
 ! "AI-Chat" button in right sidebar
@@ -4138,9 +4144,21 @@ education.illinois.edu##.gecko-chat-widget-app
 education.illinois.edu#$#ilw-back-to-top { --ilw-back-to-top--right: 40px !important }
 ! === University of Melbourne ===
 ! -- https://students.unimelb.edu.au/
-! Floating chatbot bubble
-! * Don't hide if user has an active conversation or user is on AI assistant page
-students.unimelb.edu.au##body:not(:has(iframe#embeddedMessagingFrame, .page-local-history [href="https://students.unimelb.edu.au/support-and-wellbeing/stop-1/ai-assistant"])) #stop1-fab
+! Floating "Stop 1" AI assistant chatbot bubble
+students.unimelb.edu.au###stop1-fab
+! Script for "Stop 1" AI assistant
+||unimelb.my.site.com/ESWAIAgent$script,domain=students.unimelb.edu.au
+! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/timetable
+! "Ask Stop 1 AI Assistant" button under "Need help with your timetable?"
+students.unimelb.edu.au##.content-block__inner > div:has(> [onclick="launchChat()"])
+! * "OR" separator line
+students.unimelb.edu.au##.content-block__inner > div:has(> [onclick="launchChat()"]) + div:has(> hr)
+! * Text recommending AI
+!   Using optional regex group to match wording on other pages
+students.unimelb.edu.au#?#.content-block__inner > p:contains(/We recommend the (Stop 1 )?AI Assistant for quick help/)
+! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/enrolment
+! "Ask Stop 1 AI Assistant" button under "Need more help?"
+students.unimelb.edu.au##.button[onclick="launchChat()"]
 ! === UPS ===
 ! -- https://www.ups.com/track (Track a package)
 ! Bottom right - "Ask UPS" chat button & chat window
