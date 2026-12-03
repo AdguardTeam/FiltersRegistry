@@ -359,8 +359,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.95",
-			"timeUpdated": "2026-12-03T16:10:40+0000",
+			"version": "2.5.8.96",
+			"timeUpdated": "2026-12-03T17:09:47+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -382,8 +382,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.16.98",
-			"timeUpdated": "2026-12-03T16:11:06+0000",
+			"version": "2.1.16.99",
+			"timeUpdated": "2026-12-03T17:10:11+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -469,8 +469,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/7.txt",
 			"trustLevel": "full",
-			"version": "2.0.78.95",
-			"timeUpdated": "2026-12-03T16:11:14+0000",
+			"version": "2.0.78.96",
+			"timeUpdated": "2026-12-03T17:10:19+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
@@ -618,8 +618,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.88.79",
-			"timeUpdated": "2026-12-03T16:11:27+0000",
+			"version": "2.2.88.80",
+			"timeUpdated": "2026-12-03T17:10:32+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -644,8 +644,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.43.98",
-			"timeUpdated": "2026-12-03T15:10:30+0000",
+			"version": "2.1.43.99",
+			"timeUpdated": "2026-12-03T17:10:34+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -748,8 +748,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.89.15",
-			"timeUpdated": "2026-12-03T14:11:39+0000",
+			"version": "2.0.89.16",
+			"timeUpdated": "2026-12-03T17:10:40+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -792,8 +792,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.92",
-			"timeUpdated": "2026-12-03T12:14:30+0000",
+			"version": "2.0.50.93",
+			"timeUpdated": "2026-12-03T17:10:41+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -907,8 +907,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/27.txt",
 			"trustLevel": "full",
-			"version": "2.0.1.16",
-			"timeUpdated": "2026-12-03T09:12:03+0000",
+			"version": "2.0.1.17",
+			"timeUpdated": "2026-12-03T17:10:46+0000",
 			"deprecated": false,
 			"languages": [
 				"pl"
