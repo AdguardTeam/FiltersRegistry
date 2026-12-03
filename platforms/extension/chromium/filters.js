@@ -341,8 +341,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/1.txt",
 			"trustLevel": "full",
-			"version": "2.1.9.96",
-			"timeUpdated": "2026-12-02T23:09:17+0000",
+			"version": "2.1.9.97",
+			"timeUpdated": "2026-12-03T08:12:05+0000",
 			"deprecated": false,
 			"languages": [
 				"ru"
@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.8.86",
-			"timeUpdated": "2026-12-03T07:16:12+0000",
+			"version": "2.5.8.87",
+			"timeUpdated": "2026-12-03T08:12:15+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.88.72",
-			"timeUpdated": "2026-12-03T07:16:52+0000",
+			"version": "2.2.88.73",
+			"timeUpdated": "2026-12-03T08:12:57+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.1.9",
-			"timeUpdated": "2026-12-03T07:16:58+0000",
+			"version": "2.1.1.10",
+			"timeUpdated": "2026-12-03T08:13:05+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.89.9",
-			"timeUpdated": "2026-12-03T07:16:59+0000",
+			"version": "2.0.89.10",
+			"timeUpdated": "2026-12-03T08:13:06+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.70.69",
-			"timeUpdated": "2026-12-03T04:12:43+0000",
+			"version": "2.1.70.70",
+			"timeUpdated": "2026-12-03T08:13:15+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
