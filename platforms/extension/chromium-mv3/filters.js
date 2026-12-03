@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.22",
-			"timeUpdated": "2026-12-03T04:43:03+0000",
+			"version": "2.2.2.23",
+			"timeUpdated": "2026-12-03T08:44:14+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.22",
-			"timeUpdated": "2026-12-03T04:43:05+0000",
+			"version": "2.2.2.23",
+			"timeUpdated": "2026-12-03T08:44:16+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.95.53",
-			"timeUpdated": "2026-12-03T04:44:02+0000",
+			"version": "2.0.95.54",
+			"timeUpdated": "2026-12-03T08:45:19+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.64",
-			"timeUpdated": "2026-12-02T08:44:26+0000",
+			"version": "2.0.9.65",
+			"timeUpdated": "2026-12-03T08:45:22+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.3.60",
-			"timeUpdated": "2026-12-03T04:44:07+0000",
+			"version": "2.0.3.61",
+			"timeUpdated": "2026-12-03T08:45:25+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
