@@ -1,9 +1,9 @@
-! Checksum: SE0JIBE7dAE2Qr8X9NQ/zg
-! Diff-Path: ../patches/1_optimized/1_optimized-s-1796415097-3600.patch
+! Checksum: DyxRCGa43kG5kxv6WF6DYg
+! Diff-Path: ../patches/1_optimized/1_optimized-s-1796425836-3600.patch
 ! Title: AdGuard Russian filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Russian language.
-! Version: 2.1.10.4
-! TimeUpdated: 2026-12-04T20:08:00+00:00
+! Version: 2.1.10.5
+! TimeUpdated: 2026-12-04T23:07:04+00:00
 ! Expires: 10 days (update frequency)
 /jackets/0/*?widgetId=banners-place-content-
 /strong/object.xml?*&mode=vast
@@ -1844,6 +1844,8 @@ mail.ru##div[class*="rb-slot_plug"]
 mail.ru,sportmail.ru##div[class*="m-fixed-panel__box"]
 @@||ad.mail.ru/adp/?_SITEZONE=$domain=mail.ru
 mail.ru#$?#div[slot="main-column"] > *:has(*:matches-css(height:90px)) { remove: true; }
+||e.mail.ru^$replace=/"smokescreen":/"smokescreen_":/
+||e.mail.ru^$replace=/"adman-check-mradx-load":/"adman-check-mradx-load_":/
 [$path]mail.ru#%#//scriptlet('json-prune', '[].slot')
 my.mail.ru##.l-music__banner-728x90
 my.mail.ru##.sp-video__billboard
