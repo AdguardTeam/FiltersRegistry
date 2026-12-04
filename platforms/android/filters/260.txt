@@ -1,9 +1,9 @@
-! Checksum: 1lsDhNmUMCzuSwrmuCP1xw
-! Diff-Path: ../patches/260/260-s-1796359038-14400.patch
+! Checksum: depmzcsgG66YjfWDcIMZ1w
+! Diff-Path: ../patches/260/260-s-1796416663-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.65
-! TimeUpdated: 2026-12-04T04:35:52+00:00
+! Version: 2.0.3.66
+! TimeUpdated: 2026-12-04T20:36:09+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -12,10 +12,6 @@
 ! Author: Stevoisiak
 ! Primary goal:
 ! * Hide website features that use Generative AI.
-!
-! Secondary goals:
-! * Hide website-specific content promoting AI features.
-! * Hide website-specific content that was AI-generated.
 !
 ! Not covered:
 ! * Human-written news articles about Generative AI.
@@ -4660,7 +4656,9 @@ www.youtube.com###video-summary
 m.youtube.com##ytm-expandable-metadata-renderer:has(.expandableMetadataRendererCollapsedLeftSectionSummary)
 ! "Ask" button below video
 www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
-m.youtube.com,www.youtube.com##.you-chat-entrypoint-button
+www.youtube.com##.you-chat-entrypoint-button
+! * Currently broken on mobile. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
+! m.youtube.com##.you-chat-entrypoint-button
 ! Floating "Ask about this video" button over video
 www.youtube.com##.ytp-suggested-action-badge[aria-label="Ask about this video"]
 ! (mobile) "Summarize the video" bar when description is open
