@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/ios/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.9.9",
-			"timeUpdated": "2026-12-04T07:08:38+0000",
+			"version": "2.5.9.10",
+			"timeUpdated": "2026-12-04T08:10:13+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1792,8 +1792,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/ios/filters/224_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.70.76",
-			"timeUpdated": "2026-12-04T03:11:09+0000",
+			"version": "2.1.70.77",
+			"timeUpdated": "2026-12-04T08:11:19+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
