@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.26",
-			"timeUpdated": "2026-12-03T20:39:43+0000",
+			"version": "2.2.2.27",
+			"timeUpdated": "2026-12-04T01:18:59+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.26",
-			"timeUpdated": "2026-12-03T20:39:45+0000",
+			"version": "2.2.2.27",
+			"timeUpdated": "2026-12-04T01:19:00+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.95.57",
-			"timeUpdated": "2026-12-03T20:40:34+0000",
+			"version": "2.0.95.58",
+			"timeUpdated": "2026-12-04T01:19:55+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1492,8 +1492,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 			"trustLevel": "low",
-			"version": "2.0.18.91",
-			"timeUpdated": "2026-12-03T12:48:46+0000",
+			"version": "2.0.18.92",
+			"timeUpdated": "2026-12-04T01:19:58+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.3.63",
-			"timeUpdated": "2026-12-03T20:40:38+0000",
+			"version": "2.0.3.64",
+			"timeUpdated": "2026-12-04T01:20:00+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
