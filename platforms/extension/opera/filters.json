@@ -341,8 +341,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/1.txt",
 			"trustLevel": "full",
-			"version": "2.1.10.3",
-			"timeUpdated": "2026-12-04T16:08:35+0000",
+			"version": "2.1.10.4",
+			"timeUpdated": "2026-12-04T20:08:00+0000",
 			"deprecated": false,
 			"languages": [
 				"ru"
@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.9.20",
-			"timeUpdated": "2026-12-04T19:06:45+0000",
+			"version": "2.5.9.21",
+			"timeUpdated": "2026-12-04T20:08:12+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.88.95",
-			"timeUpdated": "2026-12-04T19:07:49+0000",
+			"version": "2.2.88.96",
+			"timeUpdated": "2026-12-04T20:09:01+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.1.29",
-			"timeUpdated": "2026-12-04T19:07:57+0000",
+			"version": "2.1.1.30",
+			"timeUpdated": "2026-12-04T20:09:08+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.89.28",
-			"timeUpdated": "2026-12-04T19:08:00+0000",
+			"version": "2.0.89.29",
+			"timeUpdated": "2026-12-04T20:09:10+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -777,8 +777,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/20.txt",
 			"trustLevel": "full",
-			"version": "2.0.34.77",
-			"timeUpdated": "2026-12-04T16:09:19+0000",
+			"version": "2.0.34.78",
+			"timeUpdated": "2026-12-04T20:09:10+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -799,8 +799,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.50.98",
-			"timeUpdated": "2026-12-04T16:09:20+0000",
+			"version": "2.0.50.99",
+			"timeUpdated": "2026-12-04T20:09:11+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
