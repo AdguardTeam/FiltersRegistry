@@ -1,6 +1,6 @@
 ![Adblock Plus 2.0]
-! Checksum: TyPjqnE7HqjkPKoaM75O4A
-! Diff-Path: ../patches/250_optimized/250_optimized-s-1796273162-14400.patch
+! Checksum: JGHlUIha6sfJtK+2jkAsEQ
+! Diff-Path: ../patches/250_optimized/250_optimized-s-1796359053-14400.patch
 ! Title: Dandelion Sprout's Annoyances List (Optimized)
 ! Description: This list is made in the style of AdGuard's and Fanboy's annoyances lists. It combines many of Dandelion Sprout's proudest and most frequently maintained international lists, as a curated compilation for simplicity's sake.
 ! Version: 2.0.21.27
@@ -52,7 +52,6 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://ublock-chrome."]
 softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 ||ubuntu.org^$document,domain=~you-were-likely-looking-for-ubuntu.com
 ||speedtest.com^$document,domain=~you-were-likely-looking-for-speedtest.net
-/^(.*\.|.*://)?d[il]sc(or|ro)ds?-?n[il]tro[.-].*$/$all,domain=~fake-malware-version-of-discordapp.com
 ||173.208.96.42^$all
 ||173.208.96.43^$all
 ||173.208.96.44^$all
@@ -306,6 +305,7 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 /^(https?|tcp|iquic)://(www\.)?[a-z0-9-]{1,}\.[a-z]{2,17}/[a-z0-9]/\?[a-z0-9.-]{8,}$/$document
 ||195.201.253.130^$document
 ||195.201.253.131^$document
+||installiq.com^$all
 ||15.197.244.48^$document
 ||96.47.230.67^$document
 ||96.47.230.68^$document
@@ -421,6 +421,7 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 ||192.243.61.225^$all
 ||192.243.61.227^$all
 ||paddlemoscowsplit.com^$all
+||imgko.com^$all
 ||185.149.120.161^$all
 ||185.149.120.163^$all
 ||185.149.120.175^$all
@@ -512,6 +513,7 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 ||anrdoezrs.net^$all
 ||giantpanda.media^$all
 ||junclikrmedi.com^$all
+||ourdreamersai.com^$all
 ||s24.cloud^$all
 ||shopli.city^$all
 ://15.204.140.239^$all
@@ -732,6 +734,7 @@ cdburnerxp.se##[href*="/downloadsetup.exe"]
 drvhub.net##.driver-item__install
 /^http.*\.com//?secureproxy(\.php)?\?e=(ping|/)[a-z_]{0,}$/$all
 |https://undefined/
+/api/rtb-pops/go^$all
 ||filter.*.com/filter?q=^$all
 ||secprf2.com^$all
 ||tamping.net^$all
@@ -1007,6 +1010,7 @@ msftconnecttest.com^$csp=upgrade-insecure-requests
 ||185.53.178.53^$all
 ||185.53.178.54^$all
 google.*###rso > div[class]:has(h3:contains(/^.*(H\ow\st\o|fre{2})\s(\instal{2}|d\ownl\oad).*$/i):contains(/^.*(ph\ot\osh\op|dav\inc\i|\il{2}ustrat\or).*$/i):contains(/^.*(fre{2}|(cr|h)ack).*$/i))
+||arlonb.my^$document
 ||185.176.220.31^$document
 ||199.168.185.4^$all
 ###contents > yt-share-target-renderer:nth-of-type(1n+2)
@@ -1639,7 +1643,6 @@ e621.net,e926.net###comments
 ###hot-network-questions
 ||arstechnica.$removeparam=comments-page
 www.pixiv.net##.text-left.charcoal-clickable
-||disqus.com^$domain=rawstory.com
 $removeparam=yclid
 $removeparam=gclid
 $removeparam=fbclid
@@ -1659,7 +1662,6 @@ $removeparam=mindbox-message-key
 $removeparam=nx_source
 $removeparam=oprtrack
 $removeparam=ysclid
-/?rb=*&zoneid=$document,removeparam
 $removeparam=_bdadid
 $removeparam=_bhlid
 $removeparam=_sgm_action
@@ -1980,6 +1982,7 @@ $document,removeparam=/^subid2=.*$/i
 $document,removeparam=/^subid3=.*$/i
 $document,removeparam=/^subid4=.*$/i
 $document,removeparam=/^subid5=.*$/i
+$removeparam=tid2
 $removeparam=tid3
 $removeparam=tid4
 $removeparam=avad
@@ -2170,8 +2173,6 @@ $removeparam=pv_ts
 $removeparam=bidswitch_ssp_id
 $removeparam=tgclid
 $removeparam=dlsi
-$removeparam=tmt_data
-$removeparam=tmt_ufp
 $removeparam=adset_id
 $removeparam=tw_source
 $removeparam=tw_adid
@@ -3011,6 +3012,7 @@ $document,removeparam=af_reengagement_window
 ||instagram.com^$document,removeparam=short_redirect
 ||privatbank.ua^$removeparam=visit_id
 ||yandex.com/portal/set/any$removeparam=sk
+||wordpress.com^$document,removeparam=/^ref=[a-z-]{5,}$/
 $document,removeparam=_x_ns_sku_id,domain=temu.com
 $document,removeparam=_x_ads_channel,domain=temu.com
 $document,removeparam=_x_gmc_account,domain=temu.com
@@ -3147,8 +3149,6 @@ $document,removeparam=curator_clanid,domain=store.steampowered.com|steamcommunit
 ||quora.com^$document,removeparam=qv_src
 ||americanexpress.com^$document,removeparam=inav
 ||ck12.org^$document,removeparam=_eid
-||qobuz.com^$document,removeparam=qbzc
-||qobuz.com^$document,removeparam=qbzs
 $document,removeparam=lctg
 $document,removeparam=enc_em,domain=bleacherreport.com|fave.co|weather.com
 ||ebay.com^$document,removeparam=tag4

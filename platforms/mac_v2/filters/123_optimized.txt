@@ -1,9 +1,9 @@
-! Checksum: d/Its5bFoD+5F6K6F41oXQ
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1796347349-14400.patch
+! Checksum: 0ODK6Q/SMjpdJMHYmYL+tA
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1796359056-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.73.32
-! TimeUpdated: 2026-12-04T01:19:15+00:00
+! Version: 2.1.73.33
+! TimeUpdated: 2026-12-04T04:35:10+00:00
 ! Expires: 12 hours (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -53,7 +53,6 @@
 /needsharebutton.js
 /needsharebutton.min.css
 /pandalocker.$script
-/pin_it_button.png
 /pinterest-footer-icon.svg
 /pinterest-for-woocommerce-save-button.min.js
 /pinterest-for-woocommerce-tracking.min.js
@@ -267,12 +266,14 @@ _social-bar/
 ###footer_social_instagram
 ###footer_social_youtube
 ###footer_socialmedia
+###galleryPlayerShare
 ###getSocial
 ###gkSocial
 ###gkSocialAPI
 ###global-share
 ###globalSocialLinks
 ###gs-social-sharebuttons
+###h-social
 ###header-facebook-social-link
 ###header-social
 ###header-social-icons
@@ -318,7 +319,6 @@ _social-bar/
 ###menu-social-links
 ###menu-social-menu
 ###menu-social-menu-1
-###menu-social-menu-sidebar
 ###menu-social-navigation
 ###menuSocial
 ###meteored_share
@@ -529,6 +529,7 @@ _social-bar/
 ###social-spotify
 ###social-tabs
 ###social-tools-panel
+###social-votes
 ###social-widget
 ###social-wrap
 ###social-wrapper
@@ -742,7 +743,6 @@ _social-bar/
 ##.a-icon-share-twitter
 ##.a-link--facebook
 ##.a-picto-social
-##.a-share
 ##.a-social-btn
 ##.a2a_floating_style
 ##.a2a_vertical_style
@@ -1235,6 +1235,7 @@ _social-bar/
 ##.fblikebox
 ##.fblink
 ##.fbpopup-container
+##.fbpromo
 ##.fbshare
 ##.fbsmallshare
 ##.fi-social-facebook
@@ -1248,7 +1249,6 @@ _social-bar/
 ##.fixed-social
 ##.fl-social-icons
 ##.flare-button-icon
-##.flare-follow
 ##.flare-horizontal
 ##.flaticon-facebook
 ##.float-share
@@ -2669,7 +2669,6 @@ _social-bar/
 ##.social-header
 ##.social-home
 ##.social-horizontal
-##.social-hub
 ##.social-icon-ar
 ##.social-icon-bar
 ##.social-icon-group
@@ -2836,7 +2835,6 @@ _social-bar/
 ##.social-tab-i
 ##.social-tab-mini
 ##.social-tabs
-##.social-telegramm
 ##.social-toggle
 ##.social-tool
 ##.social-tooltip
@@ -3579,6 +3577,7 @@ france24.com##.a-share-button
 tandfonline.com##.a2a_share_target
 wccftech.com##.add-google
 bgr.com,chowhound.com,engadget.com,foodie.com,foodrepublic.com,gardenguides.com,glam.com,grunge.com,housedigest.com,hunker.com,islands.com,jalopnik.com,looper.com,nickiswift.com,planetware.com,sciencing.com,slashfilm.com,slashgear.com,thedailymeal.com,thelist.com,thetakeout.com,tvline.com,women.com,wrestlinginc.com##.add-on-google-widget
+usmagazine.com##.add-to-google-banner
 citynews.ca##.add-trusted-source
 planetizen.com##.addtoany_list
 alchetron.com##.alchetronShareCard
@@ -3618,6 +3617,7 @@ crash.net##.block-preferred-source
 betanews.com##.bn-share__inner
 breitbart.com##.bnn-social-share
 askubuntu.com,mathoverflow.net,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.bottom-share-links
+essentiallysports.com##.brand-share-article-section_container__8e0V8
 businessinsider.com##.brands-social
 agrimag.co.za,androidpolice.com,automart.co.za##.btn-facebook
 androidpolice.com,givemesport.com##.btn-flipboard
@@ -3764,6 +3764,7 @@ scienceinhand.com,thedailyadda.com##.l-shared-sec
 axios.com##.leading-0
 mymodernmet.com##.lets-connect
 mymodernmet.com##.like-it-share-it
+mmoga.co.uk,mmoga.com,mmoga.de,mmoga.es,mmoga.fr,mmoga.se##.likeBtn
 cybernews.com##.links-bar
 corrosionpedia.com,exchangerates.org.uk,idownloadblog.com,kyivpost.com,thedrinksbusiness.com##.list-inline
 soundcloud.com##.listenDetails__login
@@ -3823,6 +3824,7 @@ reason.com##.rcom-social-tools
 dermatologytimes.com,drive.com.au##.react-share__ShareButton
 windowsreport.com##.reader-action-panel
 firstpost.com##.rhs-yt-ch-wrap
+businesstoday.in##.rhs_fixwhtsapp
 aljazeera.com,aljazeera.net##.rich-share
 crealitycloud.com##.right-share-box
 outlookindia.com##.rm-social-share
@@ -3979,6 +3981,7 @@ techcrunch.com##.wp-block-tc23-author-card-social
 techcrunch.com##.wp-block-techcrunch-social-share
 w3schools.com##.ws-share
 firstpost.com##.yt-ch
+blog.youtube##.yt-social__list
 ecohustler.com##.zine-share-sidebar
 securityweek.com##.zox-foot-soc
 securityweek.com##.zox-post-soc-list
@@ -4187,7 +4190,6 @@ quechoisir.org##.qc-footer_social-media-links
 moneyvox.fr##.reseau-soc-page
 boursedirect.fr##.slide-share
 gameblog.fr##.social-button:not(.comment-button):not(.heart-button)
-gupy.fr##.social-listing
 phonandroid.com##.social-networks
 francetvinfo.fr##.social-zone__wrapper
 ||lequipe.fr/_nuxt/Share.
@@ -4220,6 +4222,7 @@ telex.hu##.options
 amarujala.com##.auw_event_share
 centrometeoitaliano.it,leggo.it###box-social
 liberoquotidiano.it###dropdown-trigger
+ilfattoquotidiano.it###glfb
 navigaweb.net###like
 navigaweb.net###social3
 lastampausa.com##.Footer-module__SfUiJG__footer-social
@@ -4377,7 +4380,6 @@ tn.com.ar##.horizontal-share
 milanuncios.com##.ma-AdDetailShare
 canalnet.tv##.main-video-single__socials
 genbeta.com,vidaextra.com,xataka.com.mx##.menu-follow
-lanacion.com.ar##.mod-share-container
 cooperativa.cl##.modulo-channels
 cooperativa.cl##.modulo-google-news
 depor.com##.nav__story-social-network
