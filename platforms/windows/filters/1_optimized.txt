@@ -1,5 +1,5 @@
-! Checksum: aKJTBZ0eALYA7+tqhgPz2Q
-! Diff-Path: ../patches/1_optimized/1_optimized-s-1796314538-3600.patch
+! Checksum: 24D/jyycykXeFdf3IFvNWQ
+! Diff-Path: ../patches/1_optimized/1_optimized-s-1796354041-3600.patch
 ! Title: AdGuard Russian filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Russian language.
 ! Version: 2.1.10.0
@@ -129,6 +129,7 @@ sb.php?s=$script
 .org/rtr/
 .php?zoneid=*&loc=
 .ru/baner/
+.ru/pop.js|
 .ru/rtr/1
 .ru/rtr/2
 .ru/rtr/3
@@ -148,6 +149,7 @@ sb.php?s=$script
 /.adserv/*
 /120x600
 /240x200_
+/240x350_
 /240x400.gif
 /240x400.jpg
 /970x60.jpg
@@ -266,6 +268,7 @@ sb.php?s=$script
 /in.php?id=$third-party
 /js.ng/c
 /js.ng/s
+/js.php?sid=
 /js/advertising/*
 /js/clk.js|
 /js/pop-up.js$third-party
@@ -437,6 +440,7 @@ ucoz.ru/informer/
 ~itavisen.no##.ad468
 ~ksl.com##.adBox
 ~mycareer.com.au##.adContainer
+~superbikeplanet.com##.adDiv
 ~superhry.cz##.adHolder
 ##.adModule
 ~bipbip.co.il##.adText
@@ -1054,7 +1058,6 @@ ucoz.ru/informer/
 ||78.140.134.198^$third-party
 ||a.jurnalu.ru^
 ||a.kubik3.ru^
-||ad-words.ru/contextad/
 ||ad.edugram.com^$third-party
 ||ad.hutor.ru^
 ||ad.oyy.ru^$third-party
@@ -1160,7 +1163,6 @@ ucoz.ru/informer/
 ||fresh-video.com^$third-party
 ||fxmag.ru/poster$third-party
 ||gamedl.ru^$third-party,domain=~playground.ru
-||gatewey.net^$third-party
 ||gdeslon.ru^$third-party
 ||getb.7ya.ru^
 ||giraff.io^$third-party,domain=~echo.msk.ru
@@ -1211,6 +1213,7 @@ ucoz.ru/informer/
 ||mecash.ru^$third-party
 ||media-active.ru^$third-party
 ||media.nakanune.ru/images/banners/
+||mediaget.com/torrent.php?r=
 ||medialand.$third-party
 ||mediaplex.com^$third-party
 ||mediatoday.ru^$third-party
@@ -1278,7 +1281,6 @@ ucoz.ru/informer/
 ||refpa.top^$third-party
 ||reg.ru/i/affiliate/$third-party
 ||republer.com^$third-party
-||rewdinghes.com^$third-party
 ||rfity.com^$third-party
 ||rontar.com^$third-party
 ||rot.rusoul.ru^
@@ -1551,10 +1553,12 @@ ritsatv.ru#%#//scriptlet('prevent-setTimeout', 'checkAds')
 redheadsound.studio#%#//scriptlet('google-ima3')
 ||maket.laserbiz.ru/templates/androidus-warm/js/advert.js
 mintmanga.com#%#//scriptlet('prevent-element-src-loading', 'script', 'adsbygoogle')
+||sochi.camera/adblock-detector.js
 rr4farmtrof.com#%#//scriptlet('prevent-navigation', '?ft_client_block=1')
 @@||rr4farmtrof.com^$generichide
 ||strm.yandex.ru/vh-canvas-converted/$domain=rr4farmtrof.com
 @@||yandex.ru/ads/system/context.js$domain=rr4farmtrof.com
+@@||yandex.ru/ads/system/ap-loader.js$domain=rr4farmtrof.com
 @@||yastatic.net/partner-code-bundles/*.js^$domain=rr4farmtrof.com
 @@||yandex.ru/ads/meta/*?target-ref=$domain=rr4farmtrof.com
 !#safari_cb_affinity(privacy)
@@ -1745,6 +1749,7 @@ dni.ru$$script:contains(var sc = document.createElement):contains(/^(?=.{0,400}$
 @@||cdncontent.wakanim.tv/scripts/dist/ads.js
 @@||static.gazeta.ru/nm2015/js/advertising.js
 api.yadoma.tv#@#.ad_content
+@@||blog.foolsoft.ru^$generichide
 @@||s-cdn.sportbox.ru/*/adfox.asyn.code.*.js^$domain=matchtv.ru|news.sportbox.ru
 drahelas.ru#@#.forumAd
 truckscout24.ru#%#window.trckd = true;
@@ -1789,6 +1794,7 @@ dzen.ru##div[class^="dzen-desktop--horizontal-article-skeleton__"]
 dzen.ru##div[class^="dzen-desktop--feed-one-column-right-skeleton__"]
 dzen.ru##div[class^="dzen-desktop--feed-one-column-right-skeleton__card-"]
 dzen.ru##div[class^="dzen-desktop--feed-one-column__skeletonAnchor-"]
+[$path=/^\/$|\/\?/]dzen.ru###ya-dist
 ://dzen.ru^$cookie=rec-tech
 dzen.ru##div[id*="MicroRoot"] > div[style] div[id][class] > div[style*="position: relative; height:"]
 sportsdzen.ru#%#//scriptlet('abort-on-property-read', 'MRGtag')
@@ -1879,7 +1885,6 @@ game4you.top,monna2.top,apad2.top,rustorka.com,rustorka.net,rustorkacom.lib,nayl
 @@/pubads.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/newad.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/footerad.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
-@@/lazyad.$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/prerollad.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/pop_ads.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/pop_ad.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
@@ -2504,6 +2509,7 @@ itc.ua##.post-txt > div.hidden-sm
 hromadske.ua,fakty.ua##.nts-ad
 liga.net##.remp-banner
 grad.ua##.googleBnr
+unian.net##div[id^="media_"][id$="_box"]
 gordonua.com##aside[aria-label="advertisement"]
 vikna.tv##.promo-sidebar
 vikna.tv##.partner-wrapper
@@ -2846,6 +2852,7 @@ api.ortified.ws#%#//scriptlet('set-constant', 'adsConfig.pre', 'emptyObj')
 api.ortified.ws#%#//scriptlet('set-constant', 'adsConfig.middle', 'emptyObj')
 api.ortified.ws#%#//scriptlet('set-constant', 'adsConfig.post', 'emptyObj')
 api.ortified.ws#%#//scriptlet('set-constant', 'adsConfig.nonLinear', 'emptyObj')
+kommersant.ru##.rubric_branding
 hi-fi.ru,scrubs-mtv.net##.ad-branding
 sports.ru##.nav-left-banner
 sports.ru##.navigation-right-column-banner
@@ -2929,6 +2936,7 @@ mloads.com##a[href^="https://1progsdl.ru/"]
 ex-fs.net#%#//scriptlet("abort-current-inline-script", "document.createElement", "'script'")
 habr.com#$#.tm-page.has-p-shaped { padding-top: 0 !important; }
 bcs-express.ru##div[style^="background-color:"]:has(> picture > img[src*="/promo-image/"])
+profitcentr.com###baner-serf
 rodina-history.ru##div[class^="Adfox_"]
 ligazakon.net##.rekl_block_wrap
 the-day.ru##.creative-placeholder
@@ -3024,6 +3032,7 @@ planetazdorovo.ru##.main-first
 livelib.ru##.prm-block
 ru.kinorium.com###bwnurid
 ura.news##.fT.fC
+||musiceffect.ru/promo/
 pikabu.ru##.external_branding
 eapteka.ru##div[id*="/app-marketing-system/Placement"]
 vedomosti.ru##.hide-offer
@@ -3138,6 +3147,7 @@ infox.sg##div[class^="adv"]
 rlsnet.ru##.b-tile-banner-wrap
 ||wg*.price.ru/partners/js/app.js$third-party
 fonwall.ru##div[class^="BreakpointGrid_container__"] > div[class^="BreakpointGrid_column__"]:has(div[data-sponsored-id])
+lady.mail.ru##div[data-qa="WrapperContent"] > section > main > div > ul > li > div:has(> div[data-rb-slot])
 zoneofgames.ru##td[valign="top"][width="367"]
 nvworld.ru#?#a[href="/wj"]
 gorodkirov.ru,news-komi.ru##.interesting
@@ -3612,6 +3622,7 @@ film.ru##.okko_sticky
 uznayvse.ru##.promo_feed_side
 topcor.ru##div[id^="id-C-A-"]
 kaluga-poisk.ru##.text > div[style^="min-height:"]
+partnerkin.com###ap_branding
 partnerkin.com##.ab-box
 softportal.com##.cardPageDescMain a[rel="nofollow"] img
 kinonews.ru##.block-page-new + .clear + hr
@@ -3657,6 +3668,7 @@ football.kulichki.net#?#td[align="left"] > p:has(> a[href="http://www.kulichki.c
 abw.by##div[class^="r-block"]
 abw.by##.aside-promo
 musictorrent.ru,redtorrent.org##a[href="/yan.php"]
+||darktorrent.org/yabez*.png
 ont.by##.b-renommee__wrap
 rzd-partner.ru##.banner200
 rzd-partner.ru##.banner240100
@@ -3745,7 +3757,6 @@ forbes.ru##div[data-type="ad"]
 forbes.ru##div[style="min-height: 224px;"]
 forbes.ru#?#ul > li:has(div[class] > aside > div[id^="adfox_"])
 ukraina.ru##div[data-type="banner"]
-||teleport2001.ru/serviceworker-advanced_pwa_js
 teleport2001.ru##.views-row-banner
 teleport2001.ru##div[id^="block-banner-"]
 wooordhunt.ru#?##content > div[style*="min-height"]:has(> div[id^="yandex_rtb_"])
@@ -3899,7 +3910,6 @@ syzran-small.ru##.bancode
 topnews.ru##div[class$="_articles_for_this"]
 prozoro.net.ua##.bottom-news__heading
 cq.ru##.navbar__gift
-cq.ru##.f-line__item--bk
 cq.ru##.defebtpc
 mamba.ru##div[id^="slot_rating_"]
 vgr.by##.advads-top-news-after
@@ -4198,7 +4208,6 @@ radiobells.com##div[class^="radio_ads_"]
 vimetop.ru##a[href^="https://mineuse.com/"]
 avito.ru##div[class^="advert-mimicry-"]
 avito.ru##div[class^="advert-serp-block-wrapper-"]
-torrent-stop.org##center > p > a[target="_blank"]
 stelegram.ru##.fpm_5_modal-overlay
 study.ru##.advert-banner-wrap
 small-games.info##div[style^="margin: 13px auto; text-align: center;"]
@@ -4781,6 +4790,7 @@ mashina.kg##.placeholder-branding
 mashina.kg##.top-after-banner
 ||mashina.kg/bundles/client/default/img/banners/
 ||vidsboku.com/sites/default/files/banners/
+klaksona.net##img[width="468"][height="80"]
 klaksona.net##div[style="padding-top: 5px;height: 85px;"]
 klaksona.net##img[width="200"][height="400"]
 klaksona.net##.main > center center > a[target="_blank"] > img
@@ -4935,6 +4945,7 @@ news.pn##.snap-block > div[class^="blockhead"] + div[class][style]
 reviewdetector.ru##.center_banner
 rgmechanics.info###sidebar > div.owl-random + div[class]
 vedomosti.ru##.page-article > div.the-loader
+te-st.ru##div[id^="widget_tst_banners-"]
 notebook-center.ru##.rightside > img[style="cursor: pointer;"][src^="data:image"]
 be-in.ru##div[class^="sidebar-banner"]
 be-in.ru##div[data-sidebar-banner]
@@ -5350,6 +5361,7 @@ oxu.az##.load-bnr
 rosnews.biz##.loading.clearfix
 volzsky.ru##.lr_banner
 love.ngs.ru##.lv-right-banner
+love.ngs.ru##.lv-right__text-advert
 flashplayer.ru##.main > div[id][style*="min-height"][style*="position"][style*="overflow"]
 rapsinews.ru##.b-banners__bottom
 citydog.io,citydog.by##.mainWrapper > .brandLink
@@ -5759,8 +5771,8 @@ uhta24.ru##td[width="220"] a:not([href^="/"]) > img[alt]
 ||pics.kinokadr.ru/images/b/
 ||ping-admin.ru/*/b/
 ||playbuzz.com^$domain=cadelta.ru
-||porus.ru/js/e6e8bb.js
 ||povarenok.ru/service/display/|$script
+||prague-express.cz/modules/mod_carousel_banner/
 ||prima-tv.ru/static/uploaded/movies/prerolls/
 ||printbar.ru/upload/partners/
 ||pulscen.apress-barmen.ru/banner_shape_images/
@@ -5811,6 +5823,7 @@ uhta24.ru##td[width="220"] a:not([href^="/"]) > img[alt]
 ||vprognoze.ru/banners/
 ||vtomske.ru/js/*!*!*.js?ck=
 ||webhost1.ru/upload/banner/$third-party
+||webmasters.ru/forum/ltbanners/
 ||wmmail.ru/banners/
 ||wowjp.net/_styles/pps/
 ||wowlol.ru/mmopay/
@@ -5851,10 +5864,12 @@ nim.ru,superagronom.com,zoneofgames.ru##a.branding
 chudesa.site,agrimpasa.com,dni24.com,every-holiday.ru,headinsider.net,hronika.info,likar.info,nashaplaneta.su,nerodiskrasivoitv.ru,newsyou.info,ovgorskiy.ru,pg11.ru,rusjev.net,superomsk.ru,uchastniki.com##div[id^="gnezdo_ru_"]
 cinetv.ru,vkpress.ru,otzyvy.by,bombardir.ru,echosevera.ru,emls.ru,gtavicecity.ru,kmory.ru,kubantv.ru,niasam.ru,ridus.ru,russian.rt.com,satsale.net,timeout.ru,www.vl.ru##.banners
 movilforum.com,1progs.ru,techbriefly.com,etalongame.com,mapsworld.ru,crarena.ru,classicalmusicnews.ru,newhotgames.com,autotak.ru,geeker.ru,pcminipro.ru,losst.ru,bankstoday.net,gubdaily.ru,comp-profi.com,limelady.ru##.code-block
+novosti-n.org,coandroid.ru,soft-arhiv.com##a[target="_blank"][rel="nofollow"] > img
 itc.ua,devby.io,profile.ru,glavred.info,pushkino.tv,tglink.ru,mos.news,nvdaily.ru,objectiv.tv,warnet.ws##.partners
 liveball.click,liveball.to,liveball.*#%#//scriptlet('abort-current-inline-script', 'document.createElement', 'zone_')
 liveball.click,liveball.to,liveball.*#%#//scriptlet('remove-node-text', 'script', 'createAdManager')
 sport24.ru##div[style="height:3rem;margin-bottom:0.75rem"]
+sport24.ru##div:has(> a[style="cursor: pointer;"] > img[alt="winline"])
 sport24.ru##div[style^="--banner-bonus-bg:"]
 sport24.ru#?#div[style^="margin-bottom:"]:has(> div[class] > div[aria-expanded="false"]:contains(Реклама 18+.))
 sport24.ru#?#div[class][aria-expanded="false"]:contains(Реклама 18+.)
@@ -6106,7 +6121,6 @@ fontanka.ru##article ~ div:has(div.flickity-slider)
 fontanka.ru##div[style*="--creative-height:"]
 fontanka.ru##aside > div:has(div.flickity-enabled a[href*="/?erid="])
 fontanka.ru###app div[class] > aside[class] + div[class] > section[class] > div > div:not([class]) + div[class] > div:first-child
-mirtesen.ru##.sportrecs
 mirtesen.ru##.partner-block-wrapper
 ||player.panda.video/loadCluster.js$domain=mirtesen.aif.ru|mirtesen.profile.ru|mirtesen.sovsport.ru|mirtesen.spletnik.ru|mirtesen.sputnik.ru|mirtesen.tsargrad.tv|mt.argumenti.ru|mt.karelinform.ru|mt.korolevriamo.ru|mt.riamobalashiha.ru|mt.subscribe.ru|social.iz.ru|social.primechaniya.ru|social.radioromantika.ru|social.sport.ru|social.steaklovers.menu|mirtesen.ru
 mirtesen.aif.ru,mirtesen.profile.ru,mirtesen.sovsport.ru,mirtesen.spletnik.ru,mirtesen.sputnik.ru,mirtesen.tsargrad.tv,mt.argumenti.ru,mt.karelinform.ru,mt.korolevriamo.ru,mt.riamobalashiha.ru,mt.subscribe.ru,social.iz.ru,social.primechaniya.ru,social.radioromantika.ru,social.sport.ru,social.steaklovers.menu,mirtesen.ru##div[class^="adfox"]
@@ -6196,6 +6210,7 @@ kino.mail.ru#?#.cols__wrapper > div.cols__column_sidebar > div.cols__inner > div
 kino.mail.ru#?#.sticky-springs > div.js-springs__group > div.js-springs__item:has(> div[class^="box box_block rb_"])
 lady.mail.ru##div[data-module="SlotModel"][data-adq-id]
 lady.mail.ru#?#.cols__inner > div[data-counter-type="rbmail"] ~ div[class] > iframe[name^="rbframe-"]:upward(1)
+love.mail.ru###wrap-banner-top
 minigames.mail.ru##.left-advert-block
 my.mail.ru##.b-history__top-rb-banner
 my.mail.ru##.b-alert_marketing
@@ -6232,6 +6247,7 @@ tv.mail.ru##div:has(> div[data-rb-slot]:only-child)
 tv.mail.ru##.rb_body
 tv.mail.ru##div[data-module="SlotModel"][data-adq-id]
 vfokuse.mail.ru,finance.mail.ru,news.mail.ru##aside div[style^="min-height:"]:has(> div[data-rb-slot])
+/mimic/v1/ws$domain=mail.ru
 ||r.mail.ru/cgi-bin/banners/
 youla.ru##div[data-test-component="ProductOrAdCard"]:empty
 youla.ru##div[data-test-block="IndexContainer"] > section > div:first-child:empty
@@ -6300,7 +6316,6 @@ news.rambler.ru#?#div[style^="min-height: 600px;"] + div:has(> div:contains(Но
 news.rambler.ru##div[style^="min-height: 600px;"] + div:has(div.banner--native-partner_widget)
 news.rambler.ru###desktop_billboard
 news.rambler.ru##.adfox-billboard
-news.rambler.ru##.article__adfox
 nova.rambler.ru##article[class^="Direct__item--"]
 nova.rambler.ru##span[class^="Menu__browser--"]
 nova.rambler.ru##.b-context_top
@@ -6545,7 +6560,6 @@ iptvx.one,epgx.club#@#.adver
 @@/wp-content/themes/*/match-center.php?*.gif$subdocument
 @@||miradres.com/lat/$domain=dexter-serial.com
 allkeyshop.com#@#.affiliate
-@@||static.ig-store.ru/ads/$image,domain=ig-store.ru
 @@||fastspring.com/images/bn/
 24smi.org#@#div[id^="yandex_rtb"]
 mirror.co.uk#@#.affiliate
@@ -6686,7 +6700,6 @@ cex.io#@#.affiliate
 radio7.ru#@#img[width="240px"][height="400px"]
 radio7.ru#@#div[style="width: 240px; height: 400px;"]
 fancy.com#@#.affiliate
-@@||yastatic.net/pcode/adfox/loader.js$domain=sncmedia.ru
 @@||goodgame.ru/payments/
 @@||a.republer.com/exp?sid=$domain=www.artfile.ru
 dostaevsky.ru#@#.topbanner

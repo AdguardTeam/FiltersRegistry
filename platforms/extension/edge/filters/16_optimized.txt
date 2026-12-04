@@ -1,5 +1,5 @@
-! Checksum: haBRVXZeah2IwPLpbkIX4Q
-! Diff-Path: ../patches/16_optimized/16_optimized-s-1796289273-3600.patch
+! Checksum: xAbtuVE7w+l52ABdsFHmvw
+! Diff-Path: ../patches/16_optimized/16_optimized-s-1796354010-3600.patch
 ! Title: AdGuard French filter (Optimized)
 ! Description: Liste FR + AdGuard French filter. Filter list that specifically removes ads on websites in French language.
 ! Version: 2.0.58.42
@@ -38,6 +38,7 @@ tvasports.ca,coupdepouce.com#%#//scriptlet('set-constant', '__NEXT_DATA__.runtim
 monlatuque.com#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
 planhub.ca###popupAdBlockerDetected
 planhub.ca#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
+@@||fiches-auto.fr/popup2.js$~third-party
 !+ NOT_OPTIMIZED
 fiches-auto.fr##body > button#back-to-top ~ div[id][style="display: block;"]
 ||pmur.org/scripts/Slate_abChoice.js$domain=slate.fr
@@ -415,6 +416,7 @@ footmercato.net##.article__iframe--dailymotion-sticky
 femmeactuelle.fr##.article-outbrain
 femmeactuelle.fr##div[class]:has(>[data-placeholdertext] + div:last-child)
 femmeactuelle.fr##div[class*=" "]:has(>[data-introtext])
+opex360.com##.sidebar-content > div.widget_custom_html:has(div.ad-container)
 latribune.ca##.arcad-feature
 jeuxvideo.com##a[rel="sponsored"]
 jeuxvideo.com##.anchorMiddleOne--banner
@@ -431,6 +433,7 @@ femmeactuelle.fr,voici.fr##.coreads-skin-wrapper
 ||exposure.api.redbee.live/*/customer/RTBF/businessunit/Auvio/entitlement/$xmlhttprequest,removeparam=deviceType
 lematin.ch##section[class*="ad-content-wrapper"] > div[class*="-1"]:has(div[data-ad-unit-id])
 sudinfo.be##.r-immoweb
+lesoir.be##.gr-panel:has(> #ctrmedia_links)
 rtl.be,sudinfo.be,lesoir.be##.r-mini-panel--pub-bas-article
 webflix.art,nakastream.tv#%#//scriptlet('prevent-window-open')
 nakastream.tv#%#//scriptlet('set-session-storage-item', 'unblock-video', '1')
@@ -453,7 +456,6 @@ lessentiel.lu##div[data-ad-unit-id]
 lejournaldelamaison.fr##div[data-actirise-slot]
 supersoluce.com,positivr.fr,lejournaldelamaison.fr##div[data-hbdbrk-parent]
 radio.fr##.mx-auto:has(> div.super-reklame-header-holder)
-ici.radio-canada.ca##.adbox-cls
 hdnumerique.com##article.box > aside:has(> .columns > .column > .hd-horizontal-card)
 cyclismactu.net#$#.stickySidePClong { min-height: auto !important; }
 cyclismactu.net#$#div[id^="ad-slot"] { display: none !important; }
@@ -465,6 +467,7 @@ bebesetmamans.20minutes.fr##div[class^="box_ban"]
 lesoir.be##.r-panel--bandeau
 clubic.com##.ad-container:not(#style_important)
 hentaivost.fr#%#//scriptlet('remove-node-text', 'script', '__ADX_slot_id')
+hentaivost.fr##.navbar-nav > li[id^="nav-menu-item-"] > a:not([href^="https://hentaivost.fr/"])
 qwant.com#%#//scriptlet('json-prune', 'data.result.items.sidebar.[-].type.[=].advertiser_ads', 'data.search_id')
 gamekult.com##.gk__sidebar__list  > li:has(> .g2__a-dc)
 numerama.com##.opti-kyd[data-gtm-bic]
@@ -1266,6 +1269,7 @@ porngem.com#@#.is-ad-visible
 @@||svonm.com^$third-party
 forospyware.com#@#.ad_content_wrapper
 @@||damoh.$media
+@@||pagead2.googlesyndication.com/pagead/show_ads.js$domain=aeroport-de-tunis-carthage.com
 alfresco-holidays.com,alfresco-holidays.nl,alfresco-camping.de,eurocamp.co.uk#@#.header-promo
 @@||template-help.com^$domain=templatemonster.com
 @@||amazonaws.com/homad-global-configs.schneevonmorgen.com/hd-main.js
@@ -1559,6 +1563,7 @@ alfresco-holidays.com,alfresco-holidays.nl,alfresco-camping.de,eurocamp.co.uk#@#
 ?728&90&
 ?ad_sub=
 ?ADFassetID=
+?adnet=
 ?adprovider=
 ?adRef=
 ?adroll_adv_id=
@@ -1608,7 +1613,6 @@ _725_90.
 _728-x-90_
 _728x90@
 _728x90px_
-_728x90pxl_
 _758x60.
 _90x728_
 _970-x-90_
@@ -1631,7 +1635,6 @@ _adreaper/
 _ads.php$script,subdocument
 _ads/banner/
 _ads2-
-_ads_728.
 _ads_banner&
 _ads_banner/
 _ads_banner_
@@ -1662,7 +1665,6 @@ _personalized_ads
 _popads.
 _popdhtml/
 _profits_ad-
-_program_ad.
 _pub.gif
 _pub_300x.
 _pub_col_
@@ -1820,7 +1822,6 @@ _werbebanner_
 ||adpick.co.kr^$third-party
 ||adpicker.net^$third-party
 ||adplus.io^$third-party
-||adqia.com^$third-party
 ||adrequest.net^$third-party
 ||adrock.tv^$third-party
 ||adsb4trk.com^$third-party
@@ -1868,9 +1869,9 @@ _werbebanner_
 ||apypxl.com^$third-party
 ||aquaplatform.com^$third-party
 ||aquipelis.tv^$third-party
+||arabyads.com^$third-party
 ||askmecca.com^$third-party
 ||atedra.com^$third-party
-||autoviewz.com^$third-party
 ||avantajadas.com.br^$third-party
 ||awms.ws^$third-party
 ||bayard-pub.com^$third-party
@@ -2148,7 +2149,6 @@ velduncinus.cfd
 ||abkajbvlymqmb.top^
 ||abkajbvqkkbab.top^
 ||abkajbvqkkzkw.top^
-||ablebodiedpatarchaic.com^
 ||abnormalityleversip.com^
 ||abnormalitywrist.com^
 ||aboveaveragefinallycast.com^
@@ -2547,6 +2547,7 @@ velduncinus.cfd
 ||impendtewter.com^
 ||important-hurry.com^
 ||imwjqf46j32675ubyhee6g6.cyou^
+||insideoftech.com^
 ||insimipourr.com^
 ||insistentbonus.com^
 ||inteindwormer.com^
@@ -2576,6 +2577,7 @@ velduncinus.cfd
 ||jsecoin.com^
 ||jsrcxfoeheaki.com^
 ||jsyefc.com^
+||judaismjef.com^
 ||juglansovening.com^
 ||jundiedlycaenamerd.help^
 ||justingretinge.cfd^
@@ -2808,7 +2810,6 @@ velduncinus.cfd
 ||remitalamends.qpon^
 ||remorseful-cancel.com^
 ||renaissanto.com^
-||retimeddoused.com^
 ||retinaesprent.com^
 ||revercosta.shop^
 ||rguyfk7eiek5pl89e.cyou^
@@ -2894,7 +2895,6 @@ velduncinus.cfd
 ||statdynamic.com^
 ||stesywijy.com^
 ||studdyspearsyoop.help^
-||supersbugsha.com^
 ||supportxmr.com^
 ||surfcountor.com^
 ||t14pwt4bnxzpm547h.cyou^
@@ -3072,6 +3072,7 @@ velduncinus.cfd
 ||agkn.com^$popup,third-party
 ||ajrkm3.com^$popup
 ||alitems.com^$popup,third-party
+||amazing-dates.com^$popup
 ||anrdoezrs.net^$popup,third-party
 ||badoink.com^$popup,third-party
 ||boonsex.com^$popup,third-party
@@ -3323,6 +3324,7 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||torah-box.com/upl/ban/
 ||tounet.com/button.php
 ||tripadvisor.*/partner/$third-party
+||tudou.com^$subdocument
 ||turfweb.siteneti.net/image/$third-party
 ||turk-dreamworld.com/images/sponsor/
 ||txxx.com/api/senddata?
@@ -4047,6 +4049,7 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ##.ad.banner
 ##.ad.billboard
 ##.ad.onlyMobile
+##.ads-bloc
 ##.ads-container
 ##.ads-foot
 ##.ads-footerBanner
@@ -4330,7 +4333,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ##.pub_left_content
 ##.pub_mobile
 ##.pub_open
-##.pub_outer
 ##.pub_pave
 ##.pub_premium
 ##.pub_sky
@@ -4481,7 +4483,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ##.xadv-invid
 ##.xadv-invid2
 ##.xplayer-banner-bottom
-##.zone_annonceurs
 ##.zone_pub_orange
 ##.zonepub
 ##[class*="-ad-placeholder-"]
@@ -4497,7 +4498,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ##a[href*=".atimaze.com/"]
 ##a[href*=".digital2cloud.com/?"]
 ##a[href*=".irtyd.com/"]
-##a[href*=".slext2.com/"]
 ##a[href*="//obqj2.com/"]
 ##a[href*="/aff_c?offer_id="] > img
 ##a[href*="/afu.php?"]
@@ -4576,6 +4576,8 @@ renovationettravaux.fr###colorbox
 signification-prenom.com###colpub > #bloc_forum
 orange.fr###commercial-links
 journaldunet.com###ctn_infeed
+lesmobiles.com###ctn_top
+lesmobiles.com###ctn_top2
 papvacances.fr###details-services
 boulistenaute.com###dropin
 maxifoot.fr###ep300z
@@ -4732,7 +4734,6 @@ permaculteurs.com##.aff
 leparking-moto.fr##.alter
 amazon.fr##.amzn-safe-frame-container
 centre-presse.fr,lamontagne.fr,larep.fr,le-pays.fr,leberry.fr,lechorepublicain.fr,lejdc.fr,lepopulaire.fr,lyonne.fr##.annonce_prompteur
-voyageforum.com##.annoncer_sur
 autojournal.fr,autoplus.fr##.annonces-container
 autojournal.fr,autoplus.fr##.annonces-container-sidebar
 herault-tribune.com##.annonces-legales
@@ -4771,7 +4772,6 @@ nouvelobs.com##.bloc-partenaires
 leparisien.fr##.blocPartenaire
 agroligne.com,auto-utilitaire.com,mobilealgerie.com##.bloc_728x90_brd
 psychologies.com##.bloc_abo
-tv5.org##.bloc_promomiddle
 egora.fr##.block-egora-pub
 d8.tv##.block-mozaic-pub
 maison-travaux.fr##.blockUI
@@ -4956,6 +4956,7 @@ beaute-test.com##.sidebar-sticky
 clicbienetre.com##.sidebar_block
 test-achats.be##.skin
 infoconcert.com##.slider.container
+ladiagonale.net##.slidingDiv2
 lepoint.fr##.slotadm
 lacoccinelle.net##.slots
 boursorama.com##.smart
@@ -4969,7 +4970,6 @@ japscan.foo##.tangoai
 auto-utilitaire.com,mobilealgerie.com##.td-header-sp-recs
 lexpress.fr##.teads__block
 turbo.fr##.textPub
-france-alerte.com##.titre-publi
 ecranlarge.com##.top-banner
 jeretiens.net##.top-bar
 fan-de-cinema.com##.topmargin
@@ -4981,8 +4981,6 @@ autonews.fr##.uptogo
 amateur2sexe.fr,pornovore.fr##.video-pub
 mariefrance.fr,science-et-vie.com##.viously-player
 pornovore.fr,tukif.com,tukif.porn##.vjs-toolbar
-gupy.fr##.vrd_label_sponsored
-gupy.fr##.vrd_tickets_sponsored
 positivr.fr##.vsly-player, .positivr-positivrtv-cta
 pornovore.fr##.webcams
 place4geek.com##.widget_text.widget.widget_custom_html
@@ -5192,6 +5190,7 @@ people-looks.com##td[Width="340"][height="265"][align="center"]
 people-looks.com##td[Width="980"][height="40"][bgcolor="#FFFFFF"]
 wiflix-max.*,wiflix-catalogue.*,wiflix-hd.*,wiflix-pro.*,wiflixien.*##.btnnew
 wiflix-max.*,wiflix-catalogue.*,wiflix-hd.*,wiflix-pro.*,wiflixien.*##.sadst
+01net.com,20minutes.fr,alarme.pages.dev,ariase.com,autoplus.fr,autosblog.fr,banqcompare.com,bemove.fr,chartreuse-tourisme.com,cosmopolitan.fr,degrouptest.com,dupple.com,echosdunet.net,edcom.fr,escp.eu,euridis-ecole.com,fournisseurs-electricite.com,futura-sciences.com,gotechpresso.com,jechange.fr,journaldugeek.com,larvf.com,lettre-resiliation.com,magazine-avantages.fr,magicmaman.com,marieclaire.fr,moneyvox.fr,numero.com,petitfute.com,presse-citron.net,resilier.com,selectra.info,techpresso.co,tesla-mag.com##[data-cf], [data-cf-end], [data-cf] ~ :has(~ [data-cf-end])
 1fr1.net,3oloum.com,7olm.org,ahladalil.com,ahlamontada.com,alamontada.com,arabepro.com,banouta.net,darkbb.com,easyforumpro.com,fcmulhousefans.com,forum2jeux.com,forumactif.com,forumactif.fr,forumactif.org,forumalgerie.net,forumotion.net,forumpro.fr,forums-actifs.com,galoppourlavie.org,gid3an.com,jordanforum.net,lebonforum.com,orizzontescuolaforum.net,own0.com,passionmilitaria.com,sorcieremonique.com,superforum.fr,syriaforums.net,walkingdead-rpg.com,yoo7.com,ze-43eme.com##.croco_wrapper, [onclick*="var"], [onmousedown*="\x"], [style*="height: 90px;"]
 leboncoin.fr###video-listing:has([src^="/_next/static/media/logo."])
 cdiscount.com##.c-productCard:has(a[href*="?idOffre="][href*="&sw="])
@@ -5239,6 +5238,7 @@ nextinpact.com#?#.us-bas-ctr:has(a[href^="https://www.cybertek.fr/"])
 numerama.com#?#.post-card:has(span:contains(sponso))
 numerama.com#?#.post-grid:has(.sponsoring-icon)
 on-mag.fr#?#.uk-margin-remove-last-child:has(div:has(span:contains(PUBLICITÉ)))
+ouedkniss.com#?#.o-section-heading.mb-2:has(.o-section-heading-title:contains(/Ad|Publicité|Sponsored|Sponsorisées|Stores à la une|إعلان|إعلانات في المقدمة|متاجر في المقدمة/))
 phonandroid.com#?#li:has(a:contains(sponso))
 positivr.fr#?#article:has(.sponsored-notice)
 businessinsider.fr#?##related-post-:has(a[href*="/contenu-sponsorise"])
@@ -5260,6 +5260,7 @@ ouedkniss.com#$#.pg-top.d-print-none { height: 0px; }
 @@||partners.doctolib.fr^$subdocument,third-party
 @@||pharmnet-dz.com/img/pubs/738_Conception%20sans%20titre%20(11).png
 @@||publicwww.com/images/labels.$image,~third-party
+@@||quefaire.be/annonces/imgads/$image
 @@||s3.amazonaws.com/homad-global-configs.schneevonmorgen.com/hd-main.js?cache=$xmlhttprequest,domain=gmx.at|gmx.net|web.de|welt.de
 @@||static.meilleur-mobile.com/images-product/logos-marchands/sprite_logosMarchands_120x60.png|$image
 @@||syndication.twitter.com/tweets.json?*&ids=*&lang=*&suppress_response_codes=$script
