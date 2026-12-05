@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.32",
-			"timeUpdated": "2026-12-04T20:35:20+0000",
+			"version": "2.2.2.33",
+			"timeUpdated": "2026-12-05T00:47:25+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.32",
-			"timeUpdated": "2026-12-04T20:35:21+0000",
+			"version": "2.2.2.33",
+			"timeUpdated": "2026-12-05T00:47:26+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1283,8 +1283,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.41",
-			"timeUpdated": "2026-12-04T20:35:48+0000",
+			"version": "2.0.26.42",
+			"timeUpdated": "2026-12-05T00:47:56+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.95.63",
-			"timeUpdated": "2026-12-04T20:36:04+0000",
+			"version": "2.0.95.64",
+			"timeUpdated": "2026-12-05T00:48:15+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1492,8 +1492,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 			"trustLevel": "low",
-			"version": "2.0.18.93",
-			"timeUpdated": "2026-12-04T12:40:12+0000",
+			"version": "2.0.18.94",
+			"timeUpdated": "2026-12-05T00:48:18+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.3.66",
-			"timeUpdated": "2026-12-04T20:36:09+0000",
+			"version": "2.0.3.67",
+			"timeUpdated": "2026-12-05T00:48:20+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
