@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.9.33",
-			"timeUpdated": "2026-12-05T08:09:11+0000",
+			"version": "2.5.9.34",
+			"timeUpdated": "2026-12-05T09:07:37+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.44.18",
-			"timeUpdated": "2026-12-05T07:08:18+0000",
+			"version": "2.1.44.19",
+			"timeUpdated": "2026-12-05T09:08:16+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.70.82",
-			"timeUpdated": "2026-12-05T02:10:34+0000",
+			"version": "2.1.70.83",
+			"timeUpdated": "2026-12-05T09:08:29+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
