@@ -1,5 +1,5 @@
-! Checksum: SiNMv2Bg+H5E6kohGWV/Fg
-! Diff-Path: ../patches/6_optimized/6_optimized-s-1796407963-3600.patch
+! Checksum: IR1dgXQKbBLoPFtlgix+gw
+! Diff-Path: ../patches/6_optimized/6_optimized-s-1796436758-3600.patch
 ! Title: AdGuard German filter (Optimized)
 ! Description: EasyList Germany + AdGuard German filter. Filter list that specifically removes ads on websites in German language.
 ! Version: 2.0.55.7
@@ -712,6 +712,7 @@ myboerse.bz##.p-body-inner > div[style="text-align:center;margin:10px 0"]
 mobile.de##main > div[class]:not([data-testid]):not([style]):has(> div[data-testid="D_03_WALL"])
 data-load.me##article.js-post ~ div[style="text-align:center; margin:15px 0;"]
 stuttgarter-zeitung.de##.u-adSlot--sky-right
+valorfinal.com.br##.vf-ad
 telepolis.de##.ad--inread
 telepolis.de##div[class*="ad-container-"]
 mein-schoener-garten.de##div[data-testid^="ParagraphAdSlot"]
@@ -727,9 +728,11 @@ macwelt.de,pcwelt.de#$#.wp-block-column:has(> .page-ad) { display: none !importa
 macwelt.de,pcwelt.de#$#.wp-block-columns:has(> .wp-block-column > .page-ad) { grid-template-columns: unset !important; }
 regionalheute.de##.outerContainer aside:has(> div.printoff > div[id^="traffective-ad"])
 regionalheute.de##.outerContainer div[class^="boxspace"]:has(> div[id^="traffective-ad"])
+mtb-news.de##.js-replyNewMessageContainer > article[id^="fh-afp"]
 flugrevue.de##div[data-mps_adwrapper]
 ||box.blick.ch/iframes/promoframe
 blick.ch##div:has(> iframe[src*="box.blick.ch/iframes/promoframe"]:only-child)
+defence-network.com##.defen-billboard-artikel
 hasepost.de##.hasepost-ad-slot
 studyflix.de##.video-ad
 fupa.net##div[data-sentry-source-file="DistrictMainPage.tsx"] div[data-sentry-component="AdSlotContainer"]
@@ -786,7 +789,6 @@ golem.de##.go-teaser-container:has(> .go-teaser--item-variant-affiliate:only-chi
 golem.de##.go-teaser--item-variant-affiliate
 wetter.de##aside:has(> .hidden:only-child > div:only-child > .guj-ad-slot:only-child)
 collectors-junkies.com##.colle-entity-placement
-experte.de##overlay-block:has(promotion)
 suchen.mobile.de##.GptSlotWithFallback-module__tVefHG__placeholder
 windows-faq.de###block-52
 meinid.com##.jsClipboardContainer > li:has(> div.wcfAdLocation)
@@ -802,6 +804,7 @@ stadt-bremerhaven.de##a[href^="https://ndirect.ppro.de/click/"]
 werstreamt.es##div.homepageList > div.dnadesign__elemental__models__elementcontent:has(> div.row > a[href^="https://clk.tradedoubler.com/"])
 bankleitzahlen.ws##footer > div.col-xs-12:has(> div#MedBannerID > ins.adsbygoogle)
 medikamente-per-klick.de###customBannerSlider
+werstreamt.es##.groupedResults > .no-bullet > .text-center:has(> .advLabel)
 werstreamt.es##.wse__elemental__subscriptionteaserelement
 immobilienscout24.de##.ad-content-banner
 blocktrainer.de##a[rel="noreferrer nofollow sponsored"]
@@ -850,6 +853,8 @@ bernau-live.de##a[href="https://www.siebenklang.de/"]
 speisekarte.de##.ad-infinite
 speisekarte.de##.h5v-placeholder
 speisekarte.de##div[id^="sk_content_"]
+speisekarte.de##div[id^="skyscraperLeftWrap"]
+speisekarte.de##.justify-center > .w-full > .justify-center:has(> #sk_footer:only-child)
 berliner-kurier.de##div[id^="qmn-ad"]
 berliner-kurier.de###articleBody > div[class^="qmn_"][class*="-divider"]
 win-10-forum.de,winboard.org,pedelecforum.de,vermieter-forum.com##.fh-inside-post
@@ -870,6 +875,7 @@ heise.de##div[class]:has(> .downloads-container:only-child > div:only-child > .a
 20min.ch##div[id*="/inside-full-recommender-pos"]
 gamepro.de##.box-reload > .media:has(> #aktion-mobile:only-child)
 gamepro.de#?#.box-reload > div > .media:has(> div > span > a:contains([Anzeige]))
+gamepro.de##.box-reload > div[style="display: none !important;"] + hr
 comicschau.de##.lolwhut-widget
 ||radioforen.de/index.php?sam-item
 autonotizen.de##div[id^="gtag_adslot"]
@@ -1756,7 +1762,6 @@ chip.de###banner_top_table
 ich-geh-wandern.de##.neda-gpt-slot
 1001spiele.at##.banner-skyscraper
 bild.de##.ad-links
-serieslyawesome.tv###zwischenbanner
 serieslyawesome.tv##div[id^="werbebanner"]
 schwaebische.de##body div[id^="schwaebische_medium_rectangle_inline_"]:not(#style_important)
 bild.de##.block--ad
@@ -1839,7 +1844,6 @@ bild.de,rollingstone.de##div[id^="mrec"]
 n-tv.de##div[class^="Ada_wrapper_"][class*="Ada_superbanner-"]
 n-tv.de,wetter.com,winfuture.de,formel1.de##.OUTBRAIN
 n-tv.de#$?#div[class]:has(> .gujAd:only-child) { remove: true; }
-n-tv.de##section:has(> div[class^="special-lotto_ad"])
 ratgeber.bunte.de,praxistipps.focus.de,chip.de##.Article__Ad
 chip.de##.Ad-hor-height
 chip.de##.ar-67-60-so
@@ -1964,7 +1968,6 @@ kleinanzeigen.de##div[data-liberty-position-name]
 kleinanzeigen.de##.j-liberty-wrapper
 suedkurier.de##aside[id^="advert-"]
 schlank-mit-darm.de##.asa2_columns_wrapper
-||philognosie.net/images/amazon^
 hardwareluxx.de###sponsoredad
 hardwareluxx.de##.js-replyNewMessageContainer > article.message--post:not([data-author])
 amazon.de##div[data-cel-widget*="desktop-dp-sims_SponsoredProductsSims"]
@@ -2308,7 +2311,6 @@ forum.digitalfernsehen.de##.titleBar + div:not([id]):not([class]):not([style])
 winfuture.de##.ws_contentAd660
 goldesel.to##a[href^="apps/windows/"] > img
 chip.de##a[href^="https://www.bestcheck.de"][href*="utm_campaign"]
-haustiermagazin.com##aside > #text-16:nth-child(2)
 forum.digitalfernsehen.de##blockquote.messageText > div:not([id]):not([class]):not([style]):first-child
 mathe-lexikon.at##body > div#lb
 computerbild.de##body > div[id][style^="z-index:"]
@@ -2493,6 +2495,7 @@ formel1.de#?##right_column > div.teaser_container:has(div.OUTBRAIN)
 rtde.site#?#.Section-root:has(> div.Section-container > div.Section-block > div[id^="adfox_"])
 deutschlandkurier.de#?#.vc_column > div.wpb_wrapper > div.td_block_wrap:has(> div.td-fix-index:contains(Anzeige))
 ww-kurier.de#?#.uk-width-1-4 > div.uk-panel:has(> div.uk-text-center > a.ads-link)
+ww-kurier.de,ak-kurier.de#?#.uk-article > div:has(> p.rubric-ads)
 win-10-forum.de#?#.fh-sidebar > div.block-container:has(> div.fh-sidebar-top)
 ||android-hilfe.de^$replace=/<head\/><link/<head><link/,document
 ||videos.giga.de/homad/giga-ssl.json$replace=/"enabled":true\,/"enabled":false\,/i
@@ -2742,6 +2745,7 @@ rtl.de#@#.rtlde-medium-rectangle
 /nativendo.js
 /nativendo/*
 /o2-layer.
+/pic/werbung/*
 /styles/werbung_
 /upload/werbung/*
 /usemax/*
@@ -2838,7 +2842,6 @@ _woz_banner_vote.
 ###werbung_leaderboard_screen
 ###werbung_mitte
 ###werbung_oben
-###werbung_skyscraper_bottom
 ###werbung_superbanner
 ###werbung_top
 ###werbung_wideskyscraper_screen
@@ -2866,7 +2869,6 @@ _woz_banner_vote.
 ##.bdeFotoGalAdText
 ##.block-huss-adblocks
 ##.boxstartwerbung
-##.boxwerbung
 ##.content_body_right_werbung
 ##.content_header_werbung
 ##.dk-ad-ident
@@ -2907,7 +2909,6 @@ _woz_banner_vote.
 ##.werbung-skyscraper2
 ##.werbung-unten
 ##.werbung1
-##.werbung280x70_wrap
 ##.werbung3
 ##.werbung301
 ##.werbungAnzeige
@@ -2927,7 +2928,6 @@ _woz_banner_vote.
 ##a[href^="http://landing.parkplatzkartei.com/?ag="]
 ##a[href^="http://partners.adklick.de/tracking.php?"]
 ##a[href^="http://wittered-mainging.com/"]
-##a[href^="http://www.deinfickdate.com/?wm="]
 ##a[href^="http://www.deinsexdate.com/?wm="]
 ##a[href^="http://www.eis.de/index.phtml?refid="]
 ##a[href^="http://www.hw-area.com/?dp="]
@@ -3034,9 +3034,7 @@ wetter.com#@#div[id^="div-gpt-"]
 ||cpdsrv.de^$third-party
 ||cuiron.de^$third-party
 ||cussixia.de^$third-party
-||data-analyst.biz^$third-party
 ||delmovip.com^
-||e-traffix.de^$third-party
 ||ebesucher.de^$third-party
 ||exit-x.net^$third-party
 ||exnzg.de^$third-party
@@ -3219,6 +3217,7 @@ wetter.com#@#div[id^="div-gpt-"]
 ||112-magazin.de/images/banners/
 ||3druck.com/wp-content/uploads/*/craftbot.jpg
 ||3druck.com/wp-content/uploads/*/da-vinci-color.jpg
+||6chat.org/b1a8/
 ||6navi.ch/banners/
 ||6profis.de/banner/
 ||a.zdg.de^
@@ -3369,7 +3368,6 @@ wetter.com#@#div[id^="div-gpt-"]
 ||lesbenhd.com/cpanel/
 ||ligaportal.at/images/promo/
 ||ligaportal.at/images/sponsor_vip/
-||lintorfer.eu^*/bauconceptneu.jpg
 ||lite-magazin.de/wp-content/uploads/*/276x200.
 ||loader.motor-talk.de^
 ||lokalo.de/wp-content/uploads/*/tts-banner-
@@ -3518,6 +3516,7 @@ wetter.com#@#div[id^="div-gpt-"]
 ||ww4.cad.de^*.php?what=*:*&n=
 ||ww4.cad.de^*/axjs.php
 ||xdate.ch/cache/banner_
+||xxx-amateur.eu/banner/
 /^https?:\/\/.*\/.*(sw[0-9a-z._-]|\.notify\.).*/$script,domain=hammerporno.xxx
 /^https?:\/\/[0-9a-z]{8,}\.com\/.*/$~media,~subdocument,third-party,domain=190.115.18.20|aniworld.to|kinoger.to|megakino.co|serien.cam|serienstream.to|topstreamfilm.live
 /googleads.$domain=g.doubleclick.net|googlesyndication.com
@@ -3589,7 +3588,6 @@ teltarif.de###LxTN2ADV
 chip.de#$##M1:has(.page--has-billboard) { top:0; }
 chip.de#$##M1:has(.page--has-billboard) ~ .Footer { margin-top:0; }
 mtb-news.de###MTB_M_ROS_Sticky
-skiinfo.de###Mid
 bauexpertenforum.de,elektrikforen.de,megane-board.de,windows-7-forum.net###MidRectangle
 netmoms.de###R1C2
 netmoms.de###R1C3
@@ -3875,6 +3873,7 @@ raidrush.net###stpd_close
 suche.t-online.de###tMRM_amazon
 ddl-warez.cc###tab-1 p:nth-of-type(1),#tab-1 p:nth-of-type(2),#tab-1 p:nth-of-type(3),#tab-1 p:nth-of-type(4)
 stuttgarter-zeitung.de###taboola-mhsd
+lokalo.de###tdi_67
 giga.de,kino.de,watson.de###teaserheld-header
 tennisnet.com###tennisnetWidget
 eishockey-magazin.de###text-10
@@ -3895,7 +3894,6 @@ raidrush.net###top_ga
 bitsundso.de###topbanner
 myfont.de###toplists
 suche.t-online.de###tpctop
-hc-neumarkt.com###tr-contentbottom
 teltarif.de###ttParallaxcontainer
 tvdigital.de###tvd-ad-top
 ifun.de,iphone-ticker.de###verbraucherhinweis-300x600
@@ -3946,6 +3944,7 @@ verben.de##.aAnz
 4kfilme.de,abenteuerfreundschaft.de,appgefahren.de,automatentest.de,autorevue.at,gameswirtschaft.de,gartenjournal.net,gebrauchtwagenberater.de,googlewatchblog.de,it-boltwise.de,justnetwork.eu,kabel-blog.de,medienkuh.de,nachbelichtet.com,nat-games.de,pocketpc.ch,stadt-bremerhaven.de,technikshavo.de##.aawp
 com-magazin.de##.abo
 abendblatt.de,adz.ro,ak-kurier.de,apollo-news.net,apotheke.com,architektenwelt.com,azonline.de,beruhmte-zitate.de,bike-magazin.de,bildderfrau.de,boote-exclusiv.com,bos-fahrzeuge.info,bvz.at,chefkoch.de,dastelefonbuch.de,derwesten.de,dwdl.de,eatsmarter.de,echo-online.de,erf.de,esslinger-zeitung.de,eurosport.de,frankenpost.de,futurezone.de,geboren.am,gmx.net,gq-magazin.de,hamburg.de,icasa.ch,idowa.de,imtest.de,ingenieur.de,insuedthueringen.de,juedische-allgemeine.de,klassikradio.de,lahrer-zeitung.de,leckerschmecker.me,macwelt.de,mallorcazeitung.es,mann.tv,modell-fahrzeug.com,modhoster.de,mybike-magazin.de,mydealz.de,nau.ch,netzwelt.de,news38.de,noen.at,np-coburg.de,nr-kurier.de,online-webradio.com,paracelsus-apo-rosslau.de,paradisi.de,pcwelt.de,pfaffenhofen-today.de,primavera24.de,schwarzwaelder-bote.de,selbermachen.de,spektrum.de,stadtradio-goettingen.de,stuttgarter-nachrichten.de,sueddeutsche.de,sup-mag.de,surf-magazin.de,tachles.ch,telepolis.de,tellows.at,tellows.ch,tellows.de,tennisnet.com,tour-magazin.de,verlagshaus-jaumann.de,vfb.de,vogue.com,wallstreet-online.de,web.de,webwiki.de,wissen.de,wmn.de,wn.de,ww-kurier.de,yacht.de,zeit.de##.ad
+ak-kurier.de,nr-kurier.de,ww-kurier.de##.ad + .uk-panel
 alpin.de,immobilienscout24.de,radioklassik.at##.ad-banner
 alpin.de##.ad-banner-billboard
 apollo-news.net##.ad-before-content
@@ -4158,7 +4157,6 @@ gmx.net,web.de##.dap-container
 wochenblitz.com##.data-wb-main-adv-dir-right
 bluewin.ch##.daydeal-container
 spox.com##.dazn
-iban-rechner.de##.dcontainer
 furche.at##.default-teaser--ads-teaser
 deutschsex.com##.default__realtive-block
 wetter.com##.desk-pv.desk-pb\+.portable-pv.lap-pr--.lap-ml.lap-pl-.bg--green-lightest.portable-ml0.border--top.border--bottom.palm-ph15
@@ -4235,7 +4233,9 @@ my-homo.net##.gxt_feed
 qiez.de##.h5v
 helpster.de##.h5v-ad
 tagesspiegel.de##.hcf-news-aktuell
+ak-kurier.de,nr-kurier.de,ww-kurier.de##.hd-banner
 blickpunkt-brandenburg.de,fruchtportal.de,katzeausdemsack.de,nh24.de,sunshine.it##.header-banner
+deine-tierwelt.de##.header-leaderboard-container
 tennis.de##.header-logo-second-display
 fcbayern.com##.header-presented-by
 taucher.net##.header-promo
@@ -4275,7 +4275,6 @@ kicker.de##.kick__ad-pos_wrapper
 kochbar.de##.ks-ad:not([data-adslot="karotte"])
 regioactive.de##.lb
 boomerangtv.de,infosat.de,linux-community.de,linux-magazin.de,meteovista.de,rhein-zeitung.de,spielen.de##.leaderboard
-antenne.de,antenne.nrw,rockantenne.at,rockantenne.de,rockantenne.hamburg,schwaebische.de##.leaderboard-wrapper
 queer.de##.leistenbanner
 xdate.ch##.list-AxDxS
 liveticker.com##.live-betting-strip
@@ -4305,6 +4304,7 @@ gelbeseiten.de##.mod-RechteWerbespalteStartseite
 wohnglueck.de##.mod-adslot
 stuttgarter-zeitung.de##.mod-weekli
 basses-blatt.de,beobachter-online.de,blaue-blume.tv,einbecker-morgenpost.de,gandersheimer-kreisblatt.de,goldstar-tv.de,romance-tv.de,studio-magazin.de##.mod_banner
+versicherungsbote.de##.mod_code_wrapper
 aarauer-nachrichten.ch,st-galler-nachrichten.ch,wiler-nachrichten.ch,winterthurer-zeitung.ch,zugerwoche.ch##.mod_printanzeigen
 sol.de##.module--advert
 fc-union-berlin.de##.module-footer-sponsors
@@ -4467,7 +4467,6 @@ fcenergie.de##.sponsoren_wrapper
 tsv1860.de##.sponsorftr
 hornoxe.com##.sponsorleft
 tsg-hoffenheim.de##.sponsors-slider
-sportclub-meran.it##.sponsorslider
 1milf.com,frauporn.com,xfilmen.com##.spot_bottom
 hansa-online.de##.spu-box
 spox.com##.spx-adsurbg-banner
@@ -4570,6 +4569,7 @@ nebenwerte-magazin.com##a[aria-label="auvesta-gold-sparvertrag"]
 ariva.de##a[data-google_analytics_id^="wo"]
 dkamera.de,donau3fm.de,isaswomo.de,ofdb.de,picdumps.com,polizei.news,rechtsdepesche.de,spox.com,via-ferrata.de##a[href*="//bit.ly/"]
 ddl-warez.cc##a[href*="/azn/"] > img
+6chat.org##a[href*="/b1a8/"]
 amigafuture.de##a[href*="/boardheaderads/"]
 android-hilfe.de##a[href*="/fh-ma/click?data="]
 erogeschichten.com##a[href*="/go/"]
@@ -4588,6 +4588,7 @@ nacktefoto.com##a[href^="/red/red.php?"]
 zensiert.net##a[href^="http://camgirly.net"]
 bbszene.de##a[href^="http://partners.webmasterplan.com/"]
 adventures-kompakt.de##a[href^="https://allvideoslots.com/"]
+anderes-wort.de,fairytail-tube.org,onepiece-tube.com,picdumps.com##a[href^="https://amzn.to/"]
 googlewatchblog.de,schrift-generator.com##a[href^="https://amzn.to/"] > img
 sueddeutsche.de##a[href^="https://cmk.sueddeutsche.de/cms/hub/"][href*="/anzeige/"]
 ligaportal.at##a[href^="https://de.johnnybet.com/"]
@@ -4621,6 +4622,7 @@ tweakpc.de##a[href^="https://www.tweakpc.de/rev3/www/delivery/"]
 beeg-pornos.com,deinesexfilme.com,einfachtitten.com,gutesexfilme.com,halloporno.net,hd-sexfilme.com,hdpornos.net,herzporno.com,lesbenhd.com,meinyouporn.com,milffabrik.com,nursexfilme.com,pornhub-sexfilme.net,pornoaffe.net,pornodavid.com,pornoente.tv,pornofelix.com,pornofisch.com,pornohammer.com,pornohans.com,pornohelm.com,pornohirsch.net,pornojenny.com,pornoklinge.com,pornoleon.com,pornolisa.com,pornoritze.com,pornoschlange.com,pornosusi.com,pornotanja.com,pornotom.com,pornotommy.com,pornovideos-hd.com,pornozebra.com,sexente.com,sexfilme-gratis.com,sexvideos-gratis.com,sexvideos-hd.com,tube8-pornos.com,xnxx-porno.com,xnxx-pornos.xxx,xnxx-sexfilme.com##a[href^="https://www.visit-x.world/"]
 wallstreet-online.de##a[onclick*="'tableAd'"]
 wallstreet-online.de##a[onclick*="tableAd"] + span
+ak-kurier.de,nr-kurier.de,ww-kurier.de##a[target="_new"][href^="inc/inc_link.php?id="]
 otto.de##article[data-origin="sponsored"]
 nius.de##aside[aria-label="Werbung"]
 ww3.cad.de##body > table[width="100%"][border="0"]:first-child
@@ -4791,6 +4793,7 @@ yenivatan.at##div[id^="yeniv-"]
 blitzrechner.de##div[onclick^="ga('send', 'event', 'Ad',"]
 android-hilfe.de##div[style$=";min-height:250px;min-width:300px;"]
 plattformj.ch##div[style$="width: 300px; height: 250px;"]
+plattformj.ch##div[style$="width: 300px; height: 600px;"]
 plattformj.ch##div[style*="width: 994px; height: 300px;"]
 oekotest.de##div[style="clear: both; min-height: 640px;"]
 oekotest.de##div[style="clear:both; display:block; min-height: 300px;"]
@@ -4812,7 +4815,6 @@ autouncle.de##div[style="text-align: center; min-height: 180px;"]
 quoka.de##div[style="width: 100%; height: 250px; overflow: hidden; text-align: center;"]
 quoka.de##div[style="width: 100%; height: 260px; overflow: hidden; text-align: center; padding-top: 10px;"]
 quoka.de##div[style="width: 100%; height: 90px; overflow: hidden; text-align: center;"]
-immoscout24.ch##div[style="width: auto; height: auto; min-height: 250px; display: flex; justify-content: center; align-items: center;"]
 immoscout24.ch##div[style="width: auto; height: auto; min-height: 250px; justify-content: center; align-items: center;"]
 winfuture.de##div[style="width:670px;height:280px;"]
 korrekturen.de##div[style="width:728px; height: 90px; text-align: center; background-color:#c0c0c0;"]
@@ -4845,6 +4847,7 @@ basicthinking.de,buecher-magazin.de,eishockey-magazin.de,eishockey-online.com,fo
 ebook-land.cc,hd-source.to,xnxx-deutsch.com##img[width="468"]
 nh24.de##img[width="533"]
 report24.news##img[width="600"][height="550"]
+lokalo.de##img[width="700"]
 championstream.de,fruchthandel.de,ibooks.to,online-gebuehrenrechner.de,vfl.de##img[width="728"][height="90"]
 lokalo.de##img[width="770"]
 schnelle-online.info##ins[data-ad-client]
@@ -4980,7 +4983,6 @@ notebooksbilliger.de##.vue-cherry:has(a[href*="/adnuntius"])
 onvista.de##.w-full.flex-col.items-center:has(div.lg\:min-w-\[480px\])
 basicthinking.de##.widget-post:has(.widget-p-listing > .p-wrap:only-child a[href*="/category/sponsored-post/"])
 connect.de##.wkTeaser:has(.promolabel)
-gebrauchtwagenberater.de##.wp-block-group:has(.wp-block-button__link)
 willhaben.at##[aria-hidden="true"]:has(#apn-large-leaderboard)
 dm.*##[data-dmid="product-tile"]:has([data-dmid="sponsored-marker"])
 focus.de##[data-element-tracking-property^="Admanager"]
