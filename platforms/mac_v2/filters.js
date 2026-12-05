@@ -359,8 +359,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.9.41",
-			"timeUpdated": "2026-12-05T16:07:38+0000",
+			"version": "2.5.9.42",
+			"timeUpdated": "2026-12-05T17:06:54+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -644,8 +644,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.44.22",
-			"timeUpdated": "2026-12-05T15:08:21+0000",
+			"version": "2.1.44.23",
+			"timeUpdated": "2026-12-05T17:07:52+0000",
 			"languages": [],
 			"tags": [
 				45,
