@@ -1,9 +1,9 @@
-! Checksum: 3MTplYU3gegy4Whqarp+Ug
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1796518400-14400.patch
+! Checksum: i/kfub2K6OECWDa6cUs1Ng
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1796531857-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.73.44
-! TimeUpdated: 2026-12-06T00:50:08+00:00
+! Version: 2.1.73.45
+! TimeUpdated: 2026-12-06T04:35:11+00:00
 ! Expires: 5 days (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -36,7 +36,6 @@
 /follow-twitter-
 /follow-twitter.
 /follow-us.$~stylesheet
-/follow_instagram.png
 /highlight-and-share.js
 /icon_share_
 /icon_sns_
@@ -165,7 +164,6 @@ _social-bar/
 ###block-socialmedialinks-2
 ###block-socialmenu
 ###blog-follow-widget
-###bottom-share
 ###btn-share-email
 ###btn-share-fb
 ###btn-share-tele
@@ -272,7 +270,6 @@ _social-bar/
 ###gkSocialAPI
 ###global-share
 ###globalSocialLinks
-###gs-social-sharebuttons
 ###h-social
 ###header-facebook-social-link
 ###header-social
@@ -308,7 +305,6 @@ _social-bar/
 ###menu-item-facebook
 ###menu-item-social
 ###menu-item-twitter
-###menu-reseaux-sociaux
 ###menu-share
 ###menu-social
 ###menu-social-1
@@ -1965,6 +1961,7 @@ _social-bar/
 ##.post-footer__share
 ##.post-like-share
 ##.post-meta-share
+##.post-on-social-media
 ##.post-share
 ##.post-share-b
 ##.post-share-bar
@@ -2380,7 +2377,6 @@ _social-bar/
 ##.share_ok
 ##.share_panel
 ##.share_pinterest
-##.share_post
 ##.share_row
 ##.share_social
 ##.share_story
@@ -2893,7 +2889,6 @@ _social-bar/
 ##.socialNav
 ##.socialNetworks
 ##.socialPanel
-##.socialPopup
 ##.socialSection
 ##.socialShare
 ##.socialShareBar
@@ -3505,7 +3500,6 @@ aimp.ru###footer_counter
 cybermap.kaspersky.com###footer_social_channels
 eporner.com###footsocbuttons
 tasteofhome.com###gch-social-icons
-ndtv.com###googelPref
 bleedingcool.com###google_follow
 wccftech.com###google_preferred_source_box
 medicalxpress.com,phys.org,techxplore.com###js-soc-panel
@@ -3611,11 +3605,11 @@ military.com##.block--addtoanyadv
 csis.org##.block--social-sharing
 crash.net,nltimes.nl,ttnews.com##.block-better-social-sharing-buttons
 tastesbetterfromscratch.com##.block-follow-me
+tastesbetterfromscratch.com##.block-follow-updates
 crash.net##.block-preferred-source
 9to5linux.com##.bm-social-top
 betanews.com##.bn-share__inner
 breitbart.com##.bnn-social-share
-askubuntu.com,mathoverflow.net,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.bottom-share-links
 essentiallysports.com##.brand-share-article-section_container__8e0V8
 businessinsider.com##.brands-social
 agrimag.co.za,androidpolice.com,automart.co.za##.btn-facebook
@@ -3686,7 +3680,6 @@ techpartner.news##.follow-on-whatsapp__container
 metro.co.uk##.follow-promo
 alarabiya.net,ausgamers.com,cgtn.com,cloudwards.net,crypto.news,exitoina.perfil.com,magazine.artstation.com,mensxp.com,notateslaapp.com,republicworld.com,timeslive.co.za,trueachievements.com,truetrophies.com##.follow-us
 rbth.com##.follows-channel
-flyfrontier.com##.foot-nav__social
 abc7ny.com,lineageos.org,morbidology.com,topuniversities.com,westpac.com.au##.footer-icons
 meteoblue.com##.footer-options
 freesvg.org##.footer-social-big
@@ -3703,7 +3696,7 @@ indiatoday.in##.footer__socialshare
 pravda.com.ua##.footer_social
 blog.mozilla.org##.ft-c-post-share
 menews.org##.gcard
-news18.com##.gglebtn
+blackmagicdesign.com##.gf-socials
 ghacks.net##.ghacks_share_widget
 usps.com##.global-footer--social
 cars.com##.global-footer-social-buttons
@@ -3820,6 +3813,7 @@ lifestyleasia.com##.pre-footer_instagram
 supercarblondie.com##.preferred-source-card
 business-standard.com##.prefsourcebtn
 dailymail.co.uk##.prevNextWrapper-1Vg7e
+androidheadlines.com##.push-notification
 coursera.org##.rc-SocialMediaLinksV2__social-media-list
 reason.com##.rcom-social-tools
 dermatologytimes.com,drive.com.au##.react-share__ShareButton
@@ -3841,7 +3835,6 @@ thedirect.com##.share-bar-2
 buzzfeed.com##.share-bar_buzzfeed___uZ4R
 ibtimes.co.in##.share-btn-wrp
 smithsonianmag.com##.share-control
-coindesk.com##.share-dialog-button
 dailymail.co.uk,thisismoney.co.uk##.share-email
 dailymail.co.uk,thisismoney.co.uk##.share-facebook-long
 dailymail.co.uk,thisismoney.co.uk##.share-fbmessenger
@@ -3865,7 +3858,6 @@ cbsnews.com##.sharebar
 mirror.co.uk,themirror.com##.sharebar-icon
 al.com,cleveland.com,lehighvalleylive.com,masslive.com,mlive.com,newyorkupstate.com,nj.com,oregonlive.com,pennlive.com,silive.com,syracuse.com##.sharebarBetaWrapper
 thehackernews.com##.sharebelow-twitter
-aftvnews.com,baptistnews.com,calmatters.org,cardinalnews.org,cartoonbrew.com,dailybulletin.com,jerseyvindicator.org,jta.org,mississippitoday.org,thefrisc.com,usmagazine.com,washingtoncitypaper.com,washingtoninformer.com##.sharedaddy
 videocardz.com##.shareon
 cointelegraph.com##.shares-list__list
 streetinsider.com##.sharesection
@@ -3915,6 +3907,7 @@ videocardz.com##.socialbar-sidebar
 clickhelp.com,downloadsource.net,firstthings.com,milanofinanza.it,mothership.sg,overclock3d.net,techtimes.com##.socials
 overclock3d.net##.socials-container
 theretailbulletin.com##.socialsfooter
+republicworld.com##.sponsors-container
 bbc.co.uk##.ssrcss-11faxz6-TagShareWrapper
 healthshots.com##.stickySocial
 natlawreview.com##.sticky__sidebar
@@ -3950,7 +3943,6 @@ news.sky.com##.ui-news-footer-social-link
 hp.com##.ul_media_links
 gamespot.com##.user-actions
 aa.com.tr##.ustBar-sosyal
-videocardz.com##.vc-google-icon
 apa.org##.vertical-icon-bar
 videogameschronicle.com##.vgc-branding__container > ul
 videogameschronicle.com##.vgc-socialshare
@@ -4538,6 +4530,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||srf.ch/socialview-in/$~third-party
 @@||svgrepo.com/show/$image,~third-party
 @@||wettercomassets.com/wcomv5/images/footer/$domain=wetter.com
+@@||yap.ru/html/static/share/$image,~third-party
 @@||yaplakal.com/html/static/$image,~third-party
 @@||yastatic.net/share2/share.js$script
 @@||docs.qq.com^$generichide
