@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.9.62",
-			"timeUpdated": "2026-12-06T13:07:06+0000",
+			"version": "2.5.9.63",
+			"timeUpdated": "2026-12-06T14:07:22+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
