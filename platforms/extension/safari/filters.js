@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.9.71",
-			"timeUpdated": "2026-12-06T22:06:47+0000",
+			"version": "2.5.9.72",
+			"timeUpdated": "2026-12-06T23:07:02+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
