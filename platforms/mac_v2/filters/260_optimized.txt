@@ -1,9 +1,9 @@
-! Checksum: KMB4JfTr3eCB7UOI0nlgCw
-! Diff-Path: ../patches/260_optimized/260_optimized-s-1796661438-14400.patch
+! Checksum: 3e8sfDE/FBOEmMHlLzfgOA
+! Diff-Path: ../patches/260_optimized/260_optimized-s-1796675884-14400.patch
 ! Title: Stevo's AI Blocklist (Optimized)
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.74
-! TimeUpdated: 2026-12-07T16:35:39+00:00
+! Version: 2.0.3.75
+! TimeUpdated: 2026-12-07T20:36:05+00:00
 ! Expires: 12 hours (update frequency)
 ##.js--show.gen-ai
 ||widget.kapa.ai/kapa-widget.bundle.js$script,third-party
@@ -382,10 +382,18 @@ dinosaurpictures.org###images > .ai-content
 dinosaurpictures.org#$#.featured-dino-row.ai-content { display: none !important }
 dinosaurpictures.org#$#.featured-dino-row.ai-alt { display: flex !important }
 ||api.livechatinc.com^$script,domain=www.diskgenius.com
-docs.docker.com,hub.docker.com###docker-announcement-bar:has([href="https://www.docker.com/resources/the-state-of-agentic-ai-white-paper/"])
-docs.docker.com##[data-tooltip-wrapper]:has(> [aria-describedby="gordon-tooltip"])
-docs.docker.com##section:has(input[placeholder="Ask anything about Docker and get instant answers…"])
-docs.docker.com##[onclick="askGordon()"]
+docs.docker.com##nav > [href="/c/ai/"]
+docs.docker.com#$#.search-trigger > .ui-icon + span { font-size: 0px !important }
+docs.docker.com#$#.search-trigger > .ui-icon + span::after { content: "Search      "; white-space: pre; font-size: 14px !important; }
+docs.docker.com##.search-ask
+docs.docker.com###gordon-chat
+||ai-backend-service.docker.com/$xmlhttprequest,domain=docs.docker.com
+docs.docker.com#$#[for="home-query"]::before { content: "Search documentation"; font-size: 0.875rem !important }
+docs.docker.com#$#[for="home-query"] { font-size: 0px !important }
+docs.docker.com##.ask-button
+docs.docker.com###home-query::placeholder
+docs.docker.com##[marlin-action="ask-gordon-button"]
+docs.docker.com##.ask-dock
 hub.docker.com##div:has(> .MuiButtonBase-root > [data-testid="GordonIcon"])
 hub.docker.com###header-search-dialog-gordon-cta
 hub.docker.com##.MuiAccordion-root:has([id="Generative AI-content"])
