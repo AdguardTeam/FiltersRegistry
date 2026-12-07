@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.46",
-			"timeUpdated": "2026-12-07T04:37:36+0000",
+			"version": "2.2.2.47",
+			"timeUpdated": "2026-12-07T08:38:06+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.46",
-			"timeUpdated": "2026-12-07T04:37:36+0000",
+			"version": "2.2.2.47",
+			"timeUpdated": "2026-12-07T08:38:06+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1168,8 +1168,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 			"trustLevel": "high",
-			"version": "2.0.47.24",
-			"timeUpdated": "2026-12-07T04:37:56+0000",
+			"version": "2.0.47.25",
+			"timeUpdated": "2026-12-07T08:38:29+0000",
 			"deprecated": false,
 			"languages": [
 				"vi"
@@ -1360,8 +1360,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.2",
-			"timeUpdated": "2026-12-06T08:35:12+0000",
+			"version": "2.0.26.3",
+			"timeUpdated": "2026-12-07T08:38:47+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.95.77",
-			"timeUpdated": "2026-12-07T04:38:15+0000",
+			"version": "2.0.95.78",
+			"timeUpdated": "2026-12-07T08:38:56+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.68",
-			"timeUpdated": "2026-12-06T08:35:23+0000",
+			"version": "2.0.9.69",
+			"timeUpdated": "2026-12-07T08:38:59+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
