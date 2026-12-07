@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.47",
-			"timeUpdated": "2026-12-07T08:38:06+0000",
+			"version": "2.2.2.48",
+			"timeUpdated": "2026-12-07T12:39:08+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1001,8 +1001,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Latvian-List/adblock-latvian/master/lists/latvian-list.txt",
 			"trustLevel": "high",
-			"version": "2.0.0.69",
-			"timeUpdated": "2026-12-05T16:34:54+0000",
+			"version": "2.0.0.70",
+			"timeUpdated": "2026-12-07T12:39:09+0000",
 			"deprecated": false,
 			"languages": [
 				"lv"
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.47",
-			"timeUpdated": "2026-12-07T08:38:06+0000",
+			"version": "2.2.2.48",
+			"timeUpdated": "2026-12-07T12:39:10+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1168,8 +1168,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 			"trustLevel": "high",
-			"version": "2.0.47.25",
-			"timeUpdated": "2026-12-07T08:38:29+0000",
+			"version": "2.0.47.26",
+			"timeUpdated": "2026-12-07T12:39:31+0000",
 			"deprecated": false,
 			"languages": [
 				"vi"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.95.78",
-			"timeUpdated": "2026-12-07T08:38:56+0000",
+			"version": "2.0.95.79",
+			"timeUpdated": "2026-12-07T12:39:52+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1492,8 +1492,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 			"trustLevel": "low",
-			"version": "2.0.18.98",
-			"timeUpdated": "2026-12-07T00:52:01+0000",
+			"version": "2.0.18.99",
+			"timeUpdated": "2026-12-07T12:39:54+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
