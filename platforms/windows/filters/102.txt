@@ -1,15 +1,15 @@
-! Checksum: sX2blO0TnyBMI3heoxCXmw
-! Diff-Path: ../patches/102/102-s-1796445489-14400.patch
+! Checksum: a09v505IoBl8vYrqzkT/Ww
+! Diff-Path: ../patches/102/102-s-1796604857-14400.patch
 ! Title: ABPindo
 ! Description: Additional filter list for websites in Indonesian and Malay.
-! Version: 2.0.10.85
-! TimeUpdated: 2026-12-05T04:34:29+00:00
+! Version: 2.0.10.86
+! TimeUpdated: 2026-12-07T00:50:53+00:00
 ! Expires: 12 hours (update frequency)
 !
-! OriginalVersion: 202612050311
+! OriginalVersion: 202612062208
 ! Title: ABPindo
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 05 Dec 2026 03:11 UTC
+! Last modified: 06 Dec 2026 22:08 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -138,6 +138,7 @@
 ||huntfishbrag.store^$third-party
 ||injd.site^$third-party
 ||inshorturl.com^$third-party
+||jsc.mgid.com^$third-party
 ||klik4.me^$third-party
 ||layarotaku.id^$third-party
 ||moneyfree.co^$third-party
@@ -145,6 +146,7 @@
 ||rts.gdn^$third-party
 ||safelinkearn.com^$third-party
 ||scripts.jixie.media^$third-party
+||servedby.mgid.com^$third-party
 ||statics1.tceru134gsur.ru^$third-party
 ||sv.sleeklyyallaer.com^$third-party
 ||terbit21.gdn^$third-party
@@ -582,6 +584,7 @@ pemersatufun.site#%#//scriptlet('ubo-rc', 'kamucurang|kamucurang-fader', 'div', 
 madouqu.com#%#//scriptlet('ubo-remove-attr', 'target', '.pagination a, end stay')
 dodz.pro#%#//scriptlet('ubo-set-constant', 'bait_b3j4hu231', 'true')
 /wp-content/uploads/*$media,redirect=noopmp4-1s,domain=nokephub.*
+gendis.id#?#style:contains(mgwidget)
 ||animekompi.sbs/wp-content/uploads/$media,redirect=noopmp4-1s
 ||bk21.net/*.mp4$media,redirect=noopmp4-1s,domain=juragan.film
 ||digitaloceanspaces.com/nokephub/$media,redirect=noopmp4-1s
@@ -2135,6 +2138,8 @@ qoo10.co.id##.stream-item
 okestream.*##.streamad
 theasianparent.com##.tap-ad-container
 delikasia.com##.taxx_float_ads
+gendis.id##.td-a-ad:empty
+gendis.id##.td-a-ad:has(> [data-type="_mgwidget"])
 hijabista.com.my,majalahpama.my,nona.my,vanillakismis.my##.td-banner-bg.td-banner-wrap-full
 mediapermata.com.bn,terkini.id##.td-header-rec-wrap
 detik.com##.teads-player
@@ -2379,6 +2384,7 @@ tokopedia.com##div[data-testid="master-product-card"]:has(span[data-testid^="lin
 tokopedia.com##div[data-testid="topadsCPMWrapper"]
 beritaharian.sg##div[data-testid=advertisement-element]
 tokopedia.com##div[data-testid^="divProductRecommendation"]:has(span[data-testid="icnHomeTopadsRecom"])
+gendis.id##div[data-type="_mgwidget"]
 rasa.my##div[data-ub-carousel]
 jawapos.com##div[id="ads-leaderboard1-x"]
 jawapos.com##div[id="ads-leaderboard2-x"]
@@ -9935,12 +9941,16 @@ totojitu.gif|$image
 ||143flix.com/matomo.js$script,domain=kayatan.vip|sebokep.vip
 ||1a-1791.com/video/$media,redirect=noopmp4-1s,domain=anichin.*
 ||blogger.googleusercontent.com/img/$image,domain=igodesu.tv
+||cableav.video/go/ad/
 ||cableav.video/static/js/global-popunder.js
+||cableav.video/static/js/popunder.js
+||cableav.video/uploads/ads/
 ||cdn.teknolur.eu.org^$image,domain=kingbokep.media
 ||ceritanakal.com/wp-content/uploads/2025/06/GIF-*.gif$image
 ||desu.xxx/content/banner/
 ||driverhugoverblown.com^
 ||earmuffpostnasalrisotto.com^
+||go.greentrafsa.com/smartpop/
 ||goshort.info^$all,domain=jepangbasah.com|jepangkawai.com|jepangmaniak.com|jepangmantap.com
 ||imgur.com/*.gif$image,domain=gocrot.*
 ||jepangbasah.com/ads/$image
@@ -10103,6 +10113,7 @@ javdesu.tv##.overflow-hidden.w-full.aspect-\[728\/90\].relative
 doujin.desu.xxx##.partner-slot-frame
 hentaisubindo.net##.pf-ad
 hentaisubindo.net#$#.pf-adblock-wall { display: none !important; }
+cableav.video##.play-banner
 pemersatufun.site##.player-ad-gate
 podjav.tv##.player-banner-ads-top
 cableav.video##.player-banner-stack
@@ -10136,6 +10147,7 @@ dicrotin.fun##.video-block-happy-absolute
 realthaisluts.com##.video-list-ads
 videocrot.*##.video-page-banner-slot
 csnbiru.blog#$#.video-wrapper iframe { display: block !important; }
+cableav.video#$#.watch-player:has(> a.play-banner) { min-height: 0 !important; }
 bokepvir.*##.widget_block.widget
 video.pemersatu.org##.widget_custom_html:has(> .custom-html-widget > ins[id])
 kampungbokep.*##.widget_media_image
@@ -10156,6 +10168,7 @@ kingbokep.*##[style^="height:"]:has(> img)
 bokep360.*##a[href*="gamdom"]
 kayatan.vip##a[href="/network"]
 doujindesu.tv##a[href][target="_blank"] > img
+cableav.video##a[href^="/go/ad/"]
 semprot.com,semprotku.com##a[href^="http://bit.ly/"]
 nokephub.com##a[href^="https://genec77.space/"]
 anoboy.*,manhwadesu.im,manhwadesu.org##a[href^="https://klik.gg/"]
@@ -10191,6 +10204,7 @@ indobokepin.com##iframe[src*="dooods.pro/ads_banner"]
 semprot.com##img[data-ad]
 kingbokep.media##img[src*=".gif"]:not(div[class*="video"] > img)
 kingbokep.media##img[src*=".webp"]:not(div[class*="video"] > img)
+cableav.video##img[src*="/uploads/ads/"]
 becekku.com##img[src*="blogger.googleusercontent.com"][src$=".gif"]
 doujin.desu.xxx,igo.desu.xxx##img[src*="pic.desu.xxx/content/banner/"]
 pemersatufun.site##ins.eas6a97888e2
