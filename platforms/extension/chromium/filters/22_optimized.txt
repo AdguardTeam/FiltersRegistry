@@ -1,5 +1,5 @@
-! Checksum: 6/n2eXuJAXGr37Otzrr72Q
-! Diff-Path: ../patches/22_optimized/22_optimized-s-1796523170-3600.patch
+! Checksum: JcmE3fZbp8X9dzfVeXOPpA
+! Diff-Path: ../patches/22_optimized/22_optimized-s-1796609631-3600.patch
 ! Title: AdGuard Widgets filter (Optimized)
 ! Description: Blocks annoying third-party widgets: online assistants, live support chats, etc.
 ! Version: 2.0.15.83
@@ -393,6 +393,7 @@ pokemon-goh.doorblog.jp##.article-body-inner > div.t_b + div[style="padding: 10p
 re-file.com#?#.frame:has(> script[src$="/blogroll.js"]) + br
 re-file.com#?#.frame > script[src$="/blogroll.js"]:upward(1)
 re-file.com#?#.page-title:contains(/話題の|ピックアップ/)
+re-file.com#?#.topWrap1Frame > div.frame > script[src$="/blogroll.js"]:upward(2)
 you1news.com##div[class^="article-bottom-rss"]
 inutomo11.com##.main-column-inner > br
 ||squallchannel.*/RSSbottom.html
@@ -445,6 +446,7 @@ news30over.com##div[class^="topbox"]
 uwakich.com##div[style^="height:"][style*="width:"][style$="px; overflow-y:scroll; text-decoration:none;"]
 lions-matome.com,sutekinakijo.com##.plugin-memo:has(> div.side > script[src$="/blogroll.js"])
 nekowan.com##div[class^="rss_comsita_saigo"]
+nekowan.com#?##more > span > strong:contains(オススメサイト新着記事)
 twibuz.com,nekowan.com##div[class^="blogroll-"]
 kazokuchannel.doorblog.jp##.left-column-inner > div.plugin-memo:first-child
 gundamlog.com#?#.plugin-memo > div.side > div > script[src$="/blogroll.js"]:upward(3)
@@ -737,6 +739,7 @@ bing.com###ev_talkbox_wrapper
 ||cubikachatuiuat.azurefd.net/cubikbot
 ||eegg.fun/js/exfd*.js$script,~third-party
 ||eegg.fun/js/sougo_list.js
+waranote.livedoor.biz,anacap.doorblog.jp##.blogroll-list-wrap
 anacap.doorblog.jp##.column-inner-2 > center > table[border="1"]:first-child
 anacap.doorblog.jp##div[class^="anacap-roll"]
 ||widget.oncustomer.asia^
@@ -1010,6 +1013,7 @@ golem.de#?#.go-embed-container:has(> .go-embed-consent:only-child > p:contains(t
 fragrantica.com###idIframeEAB
 ||c.fimgs.net/*&itemId=$subdocument
 marks.com###kampyleButtonContainer
+toroslaredas.com.tr,baskentedas.com.tr,ayedas.com.tr###anketButonId
 zakzak.co.jp###main-column > .lazyload-wrapper:has(> header + .story-card-feed > span > a[data-gtm-category="contents"][data-gtm-action])
 asus.com#%#//scriptlet('hide-in-shadow-dom', '#brandAssistant-root')
 theporndude.vip,theporndude.com##.chat-widget
@@ -1051,7 +1055,6 @@ amazon.*###customer-survey_feature_div
 infranken.de###singlewidget_standalone
 unitedutilities.com##.c-recite-me
 acefitness.org##.qn-chat-prompt
-ambria.de,sieh-an.de,creation-l.de###userlikeCustomTab
 angrycitizen.ru##.pravoved-bnnr
 blamper.ru##div[data-module^="widgets/common/FakeChat/"]
 centr-hirurgii.ru,smclinic.ru###call-btn
@@ -1106,7 +1109,6 @@ volyninfa.com.ua###custom_html-2
 ||w.chatlio.com/v5/w.chatlio-widget.js
 ||wchat.freshchat.com/js/widget.js
 ||widget.info-*.ru/js/init.js?t=$script,third-party
-@@||mod.calltouch.ru^$domain=winelab.ru
 @@||secure.livechatinc.com/customer/action/open_chat?$domain=njumobile.pl
 @@||secure.livechatinc.com/customer/action/open_chat?$domain=direct.lc.chat
 @@||static.landbot.io/landbot-widget/landbot-widget-*.js$domain=emma-matratze.de
@@ -1288,6 +1290,7 @@ mediaexpert.pl###help-bubble
 mediaexpert.pl###expert-help-bubble
 ||livechat.oyunfor.com^
 ugreen.com##body > div[style="visibility: visible;"]:has(> div > iframe#launcher)
+/volti/*$domain=toroslaredas.com.tr|baskentedas.com.tr|ayedas.com.tr
 gib.gov.tr,turktelekom.com.tr##.cbot-animation-holder
 xn--h1alcedd.xn--d1aqf.xn--p1ai###beesenderchat
 ||cdn.mindbehind.com/sdk-tr/mindbehind-webchat.js
@@ -1340,11 +1343,13 @@ zebratechnologies.force.com##.zbrbot-container
 lifestyle.yahoo.com,news.yahoo.com##.relative:has(> iframe[src*="compass.pressekompass.net/compasses"])
 news.nextapple.com#$#.scrollTool > a { visibility: hidden !important; pointer-events: none !important; }
 news.nextapple.com#$#.scrollTool { cursor: default !important; }
+||gist.ai^$domain=upi.com
 !+ NOT_OPTIMIZED
 posta.com.tr##.compatibility-widget
 ||survey.alchemer.eu^$subdocument,third-party
 ||tgrthaber.com/components/continuereading
 livemint.com##.aiQuickReadButton
+tamindir.com##.ai-summary-widget
 aiscore.com##.media-player
 ||widgets.thesports01.com^$domain=aiscore.com
 namu.wiki#?#div[class*=" "] > div[class*=" "]:has(> a[target="_blank"][rel="noopener"]):contains(더 보기)
@@ -1476,6 +1481,7 @@ serbestiyet.com###floating-donate-button
 techxplore.com,medicalxpress.com###js-popup-donate
 euromaidanpress.com##.patreon-ads-banner
 serbestiyet.com##.single-post-support-block
+techblog.gr##.rrm-contribution
 bentopdf.com###donation-ribbon
 phys.org##.article-main__support
 telex.hu##.support-box
@@ -1490,6 +1496,8 @@ finanztip.de##main > div.floating-element:has(> a.support)
 kyivindependent.com###article-banner-slot
 meduza.io#$#.Header-module-root { height: auto !important; }
 meduza.io#$#.SupportPanel-module-root { display: none !important; }
+hongkongfp.com###block-108
+hongkongfp.com##.wp-block-newspack-blocks-donate
 baikal-journal.ru##.m-block-donationpromo
 wpr.org#%#//scriptlet('set-cookie', 'splash-page', 'hidden')
 wpr.org##.promotion-page-header
@@ -1506,6 +1514,7 @@ searchfloor.org#%#//scriptlet('trusted-set-local-storage-item', 'promoSeenAt', '
 modxvm.com#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'checkAndShowDialog')
 theintercept.com##div[data-module="DirectAsk"]
 pbs.org##.inline-invite-type__funding
+stratege.ru##.alelt_el_dg_box
 9to5linux.com##.theiaStickySidebar > section:has(> div.kofi)
 istories.media##div[class^="MaterialDonationBanner-module--"]
 boykot.co#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'lastClosed')

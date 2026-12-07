@@ -1,6 +1,6 @@
 ![Adblock Plus 2.0]
-! Checksum: QKqD2wHev+4DEW6YjYfmFg
-! Diff-Path: ../patches/1_optimized/1_optimized-s-1796523182-3600.patch
+! Checksum: nImqXiTy09x5dbU+R7knBg
+! Diff-Path: ../patches/1_optimized/1_optimized-s-1796609647-3600.patch
 ! Title: AdGuard Russian filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Russian language.
 ! Version: 2.1.10.6
@@ -442,6 +442,7 @@ ucoz.ru/informer/
 ~itavisen.no##.ad468
 ~ksl.com##.adBox
 ~mycareer.com.au##.adContainer
+~superbikeplanet.com##.adDiv
 ~superhry.cz##.adHolder
 ##.adModule
 ~bipbip.co.il##.adText
@@ -1558,6 +1559,7 @@ blitzfoxhub.com##+js(remove-node-text, script, detect-modal)
 vuzopedia.ru##+js(no-setInterval-if, fab)
 vuzopedia.ru###fab
 s3.gamepush.com##+js(abort-on-stack-trace, document.createElement, checkAdblock)
+volley.ru##pjsdiv[style*="opacity: 1; font-size: 14px; line-height: 1em; pointer-events: none; display: block; visibility: visible;"]
 howdyho.net###nevermind:style(display: block !important;)
 howdyho.net###rustrover:style(display: none !important;)
 cont.ws##+js(abort-on-property-read, Object.prototype.RenderMarks)
@@ -1675,6 +1677,7 @@ draug.ru##+js(abort-current-script, Math.floor, AdSense)
 @@||ucoz.net/bnr/blocks/ads.js
 @@||yastatic.net/pcode/adfox/loader.js$domain=kanobu.ru
 camsclips.com##+js(set-constant, flashvars.protect_block, '')
+@@||camsclips.com/player/player_ads.html
 camsclips.com#@#.ads-iframe
 @@||adult-images.ru^$generichide
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=debilizator.tv
@@ -2132,6 +2135,7 @@ domovita.by###reklamnaya-modalka:style(display: none !important;)
 domovita.by##.c-modal-overlay:style(display: none !important;)
 domovita.by##body:style(overflow: auto !important; padding-right: 0 !important;)
 seasonvar.*##.wrapper:style(margin-top: 0 !important;)
+autosport.com.ru##body:style(padding-top: 0 !important; background-color: white !important;)
 kinoteatr.ru##.mt-branding:style(margin-top: 100px !important;)
 soccer365.ru##.header_top:style(margin-top: 0 !important;)
 yp.ru##.main-wrapper:style(padding-top: 0 !important;)
@@ -2352,7 +2356,6 @@ itc.ua##.post-txt > div.hidden-sm
 ||yandex.ru./ads/system/adsdk.js
 hromadske.ua,fakty.ua##.nts-ad
 liga.net##.remp-banner
-grad.ua##.googleBnr
 unian.net##div[id^="media_"][id$="_box"]
 gordonua.com##aside[aria-label="advertisement"]
 vikna.tv##.promo-sidebar
@@ -2801,6 +2804,7 @@ daily.afisha.ru##div[class^="EntryBlocks_HeadSkeleton"]
 aviasales.ru##+js(set-cookie, uncheck_hotel_cookie, true)
 vesti.ru##.top-block
 vesti.ru##.nested-page-top
+meteovesti.ru##main > div > div > section.d-block[data-fetch-key]:contains(Реклама)
 meteovesti.ru###adv-slot
 bankiros.ru##span[data-esim-partner-block]
 bankiros.ru##div[data-params*="bank-currency-banner"]
@@ -2849,6 +2853,7 @@ vedomosti.ru##.article__metrics
 *$script,3p,denyallow=gstatic.com,domain=kinogo.ec|kinogo.tours|kinogo.wales
 kinogo.*##+js(remove-node-text, script, tryScriptLoader)
 comss.ru##div[align="center"] > div[style="width:300px;"] > a > img
+cdncontent.top##.box:has(> a[href="https://www.liveinternet.ru/click"])
 online.metro-cc.ru##.banner-retail-rocket
 snob.ru##.top-bottom-block
 snob.ru##.in-content_ad
@@ -2890,7 +2895,6 @@ habr.com##.fixed-banner-wrapper
 business-gazeta.ru##.unitindent:has(> .js-slot)
 lrepacks.net##+js(addEventListener-defuser, click, pop())
 slo.ru##.download-box > div[class="tb"]
-transportspb.com###Top_Desc_billboard
 motogonki.ru##div[style^="float:"]:has(> div[style] a[onclick*="/go/click.php?"])
 life.ru##div[class^="styles_rightColumn"]:has(> div[id^="adfox"])
 agentstvo-prazdnik.com##.right3 > div[style] > table.bl1
@@ -2898,6 +2902,7 @@ fontanka.ru##div[class^="draggable_"] > div[class^="wrap_"]:has(> div[class^="pl
 kinonews.ru##.block-page-new > div:not([class]):has(> div[style] > .top-banner)
 internet-lab.ru###iadv1
 emosurff.com##.feedAdvertHorizontal
+tekstipesen.com##.cls:has(> div[id^="yandex"]:first-child + script:last-child)
 ati.su##.large_sidebar_adv
 ati.su##div[class*="horizontal_adv"]
 ati.su##div[id$="_pr_itemcontainer"]
@@ -2944,6 +2949,7 @@ business-gazeta.ru##.header__currency
 business-gazeta.ru##[class*="__advertising"]
 business-gazeta.ru##a[href^="https://bizon.gallery/"][href*="?erid"]
 cybersport.ru##.page-layout-content > div[data-fetch-key] > div[class*="hotLinks_"]
+xn--80ady2a0c.xn--p1ai##.l-a-fly
 ||vyksarf.ru^$image,xhr,domain=xn--80ady2a0c.xn--p1ai
 konkurent.ru##div[class~="hidden-print"][style^="min-height:"]
 konkurent.ru##div[class~="hidden-print"] > div[style^="min-height:"]
@@ -3005,6 +3011,8 @@ news.rambler.ru##div[id^="rambler-currency-converter-container"] + div[class]:ha
 podarkus.ru##+js(json-prune, data.Banners_Types)
 ohmywishes.com##+js(json-prune, item.banners)
 vestivrn.ru##div[class*="adv"]:not(:has(div.article-btn-social-container))
+vestivrn.ru##.other-news
+||setka.news^$domain=rtvi.com
 tatar-inform.ru##.widget-any
 ||multi-admin.ru/media_banner/$domain=radio1.ru
 iptvx.one##a[href^="https://go.iptvx.one/"]
@@ -3276,6 +3284,7 @@ frankmedia.ru##.adaptive-banner
 ||frankmedia.ru/banners?id=
 retailer.ru##.full-width-header-area
 seolik.ru##+js(set-constant, block_detected_User, undefined)
+carpod.ru##.resp
 360.ru##footer ~ div > div:has(> div > div[id^="D_250_"])
 ||360.ru/api/*/add-show/$xhr
 tourister.ru##.adver_placeholder
@@ -4480,7 +4489,6 @@ felomena.com##div[class^="sliding-parent"]
 allsports-tv.ru##.tabs-outer
 vseprosport.ru,vprognoze.ru##.header__bonus
 hd01.ru##.stadck
-||m24.ru/img/sidebar-bg.png
 kanobu.ru##div[class^="TopPageBanner_wrap"]
 kanobu.ru##a[href^="/informer/click/"]
 onlinebrest.by##.promo__wrapper
@@ -5338,6 +5346,7 @@ buhgalteria.ru###modal-subscription-buh
 prooperatorov.ru##.yndx
 newsru.co.il##.zahav_inner
 /:\/\/newsland.com\/.+\/\d+\//$other,xhr,domain=newsland.com
+/[a-zA-Z0-9]{35,}/$script,3p,domain=cashtube.ru|cmexota.ru|dreamprogs.net|dsvload.net|enotbox.com|mcdownloads.ru|odnopolchane.net|payforpic.ru|pic4you.ru|picclick.ru|picforall.ru|pics-money.ru|pix-x.net|planeta51.com|pronpic.org|q32.ru|sharezones.biz|torrent-pirat.com|unionpeer.org|uraltrack.net|viewy.ru
 /img/ban/*$domain=ongab.ru|plan7.ru|realty-guide.ru|reference-audio-analyzer.pro
 /jsoutasync.php?$domain=amvnews.ru
 /rover/*.js$domain=noob-club.ru
@@ -5555,7 +5564,6 @@ uhta24.ru##td[width="220"] a:not([href^="/"]) > img[alt]
 ||dumskaya.net/banner/
 ||dvizhok.su/assets/images/banner/
 ||dwg.ru/imgnew/
-||erkiss.co/js/*.php^
 ||exmo.me/static/img/affiliate/$3p
 ||finam.ru/data/js/
 ||fonarevka.ru$domain=kerio-rus.ru
@@ -5756,6 +5764,7 @@ ozon.ru##img[elementtiming*="Banner"]
 ozon.ru##div[class] > div[data-widget="island"]:has(> div > div[data-widget="objectBannerList"])
 ozon.ru##div[data-widget="container"] > div[data-widget="island"]:has(> div > div[data-widget="bannerCarousel"]:only-child)
 ozon.ru##div[data-widget="bannerCarousel"]
+2gis.ru##._1xzra4e > div._csfmzf[style^="background:"] + div._qld1gq1
 2gis.ru##div._mq2eit:has(> a[href*="/firm/"])
 2gis.ru##div._mq2eit:has(> a[href*="/branches/"])
 2gis.ru##div[style^="bottom:"] + div[style^="transform: translateX"][tabindex] > div[style^="transition:"]
