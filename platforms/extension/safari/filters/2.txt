@@ -1,9 +1,9 @@
-! Checksum: BwfeB9OXYAPRvl/yUMG+Ig
-! Diff-Path: ../patches/2/2-s-1796674271-3600.patch
+! Checksum: URjhRFFkgCpxrhjeu3JpDQ
+! Diff-Path: ../patches/2/2-s-1796677788-3600.patch
 ! Title: AdGuard Base filter
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.9.93
-! TimeUpdated: 2026-12-07T20:07:47+00:00
+! Version: 2.5.9.94
+! TimeUpdated: 2026-12-07T21:07:07+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -43039,6 +43039,7 @@ instagram.com#%#!function(){new MutationObserver((function(){document.querySelec
 pinterest.*#%#//scriptlet('json-prune', '$..data.*[?.is_promoted==true]')
 pinterest.*#%#//scriptlet('json-prune', 'resource_response.data.[-].ad_data')
 pinterest.*#%#//scriptlet('trusted-json-set', 'Object.defineProperty', '$.value.*[?(@.type=="pin" && @.is_promoted==true)]', '$remove$', '', 'arg:2')
+pinterest.*#%#//scriptlet('trusted-json-set', 'TextDecoder.prototype.decode', '[?(@==$ && @.is_promoted==true && @.ad_data.creative_type && @.pin_promotion_id && !@.id && !@.type && !@.pinIdStr)]$', 'null')
 ! Blocking ads based on property
 pinterest.*#%#(()=>{let e=0;const i=[];new MutationObserver((function(){document.querySelectorAll("div[role='list'] > div[role='listitem']:not([style*='display: none']) div[data-test-id='pinWrapper'], div[role='list'] > div[role='listitem']:not([style*='display: none']) div[data-test-id='pinWrapper'] > div[data-test-id]").forEach((s=>{Object.keys(s).forEach((t=>{if(t.includes("__reactProps")){const r=s[t];try{if(r?.children?.props?.children?.props?.pinKey?.adDestinationUrl||r?.children[1]?.props?.children[1]?.props?.children?.props?.pinKey?.adDestinationUrl||r?.children[0]?.props?.children[1]?.props?.children[1]?.props?.children?.props?.pinKey?.adDestinationUrl){const t=s.closest("div[role='list'] > div[role='listitem']:not([style*='display: none'])");if(!t)return;t.style="display: none !important;",e++;const r=t.querySelector('div[data-test-id="pinrep-footer"] > div[class] > div[class] > div[class]:last-child > div[class] > a[aria-label][href][rel] > div[class] > div[class] > div[class]');r&&(i.push(["Ad blocked based on property ["+e+"] -> "+r.innerText]),console.table(i))}}catch(e){console.error(e)}}}))}))})).observe(document,{childList:!0,subtree:!0})})();
 ! https://github.com/AdguardTeam/AdguardFilters/issues/225455
@@ -103279,6 +103280,7 @@ browsershots.org#@#.advert_area
 ||cfvqapvwftyle.online^
 ||cfxoaljlopydq.online^
 ||cgagnozqluasq.online^
+||cgarpwffykkut.online^
 ||cgarrcofpmpxp.site^
 ||cgbgdgcdmahpd.space^
 ||cgcshlpzacjjg.site^
@@ -104711,6 +104713,7 @@ browsershots.org#@#.advert_area
 ||crflqvwbmhhaqm.com^
 ||crgsugahlyzlu.site^
 ||crhvgfrhzsxmu.site^
+||cribleborate.com^
 ||cricdensest.com^
 ||cricketleaf.com^
 ||cricketlilac.com^
@@ -111397,6 +111400,7 @@ browsershots.org#@#.advert_area
 ||getsmartyapp.com^
 ||getsthis.com^
 ||getterapheses.com^
+||gettermutchesspins.cyou^
 ||gettraffnews.com^
 ||getupcholeic.cyou^
 ||getwptag.org^
@@ -118327,6 +118331,7 @@ browsershots.org#@#.advert_area
 ||lawdrrnforvzy.space^
 ||lawful-promise.com^
 ||lawfullylimetreecharges.com^
+||lawgvevhxtvhp.website^
 ||lawlessbrahmas.cfd^
 ||lawnletunnoted.cfd^
 ||lawnsatieno.cfd^
@@ -120856,6 +120861,7 @@ browsershots.org#@#.advert_area
 ||mntzrlt.net^
 ||mnvxdgtgqejjc.online^
 ||mnwgdkdarquqt.site^
+||mnwqxrazafznq.site^
 ||mnxmyozesdeuy.website^
 ||mnxqgqdtuhkim.online^
 ||mo3i5n46.de^
@@ -124377,6 +124383,7 @@ browsershots.org#@#.advert_area
 ||ovpniyavjvob.com^
 ||ovpukbvfluhnw.site^
 ||ovrlhebryos.in^
+||ovruknswzigha.site^
 ||ovsaopbvoajdn.website^
 ||ovtbzywa.in^
 ||ovtgamosh.in^
@@ -125900,6 +125907,7 @@ browsershots.org#@#.advert_area
 ||podurankodaked.click^
 ||poemaround.cyou^
 ||poemsquack.com^
+||poetdomnilghau.com^
 ||poeticpottrain.com^
 ||poetizesuaver.cfd^
 ||poflix.com^
@@ -126079,6 +126087,7 @@ browsershots.org#@#.advert_area
 ||possessedrehearsal.com^
 ||possibilityfoundationwallpaper.com^
 ||possibilityteddefensive.com^
+||possumleaf.com^
 ||postageedh.com^
 ||postalmapquell.com^
 ||postaoz.xyz^
@@ -127822,6 +127831,7 @@ browsershots.org#@#.advert_area
 ||qvsvnckpsmbdu.online^
 ||qvtoipjwjwyib.site^
 ||qvtsdmtmmp.com^
+||qvufdtytyzeud.online^
 ||qvujlogasdcdg.site^
 ||qvunfguuday.com^
 ||qvwcrygyfqeih.site^
@@ -128848,6 +128858,7 @@ browsershots.org#@#.advert_area
 ||rftseepsjwbdl.site^
 ||rftxmwcivenzn.space^
 ||rfugjeqobps.com^
+||rfuubhrqyczir.online^
 ||rfvbcdnoeffxv.online^
 ||rfwcwtszauors.website^
 ||rfwhdtsxfcwtd.space^
