@@ -1,8 +1,8 @@
-! Checksum: QGkW+PvjhAR7zvFMVrhSPQ
+! Checksum: 67O7Lq2VTuHWX77GrsAy4w
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.72
-! TimeUpdated: 2026-12-07T00:52:03+00:00
+! Version: 2.0.3.73
+! TimeUpdated: 2026-12-07T04:38:20+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -1572,13 +1572,14 @@ docs.github.com##section[data-testid="product"] .flex-column:has(.flex-items-cen
 docs.github.com##.ArticleList_linkItem__9__Qg:has( > [href$="/copilot/how-tos/get-code-suggestions/get-ide-code-suggestions"])
 ! "Search or ask Copilot" placeholder text in search bar. Change it to "Search or ask".
 ! * Only apply to English page, since grammar may not work in all languages
-docs.github.com##.SearchBarButton_searchInputButton__nAE_3[aria-label="Search or ask Copilot"] > div > span > span > svg.octicon-copilot
-docs.github.com##.SearchBarButton_searchInputButton__nAE_3[aria-label="Search or ask Copilot"] > div > span > span > span:nth-of-type(2)
+docs.github.com#$#[data-testid="toggle-search"][aria-label="Search or ask Copilot"] > [class*="search-input-button-placeholder"] > span { font-size: 0 !important; }
+docs.github.com#$#[data-testid="toggle-search"][aria-label="Search or ask Copilot"] > [class*="search-input-button-placeholder"] > span::before { content: "Search"; font-size: 0.875rem !important; }
 ! -- https://docs.github.com/?search-overlay-open=true (Search page)
 ! Search bar placeholder text "Search or ask Copilot"
 ! * If this filter list has been added to 'trustedListPrefixes' in uBlock Origin's advanced settings
 !   and the search bar text is in English, change the placeholder text to "Search"
 ! * Otherwise, remove the placeholder text
+docs.github.com##[data-testid="overlay-search-input"][placeholder~="Copilot"]::placeholder
 ! "Ask Copilot" autocomplete suggestions in search bar
 docs.github.com##[data-testid="ai-autocomplete-suggestions"]
 docs.github.com##[data-component="ActionList.Divider"]:has(+[data-testid="ai-autocomplete-suggestions"])
@@ -1965,6 +1966,9 @@ www.google.com##.m6QErb.iS1Ot.XiKgde.caxkfb:has([jsaction^="pane.promocard.askma
 www.google.com##li:has(> [jsaction="settings.askGemini"])
 ! "Ask Maps" button in fixed sidebar
 www.google.com##[jsaction="navigationrail.askMaps"]
+! Location - Review summary (+ blank space)
+www.google.com##.elaCHf[data-report-this-summary-url]
+www.google.com##.AyRUI:has(+ .elaCHf[data-report-this-summary-url])
 ! === Google Meet ===
 ! -- https://meet.google.com/landing?hs=193&pli=1
 ! "Express yourself with an AI-Generated background" promo
@@ -2038,7 +2042,9 @@ www.google.*#?#promo-middle-slot:contains(Gemini)
 www.google.*##[jscontroller="DyTeib"]
 ! Footer - Promo text for AI tools
 www.google.*##[role="contentinfo"] [href^="https://ai.google/"][href$="&utm_campaign=bottom-footer"]
-! -- https://www.google.com/?sa=X (mobile)
+! -- https://www.google.com/ (mobile)
+! Placeholder "Ask Google" text in focused search bar
+www.google.*##textarea[enterkeyhint="search"][placeholder="Ask Google"]::placeholder
 ! -- https://www.google.com/search?q=Why+are+we+here
 ! "AI Mode" tab in navbar
 www.google.*##[role="listitem"]:has(.olrp5b)
@@ -4005,10 +4011,12 @@ www.theinformation.com###ai-research-banner
 www.theinformation.com###ti-footer li:has(> [href="/deep-research"])
 ! === The New Stack ===
 ! -- https://thenewstack.io/search/
+! Search overview
 ||thenewstack.io/no-cache/vertex-answer/$xmlhttprequest,~third-party
 thenewstack.io###tns-search-overview
 thenewstack.io##.search-disclaimer
-thenewstack.io#%#//scriptlet('remove-attr', 'placeholder', '.search-input[placeholder="This is AI-powered search. Type a prompt."]')
+! Placeholder search text
+thenewstack.io##.search-input[placeholder="This is AI-powered search. Type a prompt."]::placeholder
 ! Remove AI sparkles from search icon
 thenewstack.io##.masthead-search-icon path[d^="M18 4a4 4 0 0 0-4 4 4 4 0"]
 ! === The New York Times ===
@@ -4671,8 +4679,8 @@ www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
 www.youtube.com##.you-chat-entrypoint-button
 ! * Overflow ... menu if window size is too small
 www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
-! * Currently broken on mobile. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
-! m.youtube.com##.you-chat-entrypoint-button
+! * Mobile (hide with style to work around like buttons being hidden, see https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335)
+m.youtube.com#$#.you-chat-entrypoint-button { position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important }
 ! Floating "Ask about this video" button over video
 www.youtube.com##.ytp-suggested-action-badge[aria-label="Ask about this video"]
 ! (mobile) "Summarize the video" bar when description is open
@@ -4879,6 +4887,10 @@ allporncomic.com##.menu-item:has(> [href="https://s.zlink7.com/v1/d.php?z=560553
 ! -- https://allporncomic.com/porncomic/?m_orderby=views
 ! Genres > AI Gen
 allporncomic.com##.genres__collapse .col-6.col-sm-4.col-md-2:has(> [href="https://allporncomic.com/porncomicgenre/ai-gen/"])
+! === Anime Hentai Hub (NSFW) ===
+! Navbar categories
+animehentaihub.com##.menu-item:has(> [href="https://pornguide.blog/blog/how-to-create-a-custom-ai-deepfake/"])
+animehentaihub.com##.menu-item:has(> [href="https://pornguide.blog/ai-generated-porn/your-guide-to-ai-girlfriend-apps-and-sites/"])
 ! === AnimeIDHentai (NSFW) ===
 ! AI GF promo banner
 animeidhentai.com###promo-topbar
@@ -5018,7 +5030,7 @@ hanime.xxx##.nav-item:has(> [href="https://pornhaven.ai/"])
 hanime.xxx##.footer_text:has([href^="https://pornhaven.ai/"])
 ! === HD Porn Comics (NSFW) ===
 ! AI buttons in navbar
-hdporncomics.com###menu-item-231575, #menu-item-201810, #menu-item-212294
+hdporncomics.com##.menu-item-object-custom:has(> [title^="AI "])
 ! AI ad in "Latest Updates"
 hdporncomics.com##[data-ad-injected="true"]:has(> [href^="https://a.neurogrid7.com/"])
 ! Comics by tag
@@ -5038,6 +5050,11 @@ hdtube.porn##.navigation__item:has(> [title="AI Porn"])
 ! "AI Jerk Off" and "AI Cum Slut" in navbar
 hqporner.com###nav li:has([href="https://a.adtng.com/get/10016658"])
 hqporner.com###nav li:has([href="https://s.zlink7.com/v1/d.php?z=5235600"])
+! === hentai.name (NSFW) ===
+! Header - AI Tools
+www.hentai.name##li:has(> [href="/image-generator/"])
+! * mobile
+www.hentai.name##.menu > [href="/image-generator/"]
 ! === Hentai Force (NSFW) ===
 ! Undress AI
 hentaiforce.net##.hf-btn-special-wrapper:has(> [href="https://rr.rndomnm.com/690336accecc7071a1ff0961"])
@@ -5348,6 +5365,9 @@ chan.sankakucomplex.com##.companion-carousel
 ! Promo banner for Sankaku Plus
 ! * Covers homepage, search, and post view
 chan.sankakucomplex.com##.carousel:has(h5 > [href="https://get.sankaku.plus/"])
+! === SaradaHentai (NSFW) ===
+! Header - AI Generated
+saradahentai.com##.menu-item:has(> [href="https://saradahentai.com/tag/ai-generated/"])
 ! === Scrolller (NSFW) ===
 ! AI Jerk Off
 scrolller.com##.index-module__fNZuDa__container[href="https://trk.scrolller.com/b5fb9e68-dccb-4e9c-a514-9b514cfdaf7f"]

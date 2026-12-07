@@ -1,9 +1,9 @@
-! Checksum: XySE6HkNqu/OSKpvYTX8mw
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1796604826-14400.patch
+! Checksum: iuaw+tBAtfEEvFOEPPo9Yw
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1796618396-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.73.50
-! TimeUpdated: 2026-12-07T00:51:16+00:00
+! Version: 2.1.73.51
+! TimeUpdated: 2026-12-07T04:37:46+00:00
 ! Expires: 10 days (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -101,6 +101,7 @@
 /simpleshare.js
 /sme-facebook-likebox-sidebar/*
 /sns_naverband.png
+/social-bar.js
 /social-footer.jpg
 /Social-Sidebar.js
 /social2s.min.js
@@ -216,6 +217,7 @@ _social-bar/
 ###fbShare
 ###fb_header
 ###fb_like_pop
+###fb_like_widget
 ###fb_link
 ###fb_share
 ###fb_share_btn
@@ -235,6 +237,7 @@ _social-bar/
 ###follow-us-box
 ###follow-us-widget
 ###follow-widget
+###followBar
 ###followBox
 ###followTwitter
 ###followUs
@@ -565,7 +568,6 @@ _social-bar/
 ###social_bottom
 ###social_box
 ###social_btns
-###social_cont
 ###social_facebook
 ###social_fb
 ###social_follow
@@ -1080,6 +1082,7 @@ _social-bar/
 ##.div-share
 ##.divFooterSocial
 ##.dmSocialHub
+##.dm_article_share
 ##.dp-share
 ##.dpsp-network-btn
 ##.dpsp-networks-btns-share
@@ -2905,7 +2908,6 @@ _social-bar/
 ##.socialWrapper
 ##.social_b
 ##.social_bar
-##.social_bind
 ##.social_bookmark
 ##.social_bookmarks
 ##.social_bottom
@@ -3126,7 +3128,6 @@ _social-bar/
 ##.twitter-feed
 ##.twitter-follow
 ##.twitter-follow-box
-##.twitter-followers
 ##.twitter-footer
 ##.twitter-popup
 ##.twitter-share
@@ -3569,7 +3570,7 @@ pixivision.net##._follow-us-card
 france24.com##.a-share-button
 tandfonline.com##.a2a_share_target
 wccftech.com##.add-google
-bgr.com,chowhound.com,engadget.com,foodie.com,foodrepublic.com,gardenguides.com,glam.com,grunge.com,housedigest.com,hunker.com,islands.com,jalopnik.com,looper.com,nickiswift.com,planetware.com,sciencing.com,slashfilm.com,slashgear.com,thedailymeal.com,thelist.com,thetakeout.com,tvline.com,women.com,wrestlinginc.com##.add-on-google-widget
+bgr.com,chowhound.com,engadget.com,foodie.com,foodrepublic.com,gardenguides.com,glam.com,grunge.com,healthdigest.com,housedigest.com,hunker.com,islands.com,jalopnik.com,looper.com,nickiswift.com,planetware.com,sciencing.com,slashfilm.com,slashgear.com,thedailymeal.com,thelist.com,thetakeout.com,tvline.com,women.com,wrestlinginc.com##.add-on-google-widget
 usmagazine.com##.add-to-google-banner
 citynews.ca##.add-trusted-source
 planetizen.com##.addtoany_list
@@ -3590,6 +3591,7 @@ noticiabrasil.net.br,noticiaslatam.lat,spnfa.ir,sputnik-abkhazia.info,sputnik-ge
 wnep.com##.article__sharing
 news.tvbs.com.tw##.article_community_box
 financialexpress.com##.article_follow_us
+checkyourmath.com,techonthenet.com##.article_footer
 thespectator.com##.article_set_wrap
 news18.com##.article_socials
 insider-gaming.com##.aspect-1660-250
@@ -3610,6 +3612,7 @@ crash.net##.block-preferred-source
 9to5linux.com##.bm-social-top
 betanews.com##.bn-share__inner
 breitbart.com##.bnn-social-share
+askubuntu.com,mathoverflow.net,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.bottom-share-links
 essentiallysports.com##.brand-share-article-section_container__8e0V8
 businessinsider.com##.brands-social
 agrimag.co.za,androidpolice.com,automart.co.za##.btn-facebook
@@ -3676,13 +3679,11 @@ sportskeeda.com##.follow-action
 thedirect.com##.follow-bar
 thehackernews.com##.follow-box
 windowsreport.com##.follow-more-news
-techpartner.news##.follow-on-whatsapp__container
 metro.co.uk##.follow-promo
 alarabiya.net,ausgamers.com,cgtn.com,cloudwards.net,crypto.news,exitoina.perfil.com,magazine.artstation.com,mensxp.com,notateslaapp.com,republicworld.com,timeslive.co.za,trueachievements.com,truetrophies.com##.follow-us
 rbth.com##.follows-channel
 abc7ny.com,lineageos.org,morbidology.com,topuniversities.com,westpac.com.au##.footer-icons
 meteoblue.com##.footer-options
-freesvg.org##.footer-social-big
 maketecheasier.com,timesofisrael.com,tribune.com.pk,voetbalkrant.com,wielerkrant.be##.footer-social-icons
 gastrojournal.ch,myanimelist.net##.footer-social-media
 popsci.com##.footer-socials-wrapper
@@ -3715,7 +3716,6 @@ goal.com##.google-trusted-source
 wionews.com##.googleCTAContainer
 hindustantimes.com##.googleFollow
 wionews.com##.googleTrustedContainer-mid
-techpartner.news##.gps-block
 gadgets360.com##.gsocialbar
 atlanticcouncil.org##.gta-hover-share-container
 united24media.com##.gtm-bottom-popup-article
@@ -3858,7 +3858,6 @@ cbsnews.com##.sharebar
 mirror.co.uk,themirror.com##.sharebar-icon
 al.com,cleveland.com,lehighvalleylive.com,masslive.com,mlive.com,newyorkupstate.com,nj.com,oregonlive.com,pennlive.com,silive.com,syracuse.com##.sharebarBetaWrapper
 thehackernews.com##.sharebelow-twitter
-videocardz.com##.shareon
 cointelegraph.com##.shares-list__list
 streetinsider.com##.sharesection
 apple.com##.sharesheet
@@ -3882,7 +3881,6 @@ psychologytoday.com##.social-links-bottom
 reuters.com##.social-links-module__wrap-links__Zxr2b
 complex.com##.social-links-top
 knowablemagazine.org,leouve.com.br,newskarnataka.com,ric.com.br,securityaffairs.com,ucl.ac.uk##.social-media-links
-99percentinvisible.org,churchpop.com,dersonntag.at,toofab.com##.social-nav
 adrenaline.com.br,bonsfluidos.com.br,bossip.com,brasil.perfil.com,glamurama.com.br,insidehpc.com,maisnovela.com.br,manequim.com.br,marciapiovesan.com.br,mundoconectado.com.br,sportsbusinessjournal.com,vivasaudedigital.com.br##.social-networks
 iflscience.com##.social-share-elements
 nashvillescene.com,stltoday.com##.social-share-links
@@ -4381,6 +4379,7 @@ eldiario.es,eldiarioar.com##.sn-buttons
 cnnespanol.cnn.com##.storyfull__social
 canalnet.tv##.the-single-body__share
 nationalgeographic.com.es##.top-share-article
+burgosconecta.es,diariosur.es,diariovasco.com,elcomercio.es,elcorreo.com,eldiariomontanes.es,elnortedecastilla.es,hoy.es,ideal.es,larioja.com,lasprovincias.es,laverdad.es,lavozdigital.es,leonoticias.com,salamancahoy.es,todoalicante.es##.v-btn--2
 elpais.com##.w_rs
 abc.com.py##.whatsapp-button-container
 trthaber.com##.social-links-container

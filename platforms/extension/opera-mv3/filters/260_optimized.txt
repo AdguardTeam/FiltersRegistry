@@ -1,8 +1,8 @@
-! Checksum: 9W+KJWKKumeER3siVyStwg
+! Checksum: 8TwZrBHvYdPeUrozOqWPMA
 ! Title: Stevo's AI Blocklist (Optimized)
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.72
-! TimeUpdated: 2026-12-07T00:52:03+00:00
+! Version: 2.0.3.73
+! TimeUpdated: 2026-12-07T04:38:20+00:00
 ! Expires: 10 days (update frequency)
 ##.js--show.gen-ai
 ||widget.kapa.ai/kapa-widget.bundle.js$script,third-party
@@ -633,8 +633,9 @@ github.dev##.action-item.menu-entry:has(> .codicon-chat-sparkle)
 github.dev##.action-item.disabled:has(> .separator):has(+ .action-item.menu-entry > .codicon-chat-sparkle)
 docs.github.com##section[data-testid="product"] .flex-column:has(.flex-items-center .octicon-copilot)
 docs.github.com##.ArticleList_linkItem__9__Qg:has( > [href$="/copilot/how-tos/get-code-suggestions/get-ide-code-suggestions"])
-docs.github.com##.SearchBarButton_searchInputButton__nAE_3[aria-label="Search or ask Copilot"] > div > span > span > svg.octicon-copilot
-docs.github.com##.SearchBarButton_searchInputButton__nAE_3[aria-label="Search or ask Copilot"] > div > span > span > span:nth-of-type(2)
+docs.github.com#$#[data-testid="toggle-search"][aria-label="Search or ask Copilot"] > [class*="search-input-button-placeholder"] > span { font-size: 0 !important; }
+docs.github.com#$#[data-testid="toggle-search"][aria-label="Search or ask Copilot"] > [class*="search-input-button-placeholder"] > span::before { content: "Search"; font-size: 0.875rem !important; }
+docs.github.com##[data-testid="overlay-search-input"][placeholder~="Copilot"]::placeholder
 docs.github.com##[data-testid="ai-autocomplete-suggestions"]
 docs.github.com##[data-component="ActionList.Divider"]:has(+[data-testid="ai-autocomplete-suggestions"])
 docs.github.com##[data-testid="ask-ai"]
@@ -798,6 +799,8 @@ www.google.com##.YxsSjf.F5lvuc.QWdptd:has(.F5iire)
 www.google.com##.m6QErb.iS1Ot.XiKgde.caxkfb:has([jsaction^="pane.promocard.askmapstravelcta"])
 www.google.com##li:has(> [jsaction="settings.askGemini"])
 www.google.com##[jsaction="navigationrail.askMaps"]
+www.google.com##.elaCHf[data-report-this-summary-url]
+www.google.com##.AyRUI:has(+ .elaCHf[data-report-this-summary-url])
 meet.google.com#?#div[jsshadow][jscontroller="dGzwdb"]:contains(Express yourself with an AI-generated background)
 one.google.com##.aTVMOe.RLyrIe.KGSMie
 www.google.*##.HoXidc
@@ -828,6 +831,7 @@ www.google.*#?#promo-middle-slot:contains("/\bAI\b/")
 www.google.*#?#promo-middle-slot:contains(Gemini)
 www.google.*##[jscontroller="DyTeib"]
 www.google.*##[role="contentinfo"] [href^="https://ai.google/"][href$="&utm_campaign=bottom-footer"]
+www.google.*##textarea[enterkeyhint="search"][placeholder="Ask Google"]::placeholder
 www.google.*##[role="listitem"]:has(.olrp5b)
 www.google.com#@$?#div[role="navigation"] span:contains(AI Mode):upward(5) { remove: true; }
 ||www.google.*/async/folsrch$xmlhttprequest,domain=www.google.*
@@ -1604,7 +1608,7 @@ www.theinformation.com###ti-footer li:has(> [href="/deep-research"])
 ||thenewstack.io/no-cache/vertex-answer/$xmlhttprequest,~third-party
 thenewstack.io###tns-search-overview
 thenewstack.io##.search-disclaimer
-thenewstack.io#%#//scriptlet('remove-attr', 'placeholder', '.search-input[placeholder="This is AI-powered search. Type a prompt."]')
+thenewstack.io##.search-input[placeholder="This is AI-powered search. Type a prompt."]::placeholder
 thenewstack.io##.masthead-search-icon path[d^="M18 4a4 4 0 0 0-4 4 4 4 0"]
 www.nytimes.com##[data-testid="finder-promo-below-hero-desktop"]
 www.nytimes.com##[data-testid="answer-block"]:not(:has([data-icon="spinner"]))
@@ -1871,6 +1875,7 @@ m.youtube.com##ytm-expandable-metadata-renderer:has(.expandableMetadataRendererC
 www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
 www.youtube.com##.you-chat-entrypoint-button
 www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
+m.youtube.com#$#.you-chat-entrypoint-button { position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important }
 www.youtube.com##.ytp-suggested-action-badge[aria-label="Ask about this video"]
 m.youtube.com##.engagement-panel-section-list-footer-wrapper
 www.youtube.com#%#//scriptlet('json-prune', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]')
@@ -1965,6 +1970,8 @@ zoom.us##.next-step-wrapper
 allporncomic.com##.menu-item:has(> [href="https://allporncomic.com/ai-artists/"])
 allporncomic.com##.menu-item:has(> [href="https://s.zlink7.com/v1/d.php?z=5605532"])
 allporncomic.com##.genres__collapse .col-6.col-sm-4.col-md-2:has(> [href="https://allporncomic.com/porncomicgenre/ai-gen/"])
+animehentaihub.com##.menu-item:has(> [href="https://pornguide.blog/blog/how-to-create-a-custom-ai-deepfake/"])
+animehentaihub.com##.menu-item:has(> [href="https://pornguide.blog/ai-generated-porn/your-guide-to-ai-girlfriend-apps-and-sites/"])
 animeidhentai.com###promo-topbar
 animeidhentai.com,hentai.tv##.topbar-ai
 animeidhentai.com,hentai.tv##.promo
@@ -2022,7 +2029,7 @@ hanime.tv###LandingEventAd
 hanime.tv##.restricted-free-only
 hanime.xxx##.nav-item:has(> [href="https://pornhaven.ai/"])
 hanime.xxx##.footer_text:has([href^="https://pornhaven.ai/"])
-hdporncomics.com###menu-item-231575, #menu-item-201810, #menu-item-212294
+hdporncomics.com##.menu-item-object-custom:has(> [title^="AI "])
 hdporncomics.com##[data-ad-injected="true"]:has(> [href^="https://a.neurogrid7.com/"])
 hdporncomics.com##.type-post:is(.tag-ai-art, .tag-ai-generated)
 hdporncomics.com##.hover\:shadow-xl.bg-gray-900:has(a[href="https://hdporncomics.com/tag/ai-art/"])
@@ -2032,6 +2039,8 @@ hdporn92.com###menu-item-202508
 hdtube.porn##.navigation__item:has(> [title="AI Porn"])
 hqporner.com###nav li:has([href="https://a.adtng.com/get/10016658"])
 hqporner.com###nav li:has([href="https://s.zlink7.com/v1/d.php?z=5235600"])
+www.hentai.name##li:has(> [href="/image-generator/"])
+www.hentai.name##.menu > [href="/image-generator/"]
 hentaiforce.net##.hf-btn-special-wrapper:has(> [href="https://rr.rndomnm.com/690336accecc7071a1ff0961"])
 hentaiforce.net##.hf-btn2-special-wrapper:has(> [href="https://rr.rndomnm.com/690336accecc7071a1ff0961"])
 hentaifox.com##.thumb[data-tags~="3298"]
@@ -2158,6 +2167,7 @@ chan.sankakucomplex.com##.companion--draggable_element
 chan.sankakucomplex.com##.ai-carousel
 chan.sankakucomplex.com##.companion-carousel
 chan.sankakucomplex.com##.carousel:has(h5 > [href="https://get.sankaku.plus/"])
+saradahentai.com##.menu-item:has(> [href="https://saradahentai.com/tag/ai-generated/"])
 scrolller.com##.index-module__fNZuDa__container[href="https://trk.scrolller.com/b5fb9e68-dccb-4e9c-a514-9b514cfdaf7f"]
 sxypix.com##.grid-item[title*="ai generated"i]
 sxypix.com##.live-search > .lsel[data-href^="/s/ai-"i]

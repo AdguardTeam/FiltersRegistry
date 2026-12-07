@@ -1,9 +1,9 @@
-! Checksum: yvavcm6Rss31pDudx4VRKQ
-! Diff-Path: ../patches/250_optimized/250_optimized-s-1796574988-14400.patch
+! Checksum: 3hX6+kLHFgT/PSKhkh0R6w
+! Diff-Path: ../patches/250_optimized/250_optimized-s-1796618393-14400.patch
 ! Title: Dandelion Sprout's Annoyances List (Optimized)
 ! Description: This list is made in the style of AdGuard's and Fanboy's annoyances lists. It combines many of Dandelion Sprout's proudest and most frequently maintained international lists, as a curated compilation for simplicity's sake.
-! Version: 2.0.21.28
-! TimeUpdated: 2026-12-06T16:34:58+00:00
+! Version: 2.0.21.29
+! TimeUpdated: 2026-12-07T04:38:14+00:00
 ! Expires: 12 hours (update frequency)
 ||loan^$document
 ||bid^$document
@@ -951,8 +951,8 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 ||downloadlocked.com^$all
 ||junclikrmedi.com^$all
 ||locked3.com^$all
-||mobileoasis.net^$all
 ||shopgala.api.twyne.io^$all
+||blizzboygames.net^$all,domain=~contains_fraudulent_fake_installer_files.*
 ||trkepcs.com^$all
 !+ PLATFORM(windows, mac, android, cli)
 43.157.122.86$network
@@ -1468,8 +1468,6 @@ drvhub.net##.driver-item__install
 2600:3c06::f03c:95ff:fedc:7282$network
 !+ PLATFORM(windows, mac, android, cli)
 35.71.155.166$network
-||giraffic.com^$all
-||giraffic.net^$all
 ||admozartxml.com^$all
 ||bidmyadz.com^$all
 ||blastmedia.site^$all
@@ -2552,6 +2550,7 @@ $removeparam=af_campaign
 $removeparam=aftr
 $removeparam=aftr_source
 $removeparam=ko_click_id
+$removeparam=nrtv_cid
 $removeparam=trk_ref
 $removeparam=ircid
 $document,removeparam=/^src=rss$/
@@ -2621,9 +2620,6 @@ $removeparam=relatedposts_origin
 $removeparam=relatedposts_position
 ref=itsfoss.com$document,removeparam=ref
 ref=news.itsfoss.com$document,removeparam=ref
-$removeparam=b_source
-$removeparam=b_medium
-$removeparam=b_campaign
 $removeparam=gad_source
 $removeparam=tw_medium
 $removeparam=tw_profile_id
@@ -3347,7 +3343,6 @@ $removeparam=xcreo
 ||skimresources.com^$removeparam=xed
 $removeparam=rffrid
 $removeparam=ad_name
-||deezer.com^$removeparam=deferredFl
 $removeparam=pr_prod_strat
 $removeparam=pr_rec_id
 $removeparam=pr_rec_pid
@@ -3652,9 +3647,6 @@ $document,removeparam=curator_clanid,domain=store.steampowered.com|steamcommunit
 ||photoshop.adobe.com^$removeparam=mv
 ://get.microsoft.com/installer/download^$removeparam=referrer
 ://get.microsoft.com/installer/download^$removeparam=source
-||org.downloadcenter.samsung.com/downloadfile^$removeparam=CttFileID
-||org.downloadcenter.samsung.com/downloadfile^$removeparam=CDCttType
-||org.downloadcenter.samsung.com/downloadfile^$removeparam=ModelType
 ||learn.microsoft.com^$removeparam=redirectedfrom
 ||store.epicgames.com^$document,removeparam=epic_creator_id
 ||quora.com^$document,removeparam=qv_src
@@ -3676,6 +3668,9 @@ $document,removeparam=_su_rec_id,domain=joinmastodon.org|oldphoneworks.com
 ||wealthsimple.com^$document,removeparam=ajs_aid
 ref=liberalcurrents.com$document,removeparam=ref
 ||thehub.ca^$document,removeparam=hubcta
+||opentable.ca^$document,removeparam=ot_marketing
+||opentable.com^$document,removeparam=avt
+||opentable.com^$document,removeparam=corrid
 $removeparam=width,domain=i-viaplay.com.akamaized.net|media.discordapp.net|tvno.nu
 $removeparam=height,domain=i-viaplay.com.akamaized.net|media.discordapp.net|tvno.nu
 actionewz.com,animemojo.com,comicbookmovie.com,fearhq.com,gamefragger.com,mtvuutiset.fi,sffgazette.com,theringreport.com,toonado.com#%#//scriptlet('ubo-set', 'GSvars.addressTracking', 'false')
@@ -3692,7 +3687,6 @@ buffalonews.com#%#//scriptlet('ubo-set', 'lee_trkLinkSrc', 'noopFunc')
 @@/login?$removeparam=referrer
 @@/login/*$removeparam=referrer
 @@||urldefense.com^$removeparam
-@@||newsletter.smartbrief.com/UnSubscribe.jsp$removeparam
 @@$removeparam=/^OCID=.*$/i,app=Microsoft.Msn.News.exe
 !+ NOT_OPTIMIZED
 freelancer.com##.PageProjectViewLogout-freelancerInfo:has(.small-flag.bangladesh)
@@ -3728,6 +3722,7 @@ foodora.*#$#.user-wrapper + .order-components { top: 64px !important }
 ##.ad-native:not(html,body,:empty)
 #@#.ad-sense
 #@#.adBox
+##.adBox:not(html,body,:empty)
 #@#.pub_300x250
 ##.pub_300x250:not(html,body,:empty)
 #@#.pub_300x250m
