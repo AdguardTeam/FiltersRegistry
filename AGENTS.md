@@ -12,7 +12,7 @@ for all supported AdGuard products.
 
 ## Technical Context
 
-- **Language / Version**: TypeScript and JavaScript, Node.js >= 24, ESM (`"type": "module"`).
+- **Language / Version**: TypeScript and JavaScript, Node.js >= 24.22.1, ESM (`"type": "module"`).
   New code must be written in TypeScript. The project is gradually migrating all scripts to
   TypeScript; existing `.js` files should be converted to `.ts` when touched.
 - **Primary Dependencies**:
@@ -63,7 +63,7 @@ for all supported AdGuard products.
 │                                   #   firefox, opera, opera-mv3, safari, android-content-blocker, ublock
 ├── scripts/                        # All build and utility scripts
 │   ├── build/                      # build.ts, build-config.ts, constants.js,
-│   │                               #   custom_platforms.ts, patches.ts, strip-generated-meta.ts
+│   │                               #   patches.ts, strip-generated-meta.ts
 │   ├── checksum/                   # Checksum generation (index.ts)
 │   ├── repository/                 # compress.ts — repository compression
 │   ├── translations/               # Locale download/upload tooling, PR validation reporting
@@ -193,6 +193,9 @@ After completing any task that modifies code in `scripts/`:
 - **Filter data** is stored under `filters/` — one directory per filter with a consistent
   structure (`template.txt`, `metadata.json`, `revision.json`, `filter.txt`, `diff.txt`).
 - **Platform outputs** in `platforms/` are generated artifacts, not source files.
+- **Platform configurations** are owned by `@adguard/filters-compiler` (`platformsConfig`); never
+  mirror them in this repository. A temporary deviation goes through `compile()`'s
+  `platformsConfigPatch` with a named reason and an upstream issue link.
 - The project uses ESM (`"type": "module"` in package.json); use `import`/`export`, not `require`.
 
 ### Code Quality
@@ -232,7 +235,7 @@ answer whether that corruption is real for THIS data source before writing anyth
 
 ### Other
 
-- **Node.js version**: >= 24. Do not use APIs unavailable in Node 24.
+- **Node.js version**: >= 24.22.1. Do not use APIs unavailable in Node 24.
 - **Script execution**: Use `tsx` to run TypeScript scripts directly (do not pre-compile).
 - **No `packageManager` field**: Do not add the `packageManager` field to `package.json`.
   The repository uses yarn 1 (classic), which ignores the field; it may confuse

@@ -4,7 +4,6 @@ import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { compile, localOptimizationStatistics, OptimizationStatsError } from '@adguard/filters-compiler';
-import { CUSTOM_PLATFORMS_CONFIG } from './custom_platforms.js';
 import { formatDate } from '../utils/strings.js';
 import { FOLDER_WITH_NEW_FILTERS, FOLDER_WITH_OLD_FILTERS } from './constants.js';
 import {
@@ -158,7 +157,6 @@ const buildFilters = async (): Promise<void> => {
             null, // null ⇒ generate() inside compiler returns early, no platform files
             includedFilterIDs,
             excludedFilterIDs,
-            CUSTOM_PLATFORMS_CONFIG,
         );
         return;
     }
@@ -252,7 +250,6 @@ const buildFilters = async (): Promise<void> => {
             platformsPath,
             includedFilterIDs,
             excludedFilterIDs,
-            CUSTOM_PLATFORMS_CONFIG,
         );
     } catch (error) {
         if (useCache && error instanceof OptimizationStatsError) {

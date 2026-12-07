@@ -1,6 +1,7 @@
 import {
     describe, it, vi, expect, beforeEach, afterEach, beforeAll, afterAll,
 } from 'vitest';
+import type { PlatformsConfigPatch } from '@adguard/filters-compiler';
 import { compile, localOptimizationStatistics, OptimizationStatsError } from '@adguard/filters-compiler';
 import os from 'os';
 import path from 'path';
@@ -97,7 +98,6 @@ describe('build.ts: cache flag handling', () => {
                 null,
                 EMPTY_FILTER_IDS,
                 EMPTY_FILTER_IDS,
-                expect.anything(),
             );
         });
         expect(vi.mocked(mockedStats.download)).not.toHaveBeenCalled();
@@ -117,7 +117,6 @@ describe('build.ts: cache flag handling', () => {
                 null,
                 [FILTER_ID],
                 EMPTY_FILTER_IDS,
-                expect.anything(),
             );
         });
     });
@@ -376,16 +375,15 @@ const REAL_FILTER_DIR = path.resolve(__dirname, 'resources/filter_test');
 const RULE_TO_FILTER = '||e2e-optimization-filtered.example^';
 const RULE_TO_KEEP = '||e2e-optimization-kept.example^';
 
-const TEST_PLATFORM_CONFIG: Record<string, Record<string, unknown>> = {
+const TEST_PLATFORM_CONFIG: PlatformsConfigPatch = {
     TEST: {
-        platform: 'test',
+        platform: 'ext_ublock',
         path: 'test',
         configuration: {
             ignoreRuleHints: false,
-            replacements: null,
         },
         defines: {
-            adguard: true,
+            ext_ublock: true,
         },
     },
 };
@@ -463,7 +461,7 @@ describe('localOptimizationStatistics: rules optimized from local cache', () => 
 
         await compile(filtersDir, logPath, reportPath, platformsDir, [FILTER_ID], [], TEST_PLATFORM_CONFIG);
 
-        const outputFiles: string[] = await findFiles(platformsDir, () => true);
+        const outputFiles: string[] = await findFiles(path.join(platformsDir, 'test'), () => true);
         const optimizedFiles = outputFiles.filter((f) => f.endsWith('_optimized.txt'));
         expect(optimizedFiles.length).toBeGreaterThan(0);
         allOutput = (await Promise.all(optimizedFiles.map(async (f) => fs.readFile(f, 'utf-8')))).join('\n');

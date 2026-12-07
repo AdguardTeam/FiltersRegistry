@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- **Node.js** >= 24
+- **Node.js** >= 24.22.1
 - **Yarn** (Classic, v1.x)
 - **Git**
 
