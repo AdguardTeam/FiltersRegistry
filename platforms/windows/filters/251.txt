@@ -1,13 +1,13 @@
-! Checksum: 5eOrs3cSUgtzmBwzqu3NBA
-! Diff-Path: ../patches/251/251-s-1796618418-14400.patch
+! Checksum: N1dzw5q4ovFTuFqeNgKZ/Q
+! Diff-Path: ../patches/251/251-s-1796704687-14400.patch
 ! Title: Legitimate URL Shortener
 ! Description: Automatically removes unnecessary '$' and '&' values from URLs, making them easier to copy from the URL bar and pasting elsewhere as links. Already included in Dandelion Sprout's Annoyances List.
-! Version: 2.0.10.70
-! TimeUpdated: 2026-12-07T04:38:14+00:00
+! Version: 2.0.10.71
+! TimeUpdated: 2026-12-08T04:35:51+00:00
 ! Expires: 12 hours (update frequency)
 !
 ! Title: ➗ Actually Legitimate URL Shortener Tool
-! OriginalVersion: 06December2026v2
+! OriginalVersion: 07December2026v1
 ! Expires: 12 hours
 ! Description: In a world dominated by bitLy, adfLy, and several thousand other malware cover-up tools, this list reduces the length of URLs in a much more legitimate and transparent manner. Essentially, it automatically removes unnecessary ?/& values from the URLs, making them easier to copy from the URL bar and pasting elsewhere as links. Enjoy.
 ! Homepage: https://github.com/DandelionSprout/adfilt/discussions/163
@@ -4684,6 +4684,10 @@ ref=liberalcurrents.com$document,removeparam=ref
 ! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-20148775
 ||opentable.com^$document,removeparam=avt
 ||opentable.com^$document,removeparam=corrid
+! https://x•com/X/status/1234567890123456789?a=AbCdEfGhIjKlMnOpQrStU&s=19 (Added by X's "Copy link" share button; 07/12/2026)
+! Note: kept specific to the "/status" path, like the "t" entry above
+.com/*/status/$document,removeparam=a,domain=twitter.com|x.com
+.com/*/status/$document,removeparam=s,domain=twitter.com|x.com
 ! 🖥️ ——— Entries mostly dedicated to maximising image sizes (thus poorly suited for phones) ——— 🖥️ !
 ! https://sproutsluckycorner•files•wordpress•com/2019/12/ring-fit-adventure-smoothies-1•png?w=600 (Shows the actual raw image instead of a promotion page; 25/11/2020)
 $removeparam=w,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk|if.com.au

@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: TawBaXM/13WzUjNRkk4kKQ
-! Diff-Path: ../patches/113_optimized/113_optimized-s-1796690942-14400.patch
+! Checksum: 8ntFOTVGh9qqNj6PUXxVvA
+! Diff-Path: ../patches/113_optimized/113_optimized-s-1796704675-14400.patch
 ! Title: Liste FR (Optimized)
 ! Description: Additional filter list for websites in French. Already included in AdGuard French filter.
-! Version: 2.2.2.50
-! TimeUpdated: 2026-12-08T00:46:46+00:00
+! Version: 2.2.2.51
+! TimeUpdated: 2026-12-08T04:35:04+00:00
 ! Expires: 5 days (update frequency)
 &ad_count=
 &ad_unit_
@@ -361,6 +361,7 @@ _ad_images_
 _ad_literature.
 _ad_unit.
 _ad_view_
+_ad_viewable_
 _adco_
 _adcommon.
 _adplib.
@@ -562,7 +563,6 @@ _werbebanner_
 ||adsclick.com.br^$3p
 ||adscoo.com^$3p
 ||adsenseguard.com^$3p
-||adserver.pm^$3p
 ||adsgarden.com^$3p
 ||adskom.com^$3p
 ||adslead.com^$3p
@@ -875,7 +875,6 @@ velduncinus.cfd
 ||abkajbvlymqmb.top^
 ||abkajbvqkkbab.top^
 ||abkajbvqkkzkw.top^
-||abnormalityleversip.com^
 ||aboveaveragefinallycast.com^
 ||aboveboardcomplicate.com^
 ||abzkyjlkzavzr.top^
@@ -1292,6 +1291,7 @@ velduncinus.cfd
 ||larriesguntubalite.qpon^
 ||laserveradedomaina.com^
 ||leedsneurite.com^
+||lenzmx.com^
 ||lgxdwxzgfxvy.com^
 ||liasingmyxopod.com^
 ||liasonmerrilylemmon.help^
@@ -1500,7 +1500,6 @@ velduncinus.cfd
 ||remorseful-cancel.com^
 ||renaissanto.com^
 ||retinaesprent.com^
-||revercosta.shop^
 ||rguyfk7eiek5pl89e.cyou^
 ||rhaphaecelts.com^
 ||rhyniaixodian.cfd^
@@ -1628,6 +1627,7 @@ velduncinus.cfd
 ||uketbrlm.com^
 ||umspecrek.ru^
 ||undom.net^
+||unfamilliardates.com^
 ||unfinished-face.com^
 ||unrebelasterin.com^
 ||updartalgatesbeltie.qpon^
@@ -1791,6 +1791,8 @@ velduncinus.cfd
 ||jdoqocy.com^$popup,3p
 ||jetm-tech.net^$popup
 ||jewhouca.net^$popup
+||juicyads.rocks^$popup,3p
+||lenzmx.com^$popup
 ||livepartners.com^$popup,3p
 ||monetizze.com.br^$popup,3p
 ||multiupload.com^$popup,3p
@@ -1984,6 +1986,7 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ||pm.gamedistribution.com^
 ||pornme.pm/wrb/
 ||pornspirit.com/logo-$3p
+||prehraj.to^*/banner
 ||prettybigescorts.com/images/$3p
 ||promo.japanhdv.com^
 ||proxy.ads.canalplus-bo.net^
@@ -2188,7 +2191,6 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ||chaturbate.com/in/?*&tour=$popup,3p
 ||dacia.fr/10ans-et-demi/$popup,domain=yahoo.fr
 ||discutfree.com^$popup,domain=netvibes.com
-||domautcr.com/clicki/$popup
 ||effiliation.com^$popup,domain=configspc.com|dzsat.org|permispratique.com
 ||emptyloop.com/unlocker/welcome.htm$popup,domain=emptyloop.com
 ||fave.co^$popup,domain=configspc.com|dzsat.org
@@ -2292,7 +2294,6 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ||djelfa.info/logo/
 ||dl-protect.link/assets/$image
 ||echangedeclics.com/files/ban
-||echangedeclics.fr/images/echange
 ||eco-algeria.com/sites/default/files/pub_
 ||editions-humanis.com/Pubs/
 ||egaliteetreconciliation.fr/img/
@@ -2517,6 +2518,7 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ###dfp-pave_milieu
 ###dfp_banniere_haute
 ###dfp_inread
+###div-ads
 ###div-gpt-ad-Banniere_Haute
 ###div-gpt-ad-Habillage
 ###div-gpt-ad-Pave_Bas
@@ -2842,6 +2844,7 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ##.pubTitle
 ##.pubTop
 ##.pubVideo
+##.pub_article
 ##.pub_banner
 ##.pub_banner_h
 ##.pub_banner_top
@@ -2920,6 +2923,7 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ##.sponsorfooter
 ##.squareadboxext
 ##.srcPubZone
+##.stackcommerce-widget
 ##.standard_adv_link
 ##.sticky-ad-holder
 ##.structure_wrapper-ad
@@ -2970,6 +2974,7 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ##a[href*="?bz=160*600"] > img[src*=".alicdn.com/"]
 ##a[href*="?bz=300*250"] > img[src*=".alicdn.com/"]
 ##a[href*="?bz=725*90"] > img[src*=".alicdn.com/"]
+##a[href^="http://repslys.com/"]
 ##a[href^="https://pornworks.com/fr/undress/image?utm_source="]
 ##div[data-ad]
 ##div[data-iab-tag]
@@ -3016,7 +3021,6 @@ lesmobiles.com###ctn_top2
 papvacances.fr###details-services
 maxifoot.fr###ep300z
 maxifoot.fr###ep728
-algeriepatriotique.com###flottante_droite
 liberation.fr###footer-partners-box
 bdgest.com,bedetheque.com###hab_click
 bdgest.com,bedetheque.com###hab_click_side
@@ -3046,7 +3050,6 @@ net-iris.fr###offer
 youtube.com###offer-module
 gameblog.fr###overlayFnac
 lebonfap.com###page-sexcam--roomlist
-les-reponses.fr###pann_bas
 saucissonsexe.com###paragraphe
 tiplanet.org###partnersWidget
 lacentrale.fr###pavePubDesktop
@@ -3528,6 +3531,7 @@ phonandroid.com##li:has(a:contains(sponso))
 @@||hcaptcha.com/1/api.js?render=$script
 @@||hcaptcha.com/captcha/*&host=$subdocument
 @@||hcaptcha.com/captcha/*/hcaptcha.js$script
+@@||static.stormwall.pro/jsav1.3.js$script
 payfit.com#@#.publicity
 casualgame.hange.jp#@#a[href*="/adclick?"]
 newsdig.tbs.co.jp#@#div[data-ad]
