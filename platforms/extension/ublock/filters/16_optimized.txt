@@ -1,6 +1,6 @@
 ![Adblock Plus 2.0]
-! Checksum: v3C6mTbcV3bddLz7pICE8w
-! Diff-Path: ../patches/16_optimized/16_optimized-s-1796638256-3600.patch
+! Checksum: yQu1nRWSupcyYix+R1ctmw
+! Diff-Path: ../patches/16_optimized/16_optimized-s-1796696033-3600.patch
 ! Title: AdGuard French filter (Optimized)
 ! Description: Liste FR + AdGuard French filter. Filter list that specifically removes ads on websites in French language.
 ! Version: 2.0.58.47
@@ -69,6 +69,7 @@ marieclaire.fr###overlay:style(display: none !important;)
 equinoxmagazine.fr,adala-news.fr##+js(abort-current-script, jQuery, adblocker)
 equinoxmagazine.fr,adala-news.fr##+js(set-constant, penci_options_set.ad_blocker_detector, false)
 @@||soins-infirmiers.com/*/adblocker.blogads.css
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=qub.ca
 qub.ca,tvaplus.ca##+js(set-constant, ima, {})
 ||cdn.assets*.nicematin.com/build/js/viewpay.*.js
 nicematin.com##+js(addEventListener-defuser, DOMContentLoaded, adblock)
@@ -716,7 +717,6 @@ lavie.fr##.bandeau-abo
 qub.ca##legend[data-testid="adTag"]
 streamonsport.to##a[href^="/go.php?"][target="_blank"] > img
 mapcustomizer.com##.ad-pane
-lesnumeriques.com##.ln__sb__second > a[href^="/publicite/"]
 meteofrance.com##a[href*="https://www.ardoiz.com/"]
 actu.fr##.ac-banner-ad
 lavoixdunord.fr###hp_banniere_haute
@@ -740,7 +740,6 @@ forumgaming.fr,forumactif.com,forum-airguns.com###page-body a[onclick*="'shift'"
 allocine.fr##.main-banner
 expressio.fr##.promoted-vcontainer
 lalanguefrancaise.com##div[style="min-height:600px;text-align:right;"]
-lecourrier-du-soir.com##.td-banner-wrap-full
 pornforrelax.com##.vda-item
 moneyvox.fr##body .habpage
 cpasmieux.club##.report-pub-episode
@@ -1584,6 +1583,7 @@ _ad_images_
 _ad_literature.
 _ad_unit.
 _ad_view_
+_ad_viewable_
 _adco_
 _adcommon.
 _adplib.
@@ -1785,7 +1785,6 @@ _werbebanner_
 ||adsclick.com.br^$3p
 ||adscoo.com^$3p
 ||adsenseguard.com^$3p
-||adserver.pm^$3p
 ||adsgarden.com^$3p
 ||adskom.com^$3p
 ||adslead.com^$3p
@@ -2098,7 +2097,6 @@ velduncinus.cfd
 ||abkajbvlymqmb.top^
 ||abkajbvqkkbab.top^
 ||abkajbvqkkzkw.top^
-||abnormalityleversip.com^
 ||aboveaveragefinallycast.com^
 ||aboveboardcomplicate.com^
 ||abzkyjlkzavzr.top^
@@ -2515,6 +2513,7 @@ velduncinus.cfd
 ||larriesguntubalite.qpon^
 ||laserveradedomaina.com^
 ||leedsneurite.com^
+||lenzmx.com^
 ||lgxdwxzgfxvy.com^
 ||liasingmyxopod.com^
 ||liasonmerrilylemmon.help^
@@ -2723,7 +2722,6 @@ velduncinus.cfd
 ||remorseful-cancel.com^
 ||renaissanto.com^
 ||retinaesprent.com^
-||revercosta.shop^
 ||rguyfk7eiek5pl89e.cyou^
 ||rhaphaecelts.com^
 ||rhyniaixodian.cfd^
@@ -2851,6 +2849,7 @@ velduncinus.cfd
 ||uketbrlm.com^
 ||umspecrek.ru^
 ||undom.net^
+||unfamilliardates.com^
 ||unfinished-face.com^
 ||unrebelasterin.com^
 ||updartalgatesbeltie.qpon^
@@ -3014,6 +3013,8 @@ velduncinus.cfd
 ||jdoqocy.com^$popup,3p
 ||jetm-tech.net^$popup
 ||jewhouca.net^$popup
+||juicyads.rocks^$popup,3p
+||lenzmx.com^$popup
 ||livepartners.com^$popup,3p
 ||monetizze.com.br^$popup,3p
 ||multiupload.com^$popup,3p
@@ -3088,7 +3089,6 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ||camtempel.com/banner/
 ||cdn.citytourgirls.com/static/bn/
 ||cdn.escortdude.com/static/bn/
-||cdn.playwire.com^$domain=filehippo.com
 ||cdn.x1cdn.com^*/banner/
 ||cdn13.com^*/license.$script
 ||cex.io/rb/$3p
@@ -3169,7 +3169,6 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ||membersrule.com/getimg.php$3p
 ||mhcdn.net^*/banner/
 ||mini-jeux.com/jeuday.js$3p
-||msecnd.net^*.gif$domain=jeux.com
 ||mym-db.com/storage/$3p
 ||mynudez.com^$media,script
 ||netu.tv/js/restore_googl.js
@@ -3186,6 +3185,7 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ||pm.gamedistribution.com^
 ||pornme.pm/wrb/
 ||pornspirit.com/logo-$3p
+||prehraj.to^*/banner
 ||prettybigescorts.com/images/$3p
 ||promo.japanhdv.com^
 ||proxy.ads.canalplus-bo.net^
@@ -3364,7 +3364,6 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ||buziol.pl^$popup
 ||ccbill.com/cgi-bin/clicks.cgi?$popup,3p
 ||chaturbate.com/in/?*&tour=$popup,3p
-||domautcr.com/clicki/$popup
 ||g2a.com/r/$popup
 ||google.com/favicon.ico$popup,3p
 ||iqbroker.com/lp/$popup
@@ -3452,7 +3451,6 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ||djelfa.info/logo/
 ||dl-protect.link/assets/$image
 ||echangedeclics.com/files/ban
-||echangedeclics.fr/images/echange
 ||eco-algeria.com/sites/default/files/pub_
 ||editions-humanis.com/Pubs/
 ||egaliteetreconciliation.fr/img/
@@ -4189,7 +4187,6 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ##.pub160x600
 ##.pub300
 ##.pub300250
-##.pub300250R
 ##.pub300_contenu
 ##.pub300x250
 ##.pub336
@@ -4372,7 +4369,6 @@ $stylesheet,3p,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dailyuploads
 ##.video-list-ads
 ##.video_reklama
 ##.view-publicites
-##.wgt-publicite-300-250
 ##.widget-advert
 ##.widget-advert-300-600
 ##.widget-le_guide
@@ -4510,8 +4506,6 @@ madstef.com###idkey1ban
 madstef.com###idkey2ban
 ladepeche.fr,midilibre.fr###immobilier
 walfoot.be###imu
-marketing-professionnel.fr###leader-wrapper
-zdnet.fr###leaderBottom
 zdnet.fr###leaderTop
 agriaffaires.com,bloggif.com,lesoir.be,play3-live.com,topquizz.fr###leaderboard
 tiplanet.org###left_column > .archive:not([id])
@@ -4543,7 +4537,6 @@ e-wok.tv,mp4upload.com###overlay
 gameblog.fr###overlayFnac
 lebonfap.com###page-sexcam--roomlist
 blogspot.com###pageflip
-les-reponses.fr###pann_bas
 saucissonsexe.com###paragraphe
 sante-dz.com###partners-container
 tiplanet.org###partnersWidget
@@ -5172,6 +5165,7 @@ ouedkniss.com##.pg-top.d-print-none:style(height: 0px;)
 @@||hcaptcha.com/1/api.js?render=$script
 @@||hcaptcha.com/captcha/*&host=$subdocument
 @@||hcaptcha.com/captcha/*/hcaptcha.js$script
+@@||static.stormwall.pro/jsav1.3.js$script
 payfit.com#@#.publicity
 casualgame.hange.jp#@#a[href*="/adclick?"]
 newsdig.tbs.co.jp#@#div[data-ad]

@@ -1,5 +1,5 @@
-! Checksum: QI/JkSKQTH50r47Hx2fwgQ
-! Diff-Path: ../patches/18_optimized/18_optimized-s-1796674253-3600.patch
+! Checksum: 87/aeVwx1nC5NTDeDwz8KQ
+! Diff-Path: ../patches/18_optimized/18_optimized-s-1796696011-3600.patch
 ! Title: AdGuard Cookie Notices filter (Optimized)
 ! Description: Blocks cookie notices on web pages.
 ! Version: 2.1.1.42
@@ -24,6 +24,7 @@
 ##.tvcmscookies-notice
 ##main + div[class][style^="--headlineFontFamily:"]
 ##.eu-cookies-bar-cookies-bar-wrap
+##.cokkie_footer_sticky
 ###tripla-cookie-consent
 ##.cookie-consent.is-show
 ###awsccc-sb-ux-c
@@ -31,6 +32,7 @@
 ##.cookieadmin_cookie_modal
 ##.cookieadmin_law_container
 ##div[data-testid="cookies-dialog"]
+###pi_tracking_opt_in_div
 ###name-ga-cookie-accept-bar
 ###cookiescript_injected_wrapper
 ###consent-box-lgpd
@@ -323,7 +325,6 @@
 ###cookie-consent-popup
 ###cookie-consent-wrapper
 ###cookie-container
-###cookie-container2
 ###cookie-content
 ###cookie-control
 ###cookie-dialog
@@ -338,6 +339,7 @@
 ###cookie-info-box
 ###cookie-info-container
 ###cookie-info-layer
+###cookie-inner-wrapper
 ###cookie-law
 ###cookie-law-banner
 ###cookie-law-bar
@@ -532,7 +534,6 @@
 ###cookies_notifier
 ###cookies_policy
 ###cookies_warning
-###cookiesadv
 ###cookiescontainer
 ###cookiescript_injected
 ###cookiesdirective
@@ -672,6 +673,7 @@
 ##.cookie-notification:not(body)
 ##.cookie-notifier
 ##.cookie-notify:not(body):not(html)
+##.cookie-opt-in
 ##.cookie-optin
 ##.cookie-panel:not(body):not(html)
 ##.cookie-permission
@@ -778,6 +780,7 @@
 ##.cookies_notice
 ##.cookiesbar
 ##.cookiesinfo
+##.cookiespolicy
 ##.cookiestrip
 ##.cookietext
 ##.cookiewall:not(body):not(html)
@@ -893,6 +896,7 @@
 ||sp.api.no^
 ||cmp.bonniernews.se^
 ||cdn.sypher.eu/consent/
+/kvkk.cookie.v2.min.js
 ||cookies.nos.nl^
 ||app.termly.io/resource-blocker/
 ||privacy.condenastdigital.com^$third-party
@@ -1159,6 +1163,7 @@
 /cookies-policy/*
 /cookies_bar.js
 /cookies_komunikat.
+/cookies_policy.js
 /Cookies_Pro/*
 /cookiescontrol-
 /cookiesdisclaimer.
@@ -1497,6 +1502,7 @@ walla.co.il##div[aria-label="הודעה על שימוש בעוגיות"]
 raiffeisen.ru##.CookieDialog
 archery.pl###elementor-popup-modal-77
 cubepath.com##.fixed.bottom-0:has(a[href="/policy"])
+waszregion.pl###wr-consent
 perfumeriaonlyone.pl##.awolg-consent-mode
 info.2gis.ru##body > div[class^="wrapper-"][style="opacity: 1; transform: none;"]
 t-j.ru##body > div[aria-live="polite"]:has(> button)
@@ -1539,6 +1545,7 @@ telekom-mail.gr##.cookieModalPlugin
 animed23.com##.d23-cookies
 imageat.com##body > div[class^="fixed bottom-"]:has(a[href^="/privacy-policy"])
 binance.com###cm-banner-sdk
+||ns.pb.pl/js/didomi-sdk.js
 iport.ru##aside[class^="CookieAcceptation-module"]
 gubdaily.ru##.gub-article-politika
 pahe.plus###cookie-pop
@@ -1579,9 +1586,9 @@ scb.ru,nstbrowser.io##.shadow-cookie
 inflact.com##section[class^="CookieConsentBanner"]
 raport.stat.gov.pl###ppOverlay
 gov.pl###cb2-banner
-news5.de###privacyContainer
 karofilm.ru##karo-notifications-list:has(karo-ya-metrics)
 gorbilet.ru###__next > div[class^="css-"]:has(> div[class^="css-"] > a[href="/pages/polzovatelskoe-soglashenie/"])
+eclat.hpplus.jp##.c-cookie-inquiry
 gamesnostalgia.net###gncb
 rj.com###cookiesWarningMessage
 cora.com.br##div[class^="style-module-scss-module__"][class$="__cookies"]
@@ -1617,6 +1624,7 @@ trends.google.com##div[data-trends-cookie-bar]
 top.kion.ru##kion-top-alert
 discovery.com###ltp-dialog
 open-domains.com,panel.fps.ms,eurotoptech.com##section[aria-label="Cookie consent"]
+tech-iq.ru###policy-cookie-note
 diabinfo.de##.cookieconsent-backdrop
 positronica.ru##.swal2-container_cookie
 lovable.dev##section[aria-label="Cookie banner"]
@@ -1632,14 +1640,17 @@ shop.by##.Page__CW
 make.powerautomate.com###cookie-banner-auth-container
 check-internet-stability.com##body > div:has(> div:only-child > #cookieAccept)
 btgpactual.com##btg-privacy-policy
+catho.com.br###lgpd-consent-widget
 youdo.com##div[data-sentry-component="AccessCookies"]
 riamoneytransfer.com##body > div.fixed:has(section[aria-labelledby="consent-banner-title"])
 bitget.com##.dp-cookie-dialog
 onthebeach.co.uk###ccc-notify
 onthebeach.co.uk###ccc-overlay
+pagbank.com.br###lgpd-ps-banner
 barcablaugranes.com,sbnation.com,theverge.com##.duet--navigation--pmc-privacy-banner
 zielonyklub.pl##.zk-cookie-consent
 /cookieconsent/cookieconsent.umd.js$domain=leclerc.rzeszow.pl|leclercdrive.lublin.pl|leclerckatowice24.pl|leclercjaroslaw.pl|zakupy.bydgoszcz.pl|leclerc-online.pl|leclerc24.net.pl|leclerc.com.pl|zakupy-eleclerc.pl|sassc.com.pl
+zenmux.ai##div[class^="CookieConsentManager"]
 moje-karnisze.pl,naostrzu.pl##div[class^="cMonster"]
 profguide.io##.pg-cookie-notify
 wpforms.com###wpconsent-container
@@ -1650,6 +1661,7 @@ play.history.com##div[data-testid="tou-dialog"]
 mystrikingly.com##.eu-cookie-notification-dialog
 byutv.org##.cookie-consent__container
 betboom.ru###__next > div.popup-transition-enter-done:has(a[href="/pages/agreement"])
+academy-med.ru##div[data-name="cookies"]
 xxlgamer.*##.cookie-consest
 reactor.pl##body > div[style^="position: fixed !important; top: 0px !important; left"]
 gazetasp.com.br##.bwgr-lgpd-consent-box
@@ -1668,6 +1680,7 @@ perplexity.ai##body > div:is(.bottom-sm, [class^="bottom-"]):has(> div[data-test
 ||podatki.gov.pl/scripts/zawbi_banner.js
 airbnb.com##div[data-testid="main-cookies-banner-container"]
 globes.co.il###cookiesConfirmDiv
+/ajax/popupcookies.html$domain=bildeleekspert.dk|autoteileprofi.de|piecesauto-pro.fr
 kanopy.com##.gpc-banner
 xhamster46.desi##div[data-role="cookies-modal"]
 booking.uz.gov.ua##.CookiesNotify
@@ -1689,6 +1702,7 @@ ovhcloud.com##.cmp-consent-modal
 baike.baidu.com##div[class^="index_cookieWrapper"]
 arlt.com###cookieNotificationReloaded
 kupibilet.ru##div[class^="CookiesAgreement"]
+||api.kiprotect.com/v1/privacy-managers/$domain=adac-shop.de
 e-hoi.de##.cookiebanner-extend-module
 cloudzy.com###au-consent
 psbank.ru##psb-cookie-widget
@@ -1696,8 +1710,8 @@ tbank.ru##div[aria-label="Баннер согласия использовани
 faphouse.com###cookie-wall-short
 ixbt.games###consent-ru-banner
 zus.pl##body > p-dynamicdialog:has(> div > div[aria-labelledby="cookie-consent-modal"])
-abelohost.com##section[class^="CookiesBarSection-"]
 un-glaciers.org,un-sciences-decade.org,un-cryosphere.org,unesco.org##div[data-once="initCookieBanner"]
+e-glamour.pl##.wpj-modal-overlay
 rybnet.pl,atrakcje.pl,invicta.pl,crist.com.pl###ab-cookiemodule-opc
 5-tv.ru###Zakon
 sobaka.ru###acceptCookiesPopup
@@ -1754,7 +1768,9 @@ bloomberght.com,haberturk.com,de.ifixit.com##div[data-name="ConsentBanner"]
 spravportal.ru###sp-cookie-banner
 ustvnow.com,manoramamax.com##div[class^="acceptCookies_accept_cookies"]
 classification.gov.au##.view-content > div.views-row:has(> div[style] > div.container a[href="https://www.communications.gov.au/privacy-policy#cookie"])
+job.wb.ru##wb-landing-feature-shell > div.modal-content:has(> div.wb-body > a[href^="https://legal.wildberries.ru/"])
 play.aetv.com###tou-container
+chongluadao.vn##._banner_1mcvy_1
 apotekfordeg.no##section[x-init*="showConsentModal"]
 olx.ua##div[data-testid="cookies-overlay__container"]
 makeup.com.ua##.CookieBanner__cookie
@@ -1774,6 +1790,7 @@ sokmarket.com.tr###coonsent-banner
 elecsnet.ru##.container > div.sticky-box:has(> img#idAgreeBlock)
 asa.ru,forabank.ru###js-cnotice-window
 rsb.ru###cookie-fixed-popup
+kk.ru##.kkb-cb
 ib.online.gpb.ru##div[class^="gpb_internet_bank"] > div[role="alert"]:has( > div > p > a[href="https://www.gazprombank.ru/security/#basic-2955731"])
 bynex.io##footer[class^="Footer_footer"] + div[class^="styles_wrapper"]
 absolutbank.ru##section.agreement
@@ -1793,6 +1810,7 @@ lines.coscoshipping.com##.local-cookie-policy-container
 dominternet.ru##.ck-s
 eventfrog.ch,eventfrog.de###tf-modal-container
 dolphinradar.com###global-cookie-consent-banner
+mpsp.mp.br##.mpsp-lgpd-banner
 zscaler.com##.rly-banner
 blogtrottr.com###_bcc_banner
 toho-one.com##.overflow-y-auto.overflow-x-hidden.rounded-t-2xl.z-\[1000\]
@@ -1822,6 +1840,7 @@ manta.net##div[data-test="CookieBottomSheet"]
 tapas.io##.z-cookiePopup
 shop.bmw.ua##.cookies-content
 app.coderabbit.ai##p[class]:has(> a[href="https://coderabbit.ai/privacy-policy"])
+oyakyatirim.com.tr##.vacookie
 bloknot-rostov.ru##div[style^="position: fixed;"][style*="z-index: 1000;"][style*="rgb(240, 238, 233)"]
 smythstoys.com###app-content > .fixed:has(> .modal-backdrop:first-child + div:last-child > div:only-child > div[class*="cookie-footer"])
 oggusto.com##.mainBox > div.fixed.top-0:not([id])
@@ -1883,6 +1902,7 @@ globalsources.com##.top-wrapper-box
 pcbuilds.gg##.d_flex > div.flex-d_column:has(> a[href$="/privacy"])
 oralb.de##.ob-eu-cookie-consent
 cameraprive.com##.is-alert-cookie
+ide.go.jp##.use_cookie_footer
 kyohaku.go.jp###js-consentCookie
 mylife.com##.eula-terms
 beautyplus.com##div[style^="--banner-bg: #F8F9FB; --banner-text-primary: #000000; --banner-text-secondary: rgba(0, 0, 0, 0.6);"] > div[style^="position: fixed; bottom: 24px;"]
@@ -1891,6 +1911,7 @@ hytale.com##.layout__overlays__cookieNotice
 fsplifestyle.com###rootCookie
 ffpri.go.jp###tmp_local_storage
 bakecaincontrii.com##.bottom-fixed.ui-alert
+incrussia.ru##.inc-cookies
 balashiha.ru,mosreg.ru##.metrica-warning
 seibuen-amusement-park.jp##.site-cookie-accept
 rawpixel.com##div[data-test-id="check-cookie-consent"]
@@ -1952,9 +1973,9 @@ leksykon.com.pl,leki.pl###zc-popup-cookies
 ||doesitplay.org/*/cookies.
 nurofen.ru##.banners
 ||cb.rollercoin.com/cookie_widget.min.js
+jobylon.com###jbl_cookie_consent
 darkflash.com##footer + div:has(> div > button)
 ||cdnapp.websitepolicies.net/widgets/cookies/
-xn--80az8a.xn--d1aqf.xn--p1ai##div[class^="_layout__Wrapper-"] > div[class^="_container_"]:has(> div p > span > a[class^="_personalAgreementButton_"])
 cloud4box.com###c4b-cookies-informer
 bootcomp.ru,tehnoyard.ru,buckedup.ru,poleznoo.ru##.cookieagry
 internet-lab.ru###soglasiecookie
@@ -1977,12 +1998,13 @@ loombard.pl,bit-flows.com###cookieConsentWrapper
 steven.com,russkiymir.ru##.cookie-w
 wayfair.ca##div[data-node-id^="BlockBuilderCookiePreference"]
 wolt.com##.ConsentsBannerOverlay
-alohabrowser.app,alohabrowser.com##.cookies-open-modal
+||cookie-consent-tracking-app.codeblocks.sk^
 ideas.lego.com###coookies
 netmarble.com###NMCookieBanner
 biggby.com,kontur.ru##.policy-notification
 ||ccm.merudata.app/assets/*/ccm$domain=lesschwab.com
 police.uk###js-consent-banner
+giga.chat##div[class^="GDPRBanner_"]
 u-tv.ru##.banner-cookie-advertisement
 kant.ru##div[class^="styles_cookiesModal__"]
 koleso.ru##div[class^="BlockCookies_wrapper"]
@@ -1992,6 +2014,7 @@ loescher.it###cookieChoice
 windowslatest.com##.fluentform.fluentform_wrapper_4
 fbk.info##.fixed.bottom-8
 riamo.ru,360.ru##dialog[aria-label="cookie-agreement"]
+av.ru##.av-cookie-banner
 platanitos.com###policy-notice
 zakonyprolidi.cz##.CookiePerm
 flysmartavia.com##.cookies-policy-wrapper
@@ -2005,6 +2028,7 @@ krasnodarmedia.su,rossiya-airlines.ru##.cookies-wrap
 egdata.app##main ~ div.fixed.bottom-4
 pewresearch.org##.prc-privacy-consent-wrapper
 /wp-content/plugins/prc-privacy-consent/build/consent-banner/*$domain=pewresearch.org
+play-asia.com##.ui-dialog:has(> .cookie_popup-dialog)
 ||assets.prod.abebookscdn.com/*/scripts/utilities/global/cookie-consent-util-
 ||assets.prod.abebookscdn.com/*/scripts/utilities/global/AbeCookie-
 ||assets.prod.abebookscdn.com/*/scripts/components/cookieconsentV2-
@@ -2020,6 +2044,7 @@ mercusys.com###mercusys-cookie
 shop.tricolor.ru##.is-dock-cookie-policy
 auth.opera.com##.modal-type-cookie-consent
 megagroup.ru##.mg-site-cookie
+||eon.pl/~/media/Files/CookieWall/
 olimp.bet###snackbar-root
 trip.com##.ibu-cookie-banner
 vitaexpress.ru##.info-processing-personal-data-container
@@ -2046,6 +2071,7 @@ tabletki.ua##.user-agreement-backdrop
 workspace.ru##.footer-cookies-consent
 trtspor.com.tr##div[class^="cookies-info_cookies-info-wrapper__"]
 trt1.com.tr##div[class*="cookies-info-wrapper"]
+tp.edu.sg##.cmp-t-and-c-cookie-bar
 sber.ru##div[data-testid="cookie_banner"]
 angstrem-mebel.ru##.ang-cookie-confirm
 is1c.ru##.cookies-block-wrap
@@ -2056,7 +2082,6 @@ tello.com###footer_overlay:has(> #form_consent)
 irodoricomics.com###ccpa_consent_bar
 fontanka.ru##div[class^="wrapper_"]:has(> div[class^="content_"] > p > a[href*="cookie-policy"])
 ||jottacloud.com/webapp_static/jotta-consent.js
-||banknorwegian.de/*/api/*/spaInitObject/cookieconsent?
 faphouse.com##.manage-cookie-sticky-banner
 ||apollo-news.net/wp-content/plugins/ad-free-subscription/assets/js/ad-free-subscription.js
 okko.tv##div[test-id="content_page"] > div[test-id="toast_list"] div[test-id="toast"]
@@ -2095,7 +2120,6 @@ edmunds.com##.privacy-global-disclaimer
 lightinthebox.com##.cookie-prompt-bg
 shopcider.com##.compliance-cookie-container
 ||kleinanzeigen.de/gdpr/gdpr-consent-management-platform/
-xmtrading.com###js-cookieModal
 temp-mail.io##div[data-qa="cookie-warning"]
 tutu.ru##div[data-ti="disclaimer_wrapper"]
 raiffeisen.ru##.CookieDialog
@@ -2488,6 +2512,7 @@ epay.com##div[style*="opacity:"][style*="position: fixed"][style*="bottom: 0"][c
 armut.com###consentDivCont
 people.andersenlab.com##div[class^="CookiesPolicy_"]
 onliner.by##.consent-app
+gridinsoft.com##.ckConsent
 filen.io##.css-kiphvj
 wizards.com##div[data-fetch-key^="TheCookiePrompt"]
 tv2ostjylland.dk,tvsyd.dk##div[x-data^="cookieNotice"]
@@ -2522,6 +2547,7 @@ canva.com##body > div[style^="z-index:"]:has(p > span > a[href*="cookie"])
 aviasales.com##.s__y2gjNiIS0o1RA_5Ebnkw
 bangkokbank.com##.alert-cookie-consent
 kronoterm.eu,kronoterm.com,kronoterm.de,kronoterm.it##.cookies-pop
+||tiq.espritshop.pl^
 jarcomputers.com##tm-terms-consent
 uber.com##body > div[role="dialog"]:has(> div[class^="css-"] > div[class^="css-"] > p[class^="css-"] > a[href*="cookie-notice"])
 trello.com##div[data-testid="cookies-consent-banner"]
@@ -2952,6 +2978,7 @@ lbcgroup.tv##.WebsiteCookies
 pakt.ru,cagri.com,liga.net##.cookie-toast
 allmusic.com##.cookiePolicyBox
 flutter.dev##.cookie-snack
+kommunarkashop.by,kommunarka.by##.cookies-start
 premier.one##.m-notifications-container
 netology.ru##div[data-testid="cookies-module"]
 konkurent.ua##.popupCookie
@@ -3094,7 +3121,6 @@ encurtador.dev##.politicas-cookies
 lena.lenovo.com##.prompt_Privacy
 koenigsegg.com##section[data-component="n3-cookie-notice"]
 pja.edu.pl,cosmopoland.pl,wellaware.eu##.popup--cookies
-f6.ru###popup--cookie
 fahrplan.oebb.at,reiseauskunft.insa.de##[id^="HFS_CookieHint"]
 youporn.com,redtube.com###cookie_banner_overlay
 thumbzilla.com,tube8.com,youporn.com,redtube.com###cookie_consent_wrapper
@@ -3257,6 +3283,7 @@ regione.lombardia.it##.cdk-overlay-backdrop
 jeugdjournaal.nl,nos.nl###ccm_notification_host
 jpix.ad.jp,smahospital.jp,nipponsteel.com##.p-gdpr
 tokyostarbank.co.jp###floatArea
+jbpo.or.jp###c_policy_wrap
 hostings.info##.pop-up-text-footer
 goout.net##.goout-cookie-overlay
 suzuki.de###privacypopup
@@ -3513,6 +3540,7 @@ moorweghof.de,interdiscount.ch,thewest.com.au,icehousemidtown.com,boldgrid.com,y
 encazip.com##.eHzdtJ
 ||gratis.com/cookiespool/cookie-spool.js
 bithub.pl,fanipogody.pl###cmpButton
+recordmakers.com,ringover.com##.bg-cookie
 1cloudfile.com,koramaup.com,doodrive.com##.uk-position-bottom-right
 gametracker.com###cookieconsent_dialog
 ebarafoods.com##.consent_c
@@ -3569,6 +3597,7 @@ databreachtoday.com,bankinfosecurity.com##.cookies-alert-box-wrapper
 pptvhd36.com###policy_cookie_div
 happytime.com.pl,cicloscorredor.com,figurine-collector.fr,herbolariorosana.com,czasnaherbate.net,mango.pl,dragonbox.de,tvokazje.pl,market2go.it###lgcookieslaw_banner
 gorzow.pl###eKPC_Container
+tusf.org.tr,genckizilay.org.tr##.gdpr-settings
 sekretariat.librus.pl##.skr-cookieBox
 rmf24.pl,rmfclassic.pl,rmfmaxx.pl,rmf.fm,rmfmaxxx.pl###gr-consent-layer-area
 sonic-world.ru,apator.com,airchina.com.cn,volvocars-partner.pl,stalirov.lawyer,billetter.drammensbadet.no,subtleartmovie.com,contexto.io,twojpsycholog.pl##div[class^="cookies_"]
@@ -3579,6 +3608,7 @@ murapol.pl##body .cookie-box-overlay
 wargm.ru##.cookies_warning
 teamgullit.com,kritikos-sm.gr##section[class^="CookieBar_"]
 mylust.com,anysex.com,xgroovy.com##.cookie_warn
+sell.amazon.*,satis.amazon.com.tr###cookie-consent-window
 mrdiy.*,dedeman.ro##.cookie-bar-wrap
 ticketstour.ru##.using-cookies
 hostelzachodni.pl,hunter.io,pkspolonus.pl###cookies-management
@@ -3956,6 +3986,7 @@ cian.ru##div[data-name="CookiesNotification"]
 hertz.*##div[id^="light-box-"]
 ||asus.com/js/*/alert-info.js
 ag.mos.ru,eapteka.ru##.cookie-informer
+eplaque.fr,freemaths.fr,inclusiscore.org,topchretien.com###rgpd
 zoomtventertainment.com##div[class^="GdprCSS-container-"]
 kartalhaber.com##div[style^="position:fixed; left:0; right:0; bottom:0; background-color:"]
 petalmail.com###bannerBox
@@ -4116,6 +4147,7 @@ stoffmeile.de,stoff4you.de###dxCookieConsentContainer
 microcenter.com###PnlPrivacyAlert
 detector404.com,detector404.by,detector404.kz,detector404.ru,detector404.*,dallasinnovates.com,morphio.ai###acceptance
 cel.ro,domo.ro##.gdprNotice
+kramp.com###cookiewall-modal
 bikemap.net,atlasvpn.com##div[class^="cookie-consent_"]
 rotary.de###checkCookieOkBox
 brose.com###bbcdBanner
@@ -4186,6 +4218,7 @@ beckmann-kg.de,kraemer.de###consentLayer
 mapanfz.pl,hellobetter.de,lbv.de###cc-container
 ||brabus.com/_Resources/Static/Packages/Wysiwyg*CookieHandling/
 dinmedia.de,beuth.de##.bwr-cookie
+pccwglobal.com,consoleconnect.com###cc-overlay
 emclient.com###emcCookieNotification
 bittorrent.com,utorrent.com##.consent-banner-container
 emisja.weszlo.com,emiteo.pl##.cookies__div--div-overlay
@@ -4419,6 +4452,7 @@ estadao.com.br##.lgpd-modal-content
 epravda.com.ua,pravda.com.ua###checkUPcookies
 kinoheld.de##div[class^="flex items-center justify-center"][style="z-index: 9999;"]
 kinoheld.de##div[class$="transition-opacity"][style="z-index: 9000;"]
+castlepeak.ru,press-club.pro,digitalangel.ru,goyabu.to,icanw.org,animesgames.net,animesdigital.org,pornpros.com,1ps.ru,meusanimes.net,mangatube.site,elektrotresen.de,pharmacosmetica.ru,2whois.ru,vendedores.mercadolivre.com.br###disclaimer
 interlak-expo.ru,expocentr.ru,prostudio.ru,sviaz-expo.ru##.cookie-attention
 tetsudo.com###footer-gdpr-box
 pusher.com##div[class*="CookiesConsent"][class*="Container-"]
@@ -4547,6 +4581,7 @@ nonkyc.io,pixers.com.tr,iauto.lv,visitgdansk.com,jestemzgdanska.pl,kartamundurow
 jestemzgdanska.pl###cookieConsentButton
 tutu.ru,tutu.travel##.style__disclaimer
 cifraclub.com.br###js-cookie-policy
+biologianet.com,futebolinterior.com.br,colegioweb.com.br,preparaenem.com,portugues.com.br,folha.com.br,mundoconectado.com.br,adrenaline.com.br,uol.com.br##.banner-lgpd-consent-container
 schapfenmuehle.de,ms-klinik.de,mittwald.de,pdfforge.org##div[class^="gdpr-cookieconsent-"]
 dongfeng-global.com,hongqi-auto.com,zaochnik.com##.agree
 discordsunucu.com,telegramgruplari.com,rumbletalk.com,telegramchannels.me###accept-cookies
@@ -4578,6 +4613,7 @@ shopvote.de,lehmanns.de,hochzeits-location.info,quackr.io##.cc_dialog
 louie.com.br,devmedia.com.br,jacotei.com.br##.termos-politica
 zoom.com.br,buscape.com.br##div[class^="PrivacyPolicy"]
 rapidtables.org,rapidtables.com##body > #banner
+campuspoint.de,byggahus.se,spdyn.de,moneymeets.com,osma-aufzuege.de,uni-hamburg.de,infobyip.com,webqc.org###cookie-consent-dialog
 ovh.es,ovhtelecom.fr,ovh.de,ovhcloud.com,ovh.com###tc_priv_CustomOverlay
 hoyolab.com,hoyoverse.com,mihoyo.com##.mihoyo-cookie-tips
 4game.com##section[class^="fcw-wrap"]
@@ -4647,12 +4683,12 @@ szukajwarchiwach.gov.pl,login.e-dowod.gov.pl,shop.donki.com,ifsamerkezi.com,ingh
 bazg.admin.ch,viewstats.com,vgchartz.com,video.foxbusiness.com##.notification-banner
 magzter.com##.cookies__notification
 editor.p5js.org,solarisbank.com,risingstack.com##div[class^="CookieConsent__"]
+jpsearch.go.jp,rtl.hr###gdpr-modal
 denmulderboomteelt.com,tproger.ru###cookie-notice-wrapper
 103.by,103.ua,relax.by##.CookiesNotification
 singtel.com##.ux-consent-banner
 instructables.com##.adsk-gdpr-footer-wrapper
 account.bhvr.com,advancedsciencenews.com,bitwarden.com##.osano-cm-window
-expatsportugal.com###uof_cookie_notice
 ctwant.com##.m-GDPR
 anime-odcinki.pl###moove_gdpr_save_popup_settings_button
 zismo.biz###Cookie_message
@@ -4930,7 +4966,6 @@ weheartit.com,vkusvill.ru##.js-cookie-warning
 sharp.com.tr,sharp.hu##.js-cookielayer
 warhead.su##.notice--wide
 guideautoweb.com##.notification[data-nots-uid="gdpr-guideauto"]
-viarail.ca##.opened-cookie-alert
 mnb.hu##.popupDialog
 webatic.com##.ppa-notice
 inquirer.net##.qni-cookmsg
@@ -4979,6 +5014,7 @@ telefonnyjdovidnyk.com.ua,gyorietokc.hu,wemgehoert.de###cookie-line
 happyroms.com,apkrabi.com,modcombo.com,badatiapk.com,loreapk.com,apktodo.io,modfyp.com,techbigs.com,news-medical.net,dna-launcher.apkrabi.com###cookie-notice-bar
 minecraft-statistic.net###cookie-privacy-info
 favi.sk,favi.ro,favi.hu,favi.hr,favi.it,favi.se,favi.co.uk,favi.bg,favi.gr,favi.si,favi.cz,faphouse.com,budgetthuis.nl###cookie-wall
+nvidia.com,otomobilir.com,dagiunderwear.com,vesti-ua.net,dagi.com.tr,cmwltd.co.uk,vidobu.com,kockariyerim.com,bebekodam.com,sleepy.com.tr,investors.atlassian.com,kocakademi.com,foxpost.hu,sport1tv.cz,sport1tv.hu###cookieAcceptBar
 velonest.com,tenmedia.de,flightaware.com###cookieDisclaimerContainer
 kaup24.ee,gamer.hu###cookie_block
 oasisinet.com,abuseipdb.com,paulaner.de,gowork.pl,hitpaw.com,tenorshare.com,miuios.cz,ascii-code.com,htmlsymbols.xyz,dietotenhosen.de,cambio16.com,hacker-pschorr.com,gamersglobal.de,spinninrecords.com,operamusica.com,splashdamage.com###cookies-eu-banner
@@ -5684,6 +5720,8 @@ dkms.org.uk,dkms.de#@#.cookie-banner:not(body):not(html)
 nbcb.sk#@##cookie-notice
 @@||consent.cookiebot.com/uc.js$domain=itsnicethat.com
 valtiolle.fi#@##cookie-dialog
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=nove.tv
+@@||cdn.cookielaw.org/consent/*.json$domain=nove.tv
 nove.tv#@##onetrust-consent-sdk
 rtvi.com#@#.cookie-banner:not(body):not(html)
 @@||cdn.cookielaw.org/consent/*.json$domain=fnac.com
@@ -5830,6 +5868,8 @@ focusme.com,one.com.mt#@#.cli-popupbar-overlay
 @@||cdn.cookielaw.org/consent/$domain=nypost.com
 @@||cdn.cookielaw.org/logos/$domain=nypost.com
 ukrinform.jp,ukrinform.net,ukrinform.ua#@##cookie-banner
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=tntsports.co.uk
+@@||cdn.cookielaw.org/consent/*.json$domain=tntsports.co.uk
 tntsports.co.uk#@##onetrust-consent-sdk
 kakto.pl#@#.cookie-message:not(html):not(body)
 fightmode.tv#@#.ck-banner
@@ -5846,7 +5886,6 @@ openrouter.ai#@#.bottom-0.fixed
 @@||sdk.privacy-center.org/*/loader.js$domain=netzwelt.de
 @@||sdk.privacy-center.org/sdk/$domain=netzwelt.de
 @@||cdn.cookielaw.org/consent/*.json$domain=realsimple.com
-@@||reishunger.de/build/assets/cookieConsent-$domain=reishunger.de
 ettoday.net#@#amp-consent
 @@||onetrust.com/scripttemplates/otSDKStub.js$domain=asda.com
 @@||onetrust.com/consent/$domain=asda.com
@@ -5928,6 +5967,7 @@ papagena-shop.comfortticket.de#@##cookieDisclaimer
 @@||shop.koelln.de/static/*/frontend/MyWebconcept/gv_koelln/de_DE/Amasty_GdprFrontendUi
 racer.com#@##termly-code-snippet-support
 @@||app.termly.io/resource-blocker/$domain=racer.com
+@@||consent.cookiebot.com/uc.js$domain=agrieuro.com
 ib.eplus.jp#@##cookie_gdpr
 miastokolobrzeg.pl#@#.cc-window[aria-label="cookieconsent"]
 miastokolobrzeg.pl#@#.cc-floating
@@ -5970,7 +6010,6 @@ fortune.com#@##onetrust-consent-sdk
 @@||consent.cookiebot.com/uc.js$domain=shure.com
 @@||cdn.cookielaw.org/consent/*.json$domain=olympics.com
 oncf-voyages.ma#@#.cookieContainer
-@@||hoyabit.com/static/CookieConsent-*.js$domain=hoyabit.com
 @@||delivery.consentmanager.net^$domain=smarketer.shopping
 @@||cmp.usercentrics.eu^$domain=emma-matratze.de
 @@||cdn.cookielaw.org/consent/$domain=ups.com
@@ -6051,7 +6090,6 @@ baur.eu#@#.cookie-consent-content
 @@||sdk.privacy-center.org/*/loader.js$domain=orange.fr
 @@||sdk.privacy-center.org/sdk/$domain=orange.fr
 @@||cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js$domain=supla.fi
-@@||cdn.privacy-mgmt.com/mms/v2/get_site_data$domain=supla.fi
 @@||cdn.privacy-mgmt.com^$domain=transfermarkt.com.tr
 @@||cdn.cookielaw.org/consent/$domain=ryobitools.eu
 @@||web.cmp.usercentrics.eu/ui/$domain=sporteurope.tv,script
@@ -6078,6 +6116,8 @@ newyorkpizza.nl#@#.cookie-banner:not(body):not(html)
 @@||a.delivery.consentmanager.net/delivery/cmp.php$domain=queer.de
 @@||sdk.privacy-center.org/loader.js$domain=levante-emv.com|informacion.es|laprovincia.es|laopiniondezamora.es
 @@||sdk.privacy-center.org/sdk/$domain=levante-emv.com|informacion.es|laprovincia.es|laopiniondezamora.es
+@@||sdk.privacy-center.org*/loader.js$domain=hbvl.be
+@@||sdk.privacy-center.org/sdk/$domain=hbvl.be
 user.huami.com#@#.gdpr-container:not(#style_important)
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=outdoorsy.com
 @@||geolocation.onetrust.com/cookieconsentpub/$domain=rte.ie
@@ -7828,7 +7868,6 @@ ratp.fr#@##tarteaucitronAlertBig
 !+ PLATFORM(ios, ext_android_cb)
 empik.com#@#.cookies-accept
 marmaray.gov.tr#@##cookie-law-info-bar
-@@||iubenda.mgr.consensu.org/bridge/*$domain=video.lastampa.it
 @@||api.usercentrics.eu/tcfac/acp.json$domain=joyn.de
 @@||api.usercentrics.eu/settings/*/latest/*.json$domain=wetter.com|joyn.de|stromseite.de
 @@||api.usercentrics.eu/gvl/*.json$domain=joyn.de
