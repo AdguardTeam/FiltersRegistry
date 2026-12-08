@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.8",
-			"timeUpdated": "2026-12-08T11:07:42+0000",
+			"version": "2.5.10.9",
+			"timeUpdated": "2026-12-08T12:10:49+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -594,8 +594,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/13_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.70.56",
-			"timeUpdated": "2026-12-08T10:08:48+0000",
+			"version": "2.0.70.57",
+			"timeUpdated": "2026-12-08T12:11:29+0000",
 			"deprecated": false,
 			"languages": [
 				"tr"
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.89.20",
-			"timeUpdated": "2026-12-08T11:08:44+0000",
+			"version": "2.2.89.21",
+			"timeUpdated": "2026-12-08T12:11:36+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -707,8 +707,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/18_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.1.46",
-			"timeUpdated": "2026-12-08T10:09:01+0000",
+			"version": "2.1.1.47",
+			"timeUpdated": "2026-12-08T12:11:44+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -863,8 +863,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/26_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.0.31",
-			"timeUpdated": "2026-11-24T16:10:08+0000",
+			"version": "2.0.0.32",
+			"timeUpdated": "2026-12-08T12:11:52+0000",
 			"deprecated": false,
 			"languages": [
 				"it"
