@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.6",
-			"timeUpdated": "2026-12-08T09:09:35+0000",
+			"version": "2.5.10.7",
+			"timeUpdated": "2026-12-08T10:08:10+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/4_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.36.29",
-			"timeUpdated": "2026-12-08T09:10:07+0000",
+			"version": "2.1.36.30",
+			"timeUpdated": "2026-12-08T10:08:38+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -594,8 +594,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/13_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.70.55",
-			"timeUpdated": "2026-12-08T08:10:50+0000",
+			"version": "2.0.70.56",
+			"timeUpdated": "2026-12-08T10:08:48+0000",
 			"deprecated": false,
 			"languages": [
 				"tr"
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.89.18",
-			"timeUpdated": "2026-12-08T09:10:39+0000",
+			"version": "2.2.89.19",
+			"timeUpdated": "2026-12-08T10:08:55+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -707,8 +707,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/18_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.1.45",
-			"timeUpdated": "2026-12-08T09:10:49+0000",
+			"version": "2.1.1.46",
+			"timeUpdated": "2026-12-08T10:09:01+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -751,8 +751,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/20_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.34.86",
-			"timeUpdated": "2026-12-08T08:11:13+0000",
+			"version": "2.0.34.87",
+			"timeUpdated": "2026-12-08T10:09:03+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
