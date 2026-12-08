@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.18",
-			"timeUpdated": "2026-12-08T21:07:05+0000",
+			"version": "2.5.10.19",
+			"timeUpdated": "2026-12-08T22:07:12+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
