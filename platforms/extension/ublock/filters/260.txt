@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: iHysf+4J6bsXM0PyZ6MDwQ
-! Diff-Path: ../patches/260/260-s-1796675879-14400.patch
+! Checksum: AqS/n76V0hINFQCpd2TPxA
+! Diff-Path: ../patches/260/260-s-1796690944-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.75
-! TimeUpdated: 2026-12-07T20:36:05+00:00
+! Version: 2.0.3.76
+! TimeUpdated: 2026-12-08T00:47:28+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -689,6 +689,11 @@ platform.claude.com##.ikp-ai-search-input-group > [data-part="view_toggle"]
 ! -- https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals
 ! Markdown dropdown menu - Chat in Claude.ai
 platform.claude.com##[role="menu"][data-side="bottom"] [role="menuitem"]:has([data-cds="Spark"])
+! === Cloudflare Dashboard ===
+! Header - Ask AI
+dash.cloudflare.com##[data-sentry-component="AskAIButton"]
+! Agent setup ad
+dash.cloudflare.com##div[data-sentry-component="CopyPromptButtonInner"]
 ! === CodeAI ===
 ! -- https://code.org/en-US
 ! Navbar - Hour of AI
@@ -1620,6 +1625,13 @@ gitlab.com##[data-testid="whats-new-article-toggle"]:contains(GitLab Duo):upward
 ! -- https://gitlab.com/ (Group/Project issue pages - logged in) (no longer used?)
 ! "View summarize" button
 gitlab.com##.btn:has(> svg[data-testid="tanuki-ai-icon"])
+! -- https://docs.gitlab.com/topics/set_up_organization/
+! Markdown copy button
+! * Remove "Copy for LLM"
+docs.gitlab.com##.copy-for-llm > div > button.gl-grow
+docs.gitlab.com##.copy-for-llm [data-testid="base-dropdown-toggle"]:style(border-radius: 8px !important; padding: 0px !important)
+! * Dropdown contents
+docs.gitlab.com##[data-testid="disclosure-content"] > .gl-border-t-dropdown-divider:has([href^="https://claude.ai/new?q="])
 ! === GitShare ===
 ! Header - Artifacts
 gitshare.me##nav > [href="/artifacts"]
