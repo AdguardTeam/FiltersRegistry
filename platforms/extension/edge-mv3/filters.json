@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.12",
-			"timeUpdated": "2026-12-08T15:07:44+0000",
+			"version": "2.5.10.13",
+			"timeUpdated": "2026-12-08T16:09:09+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.17.30",
-			"timeUpdated": "2026-12-08T15:08:06+0000",
+			"version": "2.1.17.31",
+			"timeUpdated": "2026-12-08T16:09:36+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -476,8 +476,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/7.txt",
 			"trustLevel": "full",
-			"version": "2.0.79.8",
-			"timeUpdated": "2026-12-08T14:08:29+0000",
+			"version": "2.0.79.9",
+			"timeUpdated": "2026-12-08T16:09:46+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
