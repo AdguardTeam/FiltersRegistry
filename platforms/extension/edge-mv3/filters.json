@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.52",
-			"timeUpdated": "2026-12-08T04:34:59+0000",
+			"version": "2.2.2.53",
+			"timeUpdated": "2026-12-08T08:35:22+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.52",
-			"timeUpdated": "2026-12-08T04:35:01+0000",
+			"version": "2.2.2.53",
+			"timeUpdated": "2026-12-08T08:35:23+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1168,8 +1168,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 			"trustLevel": "high",
-			"version": "2.0.47.27",
-			"timeUpdated": "2026-12-08T04:35:27+0000",
+			"version": "2.0.47.28",
+			"timeUpdated": "2026-12-08T08:35:43+0000",
 			"deprecated": false,
 			"languages": [
 				"vi"
@@ -1283,8 +1283,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.42",
-			"timeUpdated": "2026-12-05T00:47:56+0000",
+			"version": "2.0.26.43",
+			"timeUpdated": "2026-12-08T08:35:49+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1360,8 +1360,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.3",
-			"timeUpdated": "2026-12-07T08:38:47+0000",
+			"version": "2.0.26.4",
+			"timeUpdated": "2026-12-08T08:35:59+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.95.83",
-			"timeUpdated": "2026-12-08T04:35:54+0000",
+			"version": "2.0.95.84",
+			"timeUpdated": "2026-12-08T08:36:07+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.69",
-			"timeUpdated": "2026-12-07T08:38:59+0000",
+			"version": "2.0.9.70",
+			"timeUpdated": "2026-12-08T08:36:09+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
