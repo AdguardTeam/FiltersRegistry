@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: PwhiF5MckUcwU8qa3k3SEg
-! Diff-Path: ../patches/260/260-s-1796704677-14400.patch
+! Checksum: D3MPWdQokFD6cbwTtokQKQ
+! Diff-Path: ../patches/260/260-s-1796747861-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.77
-! TimeUpdated: 2026-12-08T04:35:59+00:00
+! Version: 2.0.3.78
+! TimeUpdated: 2026-12-08T16:35:25+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -2024,10 +2024,12 @@ www.google.*##.HoXidc
 www.google.*##.ECfIkf
 www.google.*##.FyY3Xc.vxrFsc
 ! Remove AI hyperlinks from Google Doodle Logos
+! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/61
 ! * Desktop
 ! * Mobile
 ! * Mobile search results page
 ! Search bar - Revert AI tools plus icon (+) to magnifying glass
+! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/161
 ! * Desktop
 www.google.*##[action="/search"] .XCTQH:has(.G4cWGb.z1asCe):style(pointer-events: none !important)
 www.google.*##[action="/search"] .XCTQH .G4cWGb.z1asCe:style(height: 20px !important; line-height: 20px !important; width: 20px !important)
@@ -2041,6 +2043,7 @@ www.google.*##[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] 
 ! * Desktop, appears after typing in search bar
 www.google.*##.pUM3Jb
 ! * Mobile
+!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/303
 www.google.*##.xOchs
 www.google.*##button.EX3c2d.Cq58Jd:has([d^="M740-560q-6,0-8-6q-16-61-60"])
 ! Search bar - "AI Mode" button
@@ -2051,6 +2054,7 @@ www.google.*##.plR5qb:not(.VzUPFe.Sw4CSc.PHjFye)
 www.google.*##.plR5qb.VzUPFe.Sw4CSc .bvUkz:style(animation: none !important)
 ! Search bar - Autocomplete suggestions
 ! * JSONPath v2 compatible
+! * https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/102
 www.google.*##+js(json-edit, $..[?@.zp.udm=="50"])
 www.google.*##+js(json-edit, $..[?@[?@.zf==86]])
 ! * Backup cosmetic filter for mobile
@@ -2087,13 +2091,15 @@ www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms]):has(#oFNiHe:empt
 ! * Blank space when in middle of search results (Ex: https://www.google.com/search?q=stevo%27s+genai+blocklist)
 www.google.*##.ULSxyf:has(> .MjjYud > .SePcAf[data-tma="80"] [data-attnms])
 ! * Fix conflict with laylavish's AI blocklist
-!   See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/52
+!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/52
 www.google.com#@#.YzCcne:remove()
 ! Web Guide
 ! * Only applies if Web Guide is enabled in Google Labs
 www.google.*##.oGdvd
 ! Transient "AI Mode experience" promo dialog for Google app (mobile)
 www.google.*##body > div > [role="dialog"][aria-describedby="promo_desc_id"]
+! - AI Mode sidebar
+!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/332
 ! Sidebar (closed) - New thread button
 ! * 2 filters for before & after page load
 www.google.*##button[data-lhsb="new"]
@@ -2105,15 +2111,20 @@ www.google.*###aim-lhs-panel-threads-view-container
 ! Sidebar - Settings (AI mode public links/Media watermarking)
 www.google.*##[data-value="manage_public_links"]
 www.google.*##[data-value="gen_ai_media_watermarking"]
+! Hide sidebar on homepage since we don't need the Google logo homepage link.
+www.google.*##html:has(#hplogo) .O1wTmf:style(display: none !important; transition: none !important)
+www.google.*##html:has(#hplogo):has(.O1wTmf) .plsC5e:style(margin-left: 0px !important; transition: none !important)
 ! -- https://www.google.com/search?q=caine
 ! AI Overview header logo
 ! Non-AI pieces like images can stay, but use :has() to make sure the actual AI element is something we caught in other filters
 ! * Desktop
 !   TODO: Trusted filter to move ⋮ menu down and remove empty space
+!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/276
 www.google.*###rcnt:has([data-attnms]) .Ws2DOe .Y2jOfb
 ! * Mobile
 www.google.com##.MjjYud:has(+ .MjjYud [data-attnms]) [data-prvwid="HEADER"] > .Ws2DOe
 ! "Things to know" and "People also ask" sections
+! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/30
 ! * First filter hides list items, .cUnQKe hides header if all items are AI, .ULSxyf hides extra space if needed
 ! * Extra sanity checks on child elements of .ULSxyf to avoid overfiltering. (Example: https://www.google.com/search?q=world+cup+standing)
 ! * Adapted from this thread (https://www.reddit.com/r/uBlockOrigin/comments/1u2k877/hiding_googles_things_to_know_section_if_all/)
