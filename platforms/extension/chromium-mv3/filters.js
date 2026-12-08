@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.17",
-			"timeUpdated": "2026-12-08T20:08:09+0000",
+			"version": "2.5.10.18",
+			"timeUpdated": "2026-12-08T21:07:05+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
