@@ -9,9 +9,9 @@
  * It is empty today, so platform output matches the compiler defaults exactly.
  *
  * When a platform needs different handling:
- * - add an entry with only the fields you want to change;
- * - explain why in a comment and link the upstream issue;
- * - delete the entry once the compiler ships the fix.
+ * 1. add an entry with only the fields you want to change;
+ * 2. explain why in a comment and link the upstream issue;
+ * 3. delete the entry once the compiler ships the fix.
  *
  * Do not paste the compiler's full configuration here. A copy goes stale, and it
  * stops being obvious which differences are ours on purpose. The field reference
