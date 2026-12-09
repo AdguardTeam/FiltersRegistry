@@ -1,7 +1,10 @@
 import {
     describe, it, expect, afterEach,
 } from 'vitest';
-import { execFileSync, spawnSync } from 'child_process';
+import {
+    execFileSync, spawnSync, type SpawnSyncOptionsWithStringEncoding, type SpawnSyncReturns,
+} from 'child_process';
+import { createRequire } from 'module';
 import fs from 'fs/promises';
 import os from 'os';
 import path from 'path';
@@ -41,7 +44,20 @@ const TAIL_COMMITS: FixtureCommit[] = [
 const testsDir = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(testsDir, '..', '..', '..');
 const compressModulePath = path.join(projectRoot, 'scripts', 'repository', 'compress.ts');
-const tsxBinaryPath = path.join(projectRoot, 'node_modules', '.bin', 'tsx');
+const tsxCliPath = createRequire(import.meta.url).resolve('tsx/cli');
+
+/**
+ * Runs the tsx CLI through the current Node binary, because `node_modules/.bin/tsx`
+ * is a shell script that Windows cannot spawn directly.
+ *
+ * @param args - Arguments passed to tsx.
+ * @param options - Options passed to `spawnSync`.
+ * @returns The `spawnSync` result.
+ */
+const runTsx = (
+    args: string[],
+    options: SpawnSyncOptionsWithStringEncoding,
+): SpawnSyncReturns<string> => spawnSync(process.execPath, [tsxCliPath, ...args], options);
 
 interface TestRepository {
     dir: string;
@@ -333,7 +349,7 @@ describe('compress', () => {
         await expect(compress({ commitsToKeep: 1, cwd: dir })).rejects.toThrow(/master branch/i);
     });
 
-    it('rejects a missing git-filter-repo', async () => {
+    it.skipIf(process.platform === 'win32')('rejects a missing git-filter-repo', async () => {
         const repo = await createTestRepository();
         const binDir = await makeTempDir('compress-bin-');
         const realGit = execFileSync('which', ['git'], { encoding: 'utf8' }).trim();
@@ -395,7 +411,7 @@ describe('compress', () => {
         const entryPath = path.join(dir, 'entry.ts');
         await fs.writeFile(entryPath, `import ${JSON.stringify(compressModulePath)};\n`, 'utf8');
 
-        const result = spawnSync(tsxBinaryPath, [entryPath], { cwd: dir, encoding: 'utf8' });
+        const result = runTsx([entryPath], { cwd: dir, encoding: 'utf8' });
 
         expect(result.status).toBe(0);
     });
@@ -404,7 +420,7 @@ describe('compress', () => {
         const dir = await makeTempDir('compress-eval-');
         const evaluated = `import(${JSON.stringify(compressModulePath)}).then(() => console.log('imported'));`;
 
-        const result = spawnSync(tsxBinaryPath, ['-e', evaluated], { cwd: dir, encoding: 'utf8' });
+        const result = runTsx(['-e', evaluated], { cwd: dir, encoding: 'utf8' });
 
         expect(result.status).toBe(0);
         expect(result.stdout).toContain('imported');
@@ -416,7 +432,7 @@ describe('compress', () => {
         const linkPath = path.join(linkDir, 'compress.ts');
         await fs.symlink(compressModulePath, linkPath);
 
-        const result = spawnSync(tsxBinaryPath, [linkPath, String(repo.commitsToKeep)], {
+        const result = runTsx([linkPath, String(repo.commitsToKeep)], {
             cwd: repo.dir,
             encoding: 'utf8',
         });
@@ -428,7 +444,7 @@ describe('compress', () => {
     it('exits with code 1 when commitsToKeep is invalid', async () => {
         const repo = await createTestRepository();
 
-        const result = spawnSync(tsxBinaryPath, [compressModulePath, '0'], { cwd: repo.dir, encoding: 'utf8' });
+        const result = runTsx([compressModulePath, '0'], { cwd: repo.dir, encoding: 'utf8' });
 
         expect(result.status).toBe(1);
         expect(result.stderr).toContain('commitsToKeep must be a positive integer');
@@ -437,7 +453,7 @@ describe('compress', () => {
     it.skipIf(!filterRepoAvailable)('prints the old head and the new head', async () => {
         const repo = await createTestRepository();
 
-        const result = spawnSync(tsxBinaryPath, [compressModulePath, String(repo.commitsToKeep)], {
+        const result = runTsx([compressModulePath, String(repo.commitsToKeep)], {
             cwd: repo.dir,
             encoding: 'utf8',
         });
