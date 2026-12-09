@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: t69WcJSI5ms/8TMz/Q2ROQ
-! Diff-Path: ../patches/2/2-s-1796807736-3600.patch
+! Checksum: aIvTnHIplvN6jxmwJ5U+1Q
+! Diff-Path: ../patches/2/2-s-1796811160-3600.patch
 ! Title: AdGuard Base filter + EasyList
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.10.30
-! TimeUpdated: 2026-12-09T09:10:45+00:00
+! Version: 2.5.10.31
+! TimeUpdated: 2026-12-09T10:09:19+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -43076,7 +43076,7 @@ m.youtube.com,youtubekids.com,youtube-nocookie.com##+js(json-prune, playerRespon
 www.youtube.com##+js(adjust-setTimeout, [native code], 17000, 0.001)
 ! Fix ads with a specific Google account and for case when JSON.stringify is not writable
 ! Some platforms cannot download the new JS rules, so we need to keep the previous rules for them and disable them for other platforms
-! TODO: Remove the exceptions and rules above once all platforms include the new rules
+! TODO: Remove the exceptions and rules below once all platforms include the corresponding rules
 ! Updated rules
 ! Fix fake buffering on the initial load
 ! Fix ads on https://www.youtube.com/shorts/
@@ -43215,6 +43215,9 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+||namepros.com/js/npts/npads/
+||namepros.com/js/np/advertising.js
+namepros.com##a[href][target="_blank"][id^="_xfUid-"]
 crackrelease.com##.elementor-widget-crui-ad-slot
 crackrelease.com##.inline-single-ad
 ||cdn.peacocktv.com/mm/master.psf
@@ -43225,12 +43228,6 @@ macosicons.com##.bsa-banner-ad
 macosicons.com##.bsa-sticky-wrapper
 goal.com##.fco-venue-widget.fco-third-party-iframe
 ||stay22.com/embed/gm?$3p
-kaa.lt###page-ad-shield
-kaa.lt###ad-player-cover
-||kaa.lt/csc/nxtraw.js
-||krussdomi.com/boom.html
-||krussdomi.com/kboom.html
-||worker.kaa.lt/cat
 ||gasakcdn.pages.dev/dust.js
 ||abratec.com.br/core/ads.js
 spanishdict.com##div[data-testid="headwordAndQuickdefContainer"] > div[class]:has(> div#sdICVPrimisVideoAdContainer > div.video-ad)
@@ -60389,7 +60386,7 @@ myanimelist.net##.amazon-ads
 readms.net##.msa
 cyclingnews.com##.dfp-plugin-advert
 cyclingnews.com##.global-banner
-theoutline.com##div[data-campaign]
+namepros.com,theoutline.com##div[data-campaign]
 ||porndoe.com/misc^$3p
 cinemablend.com##.ads_slot
 myfreeppt.com##.entry-content > div[style^="float: right; padding:"]
@@ -64812,12 +64809,18 @@ wthr.com,13wmaz.com,ktvb.com,whas11.com,king5.com,wnep.com,firstcoastnews.com,wt
 9news.com,myfoxzone.com,wtol.com,5newsonline.com,fox61.com,wqad.com,fox43.com,10tv.com,localmemphis.com,newswest9.com,weareiowa.com,krem.com,kcentv.com,cbs19.tv,kiiitv.com,12newsnow.com,cbs8.com,kvue.com,wbir.com,wltx.com,wgrz.com,newscentermaine.com,whas11.com,ktvb.com,13wmaz.com,firstcoastnews.com,wnep.com,wtsp.com,wfaa.com,kgw.com,king5.com,wcnc.com,kens5.com,ksdk.com,khou.com,wusa9.com,abc10.com,wwltv.com,11alive.com,wfmynews2.com,thv11.com,wkyc.com,wzzm13.com,kare11.com,13newsnow.com,12news.com##div[data-module="just-a-pinch"]
 !
 ! KickAssAnime
+kaa.lt###page-ad-shield
+kaa.lt###ad-player-cover
+||kaa.lt/csc/nxtraw.js
+||krussdomi.com/boom.html
+||krussdomi.com/kboom.html
+||worker.kaa.lt/cat
 /300x250*.html|$subdocument,domain=kaa.lt|kaa.*
 /_nuxt/*.js?$script,domain=kaa.lt|kaa.*
 kaa.lt,kaa.*##+js(abort-on-stack-trace, open, attemptPopup)
 kaa.lt,kaa.*##.v-list > a.romantic-highlight
 kaa.lt,kaa.*###premium-swipey-bar
-kaa.lt,kaa.*##.row > div[class^="col-"]:has(> div.show-item > div[class*="native-ad"])
+kaa.lt,kaa.*##.row > div[class^="col-"]:has(> div.show-item > div.poster-frame-card)
 kaa.lt,kaa.*##.row > div[class^="col"] > div.text-center:has(> div.hide-button)
 !
 ! fulltv
@@ -94929,6 +94932,7 @@ browsershots.org#@#.advert_area
 ||bvmcdn.net^
 ||bvnfvpxegkfhj.site^
 ||bvnswoiconvxd.site^
+||bvot9hruq9h2i39gi35h35hk.cfd^
 ||bvpicpsbasens.site^
 ||bvryckykikvhh.website^
 ||bvtpk.com^
@@ -95429,6 +95433,7 @@ browsershots.org#@#.advert_area
 ||casumoaffiliates.com^
 ||casyttqicyhpk.online^
 ||caszcevcyt.in^
+||catalanpealed.rest^
 ||cataloguedelay.com^
 ||catarrhparly.cfd^
 ||catawbacalling.com^
@@ -96048,6 +96053,7 @@ browsershots.org#@#.advert_area
 ||chunniafarfal.cfd^
 ||churchkhela.site^
 ||churchyardlikinglockdown.com^
+||churllouies.click^
 ||churromisos.com^
 ||chutvenus.com^
 ||chwanakaro.com^
@@ -100658,6 +100664,7 @@ browsershots.org#@#.advert_area
 ||ekalpuvefezyo.website^
 ||ekamsply.com^
 ||ekbndmhjnoxin.space^
+||ekbpgngzkbvzr.online^
 ||ekcdojssgniji.site^
 ||ekcwpdoanxcsl.online^
 ||ekdwpsmeplpvq.space^
@@ -106068,6 +106075,7 @@ browsershots.org#@#.advert_area
 ||hjyhqbgodfdzg.website^
 ||hjyrxugsafxvo.site^
 ||hjzfncxfojt.com^
+||hkacxbgdzvnjf.site^
 ||hkaixrkwqwubw.website^
 ||hkcreusidccff.online^
 ||hkejgyfqukiev.space^
@@ -106494,6 +106502,7 @@ browsershots.org#@#.advert_area
 ||hrihqgbkuarzq.online^
 ||hrjarhlgpebrw.site^
 ||hrjkfqcdkmtsc.space^
+||hrkbmceynrtim.online^
 ||hrkncbjpb.com^
 ||hrllzdgzyzoiy.website^
 ||hrlvadtkfqils.space^
@@ -106517,6 +106526,7 @@ browsershots.org#@#.advert_area
 ||hryaavcnugcpp.site^
 ||hryqskmfufykh.online^
 ||hs5nhe45.xyz^
+||hsanrbxlsbepy.website^
 ||hsceynquafiri.site^
 ||hsefhnuodtav.com^
 ||hsektnmjyvshw.online^
@@ -109839,6 +109849,7 @@ browsershots.org#@#.advert_area
 ||kenduktur.com^
 ||kennethcreaturesimpunity.com^
 ||kennethcries.com^
+||kenningbuskinhaikun.cfd^
 ||kentinedafile.org^
 ||kentleocyte.com^
 ||keodqemqhvlbz.website^
@@ -110986,6 +110997,7 @@ browsershots.org#@#.advert_area
 ||late-anxiety.com^
 ||latelyninetyfeelings.com^
 ||latenedkogia.click^
+||latenstept.cfd^
 ||latentblackenedcolonialism.com^
 ||lateranmatanza.com^
 ||latherachelesscatastrophe.com^
@@ -112428,6 +112440,7 @@ browsershots.org#@#.advert_area
 ||m4vrux6x88zwc1.cfd^
 ||m5imuxo841blm4oenkg1.cfd^
 ||m7hkvwwl.xyz^
+||m7vw1ucxrjm7wqvzoiw3n.rest^
 ||m8hjt4bhchx7lcf2wy4qtk.cfd^
 ||m8uhr7bjw2ibij4b8z88cbbyfqt7z74k49.cfd^
 ||m9p22pi97nu1kxel71.cfd^
@@ -115531,6 +115544,7 @@ browsershots.org#@#.advert_area
 ||nui.media^
 ||nuisancesequence.com^
 ||nujapjnahfr.in^
+||nujgupzmwcvax.space^
 ||nuksycsshkhxe.space^
 ||nuldbyrastega.site^
 ||nulkloxdolyss.online^
@@ -117051,6 +117065,7 @@ browsershots.org#@#.advert_area
 ||outhulem.net^
 ||outhuntsorrowy.cyou^
 ||outkickfetchermatch.cyou^
+||outlawshilts.click^
 ||outletdoorstepconnected.com^
 ||outliercrocker.qpon^
 ||outlinedesignateinstalment.com^
@@ -122993,6 +123008,7 @@ browsershots.org#@#.advert_area
 ||sbsbetlinfevn.site^
 ||sbvxtnnfuwnkv.space^
 ||sbwpwveyqunmi.space^
+||sbxhhdbstkgoj.website^
 ||sbxoukhwafjlx.site^
 ||sbydvwdgsfoqj.site^
 ||sbzbknelfeqkz.site^
@@ -125214,6 +125230,7 @@ browsershots.org#@#.advert_area
 ||strongcunninginterpretation.com^
 ||strongersidenotemalicious.com^
 ||strongholdnearby.com^
+||stronglark.com^
 ||stronglyspringdoubly.com^
 ||strongpasta.com^
 ||stroystithe.com^
@@ -125597,6 +125614,7 @@ browsershots.org#@#.advert_area
 ||swhyspqaijpjp.online^
 ||swiddenlantcha.click^
 ||swidgenoetian.cfd^
+||swiftcedarmeadow.com^
 ||swiftemergency.pro^
 ||swiftenwhindle.com^
 ||swiftlymonumentcheating.com^
@@ -129502,6 +129520,7 @@ browsershots.org#@#.advert_area
 ||ventmondain.com^
 ||ventrequmus.com^
 ||venturead.com^
+||ventureastoned.cyou^
 ||venturesupwardcreated.com^
 ||venturewigbeast.com^
 ||venueitemmagic.com^
@@ -129522,6 +129541,7 @@ browsershots.org#@#.advert_area
 ||veriestcajeput.qpon^
 ||verilyelks.cyou^
 ||veritrol.com^
+||vermilvented.rest^
 ||vermilyerthen.com^
 ||verreltrinkhe.cyou^
 ||verse-content.com^
