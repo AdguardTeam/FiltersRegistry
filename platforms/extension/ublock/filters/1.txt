@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: zWRn57lq8T9hOM/QWV9xoA
-! Diff-Path: ../patches/1/1-s-1796789658-3600.patch
+! Checksum: +NvzQVIEx/b9mSAexLFIrA
+! Diff-Path: ../patches/1/1-s-1796829140-3600.patch
 ! Title: AdGuard Russian filter
 ! Description: Filter that enables ad blocking on websites in Russian language.
-! Version: 2.1.10.11
-! TimeUpdated: 2026-12-09T04:10:12+00:00
+! Version: 2.1.10.12
+! TimeUpdated: 2026-12-09T15:08:48+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3778,7 +3778,10 @@ positiverecords.ru#@#.ad-google
 ! https://github.com/AdguardTeam/AdguardFilters/issues/167304
 ! pikabu.ru
 pikabu.ru##+js(abort-on-property-write, Ya)
-pikabu.ru##+js(remove-node-text, script, /xhr\.setRequestHeader[\s\S]*http-check-headers\.yandex\.ru|\(\)[\s\S]*A_D/)
+!+ NOT_PLATFORM(ext_chromium_mv3, ext_ff, windows, mac, android, cli)
+pikabu.ru##+js(set-constant, Object.prototype.renderTo, undefined)
+pikabu.ru##.sidebar__inner > div.sidebar-block_half
+pikabu.ru##.b-page-story__bf-comments > div[class^="story"]
 ! sports.ru
 sports.ru##+js(json-prune, direct rtbAuctionInfo)
 sports.ru##+js(set-constant, Ya.adfoxCode.create, noopFunc)
