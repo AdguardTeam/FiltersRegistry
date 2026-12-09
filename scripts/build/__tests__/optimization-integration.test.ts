@@ -90,6 +90,7 @@ describe('build.ts: cache flag handling', () => {
             compile: mockedCompile,
             localOptimizationStatistics: mockedStats,
         } = await import('@adguard/filters-compiler');
+        const { CUSTOM_PLATFORMS_CONFIG } = await import('../custom_platforms.js');
         await vi.waitFor(() => {
             expect(vi.mocked(mockedCompile)).toHaveBeenCalledWith(
                 expect.any(String),
@@ -98,6 +99,7 @@ describe('build.ts: cache flag handling', () => {
                 null,
                 EMPTY_FILTER_IDS,
                 EMPTY_FILTER_IDS,
+                CUSTOM_PLATFORMS_CONFIG,
             );
         });
         expect(vi.mocked(mockedStats.download)).not.toHaveBeenCalled();
@@ -109,6 +111,7 @@ describe('build.ts: cache flag handling', () => {
         await import('../build.js');
 
         const { compile: mockedCompile } = await import('@adguard/filters-compiler');
+        const { CUSTOM_PLATFORMS_CONFIG } = await import('../custom_platforms.js');
         await vi.waitFor(() => {
             expect(vi.mocked(mockedCompile)).toHaveBeenCalledWith(
                 expect.any(String),
@@ -117,6 +120,7 @@ describe('build.ts: cache flag handling', () => {
                 null,
                 [FILTER_ID],
                 EMPTY_FILTER_IDS,
+                CUSTOM_PLATFORMS_CONFIG,
             );
         });
     });

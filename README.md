@@ -233,14 +233,15 @@ until the compression goal (defined in percentages) is achieved.
 
 ### Platform Configuration
 
-Platform definitions come from `@adguard/filters-compiler`: the build uses its
-`platformsConfig` unchanged and passes no patch to `compile()`. Do not add a local
-copy of the platform configuration to this repository.
+Platform definitions come from `@adguard/filters-compiler`. The build passes the
+compiler's `platformsConfig` plus the patch in
+[`scripts/build/custom_platforms.ts`](scripts/build/custom_platforms.ts) to
+`compile()`. That patch is empty by default, so platform output is exactly the
+compiler defaults.
 
-To temporarily change how rules are compiled for a platform, pass a
-`platformsConfigPatch` as the seventh argument of `compile()` in
-`scripts/build/build.ts`. The patch merges with the compiler defaults instead of
-replacing them:
+To temporarily change how rules are compiled for a platform, add the platform's
+fields to `CUSTOM_PLATFORMS_CONFIG` in `scripts/build/custom_platforms.ts`. The
+patch merges with the compiler defaults instead of replacing them:
 
 - An absent field inherits the default; an array replaces the default array.
 - `null` removes an optional field; a `null` flag removes one flag from `defines`.

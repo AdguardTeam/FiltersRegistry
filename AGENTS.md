@@ -62,7 +62,7 @@ for all supported AdGuard products.
 │       └── <sub-target>/           # extension/ only: chromium, chromium-mv3, edge, edge-mv3,
 │                                   #   firefox, opera, opera-mv3, safari, android-content-blocker, ublock
 ├── scripts/                        # All build and utility scripts
-│   ├── build/                      # build.ts, build-config.ts, constants.js,
+│   ├── build/                      # build.ts, build-config.ts, constants.js, custom_platforms.ts,
 │   │                               #   patches.ts, strip-generated-meta.ts
 │   ├── checksum/                   # Checksum generation (index.ts)
 │   ├── repository/                 # compress.ts — repository compression
@@ -194,8 +194,9 @@ After completing any task that modifies code in `scripts/`:
   structure (`template.txt`, `metadata.json`, `revision.json`, `filter.txt`, `diff.txt`).
 - **Platform outputs** in `platforms/` are generated artifacts, not source files.
 - **Platform configurations** are owned by `@adguard/filters-compiler` (`platformsConfig`); never
-  mirror them in this repository. A temporary deviation goes through `compile()`'s
-  `platformsConfigPatch` with a named reason and an upstream issue link.
+  mirror them in this repository. The build passes `CUSTOM_PLATFORMS_CONFIG` from
+  `scripts/build/custom_platforms.ts` as `compile()`'s `platformsConfigPatch`; it is empty by default,
+  and a temporary deviation goes there with a named reason and an upstream issue link.
 - The project uses ESM (`"type": "module"` in package.json); use `import`/`export`, not `require`.
 
 ### Code Quality
