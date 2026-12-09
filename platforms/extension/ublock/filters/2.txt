@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: TJM1BSHFm0kQBKIson3t2w
-! Diff-Path: ../patches/2/2-s-1796814696-3600.patch
+! Checksum: ghI1zBgk6RaVNsJKab573g
+! Diff-Path: ../patches/2/2-s-1796818651-3600.patch
 ! Title: AdGuard Base filter + EasyList
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.10.32
-! TimeUpdated: 2026-12-09T11:08:17+00:00
+! Version: 2.5.10.33
+! TimeUpdated: 2026-12-09T12:12:52+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -16253,8 +16253,9 @@ sportsbite.org,sportsbite.*#@#.ad_unit
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234736
 unicorn.asso.eu.org##+js(prevent-fetch, method:HEAD)
 unicorn.asso.eu.org##+js(set-constant, document.hidden, true)
-! https://github.com/AdguardTeam/AdguardFilters/issues/234624
-leeapk.com##+js(abort-current-script, document.documentElement.innerHTML, Access Restricted)
+! https://github.com/AdguardTeam/AdguardFilters/issues/249247
+leeapk.com##+js(abort-current-script, EventTarget.prototype.addEventListener, lxsa-wrap)
+leeapk.com##+js(abort-current-script, document.cookie, lxsa-wrap)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234582
 flacdownloader.com##+js(remove-node-text, script, baits)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234532
@@ -43215,6 +43216,9 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+katu.com##div[class^="style_medTopAdsWrapper_"]
+katu.com##div[class*="AdWrapper"]
+katu.com##div[class^="RightRailPanelAd_"]
 ||namepros.com/js/npts/npads/
 ||namepros.com/js/np/advertising.js
 namepros.com##a[href][target="_blank"][id^="_xfUid-"]
@@ -43372,9 +43376,9 @@ techblog.sdstudio.top##.widget-slot:has(a[href^="https://hosting.xyz/"])
 wispbyte.com##.slot-note
 krcrtv.com##div[class*="DisplayAd_"]
 krcrtv.com##div[class^="style_medTopAdsWrapper__"]
-krcrtv.com##div[id^="deeper-dive-container-"]
+katu.com,krcrtv.com##div[id^="deeper-dive-container-"]
 krcrtv.com##div[class^="RightRailTrendingAd_"]
-krcrtv.com##div[class^="Taboola"]
+katu.com,krcrtv.com##div[class^="Taboola"]
 krcrtv.com##div[class*="AdContainer"]
 krcrtv.com##div[class*="AdUnit"]
 mmoculture.com##.mmoc-ad
@@ -53856,7 +53860,7 @@ kdramahood.com##.player_nav > div[style^="text-align:center; padding-top:"]
 order-order.com###stickyfooterwrap
 mediafire.com,torrents-proxy.com##div[class$="-banner"]
 crackdj.com##button[class^="buttonPress-"]
-whatsonstage.com##div[class*="AdContainer"]
+katu.com,whatsonstage.com##div[class*="AdContainer"]
 pixlr.com##body > #right-space
 windowsnoticias.com,movilforum.com,mrlabtest.com##.publi
 ||tut.az/iframe/index$3p
@@ -56236,7 +56240,7 @@ raider.io##.rio-zone
 raider.io##div[style="position: fixed; right: 0px; bottom: 60px; z-index: 99999;"]
 raider.io##div[style="width:320px;height:180px;overflow:hidden"]
 games.miamiherald.com,games.metro.us##.ark-ad-message
-games.miamiherald.com,games.metro.us##div[class^="DisplayAd_"]
+katu.com,games.miamiherald.com,games.metro.us##div[class^="DisplayAd_"]
 uptomega.me,uptomega.com##[align="center"] > a[href] > img
 kutchuday.in##img[width="300"][height="300"]
 snowfl.com,domain-status.com##.aunit
@@ -90586,6 +90590,8 @@ browsershots.org#@#.advert_area
 ||adsensecustomsearchads.com^
 ||adserv.mobi^
 ||adserve.ph^
+||adserver1-images.backbeatmedia.com^
+||adserver1.backbeatmedia.com^
 ||adserverplus.com^
 ||adserverpub.com^
 ||adservicemedia.dk^
@@ -91073,6 +91079,7 @@ browsershots.org#@#.advert_area
 ||ahobsewcjigev.space^
 ||aholdpuranasjobsite.qpon^
 ||ahort.xyz^
+||ahpmsygvnzssy.site^
 ||ahqoqgffak.in^
 ||ahrrxaidcghsb.site^
 ||ahscdn.com^
@@ -94817,6 +94824,7 @@ browsershots.org#@#.advert_area
 ||bullionglidingscuttle.com^
 ||bullionyield.com^
 ||bullpupknurls.shop^
+||bullseye.backbeatmedia.com^
 ||bulochka.xyz^
 ||bulrev.com^
 ||bulrushwaltzes.click^
@@ -97391,6 +97399,7 @@ browsershots.org#@#.advert_area
 ||csmzticvczsrs.online^
 ||csnfevdbreypv.space^
 ||csnyoydcaayfs.site^
+||csotbarel.com^
 ||csrdkodlodbyc.website^
 ||csrsmzmnkofij.site^
 ||csrtvckpwnfby.site^
@@ -97429,6 +97438,7 @@ browsershots.org#@#.advert_area
 ||ctgpterrasekv.space^
 ||ctgxakoxvb.com^
 ||ctheibgpttmxu.site^
+||ctiadkqkoo.in^
 ||ctifociotnerp.site^
 ||ctilbtmqntkyr.site^
 ||ctivhrirkajdq.website^
@@ -110017,6 +110027,7 @@ browsershots.org#@#.advert_area
 ||khsbnusuoainb.site^
 ||khustile.com^
 ||khuzibatekes.com^
+||khvatdal.click^
 ||khxullxzecmah.website^
 ||khyfmsnsisblx.website^
 ||khzwnjoflcera.site^
@@ -118555,6 +118566,7 @@ browsershots.org#@#.advert_area
 ||plexop.net^
 ||plf44ekmjbn8woo.rest^
 ||plgtxprvrgume.site^
+||plhalyosdpszk.website^
 ||plhojqilqcdkw.site^
 ||pliantdecimus.cyou^
 ||pliing.com^
@@ -120908,6 +120920,7 @@ browsershots.org#@#.advert_area
 ||rammassanimoso.click^
 ||rammishruinous.com^
 ||ramppopulateresponse.com^
+||ramrodspilawsunheedy.cyou^
 ||ramtaperla.com^
 ||ramuleupbrim.com^
 ||rancemalars.com^
@@ -122089,6 +122102,7 @@ browsershots.org#@#.advert_area
 ||robhahalands.com^
 ||robinggnathic.cfd^
 ||robinorchid.com^
+||robizabiercfm.website^
 ||robotbagpipe.com^
 ||robspabah.com^
 ||robureulogia.cyou^
@@ -124551,6 +124565,7 @@ browsershots.org#@#.advert_area
 ||sorrowful-comment.pro^
 ||sorrowful-control.pro^
 ||sosdhwtfgeeew.website^
+||sosebbyuqzhcs.online^
 ||sospirochan.cyou^
 ||sottietanzine.qpon^
 ||sotzfabkmdzwt.space^
@@ -126548,6 +126563,7 @@ browsershots.org#@#.advert_area
 ||tidewayamounts.com^
 ||tidingsdressed.com^
 ||tidycamel.com^
+||tidycork.com^
 ||tidyingconfuseworm.com^
 ||tidyingwildly.com^
 ||tidymail.pro^
@@ -128128,6 +128144,7 @@ browsershots.org#@#.advert_area
 ||uhmkvolpuruyb.website^
 ||uhnvoddrtwyeg.website^
 ||uhodsplo.com^
+||uhoqxezuedkxo.online^
 ||uhpdsplo.com^
 ||uhppnuqatxbaw.online^
 ||uhpponbmgxreg.com^
@@ -134857,6 +134874,7 @@ browsershots.org#@#.advert_area
 ||zwuesdewosddn.site^
 ||zwvbmysbmdkoc.site^
 ||zwviaudbvtrbf.website^
+||zwvthtxyuyivd.site^
 ||zwxlsbjicxmid.online^
 ||zwyozjasthhy.in^
 ||zwzqbnnqausqn.site^
@@ -135863,7 +135881,6 @@ browsershots.org#@#.advert_area
 ||automatad.com^$3p
 ||axiaffiliates.com^$3p
 ||azadify.com^$3p
-||backbeatmedia.com^$3p
 ||backlinks.com^$3p
 ||bannerbank.ru^$3p
 ||bannerboo.com^$3p
