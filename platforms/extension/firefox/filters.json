@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.28",
-			"timeUpdated": "2026-12-09T07:10:13+0000",
+			"version": "2.5.10.29",
+			"timeUpdated": "2026-12-09T08:11:28+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -476,8 +476,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/7.txt",
 			"trustLevel": "full",
-			"version": "2.0.79.9",
-			"timeUpdated": "2026-12-08T16:09:46+0000",
+			"version": "2.0.79.10",
+			"timeUpdated": "2026-12-09T08:12:02+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
@@ -570,8 +570,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/11.txt",
 			"trustLevel": "full",
-			"version": "2.0.73.95",
-			"timeUpdated": "2026-12-09T04:11:05+0000",
+			"version": "2.0.73.96",
+			"timeUpdated": "2026-12-09T08:12:06+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.89.28",
-			"timeUpdated": "2026-12-09T07:11:11+0000",
+			"version": "2.2.89.29",
+			"timeUpdated": "2026-12-09T08:12:13+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -799,8 +799,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.51.11",
-			"timeUpdated": "2026-12-09T04:11:24+0000",
+			"version": "2.0.51.12",
+			"timeUpdated": "2026-12-09T08:12:23+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -914,8 +914,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/27.txt",
 			"trustLevel": "full",
-			"version": "2.0.1.24",
-			"timeUpdated": "2026-12-06T21:08:20+0000",
+			"version": "2.0.1.25",
+			"timeUpdated": "2026-12-09T08:12:27+0000",
 			"deprecated": false,
 			"languages": [
 				"pl"
