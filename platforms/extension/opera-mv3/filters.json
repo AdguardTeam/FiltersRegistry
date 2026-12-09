@@ -902,8 +902,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/tomasko126/easylistczechandslovak/master/filters.txt",
 			"trustLevel": "high",
-			"version": "2.0.3.36",
-			"timeUpdated": "2026-11-06T20:35:12+0000",
+			"version": "2.0.3.37",
+			"timeUpdated": "2026-12-09T12:42:52+0000",
 			"deprecated": false,
 			"languages": [
 				"cs",
@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.59",
-			"timeUpdated": "2026-12-09T08:39:22+0000",
+			"version": "2.2.2.60",
+			"timeUpdated": "2026-12-09T12:42:57+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.59",
-			"timeUpdated": "2026-12-09T08:39:25+0000",
+			"version": "2.2.2.60",
+			"timeUpdated": "2026-12-09T12:42:59+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.95.90",
-			"timeUpdated": "2026-12-09T08:40:29+0000",
+			"version": "2.0.95.91",
+			"timeUpdated": "2026-12-09T12:44:01+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1492,8 +1492,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 			"trustLevel": "low",
-			"version": "2.0.19.2",
-			"timeUpdated": "2026-12-09T00:49:11+0000",
+			"version": "2.0.19.3",
+			"timeUpdated": "2026-12-09T12:44:05+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
