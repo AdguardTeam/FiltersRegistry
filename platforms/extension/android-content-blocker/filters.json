@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.58",
-			"timeUpdated": "2026-12-10T13:11:43+0000",
+			"version": "2.5.10.59",
+			"timeUpdated": "2026-12-10T14:11:53+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -476,8 +476,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/7_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.79.14",
-			"timeUpdated": "2026-12-10T09:12:53+0000",
+			"version": "2.0.79.15",
+			"timeUpdated": "2026-12-10T14:12:16+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
@@ -1792,8 +1792,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/224_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.14",
-			"timeUpdated": "2026-12-10T10:11:49+0000",
+			"version": "2.1.71.15",
+			"timeUpdated": "2026-12-10T14:11:33+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
