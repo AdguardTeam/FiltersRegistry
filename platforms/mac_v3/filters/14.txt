@@ -1,9 +1,9 @@
-! Checksum: EhhSW/t6t/DDLW7mVKdBUA
-! Diff-Path: ../patches/14/14-s-1796886923-3600.patch
+! Checksum: kAUl0RpuWXGSZwVSlL/wkQ
+! Diff-Path: ../patches/14/14-s-1796890462-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.89.46
-! TimeUpdated: 2026-12-10T07:12:17+00:00
+! Version: 2.2.89.47
+! TimeUpdated: 2026-12-10T08:12:34+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2687,6 +2687,9 @@ dobreliski.pl,blueservice-shop.pl,wagner-polska.com.pl,dofirmy.pl,planetaklockow
 !
 ! NOTE: Regular rules
 !
+notthebee.com##.cookie-notice-layout
+ejournals.eu#$#.no-scroll { overflow: auto !important; }
+ejournals.eu#$#div[data-backdialog="cookies-panel"] { display: none !important; }
 skatteetaten.no#%#//scriptlet('trusted-click-element', '#react-cookiebanner button.cookie-btn', 'containsText:Nei')
 go-e.com#%#//scriptlet('trusted-click-element', 'div[data-gdpr-root] button[name="decline-all"]', '', '1000')
 evrechner.de##div[aria-label="Analytics-Cookies"]
@@ -38970,6 +38973,7 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+urmc.rochester.edu###main-content > section:not([class]):has(> div[class] a[href="https://www.urmc.rochester.edu/news/subscribe"])
 ghacks.net##.pref[aria-label="Follow gHacks on Google"]
 ghacks.net##.sg-au__ac > button.bt--nl
 chip.de##.Article-NewsLetter
