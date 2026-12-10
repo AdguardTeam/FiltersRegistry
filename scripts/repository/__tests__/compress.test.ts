@@ -8,7 +8,7 @@ import { createRequire } from 'module';
 import fs from 'fs/promises';
 import os from 'os';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
 import { simpleGit, type SimpleGit } from 'simple-git';
 import { compress } from '../compress.js';
 
@@ -44,6 +44,7 @@ const TAIL_COMMITS: FixtureCommit[] = [
 const testsDir = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(testsDir, '..', '..', '..');
 const compressModulePath = path.join(projectRoot, 'scripts', 'repository', 'compress.ts');
+const compressModuleUrl = pathToFileURL(compressModulePath).href;
 const tsxCliPath = createRequire(import.meta.url).resolve('tsx/cli');
 
 /**
@@ -409,7 +410,7 @@ describe('compress', () => {
     it('does not run the CLI when the module is imported', async () => {
         const dir = await makeTempDir('compress-import-');
         const entryPath = path.join(dir, 'entry.ts');
-        await fs.writeFile(entryPath, `import ${JSON.stringify(compressModulePath)};\n`, 'utf8');
+        await fs.writeFile(entryPath, `import ${JSON.stringify(compressModuleUrl)};\n`, 'utf8');
 
         const result = runTsx([entryPath], { cwd: dir, encoding: 'utf8' });
 
@@ -418,7 +419,7 @@ describe('compress', () => {
 
     it('does not run the CLI when evaluated with tsx -e', async () => {
         const dir = await makeTempDir('compress-eval-');
-        const evaluated = `import(${JSON.stringify(compressModulePath)}).then(() => console.log('imported'));`;
+        const evaluated = `import(${JSON.stringify(compressModuleUrl)}).then(() => console.log('imported'));`;
 
         const result = runTsx(['-e', evaluated], { cwd: dir, encoding: 'utf8' });
 
