@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: OLo//7SDUbxpESvGR7V99A
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1796922779-3600.patch
+! Checksum: YIxjiuLhro3hUXrjpoKHmA
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1796926431-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.10.62
-! TimeUpdated: 2026-12-10T17:11:30+00:00
+! Version: 2.5.10.63
+! TimeUpdated: 2026-12-10T18:12:07+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -15798,6 +15798,11 @@ youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249368
+autto.at##+js(no-setTimeout-if, alert, 200)
+! https://github.com/AdguardTeam/AdguardFilters/issues/249372
+fm-arena.com##body > script[id] ~ div:not([class])[id][style^="position: fixed;"][style*="opacity: 0; z-index:"]
+fm-arena.com##body > script[id] ~ div:not([class])[id][style="display: block;"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249305
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248961
 ||mega4upload.net/js/dlcheck.js$important
@@ -16890,7 +16895,8 @@ indexsubtitle.cc###adblockModal[style] ~ .modal-backdrop:style(display: none !im
 indexsubtitle.cc##+js(abort-current-script, document.onreadystatechange, {return _0x)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218380
 jsfiddle.net##+js(set-constant, _bsa, {})
-jsfiddle.net##+js(set-constant, _carbonads, {})
+jsfiddle.net##+js(set-constant, _carbonads.refresh, noopFunc)
+jsfiddle.net##+js(set-constant, _carbonads.reload, noopFunc)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218368
 qtws.uuss.uk##+js(no-setTimeout-if, localStorage)
 qtws.uuss.uk##.popup-iframe
