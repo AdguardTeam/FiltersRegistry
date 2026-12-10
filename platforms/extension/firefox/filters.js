@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.63",
-			"timeUpdated": "2026-12-10T18:12:07+0000",
+			"version": "2.5.10.64",
+			"timeUpdated": "2026-12-10T19:10:31+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -570,8 +570,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/11.txt",
 			"trustLevel": "full",
-			"version": "2.0.74.2",
-			"timeUpdated": "2026-12-10T15:09:58+0000",
+			"version": "2.0.74.3",
+			"timeUpdated": "2026-12-10T19:09:13+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
