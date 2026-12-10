@@ -1,9 +1,9 @@
-! Checksum: 6wgmVsvivw7M5Vo9FJ/2mg
-! Diff-Path: ../patches/237_optimized/237_optimized-s-1796704655-14400.patch
+! Checksum: OixIbtg1XSRuYbWERE5yCg
+! Diff-Path: ../patches/237_optimized/237_optimized-s-1796892311-14400.patch
 ! Title: Polish Annoyances Filters (Optimized)
 ! Description: Filter list that hides and blocks pop-ups, widgets, newsletters, push notifications, arrows, tagged internal links that are off-topic, and other irritating elements. Polish GDPR-Cookies Filters is already in it.
-! Version: 1.0.40.76
-! TimeUpdated: 2026-12-08T04:35:40+00:00
+! Version: 1.0.40.77
+! TimeUpdated: 2026-12-10T08:44:34+00:00
 ! Expires: 5 days (update frequency)
 ||app*.salesmanago.pl/cf/*/zapis_na_newsletter_$subdocument
 ||app.getresponse.com/site2/newsletter-zapisy/$subdocument
@@ -138,7 +138,7 @@ amrest.eu###block-simplenews-1
 amso.pl###f_newsletter .f_form
 amw.com.pl##.footer-top__newsletter.footer-top__box
 analizy.pl##.footerFormWrapper
-android.com.pl##.wp-block-acp-newsletter-form
+android.com.pl,biznesenter.pl##.wp-block-acp-newsletter-form
 andrzejgrzyb.eu,todoandroid.es##.widget_newsletterwidget
 andzela.com##.newsletter_block_right
 aniagemma.com###SITE_FOOTER form[id][class]
@@ -879,6 +879,8 @@ krasiczyn.com.pl##.side_newsletter
 krasnal.sklep.pl,nerdstore.pl##.elementor-widget-pos_title:has(+ .elementor-widget-pos-newsletter)
 kratki.com##.cs-newsletter__wrapper
 kreatorium.com###nsl
+kregliccy.pl##footer .wixui-form
+kregliccy.pl#?#footer h2.wixui-rich-text__text:contains(/newslettera|nowościami/)
 kross.eu##.is-newsletter.c-group_row
 kruczek.pl##.post_mc_newsletter.mc_embed_signupm, #mc-embedded-subscribe-form
 krysiak.pl,spacetronik.pl##.footer-newsletter-container
@@ -964,7 +966,7 @@ luminosfera.pl,slaskiecentrumkomputerowe.pl##.container > .row > .col-sm-4
 luxfood.pl###Left > .nyroModal:first-of-type
 luxmed-diagnostyka.pl##.newesletter-box
 lycamobile.pl##.lm-footer-container > div > .lm-footer__body > .row > div:first-child > :not(:last-child)
-maciej.je,portalodo.com,promofarma.com,zaplac.one##.newsletter-box
+maciej.je,portalodo.com,promofarma.com,szpeje.com,zaplac.one##.newsletter-box
 magicznesny.pl##.np-newsletter-wrapper
 magnapolonia.org##.tnp-subscription
 magnatfarby.pl##.sn-newsletter--homepage
@@ -4360,6 +4362,7 @@ websiteplanet.com###new-vendor-scrolltop-button
 websyc.pl##.to-top-btn
 wec.com.pl##.go2top
 weganon.pl##.button-to-top
+westfield.com##button[class^="BackToTop"]
 wetfarma.pl##.arrow-visible
 whatnext.pl###back-to-up
 wiadomoscihandlowe.pl##.scroll-up-box
@@ -5850,7 +5853,7 @@ cantino.pl###Form > div[style]:not([id], [class]):nth-of-type(6)
 caritas.pl###floating-pomagam, .one_proc, #floating-icons
 caritaspoznan.pl##.footer
 carrefour.pl###snrs-corner-pop
-carrefour.pl#?#.snrs-sp:contains(/ogląda|kupił|dodał/)
+carrefour.pl##.snrs-sp.sp-bought
 castorama.pl##.loader-castorama-c
 castrol.com##footer > div > div.nv-parsys-component.nv-container
 catawiki.pl##body > .be-cornerlabel
@@ -6069,9 +6072,10 @@ gemini.pl##swiper-carousel[class*="adserver"]
 gerda.pl##.swimmer
 gerde.pl##.floating-button
 germany.travel##.popover-country
-github.com###js-repo-pjax-container > .flash.flash-warn ~ turbo-frame #repo-content-pjax-container > .flash-warn.flash
 github.com##.Subhead:has(> h2:only-child):has(+ a[href*="/commit/"])
-github.com##div[data-testid="issue-metadata-sticky"]
+github.com#$#div[class*="prc-"][class*="is-stuck"][data-component="PageHeader"] { visibility: hidden !important }
+github.com#$#div[data-testid="issue-metadata-sticky"] { visibility: hidden !important }
+github.com#$#div[id]:is(#discussions-header-wrapper, #sticky-header-backdrop).is-stuck { visibility: hidden !important }
 github.com##h2#comment-composer-heading
 github.com##h3 ~ details > summary:only-child
 github.com##h3:has(+ details > summary:only-child)
