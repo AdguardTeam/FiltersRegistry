@@ -1,9 +1,9 @@
-! Checksum: 9KFiuCz7Igl5Dc21fQDOXg
-! Diff-Path: ../patches/13_optimized/13_optimized-s-1796890441-3600.patch
+! Checksum: OYMHEi2O1lWYzU135zsk+Q
+! Diff-Path: ../patches/13_optimized/13_optimized-s-1796893998-3600.patch
 ! Title: AdGuard Turkish filter (Optimized)
 ! Description: Filter list that specifically removes ads on websites in Turkish language.
-! Version: 2.0.70.61
-! TimeUpdated: 2026-12-10T08:12:21+00:00
+! Version: 2.0.70.62
+! TimeUpdated: 2026-12-10T09:11:28+00:00
 ! Expires: 10 days (update frequency)
 ||stads.cfd^
 ||nawobsophta.cyou^
@@ -5871,11 +5871,12 @@ x.palv2.cfd###adPlayerBanner
 [$domain=/taraftarium\d+\.xyz$/]#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled:\s*true/', 'prerollEnabled:false')
 [$domain=/^turkzzersifsa\d+\.blog$/]#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'app_advert')
 [$domain=/^turkzzersifsa\d+\.blog$/]#%#//scriptlet('prevent-addEventListener', 'click', 'popUnder')
-[$domain=/^turkifsalife\d+\.(blog\|lat)$/]#%#//scriptlet('remove-node-text', 'script', 'reklamAcildi')
-[$domain=/^turkifsalife\d+\.(blog\|lat)$/]#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'app_advert')
-[$domain=/^turkifsalife\d+\.(blog\|lat)$/]#%#//scriptlet('prevent-addEventListener', 'click', 'popUnder')
-[$domain=/^turkifsalife\d+\.(blog\|lat)$/]###block-2
-[$domain=/^turkifsalife\d+\.(blog\|lat)$/]#%#//scriptlet('prevent-addEventListener', 'click', 'tik_sayac')
+[$domain=/^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/]#%#//scriptlet('remove-node-text', 'script', 'reklamAcildi')
+[$domain=/^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/]#%#//scriptlet('prevent-window-open')
+[$domain=/^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/]#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'app_advert')
+[$domain=/^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/]#%#//scriptlet('prevent-addEventListener', 'click', 'popUnder')
+[$domain=/^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/]###block-2
+[$domain=/^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/]#%#//scriptlet('prevent-addEventListener', 'click', 'tik_sayac')
 [$domain=/^sotweturkifsa\d+\.blog$/]#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'app_advert')
 [$domain=/^sotweturkifsa\d+\.blog$/]#%#//scriptlet('prevent-addEventListener', 'click', 'popUnder')
 [$domain=/^sotweturkifsa\d+\.blog$/]##.entry-content > div:has(> a[href="https://t.me/turkifsalifevip"])
