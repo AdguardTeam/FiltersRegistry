@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.63",
-			"timeUpdated": "2026-12-10T00:56:39+0000",
+			"version": "2.2.2.64",
+			"timeUpdated": "2026-12-10T04:42:13+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.63",
-			"timeUpdated": "2026-12-10T00:56:41+0000",
+			"version": "2.2.2.64",
+			"timeUpdated": "2026-12-10T04:42:13+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1168,8 +1168,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 			"trustLevel": "high",
-			"version": "2.0.47.31",
-			"timeUpdated": "2026-12-09T16:43:02+0000",
+			"version": "2.0.47.32",
+			"timeUpdated": "2026-12-10T04:42:41+0000",
 			"deprecated": false,
 			"languages": [
 				"vi"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.95.94",
-			"timeUpdated": "2026-12-10T00:57:25+0000",
+			"version": "2.0.95.95",
+			"timeUpdated": "2026-12-10T04:43:02+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
