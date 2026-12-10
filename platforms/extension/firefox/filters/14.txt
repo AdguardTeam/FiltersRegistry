@@ -1,9 +1,9 @@
-! Checksum: AZU0TBNCzzSJV/7p1wngJg
-! Diff-Path: ../patches/14/14-s-1796908385-3600.patch
+! Checksum: pnod6KadzqWhRf5xPGGWEA
+! Diff-Path: ../patches/14/14-s-1796915551-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.89.51
-! TimeUpdated: 2026-12-10T13:10:50+00:00
+! Version: 2.2.89.52
+! TimeUpdated: 2026-12-10T15:10:13+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2686,6 +2686,8 @@ sklep-ppoz.pl,dobreliski.pl,blueservice-shop.pl,wagner-polska.com.pl,dofirmy.pl,
 !
 ! NOTE: Regular rules
 !
+exellent.be#%#//scriptlet('set-local-storage-item', 'cookieUpToDate', 'true')
+exellent.be#%#//scriptlet('set-local-storage-item', 'allowCookies', 'true')
 erkado.pl###erk-consent
 rejust.ro##.toast.w-100
 campus-comteach.de###cookie_warning_wrapper
@@ -5989,7 +5991,7 @@ lightinthebox.com##.cookie-prompt-bg
 cambridge.org#%#//scriptlet('set-local-storage-item', 'cookieMessageAccepted', 'true')
 shopcider.com##.compliance-cookie-container
 discoup.com##.ch2
-cosmohairshop.de,essanelle-friseur.de,klier.de,styleboxx-klier.de,supercut-friseur.de,hairexpress-friseur.de,agrieuro.com,thueringer-energienetze.com,ahaber.com.tr,cineplex.de#%#//scriptlet('trusted-click-element', '#CybotCookiebotDialogBodyButtonDecline', '!cookie:CookieConsent')
+netkom.de,cosmohairshop.de,essanelle-friseur.de,klier.de,styleboxx-klier.de,supercut-friseur.de,hairexpress-friseur.de,agrieuro.com,thueringer-energienetze.com,ahaber.com.tr,cineplex.de#%#//scriptlet('trusted-click-element', '#CybotCookiebotDialogBodyButtonDecline', '!cookie:CookieConsent')
 ||consent-manager.thenextweb.com^
 cabelas.com###EMarketingSpotReactCookie_Tracking_Disclosure
 ||kleinanzeigen.de/gdpr/gdpr-consent-management-platform/
@@ -15464,9 +15466,9 @@ softlist.com.ua##.cookie-notify-block
 t3n.de##.c-cookienotice
 decathlon.com.tr###container-screen
 mjenergy.pl,grodnoplustv.by,pshb.ru,delserv.ru,mimivet.ru,twiga-africa.com,francefoundation.com,bezpiecznie-rowerem.pl,winterlaw.co.uk,linuxsecurity.com,stomatologndm.pl,rpwik.sosnowiec.pl,smolecsport.pl,automenzi.ch,nuwm.edu.ua,twinwatersgolfclub.com.au,elektrospank.com,bcspbologna.it,hadithcollection.com,playisgame.com,playway.com###sp-cookie-consent
-th-deg.de,netkom.de,danbolig.dk#$#div[id^="CybotCookiebotDialog"] { display: none!important; }
-ekstrabladet.dk,th-deg.de,netkom.de,danbolig.dk#$#html { overflow: visible!important; }
-ekstrabladet.dk,th-deg.de,netkom.de,danbolig.dk#$#body { overflow: visible!important; }
+th-deg.de,danbolig.dk#$#div[id^="CybotCookiebotDialog"] { display: none!important; }
+ekstrabladet.dk,th-deg.de,danbolig.dk#$#html { overflow: visible!important; }
+ekstrabladet.dk,th-deg.de,danbolig.dk#$#body { overflow: visible!important; }
 unifrance.org##div[class="appMobileOff headerInfos"]
 safeposter.com##.wpfresh5-cookie-pop
 bat.com.pl,bat.com###sysCookieMessage
@@ -20373,6 +20375,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/uBlockOrigin/uAssets/issues/35494
+exellent.be#@##cookie-popup
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249286
 skatteetaten.no#@#.cookie-container
 skatteetaten.no#@$##react-cookiebanner { display: none !important; }
@@ -29221,6 +29225,7 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+online.wb-bank.ru##div[class^="BottomOverlay-module__root"]
 lifeshift-inc.com###ls-linepop
 digitalkassa.ru##div[id^="modal-load"]
 pikabu.ru#%#//scriptlet('set-local-storage-item', 'pkb_amws', 'true')
@@ -47766,7 +47771,7 @@ grottonetwork.com###signup-full
 maritime-executive.com,thedirect.com,akmistanbul.gov.tr,euyansang.com,blog.gitbutler.com,ya.zerocoder.ru,conmebol.com,n-e-n.ru,moyo.ua,azbigmedia.com##.subscribe-section
 ||joinsubtext.com^$third-party
 trendblog.euronics.de##.trendblog-subscription-card
-in.gr,broadwayworld.com,idec.org.br,bahndampf.de##.newsletter-row
+ilan.gov.tr,in.gr,broadwayworld.com,idec.org.br,bahndampf.de##.newsletter-row
 telegraf.com.ua##.c-post__social
 mir24.tv##div[style="margin-left:0; margin-right:0; text-align: center;"] > a[target="_blank"]
 ural56.ru,meta.ua,mir24.tv##.subscriptions
@@ -59978,6 +59983,7 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+r6.tracker.network#%#//scriptlet('set-local-storage-item', 'trn.closed.notifications', 'undefined')
 tv.kyivstar.ua##vd-catfish-banner
 uakinogo.io#$#div[class^="ad-branding"] { display: none !important; }
 uakinogo.io#$#body.branded { background: #000 !important; }
