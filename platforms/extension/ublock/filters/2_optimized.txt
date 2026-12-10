@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: dgnz5zMfnYNr7bI+yPSI+g
-! Diff-Path: ../patches/2_optimized/2_optimized-s-1796901203-3600.patch
+! Checksum: xU8vXMk+0kVGLKj+UTmIfQ
+! Diff-Path: ../patches/2_optimized/2_optimized-s-1796904921-3600.patch
 ! Title: AdGuard Base filter + EasyList (Optimized)
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.10.56
-! TimeUpdated: 2026-12-10T11:11:28+00:00
+! Version: 2.5.10.57
+! TimeUpdated: 2026-12-10T12:14:30+00:00
 ! Expires: 5 days (update frequency)
 ||rugosaaidman.click^
 ||qzozgfo9qk12z7e.cfd^
@@ -3958,8 +3958,6 @@ unicorn.gt.tc#@#.ad-unit:not(.textads)
 lightningquest.net##+js(no-setTimeout-if, runAdblockCheck)
 @@||extractpics.com^$generichide
 adslink.pw##+js(prevent-fetch, adsbygoogle)
-fast-down.com,lnbzi.com,linegee.net,aii.sh,srnky.com,clksz.com,fcportables.com,intercelestial.com##+js(set-constant, navigator.webdriver, true)
-/^https:\/\/intercelestial\.com\/[a-z0-9]{10,14}\/(?:[a-z0-9._-]+\/)*[a-z0-9._-]+(\?.*)?$/$script,domain=intercelestial.com
 pitube.net##+js(addEventListener-defuser, DOMContentLoaded, detectAdBlock)
 pitube.net#@#.ad-unit:not(.textads)
 @@||tradingref.com^$generichide
@@ -11741,6 +11739,9 @@ x1337x.eu,1337x.to,1337x.st,x1337x.ws##+js(set-constant, S9tt, noopFunc)
 imgmaze.pw,imgview.pw##+js(set-constant, _pop, [])
 arcadeprehacks.com##+js(abort-current-script, Math.random, #cpmstar)
 vidbom.com##+js(abort-current-script, atob, removeCookie)
+pinterest.*##+js(json-prune, $..[?(@.call_to_action_text)])
+pinterest.*##+js(json-prune-fetch-response, $..[?(@.call_to_action_text)], , propsToMatch, UserHomefeedResource)
+pinterest.*##+js(json-prune-xhr-response, $..[?(@.board.privacy=="protected")], , propsToMatch, RelatedModulesResource)
 pinterest.*##+js(json-prune, resource_response.data.[-].ad_data)
 pinterest.*##+js(json-prune, $..data.*[?(@.is_promoted==true || @.story_pin_data.has_affiliate_products==true)])
 vumoo.life##+js(set-constant, dtGonza.playeradstime, -1)
@@ -12832,6 +12833,9 @@ pornhub.com###customSkinCTA
 pornhub.com##.hd:has(> div > ins.adsbytrafficjunky)
 pornhub.com##.container:style(margin-top: 0 !important;)
 wiki.gg##.wgg-netbar__deals-link
+/assets/js/koiads-*.js$domain=androidpolice.com|babygaga.com|backyardboss.net|carbuzz.com|cbr.com|collider.com|dualshockers.com|footballfancast.com|footballleagueworld.co.uk|gamerant.com|givemesport.com|hardcoregamer.com|hotcars.com|howtogeek.com|makeuseof.com|moms.com|movieweb.com|pocket-lint.com|pocketnow.com|screenrant.com|simpleflying.com|thegamer.com|therichest.com|thesportster.com|thethings.com|thetravel.com|topspeed.com|xda-developers.com|polygon.com
+androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com,polygon.com##div[class$="-article-layout__sidebar-ad"]
+androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com,polygon.com##.koiads-configured-ad
 androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com###secondary div[id^="sidebar-"]
 stuff.co.nz###suzuki-sport-section-banner
 stuff.co.nz###stuff-to-solve-no-sponsor
@@ -23861,6 +23865,7 @@ browsershots.org#@#.advert_area
 ||amercedmexicabourock.cfd^
 ||americanacademyofthermology.org^
 ||amesacefoumart.cyou^
+||amethystdawn.biz^
 ||amethystleaf.com^
 ||amgdgt.com^
 ||amhiassou.com^
@@ -26342,6 +26347,7 @@ browsershots.org#@#.advert_area
 ||czlukxfbsajri.online^
 ||czmxjqgkoagvv.online^
 ||czobtijuhx.in^
+||czrnzsfzgaayl.space^
 ||czuoszwava.in^
 ||czyoaztpaplmd.space^
 ||d12bb32e0a.com^
@@ -30434,6 +30440,7 @@ browsershots.org#@#.advert_area
 ||kfbysoxcbleqk.space^
 ||kfegebqxuoy.com^
 ||kffkehhcwydof.space^
+||kfgcqkadimzcq.website^
 ||kfiqfearr.in^
 ||kfjnnbipaiwzt.space^
 ||kfqgypukpmhdp.space^
@@ -34714,6 +34721,7 @@ browsershots.org#@#.advert_area
 ||rttoelywidrqu.website^
 ||rtttyluftwibw.online^
 ||rtty.in^
+||rtuzfqxltpbfy.online^
 ||rtvhvkktnodmv.site^
 ||rtxfeed.com^
 ||rtxrtb.com^
@@ -35093,6 +35101,7 @@ browsershots.org#@#.advert_area
 ||sftapi.com^
 ||sfumstxhanwui.online^
 ||sfydaeqxwbhla.online^
+||sgafynoreecey.space^
 ||sgdynheuqldlg.space^
 ||sgfsdvc.com^
 ||sgisncwuxuiij.site^
@@ -35391,6 +35400,7 @@ browsershots.org#@#.advert_area
 ||soldabbr.com^
 ||soldersablatorhornish.cfd^
 ||solidbead.biz^
+||solidbead.info^
 ||soliddream.biz^
 ||soliddream.org^
 ||solidhill.pro^
@@ -36121,6 +36131,7 @@ browsershots.org#@#.advert_area
 ||tigpmt.com^
 ||tigreritz.cyou^
 ||tigrishabodedcarryon.cfd^
+||tiikfflapzomu.online^
 ||tillersdartosungrave.cfd^
 ||tillingcuckold.com^
 ||tilljoyfully.com^
@@ -36179,6 +36190,7 @@ browsershots.org#@#.advert_area
 ||tlgewzrjvefxd.online^
 ||tlglukbhigtgp.website^
 ||tljdgfkcl.com^
+||tljrtxitwbbyw.online^
 ||tllafmrvtuqco.site^
 ||tlloqkofstoym.online^
 ||tlpxoimtqdhqcu.com^
@@ -37216,6 +37228,7 @@ browsershots.org#@#.advert_area
 ||vickieanisate.cyou^
 ||vicsremv.com^
 ||victoriousmansion.com^
+||victoryovonicsyntax.cyou^
 ||vid.me^
 ||vidcpm.com^
 ||video-serve.com^
@@ -37418,6 +37431,7 @@ browsershots.org#@#.advert_area
 ||vuptarazma.in^
 ||vutufqlkwoenw.site^
 ||vutvrswvf.com^
+||vuwvqbupjacru.site^
 ||vuzbtzhchzlfa.site^
 ||vuzfmaofzw.in^
 ||vvbjwynrtcrtg.site^
@@ -38669,6 +38683,7 @@ browsershots.org#@#.advert_area
 ||zhntvykltwwcp.website^
 ||zhqpnhfgadjdo.space^
 ||zhvcwpeqqevzr.space^
+||zhvxqaqnhtiow.site^
 ||zhwsixguoj.com^
 ||ziaensqwaxzpu.online^
 ||ziametbaff.com^
@@ -38917,6 +38932,7 @@ browsershots.org#@#.advert_area
 ||adfinity.pro^$3p
 ||adfinix.com^$3p
 ||adforge.io^$3p
+||adgentek.ai^$3p
 ||adgrx.com^$3p
 ||adhese.com^$3p
 ||adhigh.net^$3p
@@ -40637,6 +40653,7 @@ metasrc.com###footer-content
 imgbox.com###full-page-redirect
 pacificcitizen.org###fws_6848546968120
 gaiaonline.com###gaiaonline_leaderboard_atf
+lamag.com###genesis-sidebar-primary
 wordcounter.net###glya
 castanet.net###hdad
 thedailybeast.com###header-ad__wrapper
@@ -41451,6 +41468,7 @@ buzzly.art##.h-min.overflow-hidden
 target.com##.h-position-fixed-bottom
 doordash.com##.hDHYLH.sc-bd87b8a6-0
 gifcompressor.com,heic2jpg.com,imagecompressor.com,jpg2png.com,mylocation.org,png2jpg.com,webptojpeg.com,wordtojpeg.com##.ha
+lamag.com##.has-lg-margin-bottom:has(.mai-ad-unit)
 thehawk.in##.hawk-inline-ad-render
 girlswithmuscle.com##.hb-static-banner-div
 plos.org##.head-top
@@ -42753,6 +42771,7 @@ dailymail.co.uk##.footballco-container
 bringmethenews.com,mensjournal.com,thestreet.com##.is-fallback-player
 pickleball.com,pickleballclubs.com,pickleballleagues.com,pickleballteamleagues.com,pickleballtournaments.com##.justify-center.flex.w-full:has([name])
 gearjunkie.com##.ldm_ad
+lamag.com##.mai-ad-video
 namemc.com##.mb-3:has(#nn_player1)
 lifewire.com##.mntl-jwplayer-broad
 culturealberta.com##.mv-video-target

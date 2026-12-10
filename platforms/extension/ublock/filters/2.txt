@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: C9gdyniFwX+sXScUK3/PVQ
-! Diff-Path: ../patches/2/2-s-1796901202-3600.patch
+! Checksum: Hb/oZMICBfEngXNQD8rb1g
+! Diff-Path: ../patches/2/2-s-1796904921-3600.patch
 ! Title: AdGuard Base filter + EasyList
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.10.56
-! TimeUpdated: 2026-12-10T11:11:28+00:00
+! Version: 2.5.10.57
+! TimeUpdated: 2026-12-10T12:14:30+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -16076,8 +16076,6 @@ indexsubtitle.cc##body > div#app-runtime-cover
 ! https://github.com/AdguardTeam/AdguardFilters/issues/239762
 adslink.pw##+js(prevent-fetch, adsbygoogle)
 ! AntiAdBlock Core
-fast-down.com,lnbzi.com,linegee.net,aii.sh,srnky.com,clksz.com,fcportables.com,intercelestial.com##+js(set-constant, navigator.webdriver, true)
-/^https:\/\/intercelestial\.com\/[a-z0-9]{10,14}\/(?:[a-z0-9._-]+\/)*[a-z0-9._-]+(\?.*)?$/$script,domain=intercelestial.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/239240
 pitube.net##+js(addEventListener-defuser, DOMContentLoaded, detectAdBlock)
 pitube.net#@#.ad-unit:not(.textads)
@@ -40799,10 +40797,17 @@ vidbom.com##+js(abort-current-script, atob, removeCookie)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/34795
 ! https://github.com/AdguardTeam/AdguardFilters/issues/75585
 ! https://github.com/AdguardTeam/AdguardFilters/issues/164633
-! https://github.com/AdguardTeam/AdguardFilters/issues/153636
+!
+! Pinterest
+! Main page
+pinterest.*##+js(json-prune, $..[?(@.call_to_action_text)])
+pinterest.*##+js(json-prune-fetch-response, $..[?(@.call_to_action_text)], , propsToMatch, UserHomefeedResource)
+! Posts
+pinterest.*##+js(json-prune-xhr-response, $..[?(@.board.privacy=="protected")], , propsToMatch, RelatedModulesResource)
+!
 pinterest.*##+js(json-prune, resource_response.data.[-].ad_data)
 pinterest.*##+js(json-prune, $..data.*[?(@.is_promoted==true || @.story_pin_data.has_affiliate_products==true)])
-! Blocking ads based on property
+!
 ! https://github.com/AdguardTeam/AdguardFilters/issues/225455
 ! https://forum.adguard.com/index.php?threads/mac-adguard-2-4-3-718-facebook-sponsored-ads-are-not-blocked.37861
 ! update: 05.06.2020 (full rule)
@@ -44697,6 +44702,9 @@ wiki.gg##.wgg-netbar__deals-link
 ||manganato.gg/js/ads/
 ||manganato.gg/images/bns/common/shirley.png
 manganato.gg##.container-chapter-reader > div[class] > a[href^="https://flax.to/"]
+/assets/js/koiads-*.js$domain=androidpolice.com|babygaga.com|backyardboss.net|carbuzz.com|cbr.com|collider.com|dualshockers.com|footballfancast.com|footballleagueworld.co.uk|gamerant.com|givemesport.com|hardcoregamer.com|hotcars.com|howtogeek.com|makeuseof.com|moms.com|movieweb.com|pocket-lint.com|pocketnow.com|screenrant.com|simpleflying.com|thegamer.com|therichest.com|thesportster.com|thethings.com|thetravel.com|topspeed.com|xda-developers.com|polygon.com
+androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com,polygon.com##div[class$="-article-layout__sidebar-ad"]
+androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com,polygon.com##.koiads-configured-ad
 androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.adzone-above-latest
 androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com###secondary div[id^="sidebar-"]
 ||ashemaletube.com/api/tiles
@@ -91568,6 +91576,7 @@ browsershots.org#@#.advert_area
 ||americanacademyofthermology.org^
 ||amesacefoumart.cyou^
 ||amesgraduatel.xyz^
+||amethystdawn.biz^
 ||amethystleaf.com^
 ||amewtoehwajro.site^
 ||amfoxwgipquyx.online^
@@ -97878,6 +97887,7 @@ browsershots.org#@#.advert_area
 ||czqchyyuwbpbo.site^
 ||czqvtn3elk64hq.rest^
 ||czrhkmapbrtya.website^
+||czrnzsfzgaayl.space^
 ||cztesoepklydo.online^
 ||czuadkhcudkl.com^
 ||czuoszwava.in^
@@ -110105,6 +110115,7 @@ browsershots.org#@#.advert_area
 ||kfegebqxuoy.com^
 ||kfesqxzagfxgr.online^
 ||kffkehhcwydof.space^
+||kfgcqkadimzcq.website^
 ||kfgxuiyutbwav.space^
 ||kfhtyotsvfuie.com^
 ||kfiqfearr.in^
@@ -122735,6 +122746,7 @@ browsershots.org#@#.advert_area
 ||rtty.in^
 ||rtudgresrsudg.online^
 ||rtutccflgcwyr.website^
+||rtuzfqxltpbfy.online^
 ||rtveukrjijjve.site^
 ||rtvhdwqstuwat.site^
 ||rtvhvkktnodmv.site^
@@ -123846,6 +123858,7 @@ browsershots.org#@#.advert_area
 ||sfyxdeilpnpij.online^
 ||sfzeqzazjmowe.space^
 ||sgabozoerhnan.space^
+||sgafynoreecey.space^
 ||sgaukdlj.com^
 ||sgben.com^
 ||sgbrftxioksgf.online^
@@ -124766,6 +124779,7 @@ browsershots.org#@#.advert_area
 ||solfegeotkon.com^
 ||solicitorvalvemade.com^
 ||solidbead.biz^
+||solidbead.info^
 ||soliddream.biz^
 ||soliddream.org^
 ||solidhill.pro^
@@ -126893,6 +126907,7 @@ browsershots.org#@#.advert_area
 ||tigrishabodedcarryon.cfd^
 ||tigroidtanger.com^
 ||tihmjppaavrmz.site^
+||tiikfflapzomu.online^
 ||tiktakz.xyz^
 ||tiktok-fly.com^
 ||tikva-1.com^
@@ -127082,6 +127097,7 @@ browsershots.org#@#.advert_area
 ||tliplyornbfuz.site^
 ||tlivqzkhtcxrp.website^
 ||tljdgfkcl.com^
+||tljrtxitwbbyw.online^
 ||tlkdcajljikmr.online^
 ||tllafmrvtuqco.site^
 ||tlloqkofstoym.online^
@@ -130070,6 +130086,7 @@ browsershots.org#@#.advert_area
 ||victimfatalsentiments.com^
 ||victoriousinspireinept.com^
 ||victoriousmansion.com^
+||victoryovonicsyntax.cyou^
 ||vicunaagielprunase.cyou^
 ||vid.me^
 ||vidcpm.com^
@@ -130655,6 +130672,7 @@ browsershots.org#@#.advert_area
 ||vuvqsctm.com^
 ||vuwgityuhrcvf.online^
 ||vuwrjobyhwbjn.site^
+||vuwvqbupjacru.site^
 ||vuyjemuxrfesj.online^
 ||vuzbtzhchzlfa.site^
 ||vuzfmaofzw.in^
@@ -134663,6 +134681,7 @@ browsershots.org#@#.advert_area
 ||zhuawghhnfipe.com^
 ||zhuvufyqrzmta.site^
 ||zhvcwpeqqevzr.space^
+||zhvxqaqnhtiow.site^
 ||zhwsixguoj.com^
 ||zhybxqgrzvmby.website^
 ||zhydvuknldolm.website^
@@ -135978,6 +135997,7 @@ browsershots.org#@#.advert_area
 ||adgatemedia.com^$3p
 ||adgear.com^$3p
 ||adgebra.in^$3p
+||adgentek.ai^$3p
 ||adgitize.com^$3p
 ||adgrid.io^$3p
 ||adgroups.com^$3p
@@ -144831,6 +144851,7 @@ cheatcodes.com###game_details_ad
 birdsandblooms.com,familyhandyman.com,rd.com,tasteofhome.com,thehealthy.com###gch-prearticle-container
 geekwire.com###geekwork
 investing.com###generalOverlay
+lamag.com###genesis-sidebar-primary
 thecountersignal.com###geo-header-ad-1
 dotesports.com,progameguides.com###gg-masthead
 localgovernmentlawyer.co.uk###gk-mainbody-top
@@ -147994,6 +148015,7 @@ boatnews.com##.habillage
 anime-planet.com##.halo
 cyclonis.com##.has-banner
 whistleout.com.au##.has-hover
+lamag.com##.has-lg-margin-bottom:has(.mai-ad-unit)
 fitbook-magazine.com,myhomebook-magazine.com,petbook-magazine.com,techbook-magazine.com,travelbook-magazine.com##.has-mark
 defence-industry.eu##.has-small-font-size.has-text-align-center
 apps.npr.org##.has-sponsorship
@@ -152881,6 +152903,7 @@ reuters.com##.leaderboard-space-module__leaderboard-space__VFflk
 thestreet.com##.m-detail--feature-spacer
 thespun.com##.m-video-player
 bringmethenews.com##.m-video-unit
+lamag.com##.mai-ad-video
 namemc.com##.mb-3:has(#nn_player1)
 ispreview.co.uk##.midarticle-slot-10
 insideevs.com##.minutely_video_wrap
