@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: /jD6wlnwVHr0YVbP39i98A
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1796879563-3600.patch
+! Checksum: eRgrmBTyQSvtTThnQl8f4w
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1796883466-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.10.50
-! TimeUpdated: 2026-12-10T05:11:48+00:00
+! Version: 2.5.10.51
+! TimeUpdated: 2026-12-10T06:16:27+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -37046,9 +37046,10 @@ cliphotnews.*##a[href="javascript:x_catfish();"]
 lxmanga.*##+js(set-constant, skipAdblockCheck, true)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245037
 ! https://github.com/AdguardTeam/AdguardFilters/issues/192655
-danet.vn##+js(no-setTimeout-if, offsetHeight)
-danet.vn##+js(prevent-fetch, .js?_=)
-danet.vn##+js(google-ima)
+danet.vn##.welcome-ad-container
+@@||danet.vn^$generichide
+@@.js?_=$xhr,domain=danet.vn
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=danet.vn
 ! https://github.com/AdguardTeam/AdguardFilters/issues/191689
 ! https://github.com/AdguardTeam/AdguardFilters/issues/190278
 tvhay.*##.banner-ads
