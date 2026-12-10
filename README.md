@@ -17,7 +17,7 @@ Mac v3, Windows), generates incremental patches, and produces localized metadata
     - [Tags](#tags)
     - [Groups](#groups)
     - [Optimization](#optimization)
-    - [Compiler Customization](#compiler-customization)
+    - [Platform Configuration](#platform-configuration)
     - [Localization](#localization)
     - [Templates](#templates)
 - [Wildcard Domain Expansion](#wildcard-domain-expansion)
@@ -231,51 +231,28 @@ until the compression goal (defined in percentages) is achieved.
 [kb-filter-statistics]: https://adguard.com/kb/general/ad-filtering/tracking-filter-statistics/
 [kb-hints]: https://adguard.com/kb/general/ad-filtering/create-own-filters/#hints
 
-### Compiler Customization
+### Platform Configuration
 
-Script located in `scripts/build/custom_platforms.ts` customizes the way filters are compiled for certain platforms.
-We should use it if we need to temporarily change rules for a platform.
-In all other cases, we should prefer the default configuration.
+Platform definitions come from `@adguard/filters-compiler`. The build passes the
+compiler's `platformsConfig` plus the patch in
+[`scripts/build/custom_platforms.ts`](scripts/build/custom_platforms.ts) to
+`compile()`. That patch is empty by default, so platform output is exactly the
+compiler defaults.
 
-Below is a example of the configuration for the platform `AdGuard for Chrome` with comments:
+To temporarily change how rules are compiled for a platform, add the platform's
+fields to `CUSTOM_PLATFORMS_CONFIG` in `scripts/build/custom_platforms.ts`. The
+patch merges with the compiler defaults instead of replacing them:
 
-```javascript
-"EXTENSION_CHROMIUM": {
-    // Defines the platform for which the settings are specified.
-    "platform": "ext_chromium",
-    // Defines the path that can be used to access the settings or resources associated with this platform.
-    "path": "extension/chromium",
-    // Overrides the expires value set in the filter metadata (for this platform).
-    "expires": "12 hours",
-    "configuration": {
-        // Sets an array of regular expressions that will be used to remove certain rules.
-        "removeRulePatterns": [
-            "^((?!#%#).)*\\$\\$|\\$\\@\\$",
-            "\\$(.*,)?replace=",
-            "important,replace=",
-            "\\$(.*,)?app",
-            "\\$network",
-            "\\$protobuf",
-            "important,protobuf",
-            "\\$extension",
-            ",extension"
-        ],
-        // Sets an array of objects that will be used to replace certain values.
-        "replacements": [
-            {
-                "from": ":has\\(",
-                "to": ":-abp-has("
-            }
-        ],
-        // Specifies whether to ignore hints for rules. A value of "false" means that hints will not be ignored.
-        "ignoreRuleHints": false
-    },
-    "defines": {
-        "adguard": true,
-        "adguard_ext_chromium": true
-    }
-},
-```
+- An absent field inherits the default; an array replaces the default array.
+- `null` removes an optional field; a `null` flag removes one flag from `defines`.
+- To add a platform, use a key absent from the defaults and provide `platform`,
+  `path`, `configuration`, and `defines`. `platform` must be a family the
+  compiler supports.
+
+Every deviation needs a named, time-boxed reason and an upstream issue link, and
+must be removed once the compiler ships the fix. See
+[the compiler platform documentation][gh-compiler-platform-patches] for the merge
+rules and the supported platforms.
 
 ### Localization
 
@@ -338,4 +315,5 @@ For the compression procedure and commands, see
 - [Filters compiler: @include directive][gh-compiler-include-directive]
 
 [gh-compiler-include-directive]: https://github.com/AdguardTeam/FiltersCompiler#include-directive
+[gh-compiler-platform-patches]: https://github.com/AdguardTeam/FiltersCompiler#platform-configuration-patches
 [gh-compiler-trust-levels]: https://github.com/AdguardTeam/FiltersCompiler/tree/master/src/main/utils/trust-levels
