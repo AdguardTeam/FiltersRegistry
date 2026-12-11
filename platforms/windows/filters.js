@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.69",
-			"timeUpdated": "2026-12-11T00:22:12+0000",
+			"version": "2.5.10.70",
+			"timeUpdated": "2026-12-11T01:15:51+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.44.86",
-			"timeUpdated": "2026-12-10T23:10:09+0000",
+			"version": "2.1.44.87",
+			"timeUpdated": "2026-12-11T01:15:08+0000",
 			"languages": [],
 			"tags": [
 				45,
