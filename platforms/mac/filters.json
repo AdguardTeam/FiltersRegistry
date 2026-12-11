@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.10.81",
-			"timeUpdated": "2026-12-11T12:15:22+0000",
+			"version": "2.5.10.82",
+			"timeUpdated": "2026-12-11T13:11:53+0000",
 			"languages": []
 		},
 		{
@@ -128,8 +128,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/7.txt",
-			"version": "2.0.79.17",
-			"timeUpdated": "2026-12-11T09:12:44+0000",
+			"version": "2.0.79.18",
+			"timeUpdated": "2026-12-11T13:12:25+0000",
 			"languages": [
 				"ja"
 			]
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.89.61",
-			"timeUpdated": "2026-12-11T12:14:19+0000",
+			"version": "2.2.89.62",
+			"timeUpdated": "2026-12-11T13:10:57+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.44.92",
-			"timeUpdated": "2026-12-11T11:09:45+0000",
+			"version": "2.1.44.93",
+			"timeUpdated": "2026-12-11T13:11:04+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.89.65",
-			"timeUpdated": "2026-12-11T12:14:44+0000",
+			"version": "2.0.89.66",
+			"timeUpdated": "2026-12-11T13:11:19+0000",
 			"languages": []
 		},
 		{
@@ -341,8 +341,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/21.txt",
-			"version": "2.0.51.18",
-			"timeUpdated": "2026-12-11T08:12:18+0000",
+			"version": "2.0.51.19",
+			"timeUpdated": "2026-12-11T13:11:27+0000",
 			"languages": []
 		},
 		{
@@ -1204,8 +1204,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/224.txt",
-			"version": "2.1.71.18",
-			"timeUpdated": "2026-12-11T11:10:12+0000",
+			"version": "2.1.71.19",
+			"timeUpdated": "2026-12-11T13:11:30+0000",
 			"languages": [
 				"zh"
 			]
