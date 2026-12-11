@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.88",
-			"timeUpdated": "2026-12-11T19:10:21+0000",
+			"version": "2.5.10.89",
+			"timeUpdated": "2026-12-11T20:10:37+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.17.64",
-			"timeUpdated": "2026-12-11T18:12:59+0000",
+			"version": "2.1.17.65",
+			"timeUpdated": "2026-12-11T20:10:47+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
