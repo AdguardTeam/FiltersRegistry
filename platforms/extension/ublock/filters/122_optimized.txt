@@ -1,6 +1,6 @@
 ![Adblock Plus 2.0]
-! Checksum: HqW464qdxBi81griVCP+Dw
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1796906885-14400.patch
+! Checksum: +K9uqIx4KGiPBFIwjboAtA
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1796964196-14400.patch
 ! Title: Fanboy's Annoyances (Optimized)
 ! Description: Removes in-page pop-ups and other annoyances. Includes Fanboy's Social Blocking & EasyList Cookie Lists.
 ! Version: 2.1.69.31
@@ -42,6 +42,7 @@
 /magic-snowflakes/dist/snowflakes.min.js
 /puresnow.js
 /snow.min.js
+/snow/snow.js
 /snowfall.jquery.min.js
 /snowfall.js
 /snowfall.min.js
@@ -448,6 +449,7 @@ dashboard.razorpay.com#@##credential_picker_container
 ||feedback.wwe.com/survey/
 ||firesticktricks.com/wp-content/plugins/popup-builder/
 ||freedownloadmanager.org/ajax/on_exit_v2.php
+||freedownloadmanager.org/js/th_win_
 ||frontend.poool.fr/engage/$subdocument,domain=kyivindependent.com
 ||js.dhresource.com/survey/$domain=dhgate.com
 ||kastatic.org/images/donate/$domain=khanacademy.org
@@ -575,6 +577,7 @@ dashboard.razorpay.com#@##credential_picker_container
 ||privy.com^$3p
 ||promotions.newegg.com^$3p
 ||prooffactor.com^$3p
+||purch.com^$script,3p
 ||qeryz.com^$3p
 ||r42tag.com^$3p
 ||rating-widget.com^$3p
@@ -689,7 +692,6 @@ songsterr.com###showroom
 softpedia.com###spsbtns
 jstage.jst.go.jp###sticky-register-to-j-stage
 pornhub.com###welcome
-informer.com###wi-plugin-corner
 youtube.com###yt-lang-alert-container
 worldhistory.org##.ahe-ad
 soundcloud.com##.announcement
@@ -1054,6 +1056,7 @@ advister.it,aeromalls.com,apomio.de,coinmarketcap.com,digitbin.com,ecrater.com,f
 123ink.ca,americanmusical.com,drinkboem.com,itdevices.ca,joemonster.org,kingofcocaine.com,labusa.info,primecables.ca###scrollUp
 hasznaltauto.hu,koreaboo.com,myfaith.tv,szalonauto.hu,vipcars.com###scroll_top
 centrosuono.com,gigaset.com,hiclipart.com,luchtvaartnieuws.nl,miui.com,mytheresa.com,pcbeta.com,pngwing.com###scrolltop
+dollartree.com###top-button-block
 volcanodiscovery.com###topBtn
 fboomporn.com,xcafe.com###upper
 frontiersin.org##.ScrollToTop
@@ -1207,7 +1210,6 @@ commonwealmagazine.org##+js(remove-cookie, Drupal_visitor_paywall)
 instagram.com##._aagv[style^="padding-bottom:"] + [class]
 medscape.com##body:style(overflow: auto !important;)
 startribune.com##+js(remove-cookie, client_id)
-theverge.com##body:style(position: static !important; overflow: auto !important; width: auto !important;)
 theverge.com##+js(aeld, scroll)
 vajiramandravi.com##+js(set-cookie, GSAPR26, true)
 usni.org##+js(remove-cookie, STYXKEY_nh_count)
@@ -1501,7 +1503,6 @@ commonwealmagazine.org##+js(remove-cookie, Drupal_visitor_paywall)
 instagram.com##._aagv[style^="padding-bottom:"] + [class]
 medscape.com##body:style(overflow: auto !important;)
 startribune.com##+js(remove-cookie, client_id)
-theverge.com##body:style(position: static !important; overflow: auto !important; width: auto !important;)
 theverge.com##+js(aeld, scroll)
 vajiramandravi.com##+js(set-cookie, GSAPR26, true)
 usni.org##+js(remove-cookie, STYXKEY_nh_count)
@@ -1556,7 +1557,6 @@ votes.decisiondeskhq.com##+js(set-session-storage-item, login-wall-dismissed, tr
 -sharebar.
 -social-sidebar.
 -Social-Sidebar/
--social-slider/
 -sprite-social-
 .sharing.js
 /accesspress-social-counter/*
@@ -1569,7 +1569,6 @@ votes.decisiondeskhq.com##+js(set-session-storage-item, login-wall-dismissed, tr
 /facebook_footer.png
 /facebook_footer.svg
 /facebook_like_button.png
-/facebook_social.png
 /fb-like-pop.js
 /fb-pixel.js
 /fbshare.png
@@ -2001,7 +2000,6 @@ _social-bar/
 ###sharing-button
 ###sharing-icons
 ###sharing-sidebar
-###sharingBlock
 ###sharing_buttons
 ###sharingfooter
 ###show-sharing-buttons
@@ -2043,6 +2041,7 @@ _social-bar/
 ###social-links-container
 ###social-links-facebook
 ###social-links-twitter
+###social-media-footer
 ###social-media-header
 ###social-media-wrapper
 ###social-nav
@@ -2431,7 +2430,6 @@ _social-bar/
 ##.b-sharelist
 ##.b-social-icons
 ##.b-social-share
-##.b-social-widget
 ##.b-socials
 ##.b_like
 ##.b_share
@@ -3231,6 +3229,7 @@ _social-bar/
 ##.l-social
 ##.large-share-button
 ##.layer_share_on
+##.lazysocialbuttons
 ##.leftsharebtn
 ##.lf-facebook
 ##.like-fb
@@ -3243,7 +3242,6 @@ _social-bar/
 ##.likebutton
 ##.likes-block
 ##.likes-block_left
-##.likes-box
 ##.line-btn-icon
 ##.line-social
 ##.link-facebook
@@ -4093,7 +4091,6 @@ _social-bar/
 ##.sns-link
 ##.sns-section
 ##.sns-share
-##.sns-share-area
 ##.sns-share-icon
 ##.sns-share02
 ##.sns-sharing
@@ -4112,7 +4109,6 @@ _social-bar/
 ##.soc-block
 ##.soc-btn
 ##.soc-btns
-##.soc-buttons-good
 ##.socButtons
 ##.socFbLikeShare
 ##.socFbShare
@@ -4154,7 +4150,6 @@ _social-bar/
 ##.social-btn-container
 ##.social-btn-facebook
 ##.social-btn-list
-##.social-button-box
 ##.social-button-group
 ##.social-button-small
 ##.social-button-wrapper
@@ -5443,6 +5438,7 @@ gamingbolt.com##.tag-social-media
 celebs100.com##.tags-share-box
 notthebee.com##.take-shareables
 technobezz.com##.tb-ps-follow
+opindia.com##.tdi_134
 cybersecuritynews.com##.tdm-ii-wrap
 tecmint.com##.tecmint-float-social-wrapper
 asiaone.com##.telegram-share-wrapper
@@ -6022,7 +6018,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 -eu-cookie/$script
 -gdpr-cookie-$~script
 -gdpr-min.js
-.cookielaw.js
 .cookiesdirective.js
 .gdpr.js
 .PrivacyDataNotice.
@@ -6060,7 +6055,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 /cnil.js
 /consent-banner-
 /consent-manager.js
-/consent-manager.min.js
 /consent-tracking-api.js
 /consent/consent-manager/*$script
 /consent_banner.js
@@ -6383,7 +6377,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###accept_cookie
 ###acceptance_of_cookies
 ###acceptcookie
-###acceptcookiesWrapper
 ###accepted_cookies
 ###acmp-opt-in
 ###acookie
@@ -6448,6 +6441,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###btnOneTrust
 ###buzzblogpro-cookie-banner
 ###bx_cookie_info
+###c-cookies
 ###ca_banner
 ###ca_info_plus
 ###catapult-cookie-bar
@@ -6825,6 +6819,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###cookiedisallowoverlay
 ###cookiediv
 ###cookiefooter
+###cookiefy_bar
 ###cookieheader
 ###cookiehint
 ###cookieholder
@@ -6858,7 +6853,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###cookiepolicydiv
 ###cookiepopup
 ###cookier-banner
-###cookierBayer
 ###cookiereports-badge
 ###cookies-acc
 ###cookies-advice
@@ -6939,7 +6933,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###cookiesPolicyPopup
 ###cookiesPopup
 ###cookiesSection
-###cookiesStrip
 ###cookiesTab
 ###cookiesWarning
 ###cookiesWarningActive
@@ -6947,7 +6940,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###cookies_accept
 ###cookies_agree
 ###cookies_agreement
-###cookies_apla
 ###cookies_ask
 ###cookies_banner
 ###cookies_block
@@ -7038,6 +7030,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###dsgvo-modal-wrapper
 ###dvCookie
 ###dvPrivacy
+###dynamic-cookies-bar
 ###ePrivacyBanner
 ###elGuestTerms
 ###elc-cookie-consent
@@ -7064,6 +7057,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###firstLogNanobar
 ###fondo-aviso-cookies
 ###footer-cookie
+###footer-cookie-consent
 ###footer-cookie-policy
 ###footer-cookies
 ###footer-lgpd
@@ -7184,7 +7178,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###modal-cookie-man
 ###modal-cookies-backdrop
 ###modal-gdpr
-###monitcookie
 ###moove_gdpr_cookie_info_bar
 ###moto-cookies-container
 ###motorsCookieMsg
@@ -7225,7 +7218,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ###overlay-cookie
 ###overlay-cookies
 ###overlay_cookies
-###page-advice-cookie
 ###panel-cookies
 ###panel_cookie_dol
 ###pc-cookie-notice
@@ -7377,7 +7369,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ##.CookieMonsterBox
 ##.CookieNote
 ##.CookieNotification
-##.CookieNotify
 ##.CookieNotifyWidget__wrapper
 ##.CookiePerm
 ##.CookiePolicy
@@ -7406,7 +7397,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ##.adp-popup
 ##.adp-popup-overlay
 ##.adsk-gdpr-footer-wrapper
-##.af-cookie
 ##.ag_user_alert_window_content
 ##.agegate-cookie
 ##.agree-cookie-wrap
@@ -7579,6 +7569,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ##.cookie-banner__container
 ##.cookie-banner__overlay
 ##.cookie-bar--type-manage
+##.cookie-bar-backdrop
 ##.cookie-bar-inner
 ##.cookie-bar-message
 ##.cookie-bar-outer
@@ -7647,6 +7638,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ##.cookie-opt-in
 ##.cookie-optin
 ##.cookie-outer-container-wrap
+##.cookie-over
 ##.cookie-pane
 ##.cookie-panel-content
 ##.cookie-panel-overlay
@@ -7740,7 +7732,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ##.cookieToast
 ##.cookieTooltipKontener
 ##.cookieTriangle
-##.cookieVisible:not(body)
 ##.cookieWarning
 ##.cookieWarningBox
 ##.cookieWrap
@@ -8072,7 +8063,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ##.iparsys.cookies
 ##.is-active.cookie
 ##.is-cookie-banner:not(body)
-##.iubenda-cs-left
 ##.j-cookie
 ##.jb-cookie
 ##.jb.cookie
@@ -8197,6 +8187,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ##.ns-cookie-privacy-wrapper
 ##.nvt_cookienotice
 ##.o-cookie
+##.o-cookie-layer
 ##.o-cookies
 ##.ob-eu-cookie-consent
 ##.obfx-cookie-bar-container
@@ -8204,6 +8195,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ##.onetrust-pc-dark-filter
 ##.opc-manager-cookie
 ##.opl-cookie-control
+##.opt-action-bar
 ##.optanon-alert-box-wrapper
 ##.optanon-show-settings
 ##.optanon-show-settings-popup-wrapper
@@ -8649,6 +8641,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ||parastorage.com/services/cookie-consent-banner-for-uou/
 ||plugin.management^
 ||privacy-center.org^$3p
+||privacy.acbj.com/fides.js
 ||privacy.condenastdigital.com/fides.js
 ||privacybee.com^$3p
 ||privacymanager.io^$3p
@@ -8747,7 +8740,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ||cookiepro.com^$domain=urbandictionary.com
 ||fundingchoicesmessages.google.com^
 cardmarket.com###CookiesConsent
-teams.live.com###GATHER_COOKIE_BANNER
 netmarble.com###NMCookieBanner
 pdfcoffee.com###PDFCOFFEECOM_cookie_box
 realtor.ca###TOUMsgCon
@@ -8773,9 +8765,9 @@ bing.com###b_notificationContainer.bnp_ttc
 neilpatel.com###bottom-bar
 freemake.com###bottombar
 beruby.com###box-shadow
+innersloth.com###branda-cookie-notice
 agar.io###btn-privacy-settings
 brandwatch.com###bw-cookie-sys-active
-europa.eu###cck_here
 dotesports.com###ccm-banner
 nch.com.au,nchsoftware.com###ckndiv
 dnaindia.com,india.com###co-container
@@ -8800,6 +8792,7 @@ semiconductor.samsung.com###cookie_component
 semiconductor.samsung.com###cookie_component_emea
 khronos.org###cookie_decline
 sendgb.com###cookie_disabled
+esa.int###cookie_loc
 cvedetails.com###cookieconsentwarningcontainer
 misterhorse.com###cookies-start-modal
 farmina.com###cookieslayer
@@ -9119,6 +9112,7 @@ businessinsider.com##.privacy-link
 naukri.com##.privacy-policy-container
 aoc.com,bigolive.tv,huaweicloud.com##.privacy-popup
 petalmaps.com##.privacy-setting
+silicon-power.com,teamgroupinc.com##.privacyArea
 kingspec.com##.privacyBox
 blackbaud.com,brother-usa.com,jacquielawson.com,penguinrandomhouse.com##.privacy_prompt
 ubs.com##.privacysettings__banner
@@ -11757,6 +11751,7 @@ plannedparenthood.org,plannedparenthoodaction.org##body,html:style(overflow: aut
 autismiliitto.fi##+js(set-cookie, pwd-cookie-consent, 0)
 autismiliitto.fi##+js(set-cookie, show-cookie-banner, 1)
 pjspub.com##+js(set-local-storage-item, userConsented, false)
+abouthungary.hu,allmusicitalia.it,alpsp.org,bektv.plus,bgasecurity.com,edenjobs.de,enterprise.fi,folkbiblioteken.lund.se,forzapalermo.it,hearingaids.com.cy,imusic.co,imusic.de,imusic.dk,imusic.no,imusic.se,lumie.com,luzmedia.co,lw.com.pl,mediccentre.pl,offresasaisir.fr,profesia.sk,sagicheck.jp,systhen.com,thebuckeyeflame.com,traiteurmerenda.com,weekendjeweg.nl,yazio.com,zaugg.swiss##body,html:style(overflow: auto !important; position: initial !important;)
 arktis.de,baukjen.com,brauzz.com,desktronic.co.uk,desktronic.de,desktronic.nl,dryrobe.com,flyingtiger.com,hallmark.co.uk,loopearplugs.com,paper-republic.com,sportamore.com,tepedirect.com##body:style(position: static !important; overflow: auto !important; width: auto !important;)
 betway.*##+js(set-cookie, BETWAY_ENSIGHTEN_PRIVACY_Analytics, 0)
 betway.*##+js(set-cookie, BETWAY_ENSIGHTEN_PRIVACY_Marketing, 0)
@@ -14277,6 +14272,7 @@ plannedparenthood.org,plannedparenthoodaction.org##body,html:style(overflow: aut
 autismiliitto.fi##+js(set-cookie, pwd-cookie-consent, 0)
 autismiliitto.fi##+js(set-cookie, show-cookie-banner, 1)
 pjspub.com##+js(set-local-storage-item, userConsented, false)
+abouthungary.hu,allmusicitalia.it,alpsp.org,bektv.plus,bgasecurity.com,edenjobs.de,enterprise.fi,folkbiblioteken.lund.se,forzapalermo.it,hearingaids.com.cy,imusic.co,imusic.de,imusic.dk,imusic.no,imusic.se,lumie.com,luzmedia.co,lw.com.pl,mediccentre.pl,offresasaisir.fr,profesia.sk,sagicheck.jp,systhen.com,thebuckeyeflame.com,traiteurmerenda.com,weekendjeweg.nl,yazio.com,zaugg.swiss##body,html:style(overflow: auto !important; position: initial !important;)
 arktis.de,baukjen.com,brauzz.com,desktronic.co.uk,desktronic.de,desktronic.nl,dryrobe.com,flyingtiger.com,hallmark.co.uk,loopearplugs.com,paper-republic.com,sportamore.com,tepedirect.com##body:style(position: static !important; overflow: auto !important; width: auto !important;)
 betway.*##+js(set-cookie, BETWAY_ENSIGHTEN_PRIVACY_Analytics, 0)
 betway.*##+js(set-cookie, BETWAY_ENSIGHTEN_PRIVACY_Marketing, 0)
@@ -14625,6 +14621,7 @@ telecine.com.br##div[data-testid="banner"]
 pcgarage.ro###ckieselect_i
 developers.sber.ru###GDPRBanner
 startsmile.ru###access_cookie
+gazeta-n1.ru###bdModalCookie
 bankinform.ru###bisCookieCompliance
 yvid.ru###cbb
 keenetic.ru,netcraze.ru###cc-banner
@@ -14685,7 +14682,6 @@ is1c.ru##.cookies-block-wrap
 regnum.ru##.cookies-notice-container
 sberbank.com,sberbank.ru##.cookies-nova
 ruwiki.ru##.cookies-terms
-doctorpiter.ru,marieclaire.ru,maximonline.ru,mcmaison.ru,parents.ru,psychologies.ru,starhit.ru,the-day.ru,thegirl.ru,vokrugsveta.ru,woman.ru##.cookiesPopup
 peterburg2.ru,restate.ru##.cow
 kaida-fish.ru##.custom_message
 sogaz.ru##.dBEhkt
@@ -14701,6 +14697,7 @@ ozon.ru##.h7
 business-gazeta.ru##.has-cookie
 dns-shop.ru##.header-cookie-notification
 vitaexpress.ru##.info-processing-personal-data-container
+110km.ru##.km110-cookie-bar
 investpay.ru##.main-user-consent-request
 torg-pc.ru##.marketing-popup
 mosreg.ru##.metrica-warning
@@ -14758,7 +14755,6 @@ eltiempo.es##.curtain_lightbox
 movistar.es##.fullOpacity
 fotocasa.es##.re-SharedCmp
 prestaciones.seg-social.es##app-banner-cookies
-xtralife.com##cookie
 lagenhetsbyte.se##.cookie-modal-wrapper
 sanook.com##.ConsentBanner
 thaiza.com##.ck-acpt-container
@@ -15142,11 +15138,9 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||cdn-cookieyes.com/client_data/$script,xhr
 @@||cdn-national-lottery.co.uk/c/js/cuk_core.min.js
 @@||cdn.appconsent.io^$script,domain=commentcamarche.net|journaldesfemmes.fr|lachainemeteo.com|lefigaro.fr|linternaute.com
-@@||cdn.clarip.com/frontier/cookieconsent/$domain=flyfrontier.com
 @@||cdn.trustcommander.net/privacy/$script,domain=edeka.de|edf.fr|group.vig|tf1.fr|tf1info.fr
 @@||choices.consentframework.com^$domain=01net.com|frandroid.com|numerama.com
 @@||civiccomputing.com^*/cookieControl-$script,domain=amplitude.com|gold.ac.uk|kit.co|marylebonevillage.com|msi.com|pilates.com|ram.ac.uk|romania-insider.com|shop.ordnancesurvey.co.uk|stagecoachbus.com|videogameschronicle.com
-@@||cmp.inmobi.com^*/choice.js$domain=adnkronos.com|cornwalllive.com|cyprus-mail.com|dailystar.co.uk|flash.gr|ilgiornale.it|informazione.it|mirror.co.uk|mymovies.it|open.online|protothema.gr|tuttoeuropei.com|video.lacnews24.it|video.milanofinanza.it
 @@||cmp.osano.com^$script,domain=account.bhvr.com|everand.com|guidepoint.com|lucidchart.com|midnight.gd|scribd.com|sonesta.com
 @@||collector.appconsent.io/hello^$xhr,domain=linternaute.com
 @@||computerbase.de^*/consent/$script,xhr
@@ -15458,6 +15452,7 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 ##.newsletter-fields
 ##.newsletter-fixed
 ##.newsletter-footer
+##.newsletter-form-wrap
 ##.newsletter-form__wrapper--inbodyContent
 ##.newsletter-frame
 ##.newsletter-headline
@@ -15607,6 +15602,7 @@ globalvoices.org,sinya.com.tw,westhawaiitoday.com###colorbox
 nerdwallet.com###contextual-reg-modal-container
 cryptoslate.com###cs-newsletter
 tecmint.com###custom_html-12
+biznews.com,opindia.com###custom_html-7
 democracynow.org###daily_digest_modal
 drive.com.au###drive-subscribe-newsletter
 flaviocopes.com###ebook-cta
@@ -15699,6 +15695,7 @@ newscientist.com##.NewslettersPanel
 kcur.org,keranews.org,kpbs.org,publicradiotulsa.org,statenews.org##.PromoD
 aibusiness.com,channelfutures.com,darkreading.com,gamedeveloper.com,iotworldtoday.com,itprotoday.com##.SubscribeBanner
 timesnownews.com##.SubscribeWithEmail_subscribe-body__UQfW_
+naturalnews.com##.Subscription-Article-Box
 esrt.space,rt.com##.Subscription-isReact
 pcworld.com##.TrendingBar__item--subscribe
 brighteon.com##.VideoNewsletter
@@ -15999,6 +15996,7 @@ cnevpost.com##.subscription-container
 takimag.com##.subscription-section
 securityweek.com##.sw-newsletter
 techrepublic.com##.ta-campaign-widget__popup-wrapper
+opindia.com##.tdi_174
 vaticannews.va##.teaser__shoulder-banner--newsletter
 moneycontrol.com##.tech_newsletter
 nymag.com,thecut.com,vulture.com##.text-form-wrapper
@@ -16087,6 +16085,8 @@ ign.com##.box-wrapper:has(> .promo-card)
 ubuntu.com##.grid-col:has(> [data-ga-submit-category="Newsletter"])
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hotcars.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-promotion-offer:has(.newsletter-promotion-large)
 polygon.com##[class]:has(> .duet--cta--newsletter)
+kotaku.com##.mt-10:contains(Level up your inbox)
+kotaku.com##div.mt-10:contains(newsletter)
 mashable.com##.md\:p-10:contains(newsletter)
 notateslaapp.com##.mobile-only-on-col-ab:contains(Subscribe)
 reuters.com##.article-body-module__promo-box__hVl8h:contains(newsletter)
@@ -16529,6 +16529,7 @@ ugreen.com##.ug-footer-subscribe
 hmart.com##.vtex-flex-layout-0-x-flexRow--newsletter
 costco.com##[data-testid="emailsignupform--all"]
 ##.drawer__header-container.is-moved-by-drawer
+bestbuy.ca##[class^="newsLetterCont"]
 witt-weiden.de###newsletter-flyout
 medizinfuchs.de##.NewsletterInlineContent
 refurbed.at,refurbed.de,refurbed.dk,refurbed.fr,refurbed.ie,refurbed.it,refurbed.nl,refurbed.se##.bg-refurbed-blue
@@ -16536,6 +16537,9 @@ mmoga.co.uk,mmoga.com,mmoga.de,mmoga.es,mmoga.fr,mmoga.se##.footNewsletter
 frontrunners.ca,fruugo.co.uk,lull.com,otterbox.com,pulseuniform.com,saksfifthavenue.com,shop.pbs.org,szucstermekek.com,trutone.ca,zumub.com##.modal
 frontrunners.ca,fruugo.co.uk,lull.com,otterbox.com,pulseuniform.com,saksfifthavenue.com,shop.pbs.org,szucstermekek.com,trutone.ca,zumub.com##body:style(overflow: auto !important; position: initial !important;)
 urbanoutfitters.com##+js(set-local-storage-item, modalViewed, 1)
+dollartree.com###email-signup-template
+dollartree.com##.modal-backdrop
+dollartree.com##body,html:style(overflow: auto !important; position: initial !important;)
 atgames.us##+js(set-local-storage-item, theme:popup-appeared, true)
 wahaca.co.uk##+js(rc, oxy-modal-active, body, stay)
 girlscoutshop.com##+js(set-cookie, newsletterLightboxDisplayed, true)
@@ -16671,7 +16675,6 @@ doctorofcredit.com#@#.wpdiscuz-subscribe-bar
 ###onesignal-popover-container
 ###onesignal-slidedown-container
 ###push-notification
-###push-notification-pop-up
 ###push-prompt
 ###push-subscription-button
 ###pushSubscriptionModal
@@ -17062,7 +17065,6 @@ jp-m.banggood.com##+js(rc, show-app-bar, , stay)
 instacart.com##body:style(height: auto !important; overflow: auto !important)
 crealitycloud.com##+js(set-local-storage-item, closeGuideRegisterTime, 1)
 crealitycloud.com##+js(set-local-storage-item, permission_open_push, 1)
-emailnator.com##.top-banner
 m.kaskus.co.id##+js(set-session-storage-item, open_in_browser, 1)
 foundit.com.ph##+js(set-session-storage-item, isDownloadAppBannerClosed, true)
 flightradar24.com##+js(set-cookie, map_new_features_new_flightradar24_com_label_options, 1)

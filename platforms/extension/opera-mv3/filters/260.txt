@@ -1,8 +1,8 @@
-! Checksum: U7+BHAWhzvr6tj3xcdCBRw
+! Checksum: wo67nTD9Ez+DPKKabrhG1w
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.86
-! TimeUpdated: 2026-12-11T00:57:18+00:00
+! Version: 2.0.3.87
+! TimeUpdated: 2026-12-11T04:42:40+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -2097,22 +2097,17 @@ www.google.com#@$?#.YzCcne { remove: true; }
 www.google.*##.oGdvd
 ! Transient "AI Mode experience" promo dialog for Google app (mobile)
 www.google.*##body > div > [role="dialog"][aria-describedby="promo_desc_id"]
-! - AI Mode sidebar
-!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/332
-! Sidebar (closed) - New thread button
-! * 2 filters for before & after page load
-www.google.*##button[data-lhsb="new"]
-www.google.*##.aim-lhs-panel-container [jsname="gGP3ve"]
-! Sidebar - New thread/Search threads
-www.google.*##.aim-lhs-panel-container .Vt1EGb
-! Sidebar - Notebooks/Recent (AI mode history) sections
-www.google.*###aim-lhs-panel-threads-view-container
-! Sidebar - Settings (AI mode public links/Media watermarking)
-www.google.*##[data-value="manage_public_links"]
-www.google.*##[data-value="gen_ai_media_watermarking"]
-! Hide sidebar on homepage since we don't need the Google logo homepage link.
+! AI Mode sidebar
+! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/332
+! - Homepage
 www.google.*#$#html:has(#hplogo) .O1wTmf { display: none !important; transition: none !important }
 www.google.*#$#html:has(#hplogo):has(.O1wTmf) .plsC5e { margin-left: 0px !important; transition: none !important }
+! - Search results page
+! * Hide sidebar
+www.google.*##[data-below-delight]
+! * Free up space used by sidebar
+! * Unhide Google logo (Source: https://www.reddit.com/r/uBlockOrigin/s/FnCjKthpyi)
+www.google.*#$#body:has(> [data-below-delight]) .logo {  display: inline !important;  }
 ! -- https://www.google.com/search?q=caine
 ! AI Overview header logo
 ! Non-AI pieces like images can stay, but use :has() to make sure the actual AI element is something we caught in other filters
