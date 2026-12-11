@@ -1,9 +1,9 @@
-! Checksum: PHiE45oox2tRTuUh4bvL0w
-! Diff-Path: ../patches/18/18-s-1796976824-3600.patch
+! Checksum: /YvLRhRqS96xhRFHC/9Psw
+! Diff-Path: ../patches/18/18-s-1796983934-3600.patch
 ! Title: AdGuard Cookie Notices filter
 ! Description: Blocks cookie notices on web pages.
-! Version: 2.1.1.76
-! TimeUpdated: 2026-12-11T08:12:07+00:00
+! Version: 2.1.1.77
+! TimeUpdated: 2026-12-11T10:10:34+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3198,7 +3198,7 @@ rolchem.com###ks-cookie-baner
 workins.biz##section[aria-describedby="cookie-consent-description"]
 mova-expert.com###mova-cookie-banner:not(#style_important)
 binance.com###cm-banner-sdk
-loveline.de###ww_bzga_matomo_cookiebanner
+organspende-info.de,loveline.de###ww_bzga_matomo_cookiebanner
 rsi.ch#%#//scriptlet('trusted-click-element', '#usercentrics-cmp-ui >>> button.uc-more-button')
 justetf.com,rsi.ch#%#//scriptlet('trusted-click-element', '#usercentrics-cmp-ui >>> button.uc-deny-button')
 advancedequipment.com##.aec-cookie
@@ -3333,7 +3333,7 @@ socios.com#%#//scriptlet('trusted-set-cookie', 'cmplz_marketing', 'deny')
 socios.com#%#//scriptlet('trusted-set-cookie', 'cmplz_statistics', 'allow')
 wave.rbc.ua##.w-cookie
 btt.community###btt-guest-banner
-tbank-online.com##div[data-qa-type="cookie-consent-banner-wrapper-desktop"]
+tbank-online.com##div[data-qa-type^="cookie-consent-banner-wrapper"]
 2cm.es##div[id="pjAcceptCookieBar"]
 ispazio.net##.wc-consent-banner
 ispazio.net###wc-consent-overlay
@@ -4423,8 +4423,8 @@ dilosi.services.gov.gr#%#//scriptlet('trusted-set-cookie', 'dilosi_cookie', 'Acc
 shangri-la.com#$##js-cookie-modal { display: none !important; }
 shangri-la.com#$#.sl-cookie-modal-body-hidden { overflow: auto !important; }
 map.ru##div[x-show$="showCookieBanner"]
-pinterest.com##body > div[style="z-index: 1000;"] > div > div[name="trap-focus"] > div[role="dialog"]:has(a[href="https://www.pinterest.com/_/_/policy/cookies/"])
-pinterest.com##body > div[style^="z-index:"]:has(> div[style] > div[style] > div > span[class] > a[href="https://www.pinterest.com/_/_/policy/cookies/"])
+pinterest.com#$#body > div[style^="z-index:"]:has(> div > div[name="trap-focus"] > div[role="alertdialog"] div[data-test-id="cookie-consent-banner"]) { display: none !important; }
+pinterest.com#$#body { overflow: auto !important; }
 serv00.com##.page-cookies
 bkk.hu#%#//scriptlet('trusted-set-cookie', 'gdprAccept', 'form:1|login-cookie:1')
 shangri-la.com#%#//scriptlet('trusted-set-cookie', 'concent_result', '{"self":["web"],"google":["security_storage"],"adobe":["necessary"]}')
@@ -14850,7 +14850,7 @@ clausnehring.com,alttab.net#$#body { overflow: visible!important; }
 hotelier101.com##.alert-dismissible[data-notify-position="bottom-right"]
 menti.com##.m-b.m-ci.m-f.m-g.m-h.m-cj.m-ao.m-i.m-j.m-k.r-box
 highwayoutlet.com.tr###cookie-consentt
-paymentkit.ru,doganholding.com.tr##._cookie
+bankpaygine.ru,paymentkit.ru,doganholding.com.tr##._cookie
 e-bargello.com,pt.com.tr##.cp
 maksimumkitap.com###classCookie
 publicsphere.tv,mariefreshcosmetics.com,dashlane.com,akweb.de,alkapida.com##.privacy-consent
@@ -20335,6 +20335,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249367
+@@||organspende-info.de/_assets/*/Css/cookiebanner.css
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249424
 @@||cdn.cookielaw.org/consent/*/OtAutoBlock.js$domain=playstation.com
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=playstation.com
