@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.70",
-			"timeUpdated": "2026-12-11T04:41:27+0000",
+			"version": "2.2.2.71",
+			"timeUpdated": "2026-12-11T08:41:08+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.70",
-			"timeUpdated": "2026-12-11T04:41:27+0000",
+			"version": "2.2.2.71",
+			"timeUpdated": "2026-12-11T08:41:08+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1168,8 +1168,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 			"trustLevel": "high",
-			"version": "2.0.47.34",
-			"timeUpdated": "2026-12-11T04:42:07+0000",
+			"version": "2.0.47.35",
+			"timeUpdated": "2026-12-11T08:41:36+0000",
 			"deprecated": false,
 			"languages": [
 				"vi"
@@ -1360,8 +1360,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.4",
-			"timeUpdated": "2026-12-08T08:35:59+0000",
+			"version": "2.0.26.5",
+			"timeUpdated": "2026-12-11T08:41:49+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.1",
-			"timeUpdated": "2026-12-11T04:42:32+0000",
+			"version": "2.0.96.2",
+			"timeUpdated": "2026-12-11T08:41:54+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.72",
-			"timeUpdated": "2026-12-10T08:44:53+0000",
+			"version": "2.0.9.73",
+			"timeUpdated": "2026-12-11T08:41:56+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.3.87",
-			"timeUpdated": "2026-12-11T04:42:40+0000",
+			"version": "2.0.3.88",
+			"timeUpdated": "2026-12-11T08:41:58+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
