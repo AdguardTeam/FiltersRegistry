@@ -1,9 +1,9 @@
-! Checksum: 5ORS/Wkn7Z2jc4R88CkppQ
-! Diff-Path: ../patches/14/14-s-1796966005-3600.patch
+! Checksum: aQVglwA2oXpdBZlURjZKsQ
+! Diff-Path: ../patches/14/14-s-1796976813-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.89.56
-! TimeUpdated: 2026-12-11T05:11:45+00:00
+! Version: 2.2.89.57
+! TimeUpdated: 2026-12-11T08:11:52+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -13830,6 +13830,10 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_ext
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249424
+@@||cdn.cookielaw.org/consent/*/OtAutoBlock.js$domain=playstation.com
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=playstation.com
+@@||cdn.cookielaw.org/consent/*.json$domain=playstation.com
 ! https://github.com/uBlockOrigin/uAssets/issues/35494
 exellent.be#@##cookie-popup
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249286
@@ -29283,6 +29287,7 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 ! SECTION: Subscriptions - Regular rules
 !
 ndtv.com##a[href^="https://www.google.com/preferences/"]
+supercarblondie.com##.sb-nl:not([data-placement="page"])
 coindesk.com###research div.grid > div.self-start.rounded-lg.border-default:has(div[data-slot="input-wrapper"])
 urmc.rochester.edu###main-content > section:not([class]):has(> div[class] a[href="https://www.urmc.rochester.edu/news/subscribe"])
 ghacks.net##.pref[aria-label="Follow gHacks on Google"]
@@ -29957,7 +29962,7 @@ kamieniolomy.pl###box_custom58
 ew.com##.mntl-sc-page > p.mntl-sc-block:has(> a[href="https://ew.com/ew-dispatch-newsletter-11812417"] > strong)
 stores-apple.com##.homepage2-subscribe
 gry-online.pl##div[id^="abo-ad"][id$="-overlay"]
-president.jp##.preferred-source-card
+supercarblondie.com,president.jp##.preferred-source-card
 sravni.ru##.stk-post > div.sravni-v2-defaultTextBlock:has(a[href="https://t.me/sravni_tg"])
 nur.kz##.google-preferred-sources-link-container
 cantata.ru###app-footer > form[action="https://email.cantata.ru/add_subscriber.html"]
@@ -30666,7 +30671,7 @@ haber.sol.org.tr##.tex2jax_process > p:has(> a[href="https://www.whatsapp.com/ch
 tokyo-sports.co.jp##.g-header-news
 devonlive.com,dailyrecord.co.uk##section[class^="GooglePreferredSource_"]
 donpatriot.news##.wp-block-group > div.wp-block-group:has(> div.wp-block-columns a[href^="https://news.google.com/publications/"])
-discovermagazine.com,unian.ua##a[href^="https://profile.google.com/"]
+objectiv.tv,discovermagazine.com,unian.ua##a[href^="https://profile.google.com/"]
 24tv.ua##.google-discover-widget
 rbc.ua##.read-in-socials
 rbc.ua##.mark-as-preferred
@@ -46437,6 +46442,7 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+||elisworld.tv/wp-content/uploads/*/elisworld-premium-ad-*.mp4
 news.denfaminicogamer.jp###articleBody > blockquote:has(> div.contentbtn-box > a[href^="https://paypal.me/"])
 tv.kyivstar.ua##vd-catfish-banner
 manustore.pl##.swal2-container
