@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.10.79",
-			"timeUpdated": "2026-12-11T10:11:09+0000",
+			"version": "2.5.10.80",
+			"timeUpdated": "2026-12-11T11:10:34+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.17.61",
-			"timeUpdated": "2026-12-11T10:11:23+0000",
+			"version": "2.1.17.62",
+			"timeUpdated": "2026-12-11T11:10:52+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -671,8 +671,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.1.77",
-			"timeUpdated": "2026-12-11T10:10:34+0000",
+			"version": "2.1.1.78",
+			"timeUpdated": "2026-12-11T11:09:56+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -693,8 +693,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.89.63",
-			"timeUpdated": "2026-12-11T10:10:38+0000",
+			"version": "2.0.89.64",
+			"timeUpdated": "2026-12-11T11:10:01+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -715,8 +715,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/20.txt",
 			"trustLevel": "full",
-			"version": "2.0.34.96",
-			"timeUpdated": "2026-12-11T09:11:48+0000",
+			"version": "2.0.34.97",
+			"timeUpdated": "2026-12-11T11:10:06+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1258,8 +1258,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.17",
-			"timeUpdated": "2026-12-11T04:12:39+0000",
+			"version": "2.1.71.18",
+			"timeUpdated": "2026-12-11T11:10:12+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
