@@ -754,7 +754,7 @@
             "script": "(()=>{window.XMLHttpRequest.prototype.open=new Proxy(window.XMLHttpRequest.prototype.open,{apply:async(a,b,c)=>{const d=c[1];return\"string\"!=typeof d||0===d.length?Reflect.apply(a,b,c):(d.match(/manifest\\..*\\.theplatform\\.com\\/.*\\/.*\\.m3u8\\?.*|manifest\\..*\\.theplatform\\.com\\/.*\\/*\\.meta.*/)&&b.addEventListener(\"readystatechange\",function(){if(4===b.readyState){const a=b.response;Object.defineProperty(b,\"response\",{writable:!0}),Object.defineProperty(b,\"responseText\",{writable:!0});const c=a.replaceAll(/#EXTINF:.*\\n.*tvessaiprod\\.nbcuni\\.com\\/video\\/[\\s\\S]*?#EXT-X-DISCONTINUITY|#EXT-X-VMAP-AD-BREAK[\\s\\S]*?#EXT-X-ENDLIST/g,\"\");b.response=c,b.responseText=c}}),Reflect.apply(a,b,c))}})})();"
         },
         {
-            "domains": "zeebiz.com,zeenews.india.com,thepublive.com,wionews.com",
+            "domains": "zeenews.india.com,thepublive.com,wionews.com",
             "script": "(()=>{let e,t=!1;const n=function(){},o=function(t,n){if(\"function\"==typeof n)try{window.KalturaPlayer?n([]):e=n}catch(e){console.error(e)}};let r;Object.defineProperty(window,\"PWT\",{get:()=>({requestBids:o,generateConfForGPT:o,addKeyValuePairsToGPTSlots:n,generateDFPURL:n}),set(){}}),Object.defineProperty(window,\"KalturaPlayer\",{get:function(){return r},set:function(n){r=n,!t&&e&&(t=!0,e([]))}})})();"
         },
         {
@@ -1042,7 +1042,7 @@
             "script": "(()=>{const e={apply:(e,t,n)=>{try{const[e,r]=n,a=r?.toString();if(\"click\"===e&&a?.includes(\"attached\")&&t instanceof HTMLElement&&t.matches(\".share-embed-container\"))return}catch(e){}return Reflect.apply(e,t,n)}};window.EventTarget.prototype.addEventListener=new Proxy(window.EventTarget.prototype.addEventListener,e)})();"
         },
         {
-            "domains": "zeenews.com,zee24taas.com",
+            "domains": "zeebiz.com,zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com",
             "script": "(()=>{const noop=()=>{},callbacks=[];let player=window.KalturaPlayer||null,ready=false,head=0,flushTimer=null,fallbackTimer=null;const invoke=callback=>{try{callback([]);}catch{}};const flush=()=>{if(ready)return;ready=true;if(flushTimer!==null){clearTimeout(flushTimer);flushTimer=null;}if(fallbackTimer!==null){clearTimeout(fallbackTimer);fallbackTimer=null;}while(head<callbacks.length)invoke(callbacks[head++]);callbacks.length=0;head=0;};const scheduleFlush=()=>{if(ready||flushTimer!==null||callbacks.length===0)return;flushTimer=setTimeout(()=>{flushTimer=null;flush();},150);};const requestBids=(_,callback)=>{if(typeof callback!==\"function\")return;if(ready){invoke(callback);return;}callbacks.push(callback);if(fallbackTimer===null)fallbackTimer=setTimeout(()=>{fallbackTimer=null;flush();},4000);if(player)scheduleFlush();};try{Object.defineProperty(window,\"PWT\",{configurable:true,get:()=>({requestBids,generateConfForGPT:noop,addKeyValuePairsToGPTSlots:noop,generateDFPURL:noop}),set:noop});}catch{}try{Object.defineProperty(window,\"KalturaPlayer\",{configurable:true,get:()=>player,set:value=>{player=value;if(value)scheduleFlush();}});}catch{}})();"
         },
         {
