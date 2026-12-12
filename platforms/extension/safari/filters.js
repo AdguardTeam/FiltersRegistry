@@ -918,8 +918,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.79.80",
-			"timeUpdated": "2026-12-12T12:43:18+0000",
+			"version": "2.1.79.81",
+			"timeUpdated": "2026-12-12T16:36:33+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -995,8 +995,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "high",
-			"version": "2.1.71.43",
-			"timeUpdated": "2026-12-12T12:43:22+0000",
+			"version": "2.1.71.44",
+			"timeUpdated": "2026-12-12T16:36:38+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1049,8 +1049,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.76",
-			"timeUpdated": "2026-12-12T12:43:23+0000",
+			"version": "2.2.2.77",
+			"timeUpdated": "2026-12-12T16:36:38+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1123,8 +1123,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.78",
-			"timeUpdated": "2026-12-12T12:43:23+0000",
+			"version": "2.2.2.79",
+			"timeUpdated": "2026-12-12T16:36:39+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1195,8 +1195,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.78",
-			"timeUpdated": "2026-12-12T12:43:23+0000",
+			"version": "2.2.2.79",
+			"timeUpdated": "2026-12-12T16:36:39+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1225,8 +1225,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.77",
-			"timeUpdated": "2026-12-12T12:43:26+0000",
+			"version": "2.2.2.78",
+			"timeUpdated": "2026-12-12T16:36:41+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1274,8 +1274,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "high",
-			"version": "2.1.76.49",
-			"timeUpdated": "2026-12-12T12:43:33+0000",
+			"version": "2.1.76.50",
+			"timeUpdated": "2026-12-12T16:36:49+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1403,8 +1403,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.73.83",
-			"timeUpdated": "2026-12-12T12:43:42+0000",
+			"version": "2.1.73.84",
+			"timeUpdated": "2026-12-12T16:36:59+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1429,8 +1429,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.0.74.52",
-			"timeUpdated": "2026-12-12T12:43:42+0000",
+			"version": "2.0.74.53",
+			"timeUpdated": "2026-12-12T16:36:59+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1583,8 +1583,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.78",
-			"timeUpdated": "2026-12-12T12:43:45+0000",
+			"version": "2.2.2.79",
+			"timeUpdated": "2026-12-12T16:37:03+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1629,8 +1629,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.4",
-			"timeUpdated": "2026-12-12T12:43:47+0000",
+			"version": "2.2.2.5",
+			"timeUpdated": "2026-12-12T16:37:06+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1900,8 +1900,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.78",
-			"timeUpdated": "2026-12-12T12:43:57+0000",
+			"version": "2.2.2.79",
+			"timeUpdated": "2026-12-12T16:37:16+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -2189,8 +2189,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.98.84",
-			"timeUpdated": "2026-12-12T12:44:04+0000",
+			"version": "2.1.98.85",
+			"timeUpdated": "2026-12-12T16:37:28+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -2323,8 +2323,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.9",
-			"timeUpdated": "2026-12-12T12:44:07+0000",
+			"version": "2.0.96.10",
+			"timeUpdated": "2026-12-12T16:37:33+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
