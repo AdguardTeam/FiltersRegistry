@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.11.6",
-			"timeUpdated": "2026-12-12T13:10:23+0000",
+			"version": "2.5.11.7",
+			"timeUpdated": "2026-12-12T14:09:24+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/224_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.22",
-			"timeUpdated": "2026-12-12T11:09:36+0000",
+			"version": "2.1.71.23",
+			"timeUpdated": "2026-12-12T14:09:05+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
