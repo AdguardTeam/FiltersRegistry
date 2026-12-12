@@ -1,9 +1,9 @@
-! Checksum: UC2ZrGvH6H8f9O0H0WAGpQ
-! Diff-Path: ../patches/243_optimized/243_optimized-s-1796978531-14400.patch
+! Checksum: S8kc8QUuFiFUuc8W49nAdA
+! Diff-Path: ../patches/243_optimized/243_optimized-s-1797064910-14400.patch
 ! Title: Frellwit's Swedish Filter (Optimized)
 ! Description: Filter that aims to remove regional Swedish ads, tracking, social media, annoyances, sponsored articles etc.
-! Version: 2.0.26.5
-! TimeUpdated: 2026-12-11T08:41:49+00:00
+! Version: 2.0.26.6
+! TimeUpdated: 2026-12-12T08:41:21+00:00
 ! Expires: 12 hours (update frequency)
 .ads-gdprlock
 .ax/ad/
@@ -36,6 +36,7 @@
 .se/annonser$image
 .se/annons.$script,subdocument
 .se/annons/$domain=~blocket.se
+.se/api/*/*.js$domain=feber.se|tjock.se
 .se/assets/scripts/prebid
 .se/banner.stat?
 .se/banner/
@@ -76,7 +77,6 @@
 .se/wdg/tracking
 .se/wdg/vda-active
 .se/widgets/ads/
-.se/wp-content/banners/
 .se/wp-content/uploads/_banners/
 .se/xhr/add-impression/
 .se/*/gillkom?$xmlhttprequest
@@ -544,12 +544,14 @@ fastighetstidningen.se##.adspace, a[class*="annons"]
 fastighetsvarlden.se##a.entry__link[href*="/native/"]
 fastighetsvarlden.se##.widget_custom_html:has(.ad-text)
 fasting.nu#$#body { display:unset!important }
-feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"]
-feber.se,tjock.se##main > div[data-page="1"] > div:not([class]):has([data-feed-section="sponsored"])
+feber.se,tjock.se#?#div[class$="_adstripeBox"]:upward(article)
+feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider
+feber.se,tjock.se#%#//scriptlet('ubo-json-prune', 'event')
+feber.se,tjock.se#%#//scriptlet('ubo-prevent-fetch', 'url:/api\/.*$/')
 feber.se,tjock.se#%#//scriptlet('ubo-set', 'B.ab', 'false')
 feber.se,tjock.se#%#//scriptlet('ubo-set', 'dovideostuffAD', 'noopFunc')
 feber.se,tjock.se#%#//scriptlet('ubo-set-session-storage-item', 'fs', '1')
-feber.se,tjock.se##.column:has(> div > a > picture > img[src*="//img.feber.se/k/"])
+feber.se,tjock.se##.column:has(> div > a[target])
 fightermag.se##article:has(a[href*="betting"], a[href*="casino"], a[href*="kasino"], a[href*="/gastskribent/"])
 fightermag.se##a[href*="/sponsra"], #partners
 filatelisten.se#?#:is(a[target="_blank"]:not([href^="/"], [href*="filatelisten.se"])):upward(section)
@@ -881,7 +883,8 @@ javligtgott.se#?#div[id^="ad-panorama"]:upward(.elementor-section)
 jobsinsweden.se###subscriptionPopup
 jobsinsweden.se#%#//scriptlet('ubo-set', 'eazy_ad_unblocker', 'null')
 journalisten.se##.o-blockCarousel--placementAd, .o-blockArea__item--block-ad, .m-blockAd
-juligen.se##.juligen-ads-box-widget
+juligen.se#%#//scriptlet('ubo-acs', 'juligenSnowConfig')
+juligen.se##.juligen-ads-box-widget, .snow-control-container
 kalender.se##.day-nav ~ a:not([href*="kalender.se"]), a:not([href*="kalender.se"]) img, div[style^="height:340px"], div[style^="height:110px"]
 kalender.se##.shadow-sm.items-center:has(#above-main-calendar, #below-main-calendar)
 kalmarposten.se##.wp-block-uagb-image__figure:has(a[target])
@@ -1049,6 +1052,7 @@ maklarvarlden.se##article:has(.sponsored-inlist)
 maklarvarlden.se##div[data-td-block-uid]:has(a[href*="/kategori/sponsra"])
 maklarvarlden.se##.hustle-popup, div[class$="-sponsrat"]
 maklarvarlden.se##.td_module_wrap:has(div[class$="-sponsrat"])
+mallorcanyheter.com##.fbyra-banner
 mallorcanyheter.com,sceffect.se##.a-single
 marcusoscarsson.se#@#.ad-loaded
 maringuiden.se##.banner_hoger, .google_ads_mg_frontpage, .footerComercialDiv
@@ -1607,7 +1611,7 @@ tv4play.se,tv4.se,fotbollskanalen.se,koket.se#$#.avod-web-player-pause { backgro
 tv4play.se,tv4.se,fotbollskanalen.se,koket.se##.visit-advertiser-link
 tv4play.se,tv4.se,fotbollskanalen.se,koket.se,embed.viaplay.com#%#//scriptlet('ubo-xml-prune', 'Ad', '', '/fwmrm.net\/ad\/g/')
 tv4.se##div[class*="advertory-"]
-tv4.se,skippo.se,koket.se,travnet.se,f1news.se,marcusoscarsson.se##.maxetise
+tv4.se,skippo.se,koket.se,travnet.se,f1news.se,marcusoscarsson.se,feber.se,tjock.se##.maxetise
 tv24.se##li[id^="infeed"], div.presented-by
 tvmatchen.nu##.bet365, .panorama-wrapper, .tvg-manager-box, .tv102945, .tv102987, #event_banner, .go-to-partner, .odds, #text-13, .left-skyscraper-wrapper, .right-skyscraper-wrapper, .sticky-top-wrapper, div[class*="-ads"], a[href*="/oddsbonusar/"], a[target][href*="/go?link="], .rt-odds-wrapper
 tvmatchen.nu##.menu-item:has(a[href$="/betting/"])
@@ -2071,6 +2075,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /LoadSlotLocator.$script
 /LogRocket.min.js$third-party,domain=~dsc.gg
 /OneSignalSDKWorker$script
+/OneSignalSDK$domain=rakapuckar.com
 /Portalannonser/*$image
 /QXA.$script,domain=qx.se
 /Scripts/burt/*
@@ -2163,14 +2168,12 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /api/ads$xmlhttprequest,domain=investeramera.se
 /api/a/b$domain=borskollen.se
 /api/exposure$domain=svenskverkstad.se
-/api/n$domain=feber.se|tjock.se
 /api/partners$domain=familjehemsbanken.se
 /api/popup-block$xmlhttprequest,domain=investeramera.se
 /api/promo-block$xmlhttprequest,domain=investeramera.se
 /api/sponsors$domain=aikhockey.se|almtuna.com|bikkarlskoga.se|bjorkloven.com|brynas.se|difhockey.se|frolundahockey.com|farjestadbk.se|hockeyallsvenskan.se|hv71.se|ikoskarshamn.se|kalmarhockey.com|leksandsif.se|luleahockey.se|malmoredhawks.com|modohockey.se|moraik.se|nybrovikings.com|orebrohockey.se|roglebk.se|shl.se|skellefteaaik.se|sodertaljesk.se|taif.nu|timraik.se|vaxjolakers.se|vik.se|ostersundik.com
 /api/status$domain=feber.se|tjock.se
 /api/tracker?$image
-/api/w$domain=feber.se|tjock.se
 /appinsights/*/track
 /appnexus$script
 /app.php/adsview$xmlhttprequest
@@ -2270,7 +2273,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /cookies-message$script,domain=pepperdeals.se
 /cookie-bar$script,domain=allergia.se|fl-net.se
 /cookie-consent$script,domain=minhembio.com|sjf.se|varldenom.com|fuska.se|thaimassageguiden.se
-/cookie-law-info$script,domain=startaochdriva.se|sverige.nu|conpot.se|firstclassmagazine.se|kvalitetsmagasinet.se|miljo-utveckling.se|techtidningen.se|vdtidningen.se|gullislastips.se|nyfiknainvesterare.se|bussmagasinet.se|torbjornstips.se|insikt24.se|sulkysport.se|battrestadsdel.se|80-talet.se|goteborgnyheter.se|elitepadel.se|vetenskaphalsa.se|rakapuckar.com|surveyors.se|maximumsports.se|globalportalen.org|juligen.se|sakerhund.se|radiosol.se|norrkopingsguiden.se|mustangclubsweden.org|mallorcanyheter.com|viivilla.se|kalmarposten.se|travelandtourworld.se|bostadspolitik.se|hundguiden.com|hemslojd.se|utstallningskritik.se
+/cookie-law-info$script,domain=startaochdriva.se|sverige.nu|conpot.se|firstclassmagazine.se|kvalitetsmagasinet.se|miljo-utveckling.se|techtidningen.se|vdtidningen.se|gullislastips.se|nyfiknainvesterare.se|bussmagasinet.se|torbjornstips.se|insikt24.se|sulkysport.se|battrestadsdel.se|80-talet.se|goteborgnyheter.se|elitepadel.se|vetenskaphalsa.se|surveyors.se|globalportalen.org|juligen.se|radiosol.se|norrkopingsguiden.se|mustangclubsweden.org|mallorcanyheter.com|kalmarposten.se|travelandtourworld.se|bostadspolitik.se|hundguiden.com|hemslojd.se|utstallningskritik.se
 /cookie-manager$script,domain=si.se|sweden.se
 /cookie.min.js$domain=assistanskoll.se
 /cookie_consent.js$domain=djungeltrumman.se
@@ -2557,6 +2560,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /plugins/cardoza-facebook-like-box
 /plugins/chimpy/*
 /plugins/christmas-panda
+/plugins/cm-cookie-consent$script,domain=viivilla.se
 /plugins/cm-pop-up-banners
 /plugins/cm-takeover-ad
 /plugins/complianz-gdpr$script,domain=iconmagazine.se|vilaser.se|tidningenglobal.se|tidningensyre.se|landetsfria.se|fempers.se|brollopsmagasinet.se|megafonen.se|kyrka.se|sjofartstidningen.se|pensionarsliv.se|aktuellsakerhet.se|maklarvarlden.se|sjomannen.se|livsmedelsnyheter.se|dovastidning.se|vgrfokus.se|samefolket.se|surfzone.se|magasinetkonkret.se|samerna.se|affarsstaden.se|livsmedelifokus.se|bodennytt.se|dialasen.com|aftonkuriren.com|samtiden.nu|alltomhallbarhet.se|luleapride.se|onkologiisverige.se|epilepsi.se|nyhetersto.se|opulens.se|orkesterjournalen.se|brafiler.se|funktionshinderpolitik.se|sjomatsframjandet.se|fastighetssverige.se|hotellorestaurang.se|citymark.today|byggvarlden.se|kurera.se|daisybeauty.com
@@ -2741,7 +2745,6 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /pulse-event-listener$domain=blocket.se
 /pulse-tracker-proxy$domain=aftonbladet.se|svd.se
 /pum/*$domain=dagenslogistik.se|battrestadsdel.se|skaneplus.se|magasinetkonkret.se|tobaksfakta.se|a-traktorer.se|skanesfolkblad.se
-/p/s/*.js$domain=feber.se|tjock.se
 /qc_cmp$domain=reseguiden.se
 /questback.popup$script
 /rantekartan$subdocument,domain=expressen.se
@@ -2802,7 +2805,6 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /snowfall.jquery.min.js
 /snowfall.min.jquery.js
 /snowplow$script,domain=~rossmann.pl|~prolific.co|~nrk.no|~tv2.no
-/snow-effect$domain=juligen.se
 /soledad/js/detector.js
 /sparkles$domain=juligen.se
 /spec/adsm.macro.
@@ -2914,7 +2916,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /workbox-offline-ga$domain=magasinetkonkret.se
 /woxikon-se-longform/prebid-load.js$domain=woxikon.se
 /wpbm-banners/*$image
-/wp-content/banners$image
+/wp-content/banners$image,subdocument
 /wp-content/plugins/addthis/*
 /wp-content/plugins/easy-social-share-buttons$script
 /wp-content/plugins/email-subscribe$script
