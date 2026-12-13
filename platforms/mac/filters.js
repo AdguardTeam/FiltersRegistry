@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.11.34",
-			"timeUpdated": "2026-12-13T18:12:22+0000",
+			"version": "2.5.11.35",
+			"timeUpdated": "2026-12-13T19:11:30+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.45.19",
-			"timeUpdated": "2026-12-13T17:09:21+0000",
+			"version": "2.1.45.20",
+			"timeUpdated": "2026-12-13T19:10:32+0000",
 			"languages": []
 		},
 		{
