@@ -1,9 +1,9 @@
-! Checksum: hF2HSLKBBlxqBpI1mOjVDA
-! Diff-Path: ../patches/260/260-s-1796978535-14400.patch
+! Checksum: xYiX1YkGwUyskdTr/jUyHA
+! Diff-Path: ../patches/260/260-s-1797194308-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.88
-! TimeUpdated: 2026-12-11T08:41:58+00:00
+! Version: 2.0.3.89
+! TimeUpdated: 2026-12-13T20:38:04+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -1140,6 +1140,10 @@ emojipedia.org##.flex.flex-col.gap-4:has(> .items-center > .Button_btn__p7Xgd[hr
 ! -- https://www.etsy.com/listing/1877003583/princess-rosalina-cosplay-crown-3d
 ! "Buyer highlights"
 www.etsy.com##[data-appears-component-name="reviews_feature_tags"]
+! === Eurostars Hotel Company ===
+! AI assistant chatbot
+||guido.holaguest.ai/loader.js$script,domain=www.eurostarshotels.co.uk
+www.eurostarshotels.co.uk##.fn-callGuido
 ! === Excel Adept ===
 ! -- https://exceladept.com/suppressing-zero-values-in-pivottables-in-excel/
 ! AI share buttons
@@ -1824,7 +1828,7 @@ docs.google.com##.WithHideTransition.kixWizBarkickWrapper
 docs.google.com##.appsElementsCalloutIsPrimary.appsElementsCalloutAnchorPaddingContainer
 ! "Refine" icon in text selection floating menu
 docs.google.com##.inlineFabBubbleContainerRefineButtonContainer
-! -- https://docs.google.com/spreadsheets/create (Sheets)
+! -- https://docs.google.com/spreadsheets/create (Google Sheets)
 ! Modal promo for "Drag to fill with Gemini"
 docs.google.com##.javascriptMaterialdesignGm3WizDialog-dialog--sheet:has([src="https://www.gstatic.com/apps/upsell/sheets_magic_drag_without_toolbar.png"])
 ! Menubar - "Gemini"
@@ -1838,6 +1842,8 @@ docs.google.com##.ai-standard-menu-item:has(.docs-icon-performance-auto-18x18) +
 docs.google.com##.FormulaBarContainerGeminiSummarizeButton
 ! "Insert AI Column Right" icon that appears when hovering last column in a table
 docs.google.com##.extendTableControlsOverlayIconContainer:has(> .extendTableControlsOverlayColumnsmithIcon)
+! "Drag to fill with Gemini" icon in bottom left of selected cell box
+docs.google.com##.overlay-container-ltr:has(.waffleMagicDragFillBoxHandle)
 ! Formula suggestion box - Fix
 docs.google.com##.geminiFixButtonWrapper
 ! Formula suggestion box - Generate formula
@@ -2215,6 +2221,9 @@ workspace.google.com##.CesChatMessenger_chatMessenger
 ! "Gmail is entering the Gemini era" promo banner in header
 workspace.google.com##section[data-module="TemplateLocalizedModuleContainer"]:has(._gemini_1j2q4_140)
 workspace.google.com##section[data-module="TemplateLocalizedModuleContainer"]:has(._gemini_1j2q4_140) + [data-module="TemplateSpacer"]
+! -- https://workspace.google.com/products/sheets/
+! Promo banner for Gemini
+workspace.google.com##.Butterbar_initial:has(> [aria-label*="Gemini"])
 ! -- https://workspace.google.com/marketplace
 ! "Works with Gemini" app section
 workspace.google.com##.ORSkHc:has([data-appset-type="49"])
@@ -4162,9 +4171,10 @@ www.twilio.com##[data-paste-element="MENU_SEPARATOR"]:has(+ [data-paste-element=
 ! -- https://twitch.tv
 ! AI summary for streams in the sidebar
 twitch.tv##.online-side-nav-channel-tooltip__body--summary div.kamUmt
+twitch.tv##.side-nav-guest-star-tooltip__body--summary > .kamUmt
 ! Disabling the different styling for streams with a an AI summary
 twitch.tv#$#.online-side-nav-channel-tooltip__body--summary strong.hguFMC { font-weight: var(--font-weight-normal) !important; }
-twitch.tv#$#.online-side-nav-channel-tooltip__body--summary { width:unset !important; }
+twitch.tv#$#.online-side-nav-channel-tooltip__body--summary, .side-nav-guest-star-tooltip__body--summary { width:unset !important; }
 ! === Udemy ===
 ! -- https://www.udemy.com/
 ! Footer - ChatGPT course
@@ -4706,8 +4716,8 @@ www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
 www.youtube.com##.you-chat-entrypoint-button
 ! * Overflow ... menu if window size is too small
 www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
-! * Currently broken on mobile. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
-! m.youtube.com##.you-chat-entrypoint-button
+! * Hide with CSS styles to try and avoid buttons getting hidden. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
+m.youtube.com#$#.you-chat-entrypoint-button { position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important }
 ! Floating "Ask about this video" button over video
 www.youtube.com##.ytp-suggested-action-badge[aria-label="Ask about this video"]
 ! (mobile) "Summarize the video" bar when description is open

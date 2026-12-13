@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.85",
-			"timeUpdated": "2026-12-13T16:37:00+0000",
+			"version": "2.2.2.86",
+			"timeUpdated": "2026-12-13T20:37:07+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.85",
-			"timeUpdated": "2026-12-13T16:37:01+0000",
+			"version": "2.2.2.86",
+			"timeUpdated": "2026-12-13T20:37:08+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1283,8 +1283,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.53",
-			"timeUpdated": "2026-12-13T16:37:46+0000",
+			"version": "2.0.26.54",
+			"timeUpdated": "2026-12-13T20:37:44+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1308,8 +1308,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
 			"trustLevel": "high",
-			"version": "2.0.13.27",
-			"timeUpdated": "2026-11-22T20:35:31+0000",
+			"version": "2.0.13.28",
+			"timeUpdated": "2026-12-13T20:37:47+0000",
 			"deprecated": false,
 			"languages": [
 				"fi"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.16",
-			"timeUpdated": "2026-12-13T16:38:04+0000",
+			"version": "2.0.96.17",
+			"timeUpdated": "2026-12-13T20:37:58+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.3.88",
-			"timeUpdated": "2026-12-11T08:41:58+0000",
+			"version": "2.0.3.89",
+			"timeUpdated": "2026-12-13T20:38:04+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
