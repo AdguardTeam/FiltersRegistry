@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.11.19",
-			"timeUpdated": "2026-12-13T03:13:04+0000",
+			"version": "2.5.11.20",
+			"timeUpdated": "2026-12-13T04:12:53+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
