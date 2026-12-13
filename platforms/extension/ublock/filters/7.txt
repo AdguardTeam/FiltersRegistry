@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: wzZlcM5wMAhQK3tlD2U/6Q
-! Diff-Path: ../patches/7/7-s-1797142623-3600.patch
+! Checksum: FerfwBh82cPJL/Iud7JDOg
+! Diff-Path: ../patches/7/7-s-1797145949-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.25
-! TimeUpdated: 2026-12-13T06:16:14+00:00
+! Version: 2.0.79.26
+! TimeUpdated: 2026-12-13T07:11:38+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -974,7 +974,7 @@ applion.jp###adcheck.ads-ad:style(display: block!important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/28910
 ! https://github.com/AdguardTeam/AdguardFilters/issues/22654
 video.tv-tokyo.co.jp#@#.adspace
-video.tv-tokyo.co.jp#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+video.tv-tokyo.co.jp#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 @@||video.tv-tokyo.co.jp/common/js/pc/ads.js
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=video.tv-tokyo.co.jp
 @@||pubads.g.doubleclick.net/gampad/ads?*/video.tv-tokyo.co.jp$domain=video.tv-tokyo.co.jp
@@ -3567,9 +3567,6 @@ j-baseball.club,j-basketball.club##a[style*="width:728px; height:90px;"]
 ||i.ibb.co/$domain=yaruobook.com
 yaruobook.com##.raddf-wrap
 yaruobook.com##.widget_rakuama_latest_posts
-yaruobook.com##.under-entry-content > div.widget_custom_html.widget_text
-yaruobook.com##.widget:has(> div.textwidget > table > tbody > tr > td > script[src^="https://effulgent-stroopwafel-efb9ce.netlify.app/"])
-yaruobook.com##div[style="margin:0;padding:5px;font-size:12px;word-break: break-all;"]
 ||twivideo.net/templates/images/ad/
 twivideo.net##a[id^="randomImageLink"]
 twivideo.net##div[style^="max-width: 1000px; width: 100%; height: 150px; margin: 0 auto 50px auto;"]:style(height: 0 !important;)
@@ -7467,8 +7464,6 @@ erobanach.com##.adbtntype
 qjweb.jp##li.detail_box[style$="display: flex; align-items: center; justify-content: center;"]
 ||home.kingsoft.jp/top/showad
 home.kingsoft.jp##.list-group-horizontal.align-items-center:has(> li[style^="--bs-link-color:"] > a[href^="https://hb.afl.rakuten.co.jp/hgc/"])
-home.kingsoft.jp###article-list > li:has(> div > iframe[width="300px"][height="250px"])
-home.kingsoft.jp##.list-group-item:has(> .pr)
 home.kingsoft.jp##div[style="min-height: 256px;"]
 home.kingsoft.jp##[class*="-ads"]
 mart-magazine.com##.l-banner01Ad
@@ -7941,8 +7936,6 @@ withonline.jp##div[style="width:670px ; height:300px;"]
 bm.best-hit.tv,j-baseball.club,j-basketball.club##div[style^="margin-top"] div[style="font-size:0.8em;"]
 fujinkoron.jp##.ad-article-rect
 smcb.jp,efight.jp,fujinkoron.jp##.billboard
-travel.co.jp##.ad-msq--sticky
-travel.co.jp##.billboard_wrap
 onayamifree.com##.brain_banner
 onayamifree.com##.affiliate_tags
 mikle.jp,onayamifree.com##.wrapper_right_ad
@@ -8802,8 +8795,6 @@ iza.ne.jp,sanspo.com,sankei.com,zakzak.co.jp##.gptAd
 zakzak.co.jp##.special.pr
 travel.co.jp###geo-recommend-anchor
 travel.co.jp##.lead.article_body_txt
-travel.co.jp##.power_item--PR
-travel.co.jp##.pickup_item--PR
 gori.me##.ad-incontent-manual
 gori.me##.gm-rkx
 gori.me##.ad-below-single-header
@@ -11581,8 +11572,6 @@ peepxx.com##.widget:has(> a[href^="https://subyshare.com/affiliate/"])
 cocokara-next.com##.txtBox > p:has(> ins.adsbygoogle)
 bannerkoubou.com##body > div.container-fluid:has(> div.row > div.adsense-photoeditor-header-wrapper)
 bannerkoubou.com##main > div.row:has(> div[id] > script[src^="//ads.themoneytizer.com/"])
-matomeantena.com##.main-box > ul.list > li:has(> span.text > a[href^="https://bit.ly/"])
-matomeantena.com###latest-feeds > ul.list-group > li.list-group-item:is(:has(a[href^="https://bit.ly/"]),:has(a[href^="http://bit.ly/"]))
 coordisnap.com##.post-loop-wrap:has(> div[id^="div-gpt-"])
 cinema.ne.jp##.sticky-height > section.article-list:contains(SPONSORD)
 e-kodate.com##h3.gap:contains(スポンサードリンク)
@@ -11711,7 +11700,6 @@ hre-net.com##.other-link:has(> div[style] > .adsbygoogle)
 hre-net.com###bnr-side-top > .list-wrap > li:has(> .adsbygoogle)
 hinata.me##div[class^="Layout"] > div[class^="articleId"]:has(> div[class^="PopIn_"])
 hinata.me##div[class^="Layout"] > div[class^="articleId"]:has(> div[class^="PopIn_"]) + hr
-matomeantena.com##.main-box > ul.list > li > script[src^="https://img.ad-nex.com"]:upward(1)
 mirrorz.jp###sranking > div > dl a[onclick^="ga"]:upward(dl)
 puzzle-ch.com##.box_sidebar > .line:contains(/^★(?:スポンサードリンク|おすすめ)$/)
 kk1up.jp##.widget_text > div.widget_inner > div.textwidget > p > ins.adsbygoogle:upward(4)
