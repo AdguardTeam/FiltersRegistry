@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: aE3vsiy2thgED4JNtrz+Rw
-! Diff-Path: ../patches/14/14-s-1797145945-3600.patch
+! Checksum: MsprYSh2yInuxOE8Rsfk+Q
+! Diff-Path: ../patches/14/14-s-1797160304-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.89.69
-! TimeUpdated: 2026-12-13T07:10:19+00:00
+! Version: 2.2.89.70
+! TimeUpdated: 2026-12-13T11:09:15+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -18788,6 +18788,11 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249184
+growfood.pro#@#.cookie-banner:not(body):not(html)
+! https://github.com/AdguardTeam/AdguardFilters/issues/249388
+! Embedded socials not working
+@@||consent.cookiebot.com/uc.js$domain=nius.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249468
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=philips.de
 @@||cdn.cookielaw.org/consent/*.json$domain=philips.de
@@ -57940,6 +57945,10 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+haaretz.com##.fe-button-ruler
+nius.de##.px-promo-inset
+nius.de##.fixed.inset-0:style(display: none !important;)
+nius.de##html:style(overflow: auto !important;)
 zarplata-online.ru##div[class^="ContentHTML_root__"] > blockquote:has(> div[class^="Redblock_root__"] a[href^="https://buh.action.group/podpiska/zarplata-online/bill/"])
 azerbusiness.az##.page-home > section.academy--home
 azerbusiness.az##.promo

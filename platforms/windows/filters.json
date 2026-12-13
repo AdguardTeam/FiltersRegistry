@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.11.26",
-			"timeUpdated": "2026-12-13T10:10:32+0000",
+			"version": "2.5.11.27",
+			"timeUpdated": "2026-12-13T11:10:14+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.36.46",
-			"timeUpdated": "2026-12-12T12:14:14+0000",
+			"version": "2.1.36.47",
+			"timeUpdated": "2026-12-13T11:10:44+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -451,8 +451,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/6.txt",
 			"trustLevel": "full",
-			"version": "2.0.55.25",
-			"timeUpdated": "2026-12-13T07:11:37+0000",
+			"version": "2.0.55.26",
+			"timeUpdated": "2026-12-13T11:10:47+0000",
 			"deprecated": false,
 			"languages": [
 				"de"
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.89.69",
-			"timeUpdated": "2026-12-13T07:10:19+0000",
+			"version": "2.2.89.70",
+			"timeUpdated": "2026-12-13T11:09:15+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.45.15",
-			"timeUpdated": "2026-12-13T09:10:35+0000",
+			"version": "2.1.45.16",
+			"timeUpdated": "2026-12-13T11:09:22+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.1.84",
-			"timeUpdated": "2026-12-12T12:13:06+0000",
+			"version": "2.1.1.85",
+			"timeUpdated": "2026-12-13T11:09:33+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -799,8 +799,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.51.23",
-			"timeUpdated": "2026-12-11T18:12:20+0000",
+			"version": "2.0.51.24",
+			"timeUpdated": "2026-12-13T11:09:45+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
