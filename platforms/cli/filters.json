@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.11.21",
-			"timeUpdated": "2026-12-13T05:10:47+0000",
+			"version": "2.5.11.22",
+			"timeUpdated": "2026-12-13T06:15:44+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -451,8 +451,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/6.txt",
 			"trustLevel": "full",
-			"version": "2.0.55.23",
-			"timeUpdated": "2026-12-13T05:11:17+0000",
+			"version": "2.0.55.24",
+			"timeUpdated": "2026-12-13T06:16:13+0000",
 			"deprecated": false,
 			"languages": [
 				"de"
@@ -476,8 +476,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/7.txt",
 			"trustLevel": "full",
-			"version": "2.0.79.24",
-			"timeUpdated": "2026-12-13T05:11:18+0000",
+			"version": "2.0.79.25",
+			"timeUpdated": "2026-12-13T06:16:14+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
@@ -526,8 +526,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/9.txt",
 			"trustLevel": "full",
-			"version": "2.0.36.69",
-			"timeUpdated": "2026-12-11T17:10:53+0000",
+			"version": "2.0.36.70",
+			"timeUpdated": "2026-12-13T06:16:15+0000",
 			"deprecated": false,
 			"languages": [
 				"es",
@@ -681,8 +681,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/16.txt",
 			"trustLevel": "full",
-			"version": "2.0.58.51",
-			"timeUpdated": "2026-12-12T18:10:49+0000",
+			"version": "2.0.58.52",
+			"timeUpdated": "2026-12-13T06:14:58+0000",
 			"deprecated": false,
 			"languages": [
 				"fr"
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.24",
-			"timeUpdated": "2026-12-13T02:14:52+0000",
+			"version": "2.1.71.25",
+			"timeUpdated": "2026-12-13T06:15:20+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"

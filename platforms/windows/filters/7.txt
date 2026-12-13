@@ -1,9 +1,9 @@
-! Checksum: YuBo8ZwqwB2Qdp58FsDXvw
-! Diff-Path: ../patches/7/7-s-1797138749-3600.patch
+! Checksum: 02nJ0JcfuTRKhS5U6MduFw
+! Diff-Path: ../patches/7/7-s-1797142638-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.24
-! TimeUpdated: 2026-12-13T05:11:18+00:00
+! Version: 2.0.79.25
+! TimeUpdated: 2026-12-13T06:16:14+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -906,7 +906,7 @@ fireembs.blog.jp,kansai-sanpo.com,friday.kodansha.co.jp#$#body div.fc-ab-root:no
 ! anti-adb on articles
 coolpan.net#%#//scriptlet('prevent-addEventListener', 'error', 'adscript-error')
 coolpan.net#%#//scriptlet('set-constant', 'flgDisplay', 'false')
-coolpan.net#@#.ad-area:not(.text-ad)
+coolpan.net#@#.ad-area:not(.ad-box, .text-ad)
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=coolpan.net,important
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,domain=coolpan.net
 ! https://github.com/AdguardTeam/AdguardFilters/issues/96832
@@ -2025,6 +2025,8 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+kotaro269.com###pc-footer-ad
+eiga.com,kochinews.co.jp,libre-co.com,livedoor.com,living.jp,mobagate.net,news.infoseek.co.jp##.ad-box
 /\.com\/[0-9a-z]+\/[A-Za-z]+\?z=\d+$/$script,~third-party,domain=matomeantena.com
 matomeantena.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', '/(adu|wipe)\.js/')
 matomeantena.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
@@ -6410,7 +6412,7 @@ moez-m.com##.moez-ranking-top3
 mantan-web.jp#%#//scriptlet('href-sanitizer', 'a[href^="https://af.moshimo.com/af/c/click?"][href*="&url="]', '?url')
 erogamescape.org,erogamescape.dyndns.org,mantan-web.jp,hobbylabon.com,figsoku.net#%#//scriptlet('href-sanitizer', 'a[href^="https://al.dmm.co"][href*="/?lurl="]', '?lurl')
 erogamescape.org,erogamescape.dyndns.org,figsoku.net#%#//scriptlet('href-sanitizer', 'a[href^="https://affiliate.suruga-ya.jp/modules/af/af_jump.php?"]', '?goods_url')
-famitsu.com,game8.jp,hayamimi-gunpla.com,chimolog.co,my-best.com,figsoku.net#%#//scriptlet('href-sanitizer', 'a[href*="hb.afl.rakuten.co.jp/"][href*="pc="]', '?pc')
+home.kingsoft.jp,famitsu.com,game8.jp,hayamimi-gunpla.com,chimolog.co,my-best.com,figsoku.net#%#//scriptlet('href-sanitizer', 'a[href*="hb.afl.rakuten.co.jp/"][href*="pc="]', '?pc')
 nichepcgamer.com,hayamimi-gunpla.com,chimolog.co,livefans.jp,my-best.com,figsoku.net#%#//scriptlet('href-sanitizer', 'a[href*="ck.jp.ap.valuecommerce.com/servlet/referral?"][href*="&vc_url="]', '?vc_url')
 figsoku.net#%#//scriptlet('abort-current-inline-script', 'document.createElement', 'randomad')
 figsoku.net##.pluginWrap[style^="width: 240px; height: 16px; "]
@@ -6802,7 +6804,7 @@ yugioh-starlight.com##a[href^="https://www.ka-nabell.com/"]
 games.yahoo.co.jp###jack
 games.yahoo.co.jp###floating_banner
 finance.yahoo.co.jp##.NRqdNbNt
-reibuncnt.jp,oni-oroshi.com,romptn.com,moqlog.jp,dorama9.com,english-speaking.jp,fantage.co.jp##.widget-single-content-middle
+405060pc.net,reibuncnt.jp,oni-oroshi.com,romptn.com,moqlog.jp,dorama9.com,english-speaking.jp,fantage.co.jp##.widget-single-content-middle
 duellinks.doorblog.jp##.autopagerize_page_element > .latest-banner
 okinawatimes.co.jp##.u-flex--center
 okinawatimes.co.jp##.ad-bottom-banner
@@ -7518,6 +7520,7 @@ erobanach.com##.adbtntype
 ||gressive.jp/themes/custom/gressive_theme/js/ad/
 qjweb.jp##li.detail_box[style$="display: flex; align-items: center; justify-content: center;"]
 ||home.kingsoft.jp/top/showad
+home.kingsoft.jp##.list-group-horizontal.align-items-center:has(> li[style^="--bs-link-color:"] > a[href^="https://hb.afl.rakuten.co.jp/hgc/"])
 home.kingsoft.jp###article-list > li:has(> div > iframe[width="300px"][height="250px"])
 home.kingsoft.jp##.list-group-item:has(> .pr)
 home.kingsoft.jp##div[style="min-height: 256px;"]
