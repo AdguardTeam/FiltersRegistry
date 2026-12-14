@@ -430,8 +430,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.79.92",
-			"timeUpdated": "2026-12-14T12:44:54+0000",
+			"version": "2.1.79.93",
+			"timeUpdated": "2026-12-14T16:38:16+0000",
 			"languages": []
 		},
 		{
@@ -481,8 +481,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.71.50",
-			"timeUpdated": "2026-12-14T12:44:58+0000",
+			"version": "2.1.71.51",
+			"timeUpdated": "2026-12-14T16:38:20+0000",
 			"languages": []
 		},
 		{
@@ -515,8 +515,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.2.88",
-			"timeUpdated": "2026-12-14T12:44:58+0000",
+			"version": "2.2.2.89",
+			"timeUpdated": "2026-12-14T16:38:20+0000",
 			"languages": []
 		},
 		{
@@ -533,8 +533,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.18.39",
-			"timeUpdated": "2026-12-11T20:36:39+0000",
+			"version": "2.0.18.40",
+			"timeUpdated": "2026-12-14T16:38:20+0000",
 			"languages": []
 		},
 		{
@@ -561,8 +561,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
-			"version": "2.2.2.90",
-			"timeUpdated": "2026-12-14T12:44:59+0000",
+			"version": "2.2.2.91",
+			"timeUpdated": "2026-12-14T16:38:21+0000",
 			"languages": []
 		},
 		{
@@ -604,8 +604,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
-			"version": "2.2.2.90",
-			"timeUpdated": "2026-12-14T12:44:59+0000",
+			"version": "2.2.2.91",
+			"timeUpdated": "2026-12-14T16:38:21+0000",
 			"languages": [
 				"ar"
 			]
@@ -624,8 +624,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.2.89",
-			"timeUpdated": "2026-12-14T12:45:01+0000",
+			"version": "2.2.2.90",
+			"timeUpdated": "2026-12-14T16:38:23+0000",
 			"languages": []
 		},
 		{
@@ -709,8 +709,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.76.61",
-			"timeUpdated": "2026-12-14T12:45:08+0000",
+			"version": "2.1.76.62",
+			"timeUpdated": "2026-12-14T16:38:31+0000",
 			"languages": []
 		},
 		{
@@ -778,8 +778,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.69.39",
-			"timeUpdated": "2026-12-14T08:42:58+0000",
+			"version": "2.1.69.40",
+			"timeUpdated": "2026-12-14T16:38:40+0000",
 			"languages": []
 		},
 		{
@@ -796,8 +796,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.73.95",
-			"timeUpdated": "2026-12-14T12:45:17+0000",
+			"version": "2.1.73.96",
+			"timeUpdated": "2026-12-14T16:38:43+0000",
 			"languages": []
 		},
 		{
@@ -814,8 +814,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.74.64",
-			"timeUpdated": "2026-12-14T12:45:17+0000",
+			"version": "2.0.74.65",
+			"timeUpdated": "2026-12-14T16:38:43+0000",
 			"languages": []
 		},
 		{
@@ -934,8 +934,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.2.90",
-			"timeUpdated": "2026-12-14T12:45:20+0000",
+			"version": "2.2.2.91",
+			"timeUpdated": "2026-12-14T16:38:47+0000",
 			"languages": []
 		},
 		{
@@ -1014,8 +1014,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.2.16",
-			"timeUpdated": "2026-12-14T12:45:22+0000",
+			"version": "2.2.2.17",
+			"timeUpdated": "2026-12-14T16:38:49+0000",
 			"languages": []
 		},
 		{
@@ -1324,8 +1324,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.2.90",
-			"timeUpdated": "2026-12-14T12:45:32+0000",
+			"version": "2.2.2.91",
+			"timeUpdated": "2026-12-14T16:39:01+0000",
 			"languages": []
 		},
 		{
@@ -1355,8 +1355,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
-			"version": "2.0.13.29",
-			"timeUpdated": "2026-12-14T01:02:34+0000",
+			"version": "2.0.13.30",
+			"timeUpdated": "2026-12-14T16:39:02+0000",
 			"languages": [
 				"fi"
 			]
@@ -1577,8 +1577,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.98.96",
-			"timeUpdated": "2026-12-14T12:45:42+0000",
+			"version": "2.1.98.97",
+			"timeUpdated": "2026-12-14T16:39:12+0000",
 			"languages": []
 		},
 		{
@@ -1608,8 +1608,8 @@
 			"displayNumber": 249,
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/NorwegianExperimentalList%20alternate%20versions/NordicFiltersAdGuard.txt",
-			"version": "2.0.8.61",
-			"timeUpdated": "2026-11-28T08:35:51+0000",
+			"version": "2.0.8.62",
+			"timeUpdated": "2026-12-14T16:39:12+0000",
 			"languages": [
 				"no",
 				"da",
@@ -1683,8 +1683,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
-			"version": "2.0.96.21",
-			"timeUpdated": "2026-12-14T12:45:47+0000",
+			"version": "2.0.96.22",
+			"timeUpdated": "2026-12-14T16:39:16+0000",
 			"languages": [
 				"hi"
 			]
@@ -1765,8 +1765,8 @@
 			"displayNumber": 100,
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
-			"version": "2.0.3.91",
-			"timeUpdated": "2026-12-14T08:43:40+0000",
+			"version": "2.0.3.92",
+			"timeUpdated": "2026-12-14T16:39:20+0000",
 			"languages": []
 		}
 	]

@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.90",
-			"timeUpdated": "2026-12-14T12:44:59+0000",
+			"version": "2.2.2.91",
+			"timeUpdated": "2026-12-14T16:38:21+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.90",
-			"timeUpdated": "2026-12-14T12:44:59+0000",
+			"version": "2.2.2.91",
+			"timeUpdated": "2026-12-14T16:38:21+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1308,8 +1308,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
 			"trustLevel": "high",
-			"version": "2.0.13.29",
-			"timeUpdated": "2026-12-14T01:02:34+0000",
+			"version": "2.0.13.30",
+			"timeUpdated": "2026-12-14T16:39:02+0000",
 			"deprecated": false,
 			"languages": [
 				"fi"
@@ -1387,8 +1387,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/NorwegianExperimentalList%20alternate%20versions/NordicFiltersAdGuard.txt",
 			"trustLevel": "high",
-			"version": "2.0.8.61",
-			"timeUpdated": "2026-11-28T08:35:51+0000",
+			"version": "2.0.8.62",
+			"timeUpdated": "2026-12-14T16:39:12+0000",
 			"deprecated": false,
 			"languages": [
 				"no",
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.21",
-			"timeUpdated": "2026-12-14T12:45:47+0000",
+			"version": "2.0.96.22",
+			"timeUpdated": "2026-12-14T16:39:16+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.3.91",
-			"timeUpdated": "2026-12-14T08:43:40+0000",
+			"version": "2.0.3.92",
+			"timeUpdated": "2026-12-14T16:39:20+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
