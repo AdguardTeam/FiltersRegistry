@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.11.54",
-			"timeUpdated": "2026-12-14T14:12:15+0000",
+			"version": "2.5.11.55",
+			"timeUpdated": "2026-12-14T15:12:04+0000",
 			"languages": []
 		},
 		{
@@ -87,8 +87,8 @@
 			"displayNumber": 1,
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/4.txt",
-			"version": "2.1.36.49",
-			"timeUpdated": "2026-12-14T06:21:41+0000",
+			"version": "2.1.36.50",
+			"timeUpdated": "2026-12-14T15:12:34+0000",
 			"languages": []
 		},
 		{
@@ -128,8 +128,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/7.txt",
-			"version": "2.0.79.27",
-			"timeUpdated": "2026-12-14T09:15:17+0000",
+			"version": "2.0.79.28",
+			"timeUpdated": "2026-12-14T15:12:39+0000",
 			"languages": [
 				"ja"
 			]
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.89.82",
-			"timeUpdated": "2026-12-14T14:11:28+0000",
+			"version": "2.2.89.83",
+			"timeUpdated": "2026-12-14T15:10:58+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.45.29",
-			"timeUpdated": "2026-12-14T13:11:22+0000",
+			"version": "2.1.45.30",
+			"timeUpdated": "2026-12-14T15:11:05+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.1.96",
-			"timeUpdated": "2026-12-14T14:11:44+0000",
+			"version": "2.1.1.97",
+			"timeUpdated": "2026-12-14T15:11:17+0000",
 			"languages": []
 		},
 		{
@@ -341,8 +341,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/21.txt",
-			"version": "2.0.51.26",
-			"timeUpdated": "2026-12-14T12:14:58+0000",
+			"version": "2.0.51.27",
+			"timeUpdated": "2026-12-14T15:11:33+0000",
 			"languages": []
 		},
 		{
