@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.11.45",
-			"timeUpdated": "2026-12-14T05:11:52+0000",
+			"version": "2.5.11.46",
+			"timeUpdated": "2026-12-14T06:21:14+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/3_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.17.80",
-			"timeUpdated": "2026-12-14T05:12:04+0000",
+			"version": "2.1.17.81",
+			"timeUpdated": "2026-12-14T06:21:30+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/4_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.36.48",
-			"timeUpdated": "2026-12-14T03:14:39+0000",
+			"version": "2.1.36.49",
+			"timeUpdated": "2026-12-14T06:21:41+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.89.73",
-			"timeUpdated": "2026-12-14T05:11:09+0000",
+			"version": "2.2.89.74",
+			"timeUpdated": "2026-12-14T06:20:20+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/18_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.1.88",
-			"timeUpdated": "2026-12-14T05:11:22+0000",
+			"version": "2.1.1.89",
+			"timeUpdated": "2026-12-14T06:20:37+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
