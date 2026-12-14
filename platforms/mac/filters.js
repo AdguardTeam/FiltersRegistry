@@ -46,8 +46,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/1.txt",
-			"version": "2.1.10.17",
-			"timeUpdated": "2026-12-11T18:12:17+0000",
+			"version": "2.1.10.18",
+			"timeUpdated": "2026-12-14T05:11:30+0000",
 			"languages": [
 				"ru"
 			]
@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.11.44",
-			"timeUpdated": "2026-12-14T04:13:15+0000",
+			"version": "2.5.11.45",
+			"timeUpdated": "2026-12-14T05:11:52+0000",
 			"languages": []
 		},
 		{
@@ -74,8 +74,8 @@
 			"displayNumber": 1,
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/3.txt",
-			"version": "2.1.17.79",
-			"timeUpdated": "2026-12-14T04:13:30+0000",
+			"version": "2.1.17.80",
+			"timeUpdated": "2026-12-14T05:12:04+0000",
 			"languages": []
 		},
 		{
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.89.72",
-			"timeUpdated": "2026-12-14T04:12:24+0000",
+			"version": "2.2.89.73",
+			"timeUpdated": "2026-12-14T05:11:09+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.45.24",
-			"timeUpdated": "2026-12-14T03:13:39+0000",
+			"version": "2.1.45.25",
+			"timeUpdated": "2026-12-14T05:11:13+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.1.87",
-			"timeUpdated": "2026-12-14T04:12:40+0000",
+			"version": "2.1.1.88",
+			"timeUpdated": "2026-12-14T05:11:22+0000",
 			"languages": []
 		},
 		{
@@ -1204,8 +1204,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/224.txt",
-			"version": "2.1.71.31",
-			"timeUpdated": "2026-12-14T04:12:55+0000",
+			"version": "2.1.71.32",
+			"timeUpdated": "2026-12-14T05:11:36+0000",
 			"languages": [
 				"zh"
 			]
