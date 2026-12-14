@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.11.47",
-			"timeUpdated": "2026-12-14T07:22:20+0000",
+			"version": "2.5.11.48",
+			"timeUpdated": "2026-12-14T08:14:14+0000",
 			"languages": []
 		},
 		{
@@ -74,8 +74,8 @@
 			"displayNumber": 1,
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/3.txt",
-			"version": "2.1.17.82",
-			"timeUpdated": "2026-12-14T07:22:33+0000",
+			"version": "2.1.17.83",
+			"timeUpdated": "2026-12-14T08:14:25+0000",
 			"languages": []
 		},
 		{
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.89.75",
-			"timeUpdated": "2026-12-14T07:21:30+0000",
+			"version": "2.2.89.76",
+			"timeUpdated": "2026-12-14T08:13:20+0000",
 			"languages": []
 		},
 		{
@@ -289,8 +289,8 @@
 				"ext_safari",
 				"ext_android_cb"
 			],
-			"version": "2.0.14.90",
-			"timeUpdated": "2026-12-10T13:11:02+0000",
+			"version": "2.0.14.91",
+			"timeUpdated": "2026-12-14T08:13:29+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.89.74",
-			"timeUpdated": "2026-12-14T07:21:49+0000",
+			"version": "2.0.89.75",
+			"timeUpdated": "2026-12-14T08:13:40+0000",
 			"languages": []
 		},
 		{
@@ -328,8 +328,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/20.txt",
-			"version": "2.0.35.0",
-			"timeUpdated": "2026-12-14T07:21:55+0000",
+			"version": "2.0.35.1",
+			"timeUpdated": "2026-12-14T08:13:45+0000",
 			"languages": []
 		},
 		{
@@ -1204,8 +1204,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/224.txt",
-			"version": "2.1.71.32",
-			"timeUpdated": "2026-12-14T05:11:36+0000",
+			"version": "2.1.71.33",
+			"timeUpdated": "2026-12-14T08:13:50+0000",
 			"languages": [
 				"zh"
 			]

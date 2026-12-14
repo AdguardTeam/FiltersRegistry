@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.11.47",
-			"timeUpdated": "2026-12-14T07:22:20+0000",
+			"version": "2.5.11.48",
+			"timeUpdated": "2026-12-14T08:14:14+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.17.82",
-			"timeUpdated": "2026-12-14T07:22:33+0000",
+			"version": "2.1.17.83",
+			"timeUpdated": "2026-12-14T08:14:25+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.89.75",
-			"timeUpdated": "2026-12-14T07:21:30+0000",
+			"version": "2.2.89.76",
+			"timeUpdated": "2026-12-14T08:13:20+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -712,8 +712,8 @@
 				"ext_android_cb"
 			],
 			"trustLevel": "full",
-			"version": "2.0.14.90",
-			"timeUpdated": "2026-12-10T13:11:02+0000",
+			"version": "2.0.14.91",
+			"timeUpdated": "2026-12-14T08:13:29+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.89.74",
-			"timeUpdated": "2026-12-14T07:21:49+0000",
+			"version": "2.0.89.75",
+			"timeUpdated": "2026-12-14T08:13:40+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -777,8 +777,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/20.txt",
 			"trustLevel": "full",
-			"version": "2.0.35.0",
-			"timeUpdated": "2026-12-14T07:21:55+0000",
+			"version": "2.0.35.1",
+			"timeUpdated": "2026-12-14T08:13:45+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/windows/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.32",
-			"timeUpdated": "2026-12-14T05:11:36+0000",
+			"version": "2.1.71.33",
+			"timeUpdated": "2026-12-14T08:13:50+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
