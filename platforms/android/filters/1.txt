@@ -1,9 +1,9 @@
-! Checksum: O0G3CLlsDLMwUHMzzZMBjQ
-! Diff-Path: ../patches/1/1-s-1797232979-3600.patch
+! Checksum: 5dFjWg9jvm54QfwAA131mg
+! Diff-Path: ../patches/1/1-s-1797268294-3600.patch
 ! Title: AdGuard Russian filter
 ! Description: Filter that enables ad blocking on websites in Russian language.
-! Version: 2.1.10.19
-! TimeUpdated: 2026-12-14T07:21:53+00:00
+! Version: 2.1.10.20
+! TimeUpdated: 2026-12-14T17:10:15+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3820,7 +3820,7 @@ positiverecords.ru#@#.ad-google
 ! pikabu.ru
 pikabu.ru#%#//scriptlet('abort-on-property-write', 'Ya')
 !+ NOT_PLATFORM(ext_ff)
-pikabu.ru$$script:contains(/\.getPropertyPriority.*new BroadcastChannel/)
+pikabu.ru$$script:contains(/document\.addEventListener[\s\S]*new BroadcastChannel/)
 ! sports.ru
 sports.ru#%#//scriptlet('json-prune', 'direct rtbAuctionInfo')
 sports.ru#%#//scriptlet('set-constant', 'Ya.adfoxCode.create', 'noopFunc')
@@ -7065,6 +7065,8 @@ sport-express.ru,gorod24.online,vedomosti.ru,kommersant.ru,rg.ru,glavbukh.ru,che
 !
 ! NOTE: Specific rules
 !
+studencheskye-cluby-jutsu.ru##.oaa-slot
+||studencheskye-cluby-jutsu.ru/wp-content/plugins/kinobalancer/assets/front/videos/otvetai*.mp4
 nsp.ru##app-advertising-card
 ||perdol.net/static/player/vast_native.js^
 varlamov.me##.article__banner
