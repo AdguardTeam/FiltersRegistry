@@ -1,9 +1,9 @@
-! Checksum: GvHQbo9WhidE/YfZZq9Sfg
-! Diff-Path: ../patches/9/9-s-1797145953-3600.patch
+! Checksum: eA15jc1zQkjGa48jTruYwg
+! Diff-Path: ../patches/9/9-s-1797233045-3600.patch
 ! Title: AdGuard Spanish/Portuguese filter
 ! Description: Filter list that specifically removes ads on websites in Spanish, Portuguese, and Brazilian Portuguese languages.
-! Version: 2.0.36.71
-! TimeUpdated: 2026-12-13T07:11:39+00:00
+! Version: 2.0.36.72
+! TimeUpdated: 2026-12-14T07:22:47+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -200,6 +200,15 @@
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249501
+pornosubtitula2.com#%#//scriptlet('abort-on-stack-trace', 'document.createElement', 'checkAdBlocker')
+pornosubtitula2.com#%#//scriptlet('prevent-addEventListener', '/detect/', '')
+pornosubtitula2.com#%#//scriptlet('set-constant', '__sub2HandleAabcDetection', 'undefined')
+pornosubtitula2.com#@#[data-ad-manager-id]
+pornosubtitula2.com#@#.google-ads
+pornosubtitula2.com#@#.ads-banner
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@.js|$xmlhttprequest,domain=pornosubtitula2.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249483
 mvsistema.com#%#//scriptlet('prevent-setTimeout', '.offsetHeight === 0')
 mvsistema.com#@#ins.adsbygoogle[data-ad-slot]
@@ -2596,6 +2605,7 @@ mmorpgbr.com.br,mundoisosgratis.com,actualidadiphone.com,lucrandoideias.com,proa
 !
 ! NOTE: Specific rules
 !
+pornosubtitula2.com#%#//scriptlet('set-constant', '__wpstPool', 'undefined')
 disentes.com##.klnsora
 bandaancha.eu##.adDsSdBr
 jornaleconomico.sapo.pt#$#.global-config-ad { display: none !important; }
