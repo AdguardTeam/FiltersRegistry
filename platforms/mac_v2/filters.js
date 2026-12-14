@@ -937,8 +937,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.79.93",
-			"timeUpdated": "2026-12-14T16:38:16+0000",
+			"version": "2.1.79.94",
+			"timeUpdated": "2026-12-14T20:36:52+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1068,8 +1068,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.89",
-			"timeUpdated": "2026-12-14T16:38:20+0000",
+			"version": "2.2.2.90",
+			"timeUpdated": "2026-12-14T20:36:57+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1095,8 +1095,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.0.18.40",
-			"timeUpdated": "2026-12-14T16:38:20+0000",
+			"version": "2.0.18.41",
+			"timeUpdated": "2026-12-14T20:36:58+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1142,8 +1142,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.91",
-			"timeUpdated": "2026-12-14T16:38:21+0000",
+			"version": "2.2.2.92",
+			"timeUpdated": "2026-12-14T20:36:58+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1214,8 +1214,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.2.91",
-			"timeUpdated": "2026-12-14T16:38:21+0000",
+			"version": "2.2.2.92",
+			"timeUpdated": "2026-12-14T20:36:59+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1244,8 +1244,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.90",
-			"timeUpdated": "2026-12-14T16:38:23+0000",
+			"version": "2.2.2.91",
+			"timeUpdated": "2026-12-14T20:37:01+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1293,8 +1293,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "high",
-			"version": "2.1.76.62",
-			"timeUpdated": "2026-12-14T16:38:31+0000",
+			"version": "2.1.76.63",
+			"timeUpdated": "2026-12-14T20:37:11+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1422,8 +1422,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.73.96",
-			"timeUpdated": "2026-12-14T16:38:43+0000",
+			"version": "2.1.73.97",
+			"timeUpdated": "2026-12-14T20:37:26+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1448,8 +1448,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.0.74.65",
-			"timeUpdated": "2026-12-14T16:38:43+0000",
+			"version": "2.0.74.66",
+			"timeUpdated": "2026-12-14T20:37:26+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1602,8 +1602,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.91",
-			"timeUpdated": "2026-12-14T16:38:47+0000",
+			"version": "2.2.2.92",
+			"timeUpdated": "2026-12-14T20:37:31+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1648,8 +1648,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.17",
-			"timeUpdated": "2026-12-14T16:38:49+0000",
+			"version": "2.2.2.18",
+			"timeUpdated": "2026-12-14T20:37:35+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1862,8 +1862,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.55",
-			"timeUpdated": "2026-12-14T08:43:18+0000",
+			"version": "2.0.26.56",
+			"timeUpdated": "2026-12-14T20:37:45+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1919,8 +1919,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.91",
-			"timeUpdated": "2026-12-14T16:39:01+0000",
+			"version": "2.2.2.92",
+			"timeUpdated": "2026-12-14T20:37:47+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1946,8 +1946,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.0.90.76",
-			"timeUpdated": "2026-12-14T08:43:20+0000",
+			"version": "2.0.90.77",
+			"timeUpdated": "2026-12-14T20:37:48+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -2150,8 +2150,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.8",
-			"timeUpdated": "2026-12-14T08:43:29+0000",
+			"version": "2.0.26.9",
+			"timeUpdated": "2026-12-14T20:37:58+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -2208,8 +2208,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.98.97",
-			"timeUpdated": "2026-12-14T16:39:12+0000",
+			"version": "2.1.98.98",
+			"timeUpdated": "2026-12-14T20:37:58+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -2295,8 +2295,8 @@
 				"android"
 			],
 			"trustLevel": "high",
-			"version": "2.0.21.32",
-			"timeUpdated": "2026-12-14T01:02:47+0000",
+			"version": "2.0.21.33",
+			"timeUpdated": "2026-12-14T20:38:03+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -2324,8 +2324,8 @@
 				"ext_android_cb"
 			],
 			"trustLevel": "low",
-			"version": "2.0.10.72",
-			"timeUpdated": "2026-12-14T01:02:47+0000",
+			"version": "2.0.10.73",
+			"timeUpdated": "2026-12-14T20:38:03+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -2370,8 +2370,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.22",
-			"timeUpdated": "2026-12-14T16:39:16+0000",
+			"version": "2.0.96.23",
+			"timeUpdated": "2026-12-14T20:38:04+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -2498,8 +2498,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.3.92",
-			"timeUpdated": "2026-12-14T16:39:20+0000",
+			"version": "2.0.3.93",
+			"timeUpdated": "2026-12-14T20:38:11+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
