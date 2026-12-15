@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: HSx0GcDay5gAu5qyhrEjbA
-! Diff-Path: ../patches/260/260-s-1797309863-14400.patch
+! Checksum: aRCzWmTbqLTQbLfdcI33XQ
+! Diff-Path: ../patches/260/260-s-1797352994-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.95
-! TimeUpdated: 2026-12-15T04:43:49+00:00
+! Version: 2.0.3.96
+! TimeUpdated: 2026-12-15T16:42:37+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -1423,7 +1423,7 @@ helpcenter.channable.com##header > .float-right:has(button[aria-label="Ask"])
 ||api.individual.githubcopilot.com/$xhr,domain=github.com
 ! -- https://github.com/ (Any logged-in GitHub page)
 ! Header - "Chat with Copilot" icon next to search bar
-github.com##[data-testid="top-bar-actions"] > .hide-md:has([data-component="ActionMenu.Button"][class*=" CopilotMenu__"])
+github.com##[data-testid="top-bar-actions"] > [class^="NarrowLeadingSpace__"]:has(#copilot-chat-header-button)
 ! Header - Search bar - Copilot autocomplete suggestion
 github.com##[data-component="ActionList.Group"]:has([data-testid="quick-search-suggestion"][href="/copilot"])
 github.com##[data-component="ActionList.Divider"]:has(+ [data-component="ActionList.Group"] [data-testid="quick-search-suggestion"][href="/copilot"])
@@ -2783,6 +2783,10 @@ www.magnific.com##[data-cy="tools-promo-banner-mcp-cta"]
 ! -- https://mailchimp.com/
 ! Ask Mailchimp Assistant
 mailchimp.com##.genAIAssistChatbotModule
+! === Mangools ===
+! -- https://mangools.com/blog/search-engines/
+! Summarize article
+mangools.com##.summary_wrapper
 ! === Manticore Search ===
 ! -- https://manticoresearch.com/
 ! Search - Ask
@@ -4632,25 +4636,36 @@ www.yahoo.com##.group:has([data-uh-scout-trigger="conbar"])
 ! Key takeaways
 www.yahoo.com##.relative.flex.flex-col.gap-1\.5.rounded-xl.bg-secondary.p-3.leading-5.mb-8:has(> [data-ylk*="ai-summary;"])
 ! -- https://search.yahoo.com/
-! Yahoo Scout popup promo
-search.yahoo.com##.scoutPromoPopup
-! "Try the new Yahoo Scout" below search bar
-search.yahoo.com##.scoutPromo
+! Search bar - Autocomplete suggestions for Scout
+search.yahoo.com##+js(json-edit-fetch-response, $.r[?@.fd.pt=="1"], propsToMatch, /sugg/gossip/gossip-us-fastbreak)
+! Scout switcher below search
+search.yahoo.com##.sb-mode-below:has(> #sbModeToggle[aria-checked="false"])
+! "Try Scout" popover
+search.yahoo.com##.ask-ai-tip
+! Floating scout icon
+search.yahoo.com###scout-widget
 ! -- https://search.yahoo.com/search?p=Test
-! Scout button in search bar + separator
-search.yahoo.com##.pr-\[11\.5px\]:has(+ .sb-scout-wrap)
-search.yahoo.com##.sb-scout-wrap
-! "Yahoo Scout" in navbar
+! Search bar - Scout mode switcher
+search.yahoo.com##[role="switch"][aria-label="Ask Scout"][aria-checked="false"]
+! Navbar - Ask Scout
 search.yahoo.com##.scoutNav
-! "Yahoo Scout" in navbar (mobile)
-search.yahoo.com##.scout-tab
-! More > Shopping
-search.yahoo.com##.searchLeftTop li:has(> [href^="https://shopping.yahoo.com/search"])
-! "Explore AI results" in sidebar
-search.yahoo.com##.searchRightBottom:has(.AlsoTry_E):has([href^="https://scout.yahoo.com/chat"])
+! Side panel (infobox) - More on Yahoo Scout
+search.yahoo.com##.cardReg.searchRightTop .catKG a[href^="https://search.yahoo.com/scout/chat"]
+! Side panel - Explore AI results
+search.yahoo.com##.AlsoTry_E:has([href^="https://search.yahoo.com/scout/chat"])
+! Results - People also ask Yahoo Scout
+search.yahoo.com##.genaipaa
+! Results - Explore AI results
+search.yahoo.com##.AlsoTry:has([href^="https://search.yahoo.com/scout/chat"])
+! -- https://search.yahoo.com/search?p=What+is+a+blizzard
+! AI Summary
+search.yahoo.com##.genAiSum
 ! -- https://search.yahoo.com/search?p=Women%27s+College+World+Series
-! "Trending now" AI headline
-search.yahoo.com##.summary-container:has(> .ai-summary)
+! AI Takeaways
+! * Also blocked with network filter, but this catches the loading placeholder as well
+search.yahoo.com##.news-ai-overview-host
+! AI Takeaways + requests for AI summaries without a pre-calculated response
+||search.yahoo.com/ajaxAI^$domain=search.yahoo.com
 ! -- https://shopping.yahoo.com/
 ! Search bar (redirects to Scout AI)
 shopping.yahoo.com##form[role="search"]

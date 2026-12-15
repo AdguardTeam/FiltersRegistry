@@ -1048,6 +1048,7 @@ www.deviantart.com#%#//scriptlet('ubo-json-edit', 'v2:$.currentPageData;$[\'@@en
 ! Images loaded when scrolling page, homepage sections, and related images.
 www.deviantart.com#%#//scriptlet('ubo-json-edit', 'v2:$..deviations[?@.isAiGenerated==true]')
 !#else
+! * Needed for iOS Adguard, see https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 www.deviantart.com#%#//scriptlet('ubo-json-prune', '@@entities.deviation.{-}.isAiGenerated.[=].true', 'currentPageData')
 www.deviantart.com#%#//scriptlet('ubo-json-prune', '$..deviations[?@.isAiGenerated==true]')
 !#endif
@@ -1665,7 +1666,7 @@ helpcenter.channable.com##header > .float-right:has(button[aria-label="Ask"])
 
 ! -- https://github.com/ (Any logged-in GitHub page)
 ! Header - "Chat with Copilot" icon next to search bar
-github.com##[data-testid="top-bar-actions"] > .hide-md:has([data-component="ActionMenu.Button"][class*=" CopilotMenu__"])
+github.com##[data-testid="top-bar-actions"] > [class^="NarrowLeadingSpace__"]:has(#copilot-chat-header-button)
 ! Header - Search bar - Copilot autocomplete suggestion
 github.com##[data-component="ActionList.Group"]:has([data-testid="quick-search-suggestion"][href="/copilot"])
 github.com##[data-component="ActionList.Divider"]:has(+ [data-component="ActionList.Group"] [data-testid="quick-search-suggestion"][href="/copilot"])
@@ -2389,7 +2390,7 @@ www.google.*##.FyY3Xc.vxrFsc
 ! * Mobile
 ! * Mobile search results page
 !#else
-! AdGuard compatible
+! AdGuard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.google.*#%#//scriptlet('remove-attr', 'href', 'a[href*="&udm=50"]:has(#hplogo)')
 www.google.*#%#//scriptlet('remove-attr', 'href', '#hplogoo a[href*="&udm=50"]')
 www.google.*#%#//scriptlet('remove-attr', 'href', '#mlogo[href*="&udm=50"]')
@@ -3268,6 +3269,11 @@ www.magnific.com##[data-cy="tools-promo-banner-mcp-cta"]
 ! Ask Mailchimp Assistant
 mailchimp.com##.genAIAssistChatbotModule
 
+! === Mangools ===
+! -- https://mangools.com/blog/search-engines/
+! Summarize article
+mangools.com##.summary_wrapper
+
 ! === Manticore Search ===
 ! -- https://manticoresearch.com/
 ! Search - Ask
@@ -3549,6 +3555,7 @@ sharepoint.com#?#[data-automation-id="designIdeas"]:upward(1)
 !#if ext_ublock
 support.microsoft.com#%#//scriptlet('ubo-json-edit', '$.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"]')
 !#else
+! * Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 support.microsoft.com#%#//scriptlet('ubo-json-prune', '$.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"]')
 !#endif
 ! * Backup cosmetic filter
@@ -4287,6 +4294,7 @@ docs.redhat.com##.ask-red-hat-button-container
 ! * Source: https://www.reddit.com/r/uBlockOrigin/comments/1vrytc2/comment/p4hb8ed/
 !#if ext_ublock
 !#else
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'expanded-composer-enabled', 'reddit-search-large[expanded-composer-enabled]')
 www.reddit.com#%#//scriptlet('remove-attr', 'expanded-composer-enabled', 'reddit-search-small[expanded-composer-enabled]')
 !#endif
@@ -4335,6 +4343,7 @@ www.reddit.com#$#[slot="comment"] p > a.border-dotted { border: none !important;
 www.reddit.com##[slot="comment"] p > a.border-dotted > span:has(> [icon-name="search-sparkle"])
 !#if ext_ublock
 !#else
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[slot="comment"] p > a.border-dotted')
 ! * backup for AdGuard w/o trusted filters and Adblock Plus
 www.reddit.com#$#[slot="comment"] p > a.border-dotted[href^="/answers/"] { pointer-events: none !important }
@@ -4346,6 +4355,7 @@ www.reddit.com#$#[view-events="post_detail/view/highlight"] a { border: none !im
 www.reddit.com##[view-events="post_detail/view/highlight"] span:has(> [icon-name="search"])
 !#if ext_ublock
 !#else
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[view-events="post_detail/view/highlight"] a')
 ! Backup for AdGuard w/o trusted filters and Adblock Plus
 www.reddit.com#$#[view-events="post_detail/view/highlight"] a[href] { pointer-events: none !important }
@@ -5498,6 +5508,7 @@ www.yahoo.com##div.shrink-0:has(> div > div > [data-uh-scout-ga4-opener])
 !#if ext_ublock
 www.yahoo.com#%#//scriptlet('ubo-json-edit-fetch-response', 'v2:$.r[?@.m==89]', 'propsToMatch', '/sugg/gossip/gossip-us-fastbreak')
 !#else
+! * Needed for iOS Adguard, see https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 www.yahoo.com#%#//scriptlet('json-prune-fetch-response', '$.r[?@.m==89]')
 !#endif
 ! Floating chatbot in bottom-left corner
@@ -5510,27 +5521,39 @@ www.yahoo.com##.group:has([data-uh-scout-trigger="conbar"])
 www.yahoo.com##.relative.flex.flex-col.gap-1\.5.rounded-xl.bg-secondary.p-3.leading-5.mb-8:has(> [data-ylk*="ai-summary;"])
 
 ! -- https://search.yahoo.com/
-! Yahoo Scout popup promo
-search.yahoo.com##.scoutPromoPopup
-! "Try the new Yahoo Scout" below search bar
-search.yahoo.com##.scoutPromo
+! Search bar - Autocomplete suggestions for Scout
+search.yahoo.com#%#//scriptlet('ubo-json-edit-fetch-response', '$.r[?@.fd.pt=="1"]', 'propsToMatch', '/sugg/gossip/gossip-us-fastbreak')
+! Scout switcher below search
+search.yahoo.com##.sb-mode-below:has(> #sbModeToggle[aria-checked="false"])
+! "Try Scout" popover
+search.yahoo.com##.ask-ai-tip
+! Floating scout icon
+search.yahoo.com###scout-widget
 
 ! -- https://search.yahoo.com/search?p=Test
-! Scout button in search bar + separator
-search.yahoo.com##.pr-\[11\.5px\]:has(+ .sb-scout-wrap)
-search.yahoo.com##.sb-scout-wrap
-! "Yahoo Scout" in navbar
+! Search bar - Scout mode switcher
+search.yahoo.com##[role="switch"][aria-label="Ask Scout"][aria-checked="false"]
+! Navbar - Ask Scout
 search.yahoo.com##.scoutNav
-! "Yahoo Scout" in navbar (mobile)
-search.yahoo.com##.scout-tab
-! More > Shopping
-search.yahoo.com##.searchLeftTop li:has(> [href^="https://shopping.yahoo.com/search"])
-! "Explore AI results" in sidebar
-search.yahoo.com##.searchRightBottom:has(.AlsoTry_E):has([href^="https://scout.yahoo.com/chat"])
+! Side panel (infobox) - More on Yahoo Scout
+search.yahoo.com##.cardReg.searchRightTop .catKG a[href^="https://search.yahoo.com/scout/chat"]
+! Side panel - Explore AI results
+search.yahoo.com##.AlsoTry_E:has([href^="https://search.yahoo.com/scout/chat"])
+! Results - People also ask Yahoo Scout
+search.yahoo.com##.genaipaa
+! Results - Explore AI results
+search.yahoo.com##.AlsoTry:has([href^="https://search.yahoo.com/scout/chat"])
+
+! -- https://search.yahoo.com/search?p=What+is+a+blizzard
+! AI Summary
+search.yahoo.com##.genAiSum
 
 ! -- https://search.yahoo.com/search?p=Women%27s+College+World+Series
-! "Trending now" AI headline
-search.yahoo.com##.summary-container:has(> .ai-summary)
+! AI Takeaways
+! * Also blocked with network filter, but this catches the loading placeholder as well
+search.yahoo.com##.news-ai-overview-host
+! AI Takeaways + requests for AI summaries without a pre-calculated response
+||search.yahoo.com/ajaxAI^$domain=search.yahoo.com
 
 ! -- https://shopping.yahoo.com/
 ! Search bar (redirects to Scout AI)
