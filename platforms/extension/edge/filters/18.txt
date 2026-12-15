@@ -1,9 +1,9 @@
-! Checksum: flI27UJE1vXVHbwvYfVHqw
-! Diff-Path: ../patches/18/18-s-1797336919-3600.patch
+! Checksum: uusYgTSALCCoRh1a0kTKGA
+! Diff-Path: ../patches/18/18-s-1797340372-3600.patch
 ! Title: AdGuard Cookie Notices filter
 ! Description: Blocks cookie notices on web pages.
-! Version: 2.1.2.8
-! TimeUpdated: 2026-12-15T12:13:49+00:00
+! Version: 2.1.2.9
+! TimeUpdated: 2026-12-15T13:11:10+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2687,6 +2687,7 @@ popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppoz.pl,dobreliski
 !
 ! NOTE: Regular rules
 !
+shoop.de#%#//scriptlet('trusted-click-element', 'accept-cookies-banner shoop-button[data-e2e-name="cookieRejectAllBtn"]')
 za.io##[data-test="consent-banner"]
 femtastics.com#%#//scriptlet('trusted-set-cookie', 'consent', '%7B%22essential%22%3Atrue%2C%22statistics%22%3Afalse%2C%22externalmedia%22%3Afalse%7D')
 gamerthor.com##section[aria-labelledby="cookie-consent-heading"]
@@ -5440,7 +5441,7 @@ uhrzeit123.de#$#body.ck:not(.widget) { overflow: auto !important; }
 uhrzeit123.de#$##ccbox { display: none !important; }
 wolt.com##.ConsentsBannerOverlay
 macron.com##.pr-cookie-notice-wrap
-proximus.be#%#//scriptlet('trusted-click-element', 'button[data-action="reject"]', '!cookie:multivariateCookie')
+proximus.be,clouding.io#%#//scriptlet('trusted-click-element', 'button[data-action="reject"]')
 kinoundco.de#$#.mfp-wrap { display: none !important; }
 kinoundco.de#$#.mfp-bg { display: none !important; }
 kinoundco.de#$#html { overflow: auto !important; }
@@ -6915,7 +6916,7 @@ polrail.com###cookiestext
 zhaw.ch,bueromoebel-experte.de#$##klaro { display: none !important; }
 zhaw.ch,bueromoebel-experte.de#$#body { overflow: auto !important; }
 museum.seiko.co.jp##.js-about-cookie
-macosicons.com,crackwatcher.com,codeengineers.com,outletmoto.com,docs.blackbox.chat##div[aria-label="Cookies"]
+freetamiljathagam.in,macosicons.com,crackwatcher.com,codeengineers.com,outletmoto.com,docs.blackbox.chat##div[aria-label="Cookies"]
 visitgdansk.com,itcentris.store,sklep-narzedzia.pl##.configMessages
 tempo.pt#%#//scriptlet('trusted-click-element', '.cmp_gdpr button#btn-gdpr-configure, .cmp_gdpr button.bt-izq.disclaim, .cmp_gdpr .bt-final > button.bt-izq-m')
 tiempo.com#%#//scriptlet('trusted-click-element', '#btn-gdpr-accept')
@@ -20372,6 +20373,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249825
+shoop.de#@#accept-cookies-banner
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249448
 apollostore.com#@#.cookies-modal
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249184
