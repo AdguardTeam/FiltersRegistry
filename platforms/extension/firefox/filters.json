@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.11.74",
-			"timeUpdated": "2026-12-15T11:10:08+0000",
+			"version": "2.5.11.75",
+			"timeUpdated": "2026-12-15T12:14:29+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -570,8 +570,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/11.txt",
 			"trustLevel": "full",
-			"version": "2.0.74.9",
-			"timeUpdated": "2026-12-15T10:10:50+0000",
+			"version": "2.0.74.10",
+			"timeUpdated": "2026-12-15T12:13:22+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.89.95",
-			"timeUpdated": "2026-12-15T10:11:04+0000",
+			"version": "2.2.89.96",
+			"timeUpdated": "2026-12-15T12:13:35+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.2.7",
-			"timeUpdated": "2026-12-15T09:11:52+0000",
+			"version": "2.1.2.8",
+			"timeUpdated": "2026-12-15T12:13:49+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -777,8 +777,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/20.txt",
 			"trustLevel": "full",
-			"version": "2.0.35.5",
-			"timeUpdated": "2026-12-15T04:12:17+0000",
+			"version": "2.0.35.6",
+			"timeUpdated": "2026-12-15T12:14:01+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -889,8 +889,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/26.txt",
 			"trustLevel": "full",
-			"version": "2.0.0.34",
-			"timeUpdated": "2026-12-11T09:11:55+0000",
+			"version": "2.0.0.35",
+			"timeUpdated": "2026-12-15T12:14:10+0000",
 			"deprecated": false,
 			"languages": [
 				"it"
