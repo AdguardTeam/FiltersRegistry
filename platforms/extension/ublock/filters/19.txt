@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: OGcox4f8cPF0yvfoSexOxg
-! Diff-Path: ../patches/19/19-s-1797308080-3600.patch
+! Checksum: M8hb0zaZMH5YESKGRZUKxw
+! Diff-Path: ../patches/19/19-s-1797311602-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.89.82
-! TimeUpdated: 2026-12-15T04:12:11+00:00
+! Version: 2.0.89.83
+! TimeUpdated: 2026-12-15T05:11:22+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3376,6 +3376,8 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+anker.com##body:style(overflow: auto !important;)
+anker.com###formPopBanner[class^="PopSales_popWrap"]:style(display: none !important;)
 reeflix.st##body > div.justify-center:has(> div[role="dialog"] > div[class] a[href="https://discord.gg/29H2dUCS8"]):style(display: none !important;)
 reeflix.st##body:style(overflow: auto !important;)
 dulo.foo##.v2a-wrap
@@ -12944,6 +12946,7 @@ aol.com##.banner-active:style(margin-top: 0 !important;)
 ! Genegic rules
 ! SECTION: Subscriptions - Generic
 !
+##.mntl-follow-google-profile
 ##a[href^="https://news.google.com/publications/"]
 ##custom-tooltip[tooltip-id="preferred-source-google"]
 ##.google-news-cta
@@ -13104,6 +13107,7 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+iclnoticias.com.br##.alerts-call
 gordonua.com##.subscribeInArticle
 onejailbreak.com##aside.sidebar > section.oj-plus:has(> .subscribe)
 dulo.foo##.discord-card
@@ -13675,7 +13679,6 @@ tygodnikziemiopolskiej.info##.my-lg-0:has(> div.extended > a[href="/newsletter"]
 imore.com###utility-bar
 machineryline.*##.subscriptions-proposal-wrapper
 ytechb.com##.gb-container:has(> div.gb-button-wrapper > a[href^="https://news.google.com/publications/"])
-lifewire.com,southernliving.com##.mntl-follow-google-profile
 baseballchannel.jp###omc-full-article > div[style]:has(> p > a[href^="https://www.google.com/preferences/source?q="])
 elmundo.es##.ue-c-google-follow
 newyorker.com##div[class^="NewsletterOneClickVerticalPullQuoteWrapper-"]

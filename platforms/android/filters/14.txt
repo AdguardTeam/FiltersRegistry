@@ -1,9 +1,9 @@
-! Checksum: vgfvclsvkqgAIeRVqGYhIg
-! Diff-Path: ../patches/14/14-s-1797308018-3600.patch
+! Checksum: zB2JhFVE1CyZxrdFpLR/ig
+! Diff-Path: ../patches/14/14-s-1797311546-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.89.90
-! TimeUpdated: 2026-12-15T04:11:47+00:00
+! Version: 2.2.89.91
+! TimeUpdated: 2026-12-15T05:11:04+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2618,7 +2618,7 @@ cmp.tek.no,cmp.e24.no,cmp.minmote.no,cmp.vg.no,cdn.privacy-mgmt.com#%#//scriptle
 everyfoods.ch,tommycafe.pl,wedkarski.com,thestraight.com.au,codesandbox.io,damota.me,pracazarogiem.pl,pracezarohem.cz,pracazarohom.sk,seduo.*#%#//scriptlet('remove-class', 'force--consent|show--consent', 'html')
 ||cdn.jsdelivr.net/npm/@lmc-eu/cookie-consent-manager$domain=teamio.com
 ! orestbida/cookieconsent
-/cookieconsent.$domain=qrcodemonkey.net|wedos.com|scssoft.com|umino.io|sklep.ledlumen.pl|megasobota.pl|emunia.pl|proxmox.com|glowing.com|medicalonline.jp|shop.wagnardsoft.com|funmix.pl|mokaunited.com|liki24.ro|cerrahpasa.iuc.edu.tr|fatfish.pl|artamon.cz|markat.com.pl|itpizzalasporto.plateform.app|jagadzet.pl|saphysio.co.za|fragisse.pl|myluxury24.pl|stormcloudfight.pl|sklep.meble-ruchome.pl|meble-ruchome.pl|cyber-shop.pl|ht-dron.pl|akuakcesoria.pl|cutt.ly|dzapk.com
+/cookieconsent.$domain=qrcodemonkey.net|wedos.com|scssoft.com|umino.io|sklep.ledlumen.pl|megasobota.pl|emunia.pl|proxmox.com|glowing.com|medicalonline.jp|shop.wagnardsoft.com|funmix.pl|mokaunited.com|liki24.ro|cerrahpasa.iuc.edu.tr|fatfish.pl|artamon.cz|markat.com.pl|itpizzalasporto.plateform.app|jagadzet.pl|saphysio.co.za|fragisse.pl|myluxury24.pl|stormcloudfight.pl|sklep.meble-ruchome.pl|meble-ruchome.pl|cyber-shop.pl|ht-dron.pl|akuakcesoria.pl|cutt.ly|dzapk.com|offiziellecharts.de
 ! GitBook instances
 help.lurker.tv,help.zenky.io,docs.powershelluniversal.com,docs.snyk.io,docs.keeper.io,developers.deepl.com##[aria-label="Cookies"]
 !
@@ -29319,6 +29319,8 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+anker.com#$#body { overflow: auto !important; }
+anker.com#$##formPopBanner[class^="PopSales_popWrap"] { display: none !important; }
 reeflix.st#$#body > div.justify-center:has(> div[role="dialog"] > div[class] a[href="https://discord.gg/29H2dUCS8"]) { display: none !important; }
 reeflix.st#$#body { overflow: auto !important; }
 dulo.foo##.v2a-wrap
@@ -39038,6 +39040,7 @@ aol.com#$#.banner-active { margin-top: 0 !important; }
 ! Genegic rules
 ! SECTION: Subscriptions - Generic
 !
+##.mntl-follow-google-profile
 ##a[href^="https://news.google.com/publications/"]
 ##custom-tooltip[tooltip-id="preferred-source-google"]
 ##.google-news-cta
@@ -39198,6 +39201,7 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+iclnoticias.com.br##.alerts-call
 gordonua.com##.subscribeInArticle
 onejailbreak.com##aside.sidebar > section.oj-plus:has(> .subscribe)
 dulo.foo##.discord-card
@@ -39775,7 +39779,6 @@ tygodnikziemiopolskiej.info##.my-lg-0:has(> div.extended > a[href="/newsletter"]
 imore.com###utility-bar
 machineryline.*##.subscriptions-proposal-wrapper
 ytechb.com##.gb-container:has(> div.gb-button-wrapper > a[href^="https://news.google.com/publications/"])
-lifewire.com,southernliving.com##.mntl-follow-google-profile
 baseballchannel.jp###omc-full-article > div[style]:has(> p > a[href^="https://www.google.com/preferences/source?q="])
 elmundo.es##.ue-c-google-follow
 newyorker.com##div[class^="NewsletterOneClickVerticalPullQuoteWrapper-"]
@@ -60288,6 +60291,10 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+iclnoticias.com.br##article > div[itemprop="articleBody"] ~ div.text-center:has(> div.d-none > a[href^="https://icl.com.br/lp/"])
+iclnoticias.com.br##a[href^="https://icl.com.br/lp/"]
+iclnoticias.com.br###banner-desktop
+iclnoticias.com.br##.banner-sticky
 haaretz.com##.fe-button-ruler
 nius.de##.px-promo-inset
 nius.de#$#.fixed.inset-0 { display: none !important; }
