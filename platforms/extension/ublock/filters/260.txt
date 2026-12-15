@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: rmmxOaXz5IQEkI3okX9ZrQ
-! Diff-Path: ../patches/260/260-s-1797296316-14400.patch
+! Checksum: HSx0GcDay5gAu5qyhrEjbA
+! Diff-Path: ../patches/260/260-s-1797309863-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.94
-! TimeUpdated: 2026-12-15T00:57:54+00:00
+! Version: 2.0.3.95
+! TimeUpdated: 2026-12-15T04:43:49+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -167,6 +167,8 @@ www.amazon.*##.a-spacing-top-mini:has(> .ai-branding-icon)
 www.amazon.*##.hero-top-highlights
 ! Question suggestions
 www.amazon.*##.scans-hero-pills-row
+! "Shop by text" Alexa promo
+www.amazon.*##.signpostWidget:has(> [data-csa-c-painter="agentsTextSignpost.invited.low-intent"])
 ! -- https://www.amazon.com/gp/css/order-history
 ! "Ask Alexa about this order" button on order history page
 www.amazon.*##.yo-ask-order-pill
@@ -184,6 +186,24 @@ health.amazon.com##.link-container[href^="https://health.amazon.com/prime/onemed
 health.amazon.com##.flex-container.margin-bottom-small > .flex-justify-content-flex-start.ap-container-nowrap:has(#health-ai-ask-widget)
 ! "Get started with Health AI" (Logged in)
 health.amazon.com##[data-hcr-token-id="{{health.ai.widget.upsell.banner}}"]
+! === Amazon Web Services (AWS) ===
+! -- https://aws.amazon.com/
+! Disable floating chatbot
+||chat.us-east-1.prod.mrc-sunrise.marketing.aws.dev/*/chatbot.js$script,domain=aws.amazon.com
+! -- https://docs.aws.amazon.com/
+! "Docs AI" button when search bar is focused
+docs.aws.amazon.com##button[aria-label="Search with Docs AI"]
+! Remove purple glow from search bar
+docs.aws.amazon.com##div:has(> [data-testid="agentic-search-trigger"]):style(background: #bbb !important)
+! Remove sparkle from search icon
+docs.aws.amazon.com##[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"]:style(d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important)
+docs.aws.amazon.com##[data-testid="agentic-search-trigger"] .awsui-icon-sparkle:style(d: path("") !important)
+! -- https://docs.aws.amazon.com/search/doc-search.html?searchQuery=test
+! "Docs AI" tab on search results page
+docs.aws.amazon.com##[class^="awsui_tabs-tab_14rmt_"]:has([data-testid="ai"])
+! -- https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+! "Agent Setup" button
+docs.aws.amazon.com##[data-testid="agent-toolkit-setup-button"]
 ! === American Banker ===
 ! Re-activate simplified search
 www.americanbanker.com##.arizent-header-search-toggle:style(display: inline-flex !important)
@@ -291,21 +311,6 @@ www.autonocion.com###an-box-btn
 ! -- https://www.autozone.com/p/duralast-platinum-battery-h7-agm/319458
 ! Review summary
 www.autozone.com###custom-reviews-container [data-testid="st-view"]:has(> [data-testid="st-view"] > [src="/images/reviews/ai.svg"])
-! === AWS Documentation ===
-! -- https://docs.aws.amazon.com/
-! "Docs AI" button when search bar is focused
-docs.aws.amazon.com##button[aria-label="Search with Docs AI"]
-! Remove purple glow from search bar
-docs.aws.amazon.com##div:has(> [data-testid="agentic-search-trigger"]):style(background: #bbb !important)
-! Remove sparkle from search icon
-docs.aws.amazon.com##[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"]:style(d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important)
-docs.aws.amazon.com##[data-testid="agentic-search-trigger"] .awsui-icon-sparkle:style(d: path("") !important)
-! -- https://docs.aws.amazon.com/search/doc-search.html?searchQuery=test
-! "Docs AI" tab on search results page
-docs.aws.amazon.com##[class^="awsui_tabs-tab_14rmt_"]:has([data-testid="ai"])
-! -- https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
-! "Agent Setup" button
-docs.aws.amazon.com##[data-testid="agent-toolkit-setup-button"]
 ! === B&Q ===
 ! https://www.diy.com/
 ! "Hello B&Q" AI assistant button on toolbar
@@ -513,6 +518,10 @@ cloud.boldbi.com###bold-ai
 ! -- https://www.booking.com/searchresults.html?ss=London
 ! Smart filter textbox
 www.booking.com##[data-testid="filters-search-widget"]
+! === BR.de (German) ===
+! -- https://www.br.de/nachrichten/wissen/news-assistent-das-neue-br24-ki-tool-was-es-kann-was-man-wissen-muss,VOI8fJP
+! Disable mid-article news assistant / summarizer
+||embeds-br24.br.de/v2/embed/module/1543433$subdocument,domain=www.br.de
 ! === Brave Search ===
 ! -- https://search.brave.com/ (General)
 ! Disable AI summarizer
@@ -1689,8 +1698,6 @@ mail.google.com##.bDl[command="sdt"]
 mail.google.com##.jKzJCd
 mail.google.com##.eLNZDd[command="sdt"]:remove()
 ! -- Reading an email
-! "Summarize this email"/"AI Overview"
-mail.google.com##.eJPjde
 ! Suggested reply
 mail.google.com##.mVCoBd
 ! "Add to Calendar" button
@@ -3597,6 +3604,15 @@ realpython.com##.card:has([href="/mentor/"]):style(visibility: hidden)
 ! -- https://www.real.gr/kosmos/arthro/mazikes-apelaseis-kai-xechorista-scholeia-gia-prosfyges-to-orama-tou-afd-gia-ti-germania-915609/
 ! Article summary
 www.real.gr###real-article-summary-holder
+! === Realtor.com ===
+! -- https://www.realtor.com/
+! Disable floating AI chatbot
+||www.realtor.com/assets/real-answers/prod/*/onsite-chat.js$script,domain=www.realtor.com
+! Suggested question chips
+www.realtor.com##[data-mode-m="carousel"]:has(> [data-testid="realassist-seeds"])
+! -- https://www.realtor.com/realestateandhomes-detail/3260-N-Heritage-Way_Las-Vegas_NV_89121_M12659-38484?cid=soc_shares_fs_ldp_Pri
+! Suggestion question chips
+www.realtor.com##[data-testid="real-answers-seeds"]
 ! === Red Hat ===
 ! -- https://docs.redhat.com/documentation/red_hat_enterprise_linux/5/html/cluster_suite_overview/index
 ! Navbar - Ask AI button

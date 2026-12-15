@@ -1,9 +1,9 @@
-! Checksum: Hee79KCVnf709EWJ91MBaw
-! Diff-Path: ../patches/260_optimized/260_optimized-s-1797296319-14400.patch
+! Checksum: aWlF6VlJ7Ak3l03AyOW0qg
+! Diff-Path: ../patches/260_optimized/260_optimized-s-1797309866-14400.patch
 ! Title: Stevo's AI Blocklist (Optimized)
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.94
-! TimeUpdated: 2026-12-15T00:57:54+00:00
+! Version: 2.0.3.95
+! TimeUpdated: 2026-12-15T04:43:49+00:00
 ! Expires: 5 days (update frequency)
 ##.js--show.gen-ai
 ||widget.kapa.ai/kapa-widget.bundle.js$script,third-party
@@ -68,6 +68,7 @@ www.amazon.*##.cs-summary-section
 www.amazon.*##.a-spacing-top-mini:has(> .ai-branding-icon)
 www.amazon.*##.hero-top-highlights
 www.amazon.*##.scans-hero-pills-row
+www.amazon.*##.signpostWidget:has(> [data-csa-c-painter="agentsTextSignpost.invited.low-intent"])
 www.amazon.*##.yo-ask-order-pill
 health.amazon.com###nav-health-ai
 health.amazon.com##.bg-no-repeat[style*="background-image:url('https://m.media-amazon.com/images/G/01/ahs/health_ai/opt-in/HealthAI_Background_CDF0E9.jpg');"]
@@ -75,6 +76,13 @@ health.amazon.com##.pui-sub-nav-health-ai-button
 health.amazon.com##.link-container[href^="https://health.amazon.com/prime/onemedical/membership/health-ai/"]
 health.amazon.com##.flex-container.margin-bottom-small > .flex-justify-content-flex-start.ap-container-nowrap:has(#health-ai-ask-widget)
 health.amazon.com##[data-hcr-token-id="{{health.ai.widget.upsell.banner}}"]
+||chat.us-east-1.prod.mrc-sunrise.marketing.aws.dev/*/chatbot.js$script,domain=aws.amazon.com
+docs.aws.amazon.com##button[aria-label="Search with Docs AI"]
+docs.aws.amazon.com#$#div:has(> [data-testid="agentic-search-trigger"]) { background: #bbb !important }
+docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"] { d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important }
+docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] .awsui-icon-sparkle { d: path("") !important }
+docs.aws.amazon.com##[class^="awsui_tabs-tab_14rmt_"]:has([data-testid="ai"])
+docs.aws.amazon.com##[data-testid="agent-toolkit-setup-button"]
 www.americanbanker.com#$#.arizent-header-search-toggle { display: inline-flex !important }
 www.americanbanker.com#$#.ar-miso-header-search { display: none !important }
 www.americanbanker.com#$##arizent-header-search-panel.is-open { display: block !important }
@@ -117,12 +125,6 @@ www.automateexcel.com##nav:has([href="/formula-generator-ai-bot/"]):has([href="/
 www.autonocion.com###an-box-btn
 ||embed.vaile.ai/chat-widget-magic.iife.js$script,domain=autotrader.co.nz
 www.autozone.com###custom-reviews-container [data-testid="st-view"]:has(> [data-testid="st-view"] > [src="/images/reviews/ai.svg"])
-docs.aws.amazon.com##button[aria-label="Search with Docs AI"]
-docs.aws.amazon.com#$#div:has(> [data-testid="agentic-search-trigger"]) { background: #bbb !important }
-docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"] { d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important }
-docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] .awsui-icon-sparkle { d: path("") !important }
-docs.aws.amazon.com##[class^="awsui_tabs-tab_14rmt_"]:has([data-testid="ai"])
-docs.aws.amazon.com##[data-testid="agent-toolkit-setup-button"]
 www.diy.com##[data-testid="hello-bq"]
 ||decagon.ai/demo/backbone$subdocument,domain=help.backbone.com
 www.backmarket.com##[data-test="shopping-assistant-fab"]
@@ -207,6 +209,7 @@ www.boldbi.com##.elementor-element-6e4054b5
 www.boldbi.com###boldchat-host
 cloud.boldbi.com###bold-ai
 www.booking.com##[data-testid="filters-search-widget"]
+||embeds-br24.br.de/v2/embed/module/1543433$subdocument,domain=www.br.de
 search.brave.com#%#//scriptlet('ubo-set-cookie', 'summarizer', '0')
 search.brave.com##.settings-content > .card > section:has([href="/help/ai"]):has(input[type="checkbox"]:not(:checked))
 search.brave.com###submit-llm-button
@@ -681,7 +684,6 @@ mail.google.com##div[data-container-id$=":growth_promo_banner:growth_promo_banne
 mail.google.com##.bDl[command="sdt"]
 mail.google.com##.jKzJCd
 mail.google.com#$?#.eLNZDd[command="sdt"] { remove: true; }
-mail.google.com##.eJPjde
 mail.google.com##.mVCoBd
 mail.google.com##.einvLd
 mail.google.com##.JLWipf
@@ -1432,6 +1434,9 @@ docs.readme.com##.rm-AskAi-floating-input
 realpython.com##.dropdown-item[href="/mentor/"]
 realpython.com#$#.card:has([href="/mentor/"]) { visibility: hidden }
 www.real.gr###real-article-summary-holder
+||www.realtor.com/assets/real-answers/prod/*/onsite-chat.js$script,domain=www.realtor.com
+www.realtor.com##[data-mode-m="carousel"]:has(> [data-testid="realassist-seeds"])
+www.realtor.com##[data-testid="real-answers-seeds"]
 docs.redhat.com##.ask-red-hat-button-container
 www.reddit.com#%#//scriptlet('remove-attr', 'expanded-composer-enabled', 'reddit-search-large[expanded-composer-enabled]')
 www.reddit.com#%#//scriptlet('remove-attr', 'expanded-composer-enabled', 'reddit-search-small[expanded-composer-enabled]')
