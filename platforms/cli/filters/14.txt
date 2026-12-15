@@ -1,9 +1,9 @@
-! Checksum: BvA5OiIpatPNJe+9Op7iug
-! Diff-Path: ../patches/14/14-s-1797358411-3600.patch
+! Checksum: IZ1nRjCgV6Mo7XtB9SKlYA
+! Diff-Path: ../patches/14/14-s-1797361837-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.0
-! TimeUpdated: 2026-12-15T18:11:59+00:00
+! Version: 2.2.90.1
+! TimeUpdated: 2026-12-15T19:09:11+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2688,6 +2688,7 @@ popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppoz.pl,dobreliski
 !
 ! NOTE: Regular rules
 !
+fresha.com##.ds-modal-structure-open
 allkeyshop.com##.cookie-consent-root
 officetonmarket.by##.cookies-new
 ||meetingplanner.pl/_gdpr-modal
@@ -29320,6 +29321,8 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+handelsblatt.com#$#.cdk-overlay-container { display: none !important; }
+handelsblatt.com#$#.cdk-global-scrollblock { position: static !important; }
 zxcstream.com#$#body > div[data-slot="dialog-portal"]:has(> div[class] a[href="https://discord.com/invite/bgVHdHgHCe"]) { display: none !important; }
 zxcstream.com#$#body { overflow: auto !important; }
 cinemaos.*#%#//scriptlet('set-local-storage-item', 'cinemaos:app-downloads-dismissed', '1')
@@ -39078,6 +39081,7 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+||embed.handelsblatt.com/api/embed?url=*3Fnewsletter
 chibanippo.co.jp###block-member-topheshichihatohitejiguding
 zn.ua##.zn\:site-promo
 minfin.com.ua##.google-pref-source-wrap
@@ -58143,7 +58147,6 @@ trickswire.com#$#.mts-cl-overlap-mode > .mts-cl-overlap-box { display: none!impo
 trickswire.com#$#.mts-cl-overlap-mode > .mts-cl-blur-area { filter: none!important; }
 /pandalocker.$script,domain=lanka.ru
 0lik.ru##.onp-sl-outer-wrap
-0lik.ru$replace=/locker:{\s+timer:\s'\d\d'/locker: { timer: '1'/
 animaunt.tv##.icon-bar > .fl-fl
 techsini.com##.onp-sl-overlap-box
 psdfreebies.com#$#.onp-locker-call { display: block!important; }

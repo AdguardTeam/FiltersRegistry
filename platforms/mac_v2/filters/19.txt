@@ -1,9 +1,9 @@
-! Checksum: IN5n8F44ypN6e7FCYh5fYg
-! Diff-Path: ../patches/19/19-s-1797351286-3600.patch
+! Checksum: x/WfEA4HEHW2Kx5/A3h/5A
+! Diff-Path: ../patches/19/19-s-1797361875-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.89.89
-! TimeUpdated: 2026-12-15T16:12:34+00:00
+! Version: 2.0.89.90
+! TimeUpdated: 2026-12-15T19:09:29+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3505,6 +3505,8 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+handelsblatt.com#$#.cdk-overlay-container { display: none !important; }
+handelsblatt.com#$#.cdk-global-scrollblock { position: static !important; }
 zxcstream.com#$#body > div[data-slot="dialog-portal"]:has(> div[class] a[href="https://discord.com/invite/bgVHdHgHCe"]) { display: none !important; }
 zxcstream.com#$#body { overflow: auto !important; }
 cinemaos.*#%#//scriptlet('set-local-storage-item', 'cinemaos:app-downloads-dismissed', '1')
@@ -13263,6 +13265,7 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+||embed.handelsblatt.com/api/embed?url=*3Fnewsletter
 chibanippo.co.jp###block-member-topheshichihatohitejiguding
 zn.ua##.zn\:site-promo
 minfin.com.ua##.google-pref-source-wrap
