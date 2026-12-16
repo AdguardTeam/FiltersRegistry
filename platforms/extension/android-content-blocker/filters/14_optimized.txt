@@ -1,5 +1,5 @@
-! Checksum: FcgicOSJ+ttB7OMHsegAKw
-! Diff-Path: ../patches/14_optimized/14_optimized-s-1797372711-3600.patch
+! Checksum: H7QCK5psT0WUjOe7vUmQVw
+! Diff-Path: ../patches/14_optimized/14_optimized-s-1797387143-3600.patch
 ! Title: AdGuard Annoyances filter (Optimized)
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
 ! Version: 2.2.90.2
@@ -1090,6 +1090,7 @@
 ##.privacycookie
 ##.react-cookie-banner
 ##.regional-cookie-warning
+##.sb-ncookies-alert
 ##.sgsCookies
 ##.sh-page-notice
 ##.site-cookie-panel
@@ -1818,6 +1819,7 @@ svs-trans.com,dkc.ru##.alert-policy
 tunemymusic.com##.piaogq_CookieAlert
 figshare.com##aside[data-node-id="overlay-background-for-cookie-banner"]
 chat.qwen.ai##section[class*="cookie-confirm"]
+cenogram.pl###stcm-wrapper
 ||ketchcdn.com^$domain=time.com
 pansa.pl##.pansa-cookie-notice
 etermin.net###divCookieDlg
@@ -1851,6 +1853,7 @@ giga.chat##div[class*="GdprBanner"]
 track.amazon.com##section#tracker-app + div[class]:has(> button#close-button)
 delta.dev##astro-island[component-export="ConsentManager"]
 navalny.com##body > div[role="dialog"][style^="--cookies-modal-"]
+update.hyundai.com##.bg-black.py-10 ~ div[class*="z-[999"].fixed
 musiccreator.ai##section[aria-label="Cookie Consent"]
 bloxd.io##.PrivacyPopup
 platform.inceptionlabs.ai##.min-h-screen > div.fixed.bottom-0.backdrop-blur-sm
@@ -1876,6 +1879,7 @@ textmatchcut.app##.tmc-consent
 company.rt.ru##.cookie-consent__banner
 telekom-mail.gr##.cookieModalPlugin
 animed23.com##.d23-cookies
+reachporn.com###rp-cookie-banner
 imageat.com##body > div[class^="fixed bottom-"]:has(a[href^="/privacy-policy"])
 binance.com###cm-banner-sdk
 organspende-info.de,loveline.de###ww_bzga_matomo_cookiebanner
@@ -1904,13 +1908,13 @@ dfm.ru##div[data-sentry-component="CookiesWindow"]
 ||netcraze.*/static/js/cookies.min.bundle.js
 tech-insider.org##.ti-cc
 orzeczenia.ms.gov.pl###cookieInfoHeader
-nik.gov.pl##.informationBar
 agekey.org##.right-0.z-50.p-4.sm\:p-6.animate-slide-up
 ||advocado.de/files/cdn/cnp/cookienoticepro.script.js
 docs.fortinet.com##.pb-banner
 wellfitness.perfectgym.pl##[ng-if="cpConfig.displayCookieBanner"]
 atlassian.net##div[data-testid="jsm-cookie-consent-banner-wrapper"]
 jalmilelife.jal.co.jp##.c-privacy-notice
+123drukuj.pl##div[data-test="cookie-popup"]
 sklep.elus.pl##.cookie-message-popup-lq
 ||heizung-billiger.de/themes/heizung/assets/js/consent.js
 wave.rbc.ua##.w-cookie
@@ -1983,6 +1987,7 @@ olimpicastereo.com.co##body > div.fixed[class*="bottom-"]:has(> div[data-slot="c
 academyofathens.gr##div[class^="_Modal_"]
 coms.pl,libermedia.pl,supremaeco.com,drapproved.pl,nfz-lodz.pl,gniezno24.com,christikolexiko.academyofathens.gr##.tm-consent
 studentoffers.co##.fixed.bottom-0:has(> .gap-3 > .flex > .flex-shrink-0 > svg > path[d^="M12 2a10 10"])
+kwara.com.br##body > div.fixed:has(a[href="/privacidade"])
 x.com##div[data-testid="BottomBar"] > div:has(> div + div > button + button:not([aria-label]):not([tabindex]))
 flyne.ai,minigpt.org,flaq.ai,freeimgen.com##body > div.fixed.bottom-5:has(> div.backdrop-blur-lg > button)
 mila.by##.bg-overlay-block:has(+ .cookie-wrapper)
@@ -1999,6 +2004,7 @@ onthebeach.co.uk###ccc-overlay
 pagbank.com.br###lgpd-ps-banner
 barcablaugranes.com,sbnation.com,theverge.com##.duet--navigation--pmc-privacy-banner
 zielonyklub.pl##.zk-cookie-consent
+caritas.de,kinodrom.de###cookieScreen
 istanbulticaretgazetesi.com##.cookie-consent-anchor
 /cookieconsent/cookieconsent.umd.js$domain=leclerc.rzeszow.pl|leclercdrive.lublin.pl|leclerckatowice24.pl|leclercjaroslaw.pl|zakupy.bydgoszcz.pl|leclerc-online.pl|leclerc24.net.pl|leclerc.com.pl|zakupy-eleclerc.pl|sassc.com.pl
 zenmux.ai##div[class^="CookieConsentManager"]
@@ -2051,6 +2057,7 @@ boyfriendtv.com,pornoxo.com,boyfriend.tv###limitedExperienceNotice
 sutochno.ru##.modal-cookies__inner
 pornoeggs.com,pornflip.com,peekvids.com###ag-cookiebar
 perdigital.com##div[wire\:name="cookie-consent"]
+captaindns.com##aside[aria-labelledby="cookie-consent-message"]
 sharpconsumer.pl##.webikon-cookies-bar
 pizzahut.ru###__next > div[class]:has(> div > span a[href="/information/privacy-policy"])
 nicke.tech##.cookie-consent-bar
@@ -2122,9 +2129,11 @@ radiotimes.com##.consent-placeholder
 gastroguide.de##div[id^="app-cookie-bar"]
 tracxn.com##div[id^="tracxn-cookie"]
 calculator888.ru###okno_cook_blok
+laya.com.tw##.cookieArea
 sarjfiyat.com.tr###root > .z-50.p-4.shadow-lg
 vip.helenarubinstein.com.tw###cookiemesage
 www1.ru,ixbt.com,ixbt.pro###cookie-consent-banner-root
+loadview-testing.com###ccp-cookie-banner
 promokodi.net##.system-bottom-fixed-popup-all-container
 opentix.life##.fix-bottom
 instar-informatika.hr###vsccookieConsent
@@ -2186,6 +2195,7 @@ saby.ru##.sbis_ru-CookieAgreement
 ydns.io##.cookie-notice-outer
 bip.ru##div[class^="CookieNotification_notification__"]
 nbki.ru###newcookies
+mosregtoday.ru##dialog[aria-label="cookie-agreement"]
 kissandfly.com,tickets.pl,some.porn###app-cookie
 evebattery.com##.t_main_privacy
 kfz-wertminderungsrechner.de,restwert-rechner.de,moorweghof.de,accessacloud.com,eventings.de,wngstore.com,chopincompetition.pl,chatlab.com,mangodeveloper.com,nelvix.xyz,update.kia.com,aa.com.tr##.fixed.inset-0
@@ -2211,6 +2221,7 @@ tkkoop.com.tr##.cc_div
 stockmann.ru##.CZOMna
 endfield.gryphline.com##body > div[class*=" "]:has(> div > span > a[href$="/cookiesPolicy"])
 ||cmp.prisa.com/dist/cmp.js
+||airmore.ai/wp-content/themes/airmore-en/assets/js/cookies-tip-
 digital-eliteboard.com##.js-bottomFixTarget
 pachca.com##body > div[class]:has(> p.text-muted-foreground > a[href="/cookie-policy"])
 ||kasla.ru/bitrix/*/arturgolubev.cookiealert/
@@ -2240,6 +2251,7 @@ sodimac.cl##footer > section:has(> button#testId-accept-cookies-btn)
 weverse.io###wevConsentManager
 bknet.jp,gushnet.jp,bunkasha.co.jp,i-d-bunkasha.com##.crf--cookie_policy
 profinance.ru##.askbuttontextbox
+tabyadijital.com##.bottom-4.fixed
 ticketmelon.com###__next > .MuiBox-root:has(> .MuiPaper-root.MuiPaper-elevation > div.MuiBox-root > #cookie-policy-description)
 ||strato.de/assets/auguste/CookieOverlay/
 warszawa.pl,warszawa19115.pl##.MuiDialog-container
@@ -2303,7 +2315,9 @@ mylife.com##.eula-terms
 beautyplus.com##div[style^="--banner-bg: #F8F9FB; --banner-text-primary: #000000; --banner-text-secondary: rgba(0, 0, 0, 0.6);"] > div[style^="position: fixed; bottom: 24px;"]
 hytale.com##.layout__overlays__cookieNotice
 /acris-cookie-consent-c-s/*$domain=biofitt.com|stoneline.de|bikesnboards.de|berrybase.de|seiffen.com
+teijin-pharma.co.jp##.js-policypopup
 fsplifestyle.com###rootCookie
+campaign.meiji.co.jp##.v-bottom-navigation
 ffpri.go.jp###tmp_local_storage
 bakecaincontrii.com##.bottom-fixed.ui-alert
 incrussia.ru##.inc-cookies
@@ -2463,6 +2477,7 @@ finance.ozon.ru##.biscuits
 howtogeek.com##.content-block-regular > div[data-show-streamrentbuy-links]
 multishows.top,movish.to,movies4us.co,popcornmovies.*##div[x-show="!cookiePolicy"]
 teams.live.com##.gather-cookie-banner
+japan.calvinklein.com##.agreeCookie
 mercusys.com###mercusys-cookie
 shop.tricolor.ru##.is-dock-cookie-policy
 auth.opera.com##.modal-type-cookie-consent
@@ -2500,6 +2515,7 @@ workspace.ru##.footer-cookies-consent
 trtspor.com.tr##div[class^="cookies-info_cookies-info-wrapper__"]
 trt1.com.tr##div[class*="cookies-info-wrapper"]
 tp.edu.sg##.cmp-t-and-c-cookie-bar
+deps.dev##div[style^="left: calc("][style*=" top: calc("][style$="position: fixed;"]
 sber.ru##div[data-testid="cookie_banner"]
 angstrem-mebel.ru##.ang-cookie-confirm
 feedback.turkishairlines.com##.cookieWarningHolder
@@ -2537,11 +2553,13 @@ pkhex-web.github.io##.cc-isolation-container
 omadanetworks.com,tp-link.com###tp-cookie-banner
 avtocod.ru##cookie-accept-terms
 ||cdn.buienradar.nl/resources/js/site/payok.js
+podorozhnik.spb.ru##.ppa-cookie-confirm-message
 redpocket.com,dartagnan.com,vktry.com,gearaid.com###polaris-css-lockdown-container
 unichel-shop.ru,fusetter.com##div[class^="CookiePopup_"]
 mak.by##.section--cookie:not(#style_important)
 hansa.ru##div[class*="modal_cookie"]
 cam4.com##footer + div[class]:has(> div > div > a[href="/legal/cookies"])
+noon.com##div[class^="CookieConsentNotice"]
 pdf-xchange.com##.cookie-fixed-hint
 juedische-allgemeine.de##.ub-cmp
 jusbrasil.com.br##div[class^="topbar-lgpd_root__"]
@@ -2868,6 +2886,7 @@ cpac.ca###cookie-law-bar-holder
 aspose.app,electroline.com.cy###gdpr-consent-banner
 octopusenergy.co.jp##main + div > section.fixed.text-ice
 nrk.no##.nrk-masthead__info-banner--cookie
+career.modivoplatform.com,kariera.grupaccc.eu,halfprice.eu##o-cookie-consent-manager
 kudyznudy.cz##.sx-coinfo
 blocket.se##div[class^="SchibstedBanner__Wrapper"]
 forendors.cz##.wrapper_dhhcz
@@ -3444,6 +3463,7 @@ pitch.com##div[class^="style_cookiesBanner"]
 rdnews.com.br,midianews.com.br###lgpdbanner
 modapkvn.com,apkmodvn.com,apkmoddone.com###ckWrp
 cookpad.com##.shadow-top[data-controller*="cookies-consent"]
+2max.pl,beautysupply.pl,carinet.pl,shopklima.pl,centrumzdrowegowlosa.pl###gmgdpr-overlay
 citidirect.com###divCookieConsentBanner
 ||biolib.cz/*/consent.min.js
 mammothbikes.com###capaAvisoPoliticaCookies
@@ -3632,6 +3652,7 @@ selekt.online,bestdarts.pl###informacjaOCiasteczkach
 baldursgate3.game,larian.com##.ciastko
 dic.pixiv.net###gdpr-notify-header
 shonenjumpplus.com,tonarinoyj.jp##body > div.top-modal
+||gomez.pl/js/plugins/cookify.js
 incogni.com,wooflash.com##aside[class^="CookieConsent"]
 fullscript.com##.consent__popup
 bigmat.pt,cpt.com.br,gemini.pl,socradar.io,chips-journal.ru###modal-cookies
@@ -3672,6 +3693,7 @@ oslosportslager.no##.footerCurtainCookie
 fundacaotidesetubal.org.br,stanley-pmi.com.br##.lgpd-modal
 unionpayintl.com##body > .popup_bot
 snowboard-zezula.com,snowboard-zezula.cz,snowboard-zezula.sk,snowboard-zezula.pl###snippet--snCookieConsent
+tickets.rs##app-cookie-cdpr
 sahadan.com,mackolik.com##.cookie-consent-rectangle-wrapper
 zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com,zeebiz.com,wionews.com,zeenews.india.com###cookiepolicy-wrap
 krystal.io,krystalhosting.com,krystal.uk##.crumbs-banner
@@ -3770,6 +3792,7 @@ hacertest.com###rgpd_pp
 eshop.elkov.cz##body > div[style="bottom:0;z-index:999;"]
 bensound.com###cookies-preferences-fixed
 sushiwok.ru##div[class^="cookie-module__"]
+beaglesecurity.com,uxcel.com##.cookie-banner-wrap
 mcmaison.ru,maruichikokan.co.jp,doctorpiter.ru,woman.ru,theday.ru,starhit.ru,parents.ru,maximonline.ru,thegirl.ru,mydecor.ru,vokrugsveta.ru,marieclaire.ru,octopus.com.hk##.cookiesPopup
 clickbus.com.br##div[data-testid="privacy-policy"]
 apteka-april.ru##.c-notices
@@ -3857,6 +3880,7 @@ buki.org.pl##div[class^="styles_snackbarContainer"]
 hostinger.*##.h-cookie-consent
 spiele-offensive.de###consentContainer
 scrapling.readthedocs.io,pon.wiki,docs.elfhosted.com,docs.libretro.com,hiddify.com,baslerweb.com,nokogiri.org,github.io,docs.nefarius.at,forethought.ai,psmodule.io##.md-consent
+st-andrews.ac.uk##div[id^="sta-cc"][aria-label^="Cookie preferences"]
 similarweb.com,book24.ru##.app-cookies-notification
 yankeecandle.pl,aromatowo.pl,kinetixxpolska.pl,redbox.pl,beiks.com.pl,e-rower.pl,avstore.pl,drogeria-ekologiczna.pl,strefamocy.pl##.x13eucookies__backdrop
 gamearter.com###awagon_gdpr_box
@@ -4472,6 +4496,7 @@ velken.de##.blur--bg
 amagram.amway.*,bischoff-verlag.de###disclaimerCookie
 gamelib.app,salonsecret.ru##div[class^="CookieWarning_"]
 unigine.com###js-cookie-approval
+123drukuj.pl,benchmark.unigine.com##.bottom-notice
 taspinar.com,recantodasletras.com.br##.cookie-consent-dialog
 qmee.com##div[class^="prerender-"] > div[class^="Overlay-root-"].mobile-app-hidden
 cian.ru##div[data-name="CookiesNotification"]
@@ -4488,6 +4513,7 @@ app.traderepublic.com##.consentCard
 claude.ai,claude.com,imdb.com,vagrantup.com,terraform.io,hashicorp.com,vaultproject.io##div[data-testid="consent-banner"]
 pornpics.com###cookie-contract
 appgallery.huawei.com##div[class^="CookieBannerOf"]
+wolsdorff.shop,parfume.de,tabak-barthel.de,sklep.poczta-polska.pl,cambuy.de,taoasis.com,staffeleien-shop.de,labbe.de##.acris-cookie-consent
 musicexpress.pl,viking-europe.com,kuchniapremium.pl,pronarwheels.com,aviteh.hr,sportmix.pl,uvex.com.pl,willsoor.pl,golfbidder.co.uk,icd.pl,sudio.com,labbe.de##.ec-gtm-cookie-directive
 ||cscript-cdn-*.cassiecloud.com/loader.js
 ||assets.obi.*/discover/consentbanner-fragment/
@@ -4973,6 +4999,7 @@ raider.io##.cookie-footer--wrapper
 motorola.*###motorola-cookies
 bmw.com.tr,borusannext.com,themeisle.com##.ch2-dialog
 liveone.com##.tos-footer
+netcraft.com###consent-form
 lekarzebezkolejki.pl,ktomalek.pl##.ui-widget-overlay.ui-front
 lekarzebezkolejki.pl,ktomalek.pl##.ui-dialog[aria-describedby="cookies"]
 newyorkpizza.nl,newyorkpizza.de,flinkster.de,baustoffindustrie.de,hackerrank.com,perseus.de,devk.de,jetzt-mobil.de,callabike.de##.cookie-banner-wrapper
@@ -5751,6 +5778,7 @@ beincrypto.com,tabletowo.pl,themeisle-com.cdn.ampproject.org,unwetteralarm.com##
 paruvendu.fr###bandeaumessageheader
 alternativeto.net###bottomNotifierContent .EUc__message
 ariva.de###bottomWarnings
+netcraze.ru,lenovopress.lenovo.com,ariteknokent.com.tr,regione.emilia-romagna.it,coupons.de,msn.com###cc-banner
 tickets.patrimonionacional.es,feverup.com,xcaret.com,lokalmatador.de,m.europa-apotheek.com###cookie-advice
 dfrlab.org,mercurynews.com,sueddeutsche.de,androidaba.com,cityam.com,musikexpress.de###cookie-notice
 bide-et-musique.com###cookieOK
@@ -6220,7 +6248,6 @@ worldsoccertalk.com#@##onetrust-consent-sdk
 @@||clickiocmp.com/t/consent_*.js^$domain=unionesarda.it
 briefing.com#@##CookiePolicy
 @@||aw-s-assets.travix.com/ares/*/_next/static/chunks/cookie-banner-container
-@@||jobs.check24.de/static/dist/css/cookie_consent
 netz-noe.at#@#.cc-banner
 cruiseit.co.il#@#.cc-banner
 pwt.wroc.pl#@##cookieModal
@@ -6421,6 +6448,7 @@ fightmode.tv#@#.ck-banner
 @@||cdn.vhx.tv/assets/vite/CookieBanner.*.js$domain=watch.dropout.tv
 @@||cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js$domain=einfachkochen.de
 @@||cdn.privacy-mgmt.com/mms/$domain=einfachkochen.de
+@@||cdn.cookielaw.org^$domain=managingmadrid.com
 @@||consent.cookiebot.com/uc.js$domain=politiken.dk
 @@||cdn.cookielaw.org/consent/*.json$domain=purexbox.com
 @@||cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js$domain=atlas.taboolanews.com
@@ -6626,7 +6654,6 @@ arena.com.tr#@#.cookieNotice:not(body):not(html)
 wg-systems.de#@##BorlabsCookieBox
 @@||cdn.cookielaw.org/opt-out/otCCPAiab.js$domain=usmagazine.com
 emea.mizuno.com#@#.cookie-wrapper
-@@||bundles.efilli.com/m.n11.com.prod.js$domain=m.n11.com
 bundesimmobilien.de#@#.cookie-banner:not(body):not(html)
 @@||consent.cookiebot.com/uc.js$domain=steiledema.boxnow.gr
 e-kruk.pl,pl.kruk.eu#@#.cookie-notice:not(body):not(html)
@@ -8410,7 +8437,6 @@ ergo-impulse.de#@#.cookie-box:not(body):not(html)
 bauermedia.co.uk#@##cookies-modal
 @@||cdn.civiccomputing.com/*/cookieControl-*.min.js$domain=kit.co
 hobbybaecker.de#@#.cookie-notice:not(body):not(html)
-@@||sourcepoint.mgr.consensu.org/consent^$domain=manager-magazin.de
 @@||cdn.privacy-mgmt.com/mms/$xmlhttprequest,domain=ccpa-notice.sp-prod.net
 @@||sdk.privacy-center.org^$domain=softonic.com
 @@||cdn.cookielaw.org/consent/*.json$domain=trustpilot.com
@@ -8604,6 +8630,7 @@ gezondheidsplein.nl#@#.cookiewall:not(body):not(html)
 bezeq.co.il#@#.cookieAlert
 @@/wp-content/plugins/bwp-minify/min/?f=*/cookie-notice/*
 funk-gruppe.de#@#.cookiebanner
+@@||tdn.r42tag.com/tags-*/prod$domain=ns.nl
 medicinenet.com#@#.cookie-consent
 emedicinehealth.com#@#.cookie-consent
 @@||tdn.r42tag.com/lib/*.js$domain=ns.nl
@@ -8842,6 +8869,7 @@ toolspivot.com##.modal-backdrop
 rf4-stat.ru##.yad
 civitai.com,civitai.red##main div.flex[style] > div[style*="contain-intrinsic-size"]:has(a[href="/pricing"] img)
 civitai.com,civitai.red##a[href="/pricing"]:has(img)
+archon.gg##span[class^="Article_stickyFooterAd"]
 archon.gg##div[class^="Advertisements"]
 citynews.ca##div[data-slot-type="_AD_BIGBOX"]
 citynews.ca##div[data-current-ad-type="_AD_MULTIAD_HP_BB"]
@@ -9027,7 +9055,6 @@ businessinsider.jp###tpModal
 commentpicker.com##.premium-banner
 tass.ru##div[class^="PartnerMaterialCardAd_wrapper"]
 ||radio-online.com.ua/scripts/ads.js
-/:\/\/studopedia\.(org|su|info)\/\w{32}.js/$domain=studopedia.info|infopedia.su|studopedia.net|studopedia.su|studopedia.org|studopedia.ru|studopedia.com.ua|lektsii.org|mydocx.ru
 /google-funding-choices.js$domain=foxnews.com|foxbusiness.com
 /google.funding.choices.js$domain=foxnews.com|foxbusiness.com
 /vendor/*/plugins/advert/js/shut-blocker.js$domain=kamudanhaber.net|yenimalatya.com.tr|habervakti.com|medya28.com|milliirade.com|kanalmaras.com
@@ -9182,7 +9209,6 @@ metatft.com,zhihu.com##.AdblockBanner
 ||good-surf.ru/*script/script.js
 ||googletagmanager.com/gtm.js$domain=popsci.com|saveur.com|denik.cz|ign.com|thehouseofportable.com|xataka.com
 ||mifirm.net/js/script.js
-||nextinpact.com/assets/images/autopromo-adblock-*.jpg
 ||omapi.fangraphs.com^
 ||onhockey.tv/stopadblock*.jpg
 ||palemoon.org/pagefunctions.js
@@ -10101,7 +10127,6 @@ bidfood.pl###ppup
 undernavi.com##.pc_footer_banner
 tvp.info##.module-mini-player__mini-show
 wingsbooking.com##.pop_notice_set
-epe.es##.ft-tooltip
 rakkokeyword.com##.rk-exit-popup-wrapper
 vecteezy.com###bundles-promo
 vecteezy.com##.ez-promo-popup
@@ -10345,6 +10370,7 @@ nur.kz##div[class^="bookmark-add-button-module__tooltipContainer"]
 sleazyneasy.com###pre-block
 cityheaven.net###js-floatingbanner
 phanmemmkt.vn###ast-mobile-popup-wrapper + .elementor[data-elementor-type="section"]:has(a[href^="tel:"])
+alarabiya.net##.bottom-nav > .slide.up
 ||support.nintendo.com/*/js/ask_ai.js
 investors.com##.video-player-container > span.player-minimize
 forbesindia.com##.carouseller
@@ -10640,7 +10666,6 @@ nowfoods.com###block-nowfoods-site-alert-content
 birdwatchinghq.com###interact-promotion-popup
 fastweb.it##div[class*="sticky-beneficiario-"]
 gbnews.com##.breaking-banner__wrapper
-fark.com##div[class^="custombox-"]
 dramacool.*##div[style^="z-index:99999;position: fixed;bottom: 0;"]
 lesbelleslettres.com###popin-wrapper
 futura-sciences.com##.viously > div.viously-sticked
@@ -10673,6 +10698,7 @@ nbcnews.com##.video-container > div.jw-flag-floating > *
 leawo.org###banner-top-prom
 kumanichi.com,camtsuku.com,comnico.jp###hs-web-interactives-bottom-anchor
 eluniverso.com###ofertUserFirstView
+order.linemo.jp###not-supported-browser-modal
 10mtv.jp##.popup-area
 pvp.qq.com##.down_detail
 adobe.com##.promobarModal
@@ -10733,6 +10759,7 @@ democracydocket.com###alert-bar
 mobile-hoken.com##.popup._active
 ultimate-guitar.com##.SiteWideBanner
 banggood.com##.suspended-banner-wrap
+blog.openreplay.com##astro-island[uid="1se2Xg"]
 hapitas.jp##.btnBox
 peraichi.com##.p-fixed-tryout-banner-parts
 brainly.co.id##div[data-testid="satisfaction_survey_facade"]
@@ -11057,7 +11084,6 @@ thejournal.ie###contribution-prompt-overlay
 camp.trainocate.co.jp###blog_footer_banner
 esquire.com,cosmopolitan.com,womenshealthmag.com###recommended-modal
 spojoba.com##.line-nav
-times.abema.tv##.js-nowonair-fixed
 lovepik.com##.anniversary_detail
 mygreatlearning.com###gla-login-exit-popup-variant
 neilpatel.com###topbar
@@ -11590,6 +11616,7 @@ archive.vanityfair.com##.shared_footer_cta_basic
 vanityfair.com##aside[class^="PaywallBarWrapper-"]
 derstandard.at,derstandard.de##.dstpiano-container
 slideshare.net###scribd-ad-exit-modal
+reischmann.biz###global-loader-layer-background
 twitch.tv##.follow-prompt
 twitch.tv###twilight-sticky-footer-root
 japan-design.jp##.boxzilla-overlay
@@ -11634,7 +11661,6 @@ yanmaga.jp,latina.pe,bocek.co.jp,s-nippro.co.jp,deai-app.site,cinema.eiga.com,br
 codecademy.com###branded-banner
 flavus.com,x-art.com##.promo-bar
 voflix.me,dyxs11.com,dianyingim.com##.popup-tips
-dyxs11.com,dianyingim.com##.shortcuts-mobile-overlay
 emerald.com###support-banner-container
 skyscrapercity.com,avsforum.com,watchuseek.com###welcome_back
 goimports.com.br###btnwhatsapp
@@ -11747,7 +11773,6 @@ radiobells.com###chrome_badge
 milanjovanovic.tech,howtowriteabookthatsells.com,venndy.com,tastesoflizzyt.com,perfect-english-grammar.com##.seva-overlay
 perfect-english-grammar.com###interact-promotion-announcement-bar
 ||hbr.org/resources/js/components/overlay-intromercial/
-fastweb.it##.smcx-modal-survey
 realestate.yahoo.co.jp###_shp_bnr.FixedBox__fixedInfoBox
 realestate.yahoo.co.jp##.StickyBanner__link--contract
 timeout.com##div[class^="_overlay"][data-component="popup-newsletter"]
@@ -11811,7 +11836,6 @@ kommersant.ru##.subscription-popup-v2
 rusplt.ru##.b-subscription-modal
 adindex.ru##div[class^="PUBnr"]
 inquirer.com###banner-wrapper
-devcourseweb.com,freecourseweb.com##body .brave_popup
 sibnet.ru##.rtday2020__root
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=newyorker.com
 ligazakon.net##.wrapper-banner-by-tag
@@ -12039,6 +12063,7 @@ designhill.com##.bottom_popup_container
 4brain.ru###brmrk_pup
 vichy.com.tr###popinVichy2016
 hcn.org,vichy.com.tr###exposeMask
+mel.fm##body > div.b-coach-mark
 automotogarage.ru##.subscribe-win
 rubiks-cube-solver.com###alertBox
 rubiks-cube-solver.com###alertShadow
@@ -12129,7 +12154,6 @@ kv.by##.block-kv-maillist
 latribune.fr##[id^="acquisition-modal"]
 ibrasoftware.com##.msb
 wildo.ru###shadow_vk
-wildo.ru###vk_wiget_popup
 newsyou.info,prizyv.ru##.pum-overlay
 tvnetil.net##.warnpop
 freedio.co.il,indiatimes.com,tvnetil.net###backgroundPopup
@@ -12197,7 +12221,6 @@ japan-design.jp,gaystarnews.com,rauchmeldungen.de##.boxzilla-container
 mynizhyn.com##.close-soc-popup
 all-free-download.com##.corner_banner
 teleprogramma.pro##.facebook-bn_site-overlay
-doramy.moy.su##.fancybox-desktop
 microsoft.com,community.sony.de##.lia-panel-dialog-modal-valuesurvey
 microsoft.com,community.sony.de##.lia-panel-dialog-modal-valuesurvey ~ .ui-widget-overlay
 wyborcza.pl##.mod.mod_ddbox.is-visible
@@ -12693,7 +12716,6 @@ tf1.fr##body > div[role="alert"]
 iwate-np.co.jp###widget-webpush-popup
 ||assets.pushappuniv.com/organizations/*/popup/popup.
 ||cdn.segmage.com/segmage.min.js
-/serviceworker.js$domain=terre-bitume.org|expat.com|thehindubusinessline.com
 ||oglaszamy24.pl/push/pushNotifications.js
 lovense.com##.notice_wrap
 oyunfor.com###darkness
@@ -12781,7 +12803,6 @@ metropoles.com###m-modal-permitir-notificacao
 ||alerts.thedailystar.net/js/alerts.js
 youla.ru##article[role="alert"]
 toy-people.com###notification_alert_container
-haibunda.com##.pnot
 ||cdn-static.egoiapp2.com/*webpush.min.js
 gptoday.net##.webpush_popup
 infomoney.com.br###webpush-modal
@@ -12869,7 +12890,6 @@ manutd.com##div[data-impression^="Notification_Prompt"]
 ||trashbox.ru/push-worker.js
 sport24.ua,24tv.ua##app-notification-popup
 ||aylink.co/*/js/push.latest.min.js
-economictimes.com,eisamay.com,samayam.com,indiatimes.com##.notification_popup
 ||fahrradmagazin.net/p/app.js
 ndtv.com##.live__updts
 ||wondershare.com/notification/wsNotification.js
@@ -12879,7 +12899,6 @@ ndtv.com##.live__updts
 n-tv.de##.backdrop
 sme.sk##.js-notification-window
 sondakika.com###web_push_notif_perm
-sadeceon.com##.notifyjs-corner
 buhonline.ru###modals-react-app
 ||cyberlink.com/prog/util/web-notification
 forum.donanimhaber.com##.push-notification-content
@@ -13379,6 +13398,7 @@ tribuna.com##div[data-component-id="popup-banner"]
 news-medical.net##.add-on-google
 times.abema.tv,fastcompany.com##.google-preferred-btn
 tatilsepeti.com##.footer__media__newsletter
+catalogueau.com##div:is([data-home-subscribe], [data-retailer-subscribe])
 houstonchronicle.com##article > div.mb32:has(> div[class] > a[href^="https://www.google.com/preferences/source"])
 leparisien.fr##.share-toolsv2-container-right
 shiftdelete.net##.sd-rd[aria-label="Teknoloji Radyosu"]
@@ -13416,6 +13436,9 @@ catster.com##section[aria-labelledby="post-newsletter-title"]
 catster.com##main > section.relative:has(> div[class] form[data-form-fields*="field_newsletter_email"])
 kptv.com##.action-bar > .col-md-auto.d-flex.justify-content-start:has(.google-source-button)
 daily.co.jp,topsport.bg###preferred-source-btn
+cityam.com##.newsletter-auto-inject
+business-standard.com##.prefsourcebtn
+business-standard.com##.smtinvNewsltr
 hindustantimes.com##.googlePreferFlex
 dobro.ru##div.footer-column > form.tw\:v-stack:has(> .tw\:relative > div input[placeholder])
 sdelanounas.ru###sf-container
@@ -13713,7 +13736,6 @@ aspor.com.tr##.tmd-googleFollow
 hothardware.com###hh-preferred-sources-box
 manofmany.com##.mom-hidden-auth:has(> div[class] form > input[name="email"])
 manofmany.com##div.grid > div.mom-border:has(> div[class] > div.grid > a[href^="https://profile.google.com/cp/"])
-tob.news##.spc-social-follow-inline
 engadget.com,thetakeout.com,jalopnik.com,thelist.com,mashed.com,slashgear.com##.add-on-google-widget
 insider-gaming.com##.entry-content > figure.wp-block-embed ~ p:has(> a[href^="https://insider-gaming.com/subscribe"])
 marca.com##a[href^="https://www.google.es/preferences/source?q="]
@@ -13753,6 +13775,7 @@ t24.com.tr###story-content-wrapper > table:has(a[href="https://t24.com.tr/abonel
 verbraucherzentrale-bawue.de,verbraucherzentrale.nrw##article section[data-theme="white"] .block-inline-blockwebform:has(form[id^="webform-submission-"][id*="-newsletteranmeldung"])
 techbang.com##.newsletter2in1
 npr.org##blockquote.edTag
+theatermania.com##section.archive-info > .row > .justify-content-end:has(> article > a[data-bs-target="#subscribeModal"])
 tasteofhome.com##.footer-right-container:has(> div.newsletter)
 kapital.kz##aside > div[data-size="common"]:has(> form[action$=".list-manage.com/subscribe"])
 kapital.kz##article > a[href="https://t.me/kapitalkz"]
@@ -13781,7 +13804,6 @@ ura.news##div[class*="page_main-page-mail-subscription__"]
 thedailystar.net##.google-references-banner
 ||today.ua/js/catfish-google-follow.js
 ufret.jp##.p-banner-primary--fix
-asviva.de##.o_newsletter_popup
 distart.de##.sidebar_cta
 benuveny.hu##[class*="footer__newsletter"]
 proshop.dk##.site-footer-newsletterContainer
@@ -13920,6 +13942,8 @@ space-figuren.de,iclarified.com##.newsletter_box
 techrepublic.com##astro-island[component-url*="/CardNewsletterSubscribe."]
 bolavip.com##body > div.relative:has(> div.relative input[type="email"])
 farmaciasdesimilares.com##div[class*="wrapper_whatsapp"]
+naturallieplantbased.com##.wprm-recipe-container > .kb-row-layout-wrap:has(.spotlight-subscribe)
+naturallieplantbased.com##.wprm-recipe > div[style]:not([class], [id]):has(> .wpforms-container)
 futura-sciences.com##.single-sharing-container
 ||thestreet.com/.api/newsletters?productItemIds=
 zteshop.pl##form[action="https://zteshop.pl/subscription"]
@@ -13972,7 +13996,6 @@ pravdatutnews.com##.banner-googlenews
 spigen.pl###ec-v-from-popup-cover
 meta.ua##.telegram-ad
 dn.pt##div[class^="follow-us"]
-obozrevatel.com##.subscribeBanner
 polygon.com##.w-promotion-offer
 fluxtv.*,fluxtv.qzz.io###discord-toast
 allyoucanwatch.net###discordPop
@@ -14042,7 +14065,6 @@ mangaplus.shueisha.co.jp##.TitleDetail-module_banners_1ALpQ
 birgun.net##a[href="https://whatsapp.com/channel/0029VajDhFbCnA7vwSF8Jv32"]
 fanatical.com##.EmailSignUpBanner__content
 substack.com##.container-jsOc9L
-denofgeek.com##.newsletter-cta__label
 cheezburger.com##.chz-theme-links[data-chz-analytics-event-anchors-only]
 artforum.com##.nova-js-newsletter-capture
 eigachannel.jp,keibachannel.jp,footballchannel.jp##.g_rcm
@@ -14071,6 +14093,7 @@ tuttoandroid.net##.post-content > p:has(> a[href^="https://profile.google.com/"]
 science.org##div.mb-2x:has(> div.d-flex > a[href^="/content/page/scienceadviser"] > span)
 people.com##.mntl-sc-page > p.mntl-sc-block:has(> strong > a[href="https://forms.dotdashmeredith.com/people-news-inline"])
 feelgoodfoodie.net##.one-line.wpforms-container
+jeu-concours.biz##.bloc-newsletter
 jeu-concours.biz##.footer-bons-plans
 yomiuri.co.jp##.home-special-a
 jobs.meinestadt.de##.o-resultlist__modalCta
@@ -14099,6 +14122,7 @@ rijnmond.nl##.layout-view > section:has(> div.single-column-outer > div.containe
 cookingclassy.com##.subscribebar
 scientificamerican.com##a[class^="google_cta-"]
 scientificamerican.com##div[class^="columnSignup-"]
+noorderland.nl##.showheroes-unit
 androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com,polygon.com##section[class$="-google-follow"]
 techorange.com##aside > div.elementor-widget-template:has(div[data-widget_type="form.default"])
 cian.ru##div[class*="--sidebar"] > div.design-theme--light:has(> div[class*="--wrapper"] > div > div[class*="unsubscribed-wrapper"])
@@ -14280,6 +14304,8 @@ onelittleproject.com##.seva-overlay
 onelittleproject.com##.wp-block-group-is-layout-constrained > .alignfull
 onelittleproject.com###savetherecipe:has(.formkit-form)
 ||cjdropshipping.com/common-private/subscribe.js
+naturallieplantbased.com,cloudykitchen.com,redtedart.com##div[id^="fd-form-"]
+whattocooktoday.com,dancearoundthekitchen.com,redtedart.com##div[data-ff-name="popupImage"]
 androidheadlines.com##.widget-ahsubscribe
 kod.ru##a[class^="TgBanner_"]
 itbox.ua##.reg-popup
@@ -14460,7 +14486,6 @@ merrell.com###footer-email-signup
 axios.com##div[data-vars-event-name="preferred_source_view"]
 konhaber.com##article > div.w-full:has(> a[href^="https://chat.whatsapp.com/"])
 konhaber.com##article > div.w-full:has(> a[href^="https://news.google.com/publications/"])
-anti-malware.ru##.block:has(> div#unisender-subscribe-form)
 ruhr24.de##.idjs-StoryElements > section.id-StoryElement-factBox
 flystream.net,notpaldea.net##.discord-widget
 netmirror.*##.telegram-popup
@@ -14587,6 +14612,7 @@ macitynet.it##.tdm_block_call_to_action
 aarp.org##.mvc-inline-mbo-container
 aarp.org##.cmp-experiencefragment--Newsletter_NAW
 aarp.org###_content_experience-fragments_uxdia-folder-structure_en_next-action-widgets_membership-promo-naw_default_target_jcr_content_root_responsivegrid_experiencefragment
+tutu.ru##div[data-kind="grid-col"] > div[class^="view__wrapper"]:has(> div[data-ti="email_subscribe"])
 rtl.be##box-newsletters
 lesoir.be###block_marketing_imu_nextgen
 lesoir.be##.r-mini-panel--section:has(.r-froomle--anonyme > .r-froomle--register)
@@ -14664,6 +14690,7 @@ tvspb.ru##.main-sidebar-block > .sidebar-one-block:has(> .sidebar-btn__tg)
 tvspb.ru##.tg-pup
 news247.gr##.newsletter_section__container
 companies.rbc.ru###interesting-news-subscription-form
+ar15.com##.notify
 vuzopedia.ru###sidebd
 nouvelobs.com##.notifications > .banner
 embrace-autism.com###footer-top
@@ -15387,6 +15414,7 @@ tampabay.com##.house-promo
 tampabay.com##.fXDgxBh
 rewe.de##.rdf-footer-newsletter
 colgate.de##.reference-pop-up-banner
+longreads.com##.entry-content > div.in-story:has(> p > a[href^="https://longreads.com/newsletter/"])
 longreads.com##.support-longreads
 longreads.com##.newspack-pattern
 nuevamujer.com##a[href="https://www.nuevamujer.com/newsletter/"] > img
@@ -15613,6 +15641,7 @@ sputnikglobe.com##div[data-modal-open="subscribe"]
 skycoach.gg##.altcraft__container--email
 ||automobile-propre.com/app/themes/automobile-propre/assets/custom/js/ap.popup-nl.js
 cloudflare.com##.site-content > div.fixed.bottom-0
+stereogum.com,streetsblog.org,aftermath.site##div[class^="NewsletterSignup_wrapper"]
 iguides.ru##div[itemprop="articleBody"] blockquote:has(> a[href="https://t.me/iguides"])
 geekwire.com###subscribe-box-mobile
 technologyreview.com##div[class^="stayConnected"]
@@ -15710,6 +15739,7 @@ ibelieve.com##.w-full > div.flex > div.mx-auto.min-h-\[250px\]
 texastribune.org,futurezone.de,technical.ly,theixsports.com,musically.com,arktimes.com,almanacnews.com,boulderreportinglab.org,nashvillebanner.com,minnpost.com,indyweek.com,longreads.com,calmatters.org,berkeleyside.org##.newspack-popup-container
 7days.ru##.header-7days__recommendation_box > a[href="https://t.me/stars7d"]
 speka.media##button[\@click="sendTelegramButtonEvent()"]
+detector.media##.subformem
 techtoday.in.ua##a[href="https://t.me/techtodayua"]
 video.fc2.com##.noLoginSticker
 news.dtkt.ua##.weekly-news
@@ -15993,6 +16023,7 @@ consumerreports.org###newsLetterPopup
 defector.com##div[class^="ContentGate_wrapper_"]
 dailymemphian.com,huel.com##.EmailSignup
 peta.org###enews-signup
+techpluto.com###hustle-popup-id-1
 theglobeandmail.com##.marketing-container-wrapper
 theglobeandmail.com##div[class^="NewsletterOnArticleSubscribe_"]
 rpp.pe##.setup-newsletter
@@ -16268,7 +16299,6 @@ npu.gov.ua##.digest-home
 keiriplus.jp##.hubspot-form-formcontents
 news.day.az##.join-channels-wrapper
 wprost.pl##.newsletter-plugin
-cnet.com##.c-newsletterSticky
 ilenta.com##div[style="float:right; margin-bottom:10px; width:620px;"]
 theblock.co##.noticeBanner
 patrioty.org.ua###telegram_modal
@@ -16526,7 +16556,6 @@ thesun.co.uk###sim-module
 detector.media##.submailchimp
 bihus.info##.bi-horizontal-ad__link
 bihus.info##.bi-subscribe
-bihus.info##.bi-instagram
 rawstory.com###piano-infobar-container
 rtvi.com##.tlg-block
 aspor.com.tr,sabah.com.tr,anews.com.tr,fotomac.com.tr,atv.com.tr,ahaber.com.tr##.detail-google-news
@@ -16603,6 +16632,7 @@ breached.company,blog.gitbutler.com,todayonmac.com,kyivindependent.com,time2hack
 ||popup-static.unisender.com/service/loader.js
 phonearena.com##.content-subscription
 thelocal.se,thelocal.no,thelocal.dk,thelocal.it,thelocal.at,thelocal.es,thelocal.de,thelocal.fr##.ml-manual-widget-container
+libhunt.com##.text-strong-invite
 tproger.ru,newsgram.com,paperpaper.*,deon.pl##aside .subscription-widget
 try-it.jp##div[class^="register"]
 earth.com##div[class^="NewsSubscribeLg_"]
@@ -16622,9 +16652,9 @@ auto.ru##div[class^="SubscriptionForm"]
 leparisien.fr##.article-section .nl-article-card
 auto.ru##.ListingPromoSubscription
 indiatoday.in##.newsltter-iframe-new
-graty.me##.widget_3
 368.media##.telegram-promo
 bits.media##.subscribe-form-news
+futboo.com,blog.statcounter.com,kuponla.com,forums.flyer.co.uk,page-online.de##.widget_newsletter
 gs.statcounter.com,7labs.io###email-subscribe
 decider.com,pagesix.com##.nyp-zephr-flyout
 partnerkin.com##.subscriber_form
@@ -17030,7 +17060,6 @@ efahrer.chip.de##.subscriber-form
 desiringgod.org##.daily-email
 eadaily.com##.site-follow
 mi.com##.footer-customer-relationship
-sainsmart.com###footertop
 filmehd.se##.box-subscribe
 conservativebrief.com##a[href="https://conservativebrief.com/newsletter/"]
 papercraftworld.com,ladylike.gr,news247.gr,opentools.ai,edureka.co,damemagazine.com##.newsletter_section
@@ -17457,6 +17486,7 @@ news24.com,britannica.com,subrayado.com.uy,kudyznudy.cz,stern.de,about.ikea.com,
 lifehacker.ru,foodspring.de##.newsletter-subscription-form
 momox.de##.newsletter-trust-element-row
 7jours.ca,clindoeil.ca,silo57.ca,lesacdechips.com,billie.ca,salutbonjour.ca,upcoming.nl,revu.nl,nouveau.nl,marieclaire.nl,happyinshape.nl,grazia.nl,gezondnu.nl,beaumonde.nl,nautique.nl,golfersmagazine.nl,dingenvoorvrouwen.nl,elegance.nl,4gnews.pt,freiepresse.de,digitalkamera.de,pcguru.hu,weser-kurier.de,newsday.com,nationalpost.com,latribune.fr,financialpost.com,lfpress.com,torontosun.com,montrealgazette.com,schoener-wohnen.de,essen-und-trinken.de,brigitte.de,chip.de,pcmag.com##.newsletter-widget
+esportnow.pl,upgradeguy.com,hindenburgresearch.com,l-iz.de,techrepublic.com,zielonyogrodek.pl##.newsletter-wrap
 infor.pl,sportstiger.com,theblock.co,gabot.de,geizkragen.de##.newsletterBox
 haaretz.com##.newsletterInarticle
 colgate.com,screendaily.com,technologyreview.com,barstoolsports.com,newsday.com##.newsletterSignup
@@ -17833,6 +17863,7 @@ heydealer.com##button[style^="position:relative;"]:has(> svg[viewBox="0 0 61 61"
 smule.com##div[class]:has(> div[class] > a[href^="https://app.adjust.com"])
 mobile.a-bly.com##div:has(> div > div[data-testid="앱에서 더 많은 상품을 볼 수 있어요!"])
 cmjornal.pt##.widget--bar
+zigzag.kr##main > div[bottomoffset]:has(> div[class] > svg[data-zds-icon="IconLongArrowRightBold"])
 netkeiba.com##.banner320
 web.joongna.com##.min-h-screen .hidden.sm\:block.bottom-\[88px\]:has(img[alt="app-download-qr-code"])
 web.joongna.com##body > .min-h-screen > button.bg-\[\#F1F4F6\].z-20.w-full
@@ -17849,6 +17880,7 @@ baby-calendar.jp##.gtm-impression[href^="https://baby-calendar.onelink.me/"]
 helsi.me##div[class*="BannerHelsiAppPromo_container"]
 jetstream.blog###pwa-install-banner
 rostics.ru###links-menu + div[class]:has(> div[class] a[href="/legal/loyalty_program"])
+gipfel.ru##.main-mobile-app
 newspicks.com##div[class^="css-"]:has(> div > img[src="/resources/images/banner-app-download.png"])
 univision.com##footer > div.grid > a[data-tracking-event="vix_footer_banner"]
 delish.com##a[href="#main-content"] + nav > div[class] div[class*=" "]:has(img[alt="Delish App Banner Logo"])
@@ -17971,7 +18003,6 @@ binance.tr##.has-tip.home-m-download
 xn--90aijkdmaud0d.xn--p1ai##.application-link
 elpais.com.co##.prose > div:not([class]):has(> div.not-prose > div.flex > div.flex > a[href^="https://play.google.com/store/apps/"])
 lazada.sg###J_CampaignBanner
-grok.com##.group\/sidebar-wrapper .fixed.top-0:has(> button > div> svg > path#mark)
 movieboxhd.net,movie-box.tv,moviebox.ac,themoviebox.org,movieboxapp.in,123movienow.cc##.pc-download-cot
 word.tips##body[data-sveltekit-preload-data="hover"] .py-3.pl-3.pr-5.text-cp-black-700.lg\:hidden
 diyanet.gov.tr##.modal-backdrop
@@ -17995,7 +18026,6 @@ megapteka.ru##ma-grid-list-item > ma-card-qr-code
 gate.com###downloadAppSpecial
 trendyol.com###smartbanner-wrapper
 megapteka.ru##.banner-podcast
-coincodex.com##.get-app-wrapper
 cooking.nytimes.com##div[class^="css-"]:has(> div[data-testid="onsite-messaging-unit-cookingDock"])
 mega.nz##.application
 jp.moony.com##header .CMP-CM05-block > .CMP-CM28-reference.parbase:has(a[href^="https://app.moony.com/"])
@@ -18009,6 +18039,7 @@ trip.com##.m-flightlist__chromepop
 1024teradl.com,samsclub.com##.bottom-0.fixed
 instagram.com##.x1t2pt76 > div.html-div:has(> div[tabindex="-1"] > div.x1iyjqo2 div.xjbqb8w > a[href^="https://applink.instagram.com/"])
 instagram.com##.x1t2pt76 > div.html-div:has(> div[tabindex="-1"] > div.x1iyjqo2 div.xjbqb8w > a[href*="play.google.com"])
+airpaz.com##.app-promotion-banner
 sudokutable.com,onlineradiobox.com##.playmarket
 pay.yandex.ru##div[class*="QrCode_fixed"]
 avia.tutu.ru##.topBannerSection
@@ -18049,7 +18080,6 @@ textnow.com##.js-overlay
 textnow.com##.js-globalPopup[data-max-dismiss-count]
 enuygun.com##div[data-testid^="mobile-app-banner"]
 nbg.gr##app-slider-fancy-tabs
-tour.bushikaku.net##.headerAppBanner
 m.yelp.com##div[class^="overlay-wrapper__"]:has(> a[aria-label="Download the Yelp app"] ~ div[data-testid="review-feed-pitch"])
 bootbarn.com##div[content-asset-id^="mobile-app-banner-"]
 grainger.com##.gcom__header-mobile
@@ -18089,6 +18119,7 @@ msn.com##.showDialog[data-t*="WeatherPwaPopup"]
 gl.ali213.net##.share-container
 typhoon.yahoo.co.jp##.appLinkTyphoon
 redecanaistv.*,redecanais.*##.pm-video-heading > div[style]:has(> a[href="./android/"])
+gamersky.com##.pc-downLoad
 sberhealth.ru###mobileAppBanner
 reso.ru##.main-mobileApps-bunner
 focustaiwan.tw###jsAppInfo
@@ -18213,7 +18244,6 @@ digitalocean.com##div[class^="SocialSidebarStyles__StyledCTA-"]
 appbrain.com###pwa-install
 desport.ru##div[class^="PopupAppDesktop_"]
 health.harvard.edu##div[x-show="mobilePopupShow"]
-cantata.ru###__next > div[class^="sc-"]:has(> div[class^="sc-"] > a[href*="app"] + div[color="green"])
 tandem.net##div[class^="styles_getAppBanner"]
 giphy.com##a[href="https://giphy.page.link/home"]
 zillow.com###local-app-upsell
@@ -18363,6 +18393,8 @@ kurumaerabi.com##.deeplink_dl_app_modal
 trip.com###new-app-download-component
 teb.com.tr###lblBanner2819
 hongxiu.com###j-guidePopup
+hongxiu.com###readRb
+hongxiu.com##.read-chapter-download
 news.sky.com##.ui-app-promo
 finance.sina.com.cn###pv_tag
 weathernews.jp##.adApp__img
@@ -18963,6 +18995,7 @@ sp.netkeiba.com##.HeadBnrWrap
 sp.netkeiba.com##.netkeiba_app_link01
 france24.com##.o-self-promo--app
 nikkei.com##a[data-rn-track="open_in_app"]
+booklive.jp##.app_btn_area
 planetazdorovo.ru,nova.rs##.banner-footer
 meduza.io##body[class^="amp-"] div[class^="style__BannerTop-"]
 golosameriki.com###wrowblock-27871_73
@@ -19213,7 +19246,6 @@ thescore.com##div[class^="Header__headerContainer--" ] > span > div[class^="GetT
 finance.sina.cn##aside#actionTop + .m-client-call
 olx.ua##.footerapps
 kabum.com.br,mediamarkt.com.tr##body > .ins-preview-wrapper div.ins-notification-content
-symbolab.com###itunesLink
 weathernews.jp##aside#sub a[href="https://weathernews.jp/app/"]
 weathernews.jp###link_banner > ul.small > li.web
 weathernews.jp##a[href*="//weathernews.jp/s/download/weathernewstouch.html"]
@@ -19229,7 +19261,6 @@ bing.com###bnp_ttc_div
 follow.yahoo.co.jp,zdnet.de##.appPromo
 kino-teatr.ua##a[href="https://play.google.com/store/apps/details?id=com.kinoteatr.ua.filmgoer"]
 wrestling-online.com###mvp-wallpaper > a[href="http://w-o.it/woiosfree"]
-bleacherreport.com##.notification.mobile_interstitial
 basspro.com,haberler.com,apahotel.com,snkrdunk.com,yamareco.com,snkrdunk.com,haber61.net,avtocod.ru,yeniduzen.com,yenicaggazetesi.com.tr,20minutes.fr,picwish.com,halktv.com.tr,whosampled.com,lefigaro.fr,type.jp,yenihaberden.com,victorysportsnews.com###app-banner
 filejoker.net,sport.de##a[href^="https://play.google.com"]
 kicker.de###ovAppBar
@@ -19238,21 +19269,17 @@ yahoo.com,arukereso.hu###app-promo
 wanchan.jp,roomclip.jp,gamme.com.tw##.app_link
 zhihu.com##.ViewAllInappCard
 zhihu.com##.OpenInAppButton
-m.imgur.com##.AppBanner-container > *:not(.AppBanner-continueBrowsing)
 handelsblatt.com##.vhb-registerlayer
 computerbild.de##section[data-on-scroll-element-top*="PartnerBoxCtrl"]
 avito.ru##.common-banner
 sina.cn##.fl_qr
 ||static.fastpic.ru/android.png
-makeuseof.com##.itunes
 hi-news.ru###app-post
 superfb.com##a[href="http://www.superfb.com/mobil"]
 ||superfb.com/_img/banner/sfb*.png
 ||superfb.com/_img/mobil_imaj.png
-reuters.com##[class^="GetTheAppBanner"]
 ipleer.fm##.rt_play_market
 video.az##.sidebar-right > .text-center > a[href*="/app"] > img
-wallstreet-online.de##.app-advertising
 uakinogo.io,uakinogo.org,kinogo.org,kinogo.tm,klook.com,m.globalsources.com,megamarket.ru,prioritypass.com,trainman.in,klook.com,newchic.com,m.zaful.com,c.mi.com,m.vseinstrumenti.ru##.app-download
 moviefone.com##.app-intercept
 olx.ua###mobileAppsbadge
@@ -20469,6 +20496,7 @@ goguynet.jp##div.rightBlock .sideBox01 > p.sideInfo
 goguynet.jp##.mamorioh-amazon-ideas
 daily.co.jp##.kb-promo
 aljazeera.com##.more-on
+489.fm###rightContents > ul.sakuraBnr[style="margin-top: 15px;"]
 tgrthaber.com##div[data-stick-after-seen]
 tanstack.com##.flex.group\/rail
 bigpara.hurriyet.com.tr##.interested-widget
@@ -20533,6 +20561,7 @@ lifehacker.com##[data-ga-element="openweb_scroll"]
 ||z-lib.*/components/z-recommended-search.js
 ||z-library.*/components/z-promotion.js
 ||z-library.*/components/z-recommended-search.js
+filmibeat.com##.fb-article-content-widget
 ||elements.video/player.js$domain=forbes.com
 forbes.com##div[class][style^="top:"]:has(+ div[data-testid="fbs-ad - rightRail"])
 pinion.jp##.wiki-style-right-side > div.poll-container
@@ -21662,6 +21691,7 @@ alternet.org##.mobile-inline-an-signup-offer
 ||navitime.co.jp/*/account/walk/proplus_myspot_banner.webp
 telex.hu##.telex-links
 techspot.com##.subDriveRevBot
+crn.com###right-ad-fragment-container
 partitionwizard.com##.top-recommed-container
 minfin.com.ua##.product > div#wgt_view
 drugs.com##.ddc-header-nav-item-plus
@@ -21840,6 +21870,7 @@ billboard.com##.pmc-not-a-paywall a[href^="https://ubpass.co/billboard"] > img
 t3n.de##.tg-jobs-kategorie-box
 ||grajapa.shueisha.co.jp/api/banner/overlay
 akool.com##.MuiPopper-root
+rail.hobidas.com###side_bnr
 railf.jp###library_banner_300x250_sppccom
 boxmob.jp##body > div[style] > div[style] > a[href="/sp/lp/"]
 bankersadda.com##main > .row a[href*="adda247.com"]
@@ -21899,7 +21930,6 @@ elcomercio.pe##.story-content__embed > a[href^="https://elcomercio.pe/suscripcio
 vk.com,vk.ru##.apps_feedRightAppsBlock_single_app--promo
 wurstclient.net###afa-prompt
 ||banking.ing.de/app/obligo/w/r/*/resources/TeaserTracking-
-nodesource.com##.product-bottom-cta
 amtrak.com##.promo-simple-image:has(> div > a.am-fm__popup-link)
 welivesecurity.com##.sidebar-card-banner:not([href*="welivesecurity.com"])
 gamewith.jp##.walkthrough-gamewith-announces
@@ -22035,8 +22065,10 @@ any.run##.slot-banner
 derstandard.de,derstandard.at##.article-body > #piano-supporter-inline-container
 sueddeutsche.de##div[id^="end-of-article-joboffers"]
 shoebacca.com##.yotpo-widget-loyalty-floater-widget
+paulaschoice.com##.ju_overlay
 cybernews.com##.partner-content-block
 lsj.gr###siteNotice
+folha.uol.com.br##aside > .c-estudio-folha
 vook.vc##.note-main-spnsr
 investors.com##.market-banner-container
 investors.com##.market-promo
@@ -22460,13 +22492,13 @@ footballista.jp##.post_detail__content > div.post_detail__loginbox
 footballista.jp##.post_detail__dazn
 blogmura.com##.subscription-flow
 livemint.com##div[class^="PLOffersRHSBannerCss_"]
-vk.com##.VkVideoPromoBlockWeb__root
 lemonde.fr###services-sport-block
 lemonde.fr###services-placement-block
 lemonde.fr###services-wirecutter-block
 lemonde.fr##.services
 cloud.tencent.com##.cdc-top-ad
 yomuno.jp##aside >.getters-banner:has(> a[href^="/goseisanshins?"])
+djmag.com##div[id^="masthead_"]
 rumble.com###premium-popup__container--aria
 rumble.com##.body-container > .block:has(> button[hx-get="/-premium/htmx/premium-value-prop"]:only-child)
 rumble.com##.media-page-chat-body-content > .block:has(> button[hx-get="/-premium/htmx/premium-value-prop"]:only-child)
@@ -22603,6 +22635,7 @@ efe.com###media_image-2
 dotnet.microsoft.com##.swim-purple
 streamable.com##nav ~ div[class]:has(> a[href$="page-video-ad"])
 flightradar24.com##.size-full > div.relative > div.size-full ~ div.justify-between.absolute > div.justify-center.flex + div.items-end
+deezer.com###tbcc_offer_btn
 astral.sh##main ~ div.container:has(> div > div.relative > div > a[href="https://docs.astral.sh/ruff/"])
 rakumachi.jp###js-MultiPageHeader
 rakumachi.jp##.postBanner
@@ -22701,6 +22734,7 @@ iguides.ru##.i-box__bottom-note
 filemail.com##.signupinvite
 idnes.cz###pianoreminder
 ttt.ua##.page__big-banner
+ttt.ua##.pop-under
 xtech.nikkei.com##body .p-headerInfo
 fmworld.net##p[class^="webmart"]
 deepl.com##div[class^="StickyBanner-module--container--"]
@@ -23059,7 +23093,6 @@ cr.mufg.jp##.l-banner
 irn.ru##.banner-screen
 eapteka.ru###notifications-root
 benzinga.com##.bz-campaign
-ef.edu##div[class^="BlogArticlePostBannerCta_banner"]
 masterclass.com##main > div[class*="Sticky_top"]
 masterclass.com##section[data-testid="featured-course-trailer"]
 universalis.fr###bandeau-footer
@@ -23103,7 +23136,6 @@ crank-in.net##.headline_edit_recommend
 pravda.com.ua##.unit_level_banner
 pravda.com.ua##div[class^="club_banner"]
 msn.com##div[class^="newsContainer-"]
-youxi.youth.cn##.youth_gw
 community.netgear.com##.lia-quilt-column-main-content > div.lia-quilt-column-alley > a > img[style="max-height:150px;"]
 macbooster.net##.pop-midyear
 elementor.com##.sticky-banner
@@ -23173,6 +23205,7 @@ jetbrains.com##.slideup-banner
 social-dog.net##.link_box
 gd.ru##a[href="/subscribe/"]
 ec.toranoana.jp##.toto-obi
+ischoolonline.berkeley.edu##.main-content > div.wp-block-twoyou-cta
 app.raindrop.io##.svSidebar > a[class^="upgrade-"]
 support.mozilla.org###doc-contributors + section.sumo-page-section
 tabletki.ua##.category-card__card-row > div.col:not([id])
@@ -23553,6 +23586,7 @@ kumin.news###ad-article-bottom
 ||yimg.jp/images/realestate/special/*compTopImpact_$image,domain=realestate.yahoo.co.jp
 carview.yahoo.co.jp###bnr
 roadway.yahoo.co.jp###rc_sns
+member.livedoor.com###loginAdwall
 ||mj-king.net/img/BannerAdvertisement/
 ||mj-king.net/img/bnr/bnr_*_300x200.gif
 mj-king.net,mjk-r.net###bg-banner
@@ -24188,6 +24222,7 @@ allreviews.jp##.follow__item--rss
 porn-selection.net##main > div[style^="width: 100%; height:"][style*="border:"]
 moeimg.net###pc-pickup-link-frame
 ||tokimeki-s.com/kiji_rss2.html
+||tokimeki-s.com/kijinakaset/
 moeimg.net###pc_recommend_img_frame
 moeimg.net##.post-single > .entryblock.pc_only:has(> div#ently_rss_frame)
 moeimg.net###side-2 li.widget-container:has(#side-img-rss_frame)
@@ -24974,6 +25009,7 @@ volyninfa.com.ua###custom_html-2
 ||wchat.freshchat.com/js/widget.js
 ||widget.info-*.ru/js/init.js?t=$script,third-party
 @@||secure.livechatinc.com/customer/action/open_chat?$domain=njumobile.pl
+@@||secure.livechatinc.com/customer/action/open_chat?$domain=direct.lc.chat
 @@||static.landbot.io/landbot-widget/landbot-widget-*.js$domain=emma-matratze.de
 @@||widget.happyfoxchat.com^$domain=support.linksys.com
 @@||secure.livechatinc.com/customer/action/open_chat?$domain=kinguin.net
