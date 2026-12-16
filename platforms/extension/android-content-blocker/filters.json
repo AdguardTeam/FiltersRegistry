@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.11.86",
-			"timeUpdated": "2026-12-15T23:10:26+0000",
+			"version": "2.5.11.87",
+			"timeUpdated": "2026-12-16T00:21:15+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
