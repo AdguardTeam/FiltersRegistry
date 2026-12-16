@@ -1,9 +1,9 @@
-! Checksum: kYBkxd9pRYT+CmAZ/mPfJg
-! Diff-Path: ../patches/18/18-s-1797415922-3600.patch
+! Checksum: iJ3PzI21PSg33eTajVsPfA
+! Diff-Path: ../patches/18/18-s-1797419424-3600.patch
 ! Title: AdGuard Cookie Notices filter
 ! Description: Blocks cookie notices on web pages.
-! Version: 2.1.2.18
-! TimeUpdated: 2026-12-16T10:09:48+00:00
+! Version: 2.1.2.19
+! TimeUpdated: 2026-12-16T11:08:26+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -24938,10 +24938,13 @@ new.talktalk.co.uk#@#.cookie-banner:not(body):not(html)
 correosexpress.com#@#.cookie-wrapper
 ! pepper.pl - incorrect blocking
 pepper.pl#@#.cookies-message
-! ! https://github.com/AdguardTeam/AdguardFilters/issues/102226
+! https://github.com/AdguardTeam/AdguardFilters/issues/249880
+! https://github.com/AdguardTeam/AdguardFilters/issues/102226
 ! filmweb.pl - incorrect blocking
 @@||sdk.privacy-center.org/*/loader.js$domain=filmweb.pl
 @@||sdk.privacy-center.org/sdk.*.js$domain=filmweb.pl
+!+ NOT_PLATFORM(ext_ublock)
+||sdk.privacy-center.org/sdk/*/modern/sdk.*.js$domain=filmweb.pl,important
 !+ PLATFORM(ios)
 ||sdk.privacy-center.org/ui-gdpr-*.js$domain=filmweb.pl,important
 ! https://github.com/AdguardTeam/AdguardFilters/issues/75479

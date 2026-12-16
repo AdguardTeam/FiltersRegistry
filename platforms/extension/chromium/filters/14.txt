@@ -1,9 +1,9 @@
-! Checksum: lPNt9Ll0VuHvxacxaRyY6g
-! Diff-Path: ../patches/14/14-s-1797415895-3600.patch
+! Checksum: KmxAF5eA20oxn8NwVsNe4w
+! Diff-Path: ../patches/14/14-s-1797419386-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.8
-! TimeUpdated: 2026-12-16T10:09:30+00:00
+! Version: 2.2.90.9
+! TimeUpdated: 2026-12-16T11:08:13+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -24754,10 +24754,13 @@ new.talktalk.co.uk#@#.cookie-banner:not(body):not(html)
 correosexpress.com#@#.cookie-wrapper
 ! pepper.pl - incorrect blocking
 pepper.pl#@#.cookies-message
-! ! https://github.com/AdguardTeam/AdguardFilters/issues/102226
+! https://github.com/AdguardTeam/AdguardFilters/issues/249880
+! https://github.com/AdguardTeam/AdguardFilters/issues/102226
 ! filmweb.pl - incorrect blocking
 @@||sdk.privacy-center.org/*/loader.js$domain=filmweb.pl
 @@||sdk.privacy-center.org/sdk.*.js$domain=filmweb.pl
+!+ NOT_PLATFORM(ext_ublock)
+||sdk.privacy-center.org/sdk/*/modern/sdk.*.js$domain=filmweb.pl,important
 ! https://github.com/AdguardTeam/AdguardFilters/issues/75479
 @@||cdn.civiccomputing.com/*/cookieControl-*.min.js$domain=videogameschronicle.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/75141
@@ -58644,6 +58647,9 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+gamemakers.jp##a.banner:not([href^="https://hr.geeq.co.jp/"]):not([href^="https://www.amazon.co.jp/"])
+gamemakers.jp##.l-home-hero-markee
+gamemakers.jp##.l-home-article-banner
 pikabu.ru##.stories-feed__container > article:is([data-author-name="PikabuGames"], [data-author-name="Пикабу.Промокоды"])
 pikabu.ru##.feed-games-carousel
 pikabu.ru##.stories-feed__container > div[data-v-app]
