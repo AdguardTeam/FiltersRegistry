@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: /OvijKdGLxAkwS8OUd68hQ
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797419418-3600.patch
+! Checksum: LlU5WDSokBUrt7JO9xBDog
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797423256-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.11.98
-! TimeUpdated: 2026-12-16T11:08:57+00:00
+! Version: 2.5.11.99
+! TimeUpdated: 2026-12-16T12:12:27+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -15935,6 +15935,7 @@ mega4upload.net##+js(set-constant, __dlgState.bait, false)
 mega4upload.net##+js(set-constant, __dlgState.proof, false)
 mega4upload.net##+js(prevent-fetch, /abscloud\.org|llvpn\.com/, emptyStr, opaque)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248870
+filecatchers.com##+js(set-constant, __tlm, {})
 /^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.[a-z]+\.[a-z]+\/.+\.js/$script,~3p,domain=filecatchers.com
 filecatchers.com##+js(abort-current-script, document.getElementById, >>>)
 @@||filecatchers.com^$generichide
@@ -43383,6 +43384,9 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+thelibertydaily.com##+js(abort-on-property-write, hpi)
+thelibertydaily.com##div:has(> div[hva])
+thelibertydaily.com##.code-block-label
 ||jobnib.com/run/*.js^$domain=jobnib.com
 gsmarena.com##.d-flex:has(> span.ad-c-label)
 underhentai.net##+js(remove-node-text, script, poz)
