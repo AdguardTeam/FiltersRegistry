@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.12.7",
-			"timeUpdated": "2026-12-16T22:08:54+0000",
+			"version": "2.5.12.8",
+			"timeUpdated": "2026-12-16T23:08:36+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.45.56",
-			"timeUpdated": "2026-12-16T21:08:55+0000",
+			"version": "2.1.45.57",
+			"timeUpdated": "2026-12-16T23:07:54+0000",
 			"languages": [],
 			"tags": [
 				45,
