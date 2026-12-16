@@ -1,9 +1,9 @@
-! Checksum: 31Tlv9qYQhBthjvyYMHC2g
-! Diff-Path: ../patches/7_optimized/7_optimized-s-1797397850-3600.patch
+! Checksum: qhQrEiF3uEDlsW6RcDNtJw
+! Diff-Path: ../patches/7_optimized/7_optimized-s-1797401672-3600.patch
 ! Title: AdGuard Japanese filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.32
-! TimeUpdated: 2026-12-16T05:10:22+00:00
+! Version: 2.0.79.33
+! TimeUpdated: 2026-12-16T06:14:09+00:00
 ! Expires: 12 hours (update frequency)
 ||ias.rakuten.co.jp^$third-party,domain=~rakuten-co.jp|~rakuten.ne.jp
 ||lnkx.one^
@@ -1628,6 +1628,8 @@ kasemato.net##section[class^="deals-"]
 ||motitown.com/vocabulary/ads/
 [$path=/edamame_tabetai]note.com##.external-article-widget--type_shopping
 ||mynvwm.com/wp-content/themes/mwp-parent/js/adfair/
+read.amazon.co.jp###adsChromeBottom
+read.amazon.co.jp##.kw-timed-preroll-layout
 read.amazon.co.jp##.ad-wrapper
 ||cosxive.net/api/partner-content/
 mangaraw.org.uk#%#//scriptlet('prevent-window-open', '_blank')
@@ -1690,10 +1692,17 @@ dengekionline.com##div[class$="rectangleBanner"]
 dengekionline.com##div[class^="InLead-"]
 !+ NOT_VALIDATE
 ||socialxup.com/go/$urltransform=/go\/.*//
+socialxup.com$$script:contains(location)
+socialxup.com$$meta[http-equiv="refresh" i]
 ||socialxup.com^$removeheader=location
 ||socialxup.com/_next/static/chunks/$script,replace=/(["&'()\,.:0-9A-Z_a-z{|}]+?\.onClick&&[\$0-9A-Z_a-z]+\.onClick\(e\))/e.preventDefault();return;\$1/
 ||socialxup.com/_next/static/chunks/$script,replace=/if\("auxclick"===e\.type&&1!==e\.button\)return;/if(1)e.preventDefault();return;/
+socialxup.com#%#//scriptlet('prevent-refresh')
+socialxup.com#%#//scriptlet('remove-node-text', 'script', '/location\..+xdepot/')
 socialxup.com#%#//scriptlet('prevent-window-open', '_blank')
+socialxup.com##p:has(a[href*="xdepot.link"])
+socialxup.com##[data-track] a
+socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a))
 socialxup.com##a:has([data-track])
 socialxup.com##div[role="complementary"] > div > div > div:not([class="flex items-center gap-2.5 rounded-lg p-2 hover:bg-gray-50 transition-colors"])
 socialxup.com##a[data-track="popular_growth_click"]
@@ -8361,7 +8370,7 @@ lionmaru.blog###content-sidebar > aside.widget_custom_html
 lionmaru.blog##.entry-content > a[href^="https://www.amazon.co.jp/"]
 tkgstrator.work###product
 hentai.9ketsuki.info###popup
-gameboku.com,solomon-review.net,zack-it.com,geartune.games,nihongoka.com##.product-item-box
+24wireless.info,gameboku.com,solomon-review.net,zack-it.com,geartune.games,nihongoka.com##.product-item-box
 douga100ka.jp###contents_item_base > div[style="margin-bottom:10px;"] > div[align="center"]
 douga100ka.jp##.contents_right_item > div.onlyPCblock[style="margin-bottom:10px;"]
 douga100ka.jp###contents_item_base > table.onlyPCblock + div[style="margin-bottom:10px;"]
