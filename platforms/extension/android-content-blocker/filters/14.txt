@@ -1,9 +1,9 @@
-! Checksum: +esiSS2ZMd6kE2A7oQTPpQ
-! Diff-Path: ../patches/14/14-s-1797477054-3600.patch
+! Checksum: U1v7yqlm/SYeEe0qYboBCA
+! Diff-Path: ../patches/14/14-s-1797484215-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.16
-! TimeUpdated: 2026-12-17T03:09:29+00:00
+! Version: 2.2.90.17
+! TimeUpdated: 2026-12-17T05:08:42+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2545,6 +2545,7 @@ military24.pl,softimi.pl,yarnpower.pl,baumgart-kaffee.pl,decorlabs.pl,werbus.pl,
 !
 ! NOTE: Regular rules
 !
+getmatch.ru##div[class^="landing-cookie-banner-module"]
 ||amatulli.de/theme/*/js/arv-consent-tool/
 pchocasi.com.tr###pch-consent
 riksbank.se##.js-site-cookie
@@ -13860,6 +13861,9 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_ext
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249977
+@@||app.usercentrics.eu/browser-ui/*.js^$domain=euroherz.de
+@@||api.usercentrics.eu/*.json$domain=euroherz.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249965
 jacob.de#@#.cc-banner
 jacob.de#@#.cookie-popup-overlay
@@ -29359,6 +29363,7 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+bitsight.com###block-bitsight-theme-subscribe
 94hiphop.com##.opn-close:has(+ #right > .widget_text > .textwidget > form[action="https://feedburner.google.com/fb/a/mailverify"])
 94hiphop.com###right:has(> .widget_text > .textwidget > form[action="https://feedburner.google.com/fb/a/mailverify"])
 thejakartapost.com##.tjp-preferred-source-btn

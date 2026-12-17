@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.12.13",
-			"timeUpdated": "2026-12-17T04:10:14+0000",
+			"version": "2.5.12.14",
+			"timeUpdated": "2026-12-17T05:09:26+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.18.12",
-			"timeUpdated": "2026-12-17T01:10:03+0000",
+			"version": "2.1.18.13",
+			"timeUpdated": "2026-12-17T05:09:38+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.36.64",
-			"timeUpdated": "2026-12-16T19:08:39+0000",
+			"version": "2.1.36.65",
+			"timeUpdated": "2026-12-17T05:09:47+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.90.16",
-			"timeUpdated": "2026-12-17T03:09:29+0000",
+			"version": "2.2.90.17",
+			"timeUpdated": "2026-12-17T05:08:42+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.45.59",
-			"timeUpdated": "2026-12-17T03:09:33+0000",
+			"version": "2.1.45.60",
+			"timeUpdated": "2026-12-17T05:08:47+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.2.22",
-			"timeUpdated": "2026-12-16T18:10:29+0000",
+			"version": "2.1.2.23",
+			"timeUpdated": "2026-12-17T05:08:56+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.90.2",
-			"timeUpdated": "2026-12-17T03:09:46+0000",
+			"version": "2.0.90.3",
+			"timeUpdated": "2026-12-17T05:09:00+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
