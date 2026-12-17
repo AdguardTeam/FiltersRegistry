@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.12.8",
-			"timeUpdated": "2026-12-16T23:08:36+0000",
+			"version": "2.5.12.9",
+			"timeUpdated": "2026-12-17T00:17:12+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.18.10",
-			"timeUpdated": "2026-12-16T20:08:38+0000",
+			"version": "2.1.18.11",
+			"timeUpdated": "2026-12-17T00:17:26+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
