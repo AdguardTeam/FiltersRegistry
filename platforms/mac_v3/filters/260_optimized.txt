@@ -1,9 +1,9 @@
-! Checksum: JO8MQy+vNYn8XbDgsAVWVw
-! Diff-Path: ../patches/260_optimized/260_optimized-s-1797439044-14400.patch
+! Checksum: 7Xflj1f8ujzH8sik7DJzLg
+! Diff-Path: ../patches/260_optimized/260_optimized-s-1797468447-14400.patch
 ! Title: Stevo's AI Blocklist (Optimized)
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.0
-! TimeUpdated: 2026-12-16T16:36:54+00:00
+! Version: 2.0.4.1
+! TimeUpdated: 2026-12-17T00:46:29+00:00
 ! Expires: 12 hours (update frequency)
 ##.js--show.gen-ai
 ||widget.kapa.ai/kapa-widget.bundle.js$script,third-party
@@ -1932,8 +1932,10 @@ www.youtube.com###panels:not(:has([target-id="engagement-panel-macro-markers-des
 m.youtube.com#%#//scriptlet('ubo-json-edit', '$..carouselTitles[?@.carouselTitleViewModel.teaserType=="WATCH_UI_TEASER_TYPE_CONVERSATIONAL_BOT"]')
 m.youtube.com#%#//scriptlet('ubo-json-edit', '$..carouselItems[?@.carouselItemViewModel.teaserType=="WATCH_UI_TEASER_TYPE_CONVERSATIONAL_BOT"]')
 www.youtube.com##yt-live-chat-banner-manager:has(yt-live-chat-banner-chat-summary-renderer)
-www.youtube.com##ytd-expandable-metadata-renderer[has-video-summary]
+||www.youtube.com/youtubei/v1/streaming_search^$domain=www.youtube.com
+www.youtube.com##yt-ai-search-result-section-renderer
 www.youtube.com##[chip-style="STYLE_AI_MODE_CHIP"]
+www.youtube.com##ytd-expandable-metadata-renderer[has-video-summary]
 blog.youtube##.page-container:has(> .yt-ai-overview)
 studio.youtube.com##ytcp-creator-chat-trigger
 studio.youtube.com###main-menu > .ytcp-navigation-drawer:has([href$="/ask_studio"]:not([aria-current="page"]))

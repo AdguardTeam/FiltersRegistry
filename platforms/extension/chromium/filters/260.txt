@@ -1,9 +1,9 @@
-! Checksum: FL6MZnXan6jvSf4SFLgARw
-! Diff-Path: ../patches/260/260-s-1797439029-14400.patch
+! Checksum: iiCRmm3ZA1hB0Qq9KpGGrw
+! Diff-Path: ../patches/260/260-s-1797468417-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.0
-! TimeUpdated: 2026-12-16T16:36:54+00:00
+! Version: 2.0.4.1
+! TimeUpdated: 2026-12-17T00:46:29+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -4834,11 +4834,14 @@ m.youtube.com#%#//scriptlet('ubo-json-edit', '$..carouselItems[?@.carouselItemVi
 ! -- Livestream
 ! Chat summary
 www.youtube.com##yt-live-chat-banner-manager:has(yt-live-chat-banner-chat-summary-renderer)
-! -- Search results
-! Video summary infocard (https://www.youtube.com/results?search_query=New+Frame+Plus+The+best+game+animation+of+2020)
-www.youtube.com##ytd-expandable-metadata-renderer[has-video-summary]
+! -- https://www.youtube.com/results?search_query=windows+11+on+skylake (Search results)
+! Ask Youtube response when searching
+||www.youtube.com/youtubei/v1/streaming_search^$domain=www.youtube.com
+www.youtube.com##yt-ai-search-result-section-renderer
 ! "Ask YouTube" in video types at top of search results
 www.youtube.com##[chip-style="STYLE_AI_MODE_CHIP"]
+! Video summary infocard (https://www.youtube.com/results?search_query=New+Frame+Plus+The+best+game+animation+of+2020)
+www.youtube.com##ytd-expandable-metadata-renderer[has-video-summary]
 ! === YouTube Blog ===
 ! -- https://blog.youtube/search/?query=What+specific+tools+does+YouTube+offer+creators%3F
 blog.youtube##.page-container:has(> .yt-ai-overview)
