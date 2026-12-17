@@ -1,9 +1,9 @@
-! Checksum: ksKeYz3g0Fg86b72/RVgVQ
-! Diff-Path: ../patches/17/17-s-1797236100-3600.patch
+! Checksum: He1SOoW8H7olr0VyH+HgqA
+! Diff-Path: ../patches/17/17-s-1797505743-3600.patch
 ! Title: AdGuard URL Tracking filter
 ! Description: Filter that enhances privacy by removing tracking parameters from URLs.
-! Version: 2.0.14.91
-! TimeUpdated: 2026-12-14T08:13:29+00:00
+! Version: 2.0.14.92
+! TimeUpdated: 2026-12-17T11:07:34+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3636,6 +3636,17 @@ $removeparam=asc_campaign,domain=aboutamazon.com|amazon.*|amzn.to
 $removeparam=asc_refurl,domain=aboutamazon.com|amazon.*|amzn.to
 $removeparam=asc_source,domain=aboutamazon.com|amazon.*|amzn.to
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249999
+||amazon.*$removeparam=mcid
+||amazon.*$removeparam=hvpos
+||amazon.*$removeparam=hvpone
+||amazon.*$removeparam=hvptwo
+||amazon.*$removeparam=hvdvcmdl
+||amazon.*$removeparam=hvlocint
+||amazon.*$removeparam=hvcampaign
+||amazon.*$removeparam=hvocijid
+||amazon.*$removeparam=hvexpln
+||amazon.*$removeparam=content-id
 ||amazon.*/stores/$removeparam=lp_asin
 ||amazon.*/stores/$removeparam=store_ref
 ||amazon.*&linkCode=*&tag=*&linkId=$removeparam=crid
