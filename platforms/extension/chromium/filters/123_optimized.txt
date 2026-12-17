@@ -1,9 +1,9 @@
-! Checksum: Q/vbm9TFjtvnKyHGK2/6jg
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1797468414-14400.patch
+! Checksum: AxkKwyVUPTTG9C32zYL2+Q
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1797482261-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.74.10
-! TimeUpdated: 2026-12-17T00:45:53+00:00
+! Version: 2.1.74.11
+! TimeUpdated: 2026-12-17T04:36:35+00:00
 ! Expires: 10 days (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -200,7 +200,6 @@ _social-bar/
 ###facebook_link
 ###facebook_overlay
 ###facebook_share
-###facebook_subscribe
 ###facebookbtn
 ###facebooklike
 ###facebooknotification
@@ -307,6 +306,7 @@ _social-bar/
 ###menu-item-facebook
 ###menu-item-social
 ###menu-item-twitter
+###menu-reseaux-sociaux
 ###menu-share
 ###menu-social
 ###menu-social-1
@@ -454,7 +454,6 @@ _social-bar/
 ###sharer
 ###sharethis
 ###sharing-bar
-###sharing-box
 ###sharing-button
 ###sharing-sidebar
 ###sharing_buttons
@@ -873,6 +872,7 @@ _social-bar/
 ##.av-share-box
 ##.av-social-share
 ##.avia_fb_likebox
+##.avia_socialcount
 ##.awp-media-share-container
 ##.b-article__social
 ##.b-event_links__share__block
@@ -1499,6 +1499,7 @@ _social-bar/
 ##.icon-circle-instagram
 ##.icon-circle-twitter
 ##.icon-circle-youtube
+##.icon-condividi
 ##.icon-connect
 ##.icon-dailymotion
 ##.icon-delicious
@@ -1584,6 +1585,7 @@ _social-bar/
 ##.info-sns-list
 ##.info_share
 ##.inline-share
+##.inline-share-buttons
 ##.inline-social
 ##.inline_socials
 ##.inner-header-social
@@ -1731,7 +1733,6 @@ _social-bar/
 ##.locshare-share-button
 ##.logo-social
 ##.lsi-social-icons
-##.lst-shrpst
 ##.lst_social
 ##.lzd-follow-us-icon
 ##.m-footer-social
@@ -1771,6 +1772,7 @@ _social-bar/
 ##.menu-footer-social
 ##.menu-footer-social-container
 ##.menu-header-links-container
+##.menu-reseaux-sociaux-container
 ##.menu-section-social
 ##.menu-share
 ##.menu-social-container
@@ -2082,6 +2084,7 @@ _social-bar/
 ##.share-bar-item-desktop
 ##.share-bar__item
 ##.share-bar__link
+##.share-bar__list
 ##.share-bg
 ##.share-block
 ##.share-block-item
@@ -3056,7 +3059,6 @@ _social-bar/
 ##.topSocial
 ##.top_share
 ##.top_social
-##.top_social_icons
 ##.topbar-social
 ##.topbar-socials
 ##.topbar__social-media
@@ -3091,6 +3093,7 @@ _social-bar/
 ##.twitter-feed
 ##.twitter-follow
 ##.twitter-follow-box
+##.twitter-followers
 ##.twitter-footer
 ##.twitter-popup
 ##.twitter-share
@@ -3234,7 +3237,6 @@ _social-bar/
 ##.wplogout-social-wrapper
 ##.wpusb-btn
 ##.wrap-social
-##.wrap__sns
 ##.wrapper-share
 ##.wrapper-share-social
 ##.wrapper_fb_like
@@ -3524,6 +3526,7 @@ birminghammail.co.uk,bristolpost.co.uk,dailyrecord.co.uk,dailystar.co.uk,irishst
 cbssports.com##.SocialIconsBar
 kosu.org,suntimes.com,tageblatt.de##.SocialLink
 sbs.com.au##.SocialShareSection-module__qe0nXW__shareSection
+timesnownews.com##.SocialShare_followrow__SHotd
 indiatoday.in##.Story_whatsapp_channel__6xdtB
 pixivision.net##._floated-bottom-bar
 pixivision.net##._follow-us-card
@@ -3570,6 +3573,7 @@ crash.net,nltimes.nl,ttnews.com##.block-better-social-sharing-buttons
 tastesbetterfromscratch.com##.block-follow-me
 tastesbetterfromscratch.com##.block-follow-updates
 crash.net##.block-preferred-source
+tuta.com##.blog__share
 9to5linux.com##.bm-social-top
 betanews.com##.bn-share__inner
 breitbart.com##.bnn-social-share
@@ -3596,6 +3600,7 @@ euroweeklynews.com,thisisfutbol.com,videocelts.com##.c-post__social
 kyivindependent.com##.c-share__wrapper
 mediaite.com##.c-youtube-subscribe
 cgdirector.com##.cgd-social-wrapper
+sqmagazine.co.uk##.child-theme-cta
 cheezburger.com##.chz-no-shrink
 cheezburger.com##.chz-round.chz-icon-btn
 theretailbulletin.com##.col2socials
@@ -3639,6 +3644,7 @@ news18.com##.flw
 sportskeeda.com##.follow-action
 thedirect.com##.follow-bar
 thehackernews.com##.follow-box
+metoffice.gov.uk##.follow-icons
 windowsreport.com##.follow-more-news
 metro.co.uk##.follow-promo
 alarabiya.net,ausgamers.com,cgtn.com,cloudwards.net,crypto.news,exitoina.perfil.com,magazine.artstation.com,mensxp.com,notateslaapp.com,republicworld.com,timeslive.co.za,trueachievements.com,truetrophies.com##.follow-us
@@ -3660,6 +3666,7 @@ pravda.com.ua##.footer_social
 blog.mozilla.org##.ft-c-post-share
 menews.org##.gcard
 blackmagicdesign.com##.gf-socials
+news18.com##.gglebtn
 ghacks.net##.ghacks_share_widget
 usps.com##.global-footer--social
 cars.com##.global-footer-social-buttons
@@ -3773,6 +3780,7 @@ otakumode.com##.p-product-detail__social-buttons
 latimes.com##.page-actions
 operawire.com##.page-social-share
 pcguide.com##.pcg-follow
+news18.com##.phtshare
 theroar.com.au##.pm-share-horizontal
 getcomics.org##.post-footer-shr
 wccftech.com##.post-google
@@ -3877,6 +3885,7 @@ ringsidenews.com##.social_holder
 moneycontrol.com##.social_icons_wrapper
 ringsidenews.com##.social_label
 ciudad.com.ar,eltrecetv.com.ar,lithub.com,tn.com.ar##.social_links
+abplive.com,almayadeen.net,businesstoday.in,catracalivre.com.br,gamesindustry.biz,ilmeteo.it,news18.com##.social_share
 notebookcheck.net##.socialarea
 videocardz.com##.socialbar-sidebar
 clickhelp.com,downloadsource.net,firstthings.com,milanofinanza.it,mothership.sg,overclock3d.net,techtimes.com##.socials
@@ -4305,7 +4314,6 @@ europapress.es###subnavegacionFixed
 elespectador.com##.Button_googleAlert
 adn40.mx##.ListSiguenos-SocialStrip
 elpais.com.uy##.Page-actions-wrapper
-elpais.com.uy##.SocialLink
 antena3.com##.article-author__social
 rpp.pe##.article__follow
 elfinanciero.com.mx##.b-footer__social-links-container
@@ -4317,7 +4325,6 @@ eldebate.com,eleconomista.com.mx,listindiario.com##.c-footer__share
 adslzone.net##.comments-social-share
 wapa.pe##.container_shared--internal
 elcolombiano.com##.contenedor-google-noticias
-paparazzi.com.ar##.entry-sharer
 elonce.com,portafolio.co##.footer__redes
 elperiodico.com,sport.es##.ft-mol-rrss-column
 milenio.com##.google-news-follow

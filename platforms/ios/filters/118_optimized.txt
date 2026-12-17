@@ -1,9 +1,9 @@
-! Checksum: Vdl6mx03TuADymuyhlBfrQ
-! Diff-Path: ../patches/118_optimized/118_optimized-s-1797468437-14400.patch
+! Checksum: IztZr7B46U37TEES7UrpVw
+! Diff-Path: ../patches/118_optimized/118_optimized-s-1797482277-14400.patch
 ! Title: EasyPrivacy (Optimized)
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.76.76
-! TimeUpdated: 2026-12-17T00:45:42+00:00
+! Version: 2.1.76.77
+! TimeUpdated: 2026-12-17T04:36:23+00:00
 ! Expires: 5 days (update frequency)
 &&sub19=undefined&sub20=undefined
 &action=js_stats
@@ -110,6 +110,7 @@
 /analytics/ga.js
 /analytics/pageview
 /analytics/searches?
+/analyticsjs.js
 /analyticstracking.js
 /apc/trans.gif?
 /api/ads-bff-client/*
@@ -314,7 +315,6 @@
 /friendbuy.min.js
 /frontend-gtag.min.js
 /frontend-metrics^
-/funnel-builder/assets/live/js/tracks.min.js
 /g/collect?
 /ga-events.js
 /ga2.js
@@ -322,6 +322,7 @@
 /gaaddons.js
 /gapro.js
 /gatag.js
+/gatrack.js
 /gc?refurl=
 /gemius.js
 /gen204/*
@@ -489,7 +490,6 @@
 /oa-tracking?
 /oas_analytics.js
 /official-facebook-pixel/js/facebook_signal.js
-/omgpixel_validation_osp.json?
 /onetag/*
 /oo/cl-$~third-party
 /op/analytics.js?domain=
@@ -523,6 +523,7 @@
 /ph-tracking-1.2.js
 /phenomtrack.min.js
 /PhoenixGoogleAnalytics.min.js
+/php-stats.js
 /piano-analytics-$script
 /piano-analytics.js
 /piNctTracking.js
@@ -620,13 +621,12 @@
 /sentry-browser.min.js
 /sentry/bundle.min.js
 /seo/pageStat/*
-/service_worker/6al0/sw.js
 /set_tracking.js
 /sfdc/networktracking.js
 /sftouch?branchId=
 /shopify-boomerang-
 /shopify-datalayer-minified.js
-/shopify/fec/produce|
+/shopify_stats.js
 /shopifycloud/shopify/assets/shop_events_listener-$script
 /sig/1?domain=
 /simple.gif?*&hostname=$image
@@ -752,7 +752,6 @@
 /VisitorAPI.js
 /visitorcountry.svc/*
 /VisitorIdentification.js
-/vstat.php
 /w.gif?
 /web-pixel-*/worker.modern.js
 /web-pixel-shopify-app-pixel@
@@ -763,6 +762,7 @@
 /web_analytics/*
 /WebAnalytics.$domain=~webanalytics.italia.it
 /webdig.js
+/webruntime/log/metrics$ping
 /webtrack.js
 /webtracking/*$~document,~subdocument,domain=~wwwapps.ups.com
 /webtrekk_mediaTracking.min.js
@@ -945,6 +945,7 @@ _webanalytics.
 /sptracking.
 /ss/o/*.gif
 /t.paypal.com/*$image
+/track/open.php?
 /us.list-manage.com^*?e=*&c2id=$image
 /us.list-manage.com^*?i=$image
 /wf/open?upn=$image
@@ -1286,7 +1287,6 @@ omni.soundestlink.com$image
 ||agilone.com^$third-party
 ||agrvt.com^$third-party
 ||ahrefs.com^$third-party
-||aimediagroup.com^$third-party
 ||air2s.com^$third-party
 ||airbrake.io^$third-party
 ||airpr.com^$third-party
@@ -1427,7 +1427,6 @@ omni.soundestlink.com$image
 ||clickalyzer.com^$third-party
 ||clickbrainiacs.com^$third-party
 ||clickcease.com^$third-party
-||clickdensity.com^$third-party
 ||clickguard.com^$third-party
 ||clickmeter.com^$third-party
 ||clickonometrics.pl^$third-party
@@ -1600,7 +1599,6 @@ omni.soundestlink.com$image
 ||flixsyndication.net^$third-party
 ||flocktory.com^$third-party
 ||fluencymedia.com^$third-party
-||fluidsurveys.com^$third-party
 ||flurry.com^$third-party
 ||flx1.com^$third-party
 ||flxpxl.com^$third-party
@@ -1629,6 +1627,7 @@ omni.soundestlink.com$image
 ||freesitemapgenerator.com^$third-party
 ||freetrafficsystem.com^$third-party
 ||freeweblogger.com^$third-party
+||freshcounter.com^$third-party
 ||freshmarketer.com^$third-party
 ||friendbuy.com^$third-party
 ||fruitflan.com^$third-party
@@ -2255,7 +2254,6 @@ omni.soundestlink.com$image
 ||stattrax.com^$third-party
 ||statun.com^$third-party
 ||steelhousemedia.com^$third-party
-||stellaservice.com^$third-party
 ||stormcontainertag.com^$third-party
 ||stormiq.com^$third-party
 ||stroeerdigitalmedia.de^$third-party
@@ -2306,7 +2304,6 @@ omni.soundestlink.com$image
 ||tns-counter.ru^$third-party
 ||tns-cs.net^$third-party
 ||top10sportsites.com^$third-party
-||topdepo.com^$third-party
 ||toplist.cz^$third-party
 ||toplist.eu^$third-party
 ||topmalaysia.com^$third-party
@@ -2421,7 +2418,6 @@ omni.soundestlink.com$image
 ||woopra.com^$third-party
 ||wootric.com^$third-party
 ||wowanalytics.co.uk^$third-party
-||wpdstat.com^$third-party
 ||wrating.com^$third-party
 ||wt-eu02.net^$third-party
 ||wt-safetag.com^$third-party
@@ -3081,7 +3077,6 @@ omni.soundestlink.com$image
 ||curvycry.com^
 ||cushiondrum.com^
 ||customizejackets.com^
-||cutecalculator.com^
 ||cutechin.com^
 ||cutopals.com^
 ||cutsmarter.net^
@@ -4327,6 +4322,7 @@ omni.soundestlink.com$image
 ||processplantation.com^
 ||procollecting.com^
 ||prodsmax.com^
+||producecopy.com^
 ||producepickle.com^
 ||productsurfer.com^
 ||profanstee.com^
@@ -5335,7 +5331,6 @@ omni.soundestlink.com$image
 ||wrathsecrets.com^
 ||wretchedfloor.com^
 ||writerhubs.com^
-||writewealth.com^
 ||writingcalls.com^
 ||writingfort.com^
 ||wrongpotato.com^
@@ -5403,6 +5398,7 @@ omni.soundestlink.com$image
 ||push-ad.com^$third-party
 ||pushalert.co^$third-party
 ||pushbird.com^$third-party
+||pushbullet.com^$third-party
 ||pushengage.com^$third-party
 ||pushowl.com^$third-party
 ||pushpushgo.com^$third-party
@@ -5485,7 +5481,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||gratis-besucherzaehler.de^$third-party
 ||gratis-counter-gratis.de^$third-party
 ||healte.de^$third-party
-||hot-count.com^$third-party
 ||hung.ch^$third-party
 ||imcht.net^$third-party
 ||intelliad.de^$third-party
@@ -5532,7 +5527,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||vtracy.de^$third-party
 ||wcfbc.net^$third-party
 ||webhits.de^$third-party
-||weblist.de^$third-party
 ||webtrekk.net^$third-party
 ||wipe.de^$~script,third-party
 ||xcounter.ch^$third-party
@@ -5641,7 +5635,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||freestats.tv^$third-party
 ||geocontatore.com^$third-party
 ||hiperstat.com^$third-party
-||ipfrom.com^$third-party
 ||italianadirectory.com^$third-party
 ||laserstat.com^$third-party
 ||pagerankfree.com^$third-party
@@ -6121,7 +6114,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api.growi.io/api/v1/visits
 ||api.helloextend.com/mintsight
 ||api.intelligems.io/v3/track
-||api.iterable.com/api/events/
 ||api.june.so^
 ||api.mambasms.com/monitorEvent/
 ||api.picox.bendingspoons.com/v1/events
@@ -6223,7 +6215,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||bi.medscape.com^
 ||bi.pst.tech^
 ||bitrix.info/ba.js
-||bloomreach.com/js/brweb.min.js
 ||bmrg.reflected.net^
 ||bonfire.spklw.com^
 ||bot.cdn.adeo.cloud^
@@ -6440,7 +6431,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||data.hailuo.ai^
 ||data.jaytuckwell.com^
 ||data.nexxt.com^
-||data.pendo.io/data/guide.gif/
 ||data.queryly.com^
 ||data.replo.app^
 ||data.woosmap.com^
@@ -6757,7 +6747,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||jennifersoft.com^$third-party
 ||jill.fc.yahoo.com^
 ||jly24aw29n5m-a.akamaihd.net^
-||jolect.com/gohangout/log-proxy
 ||jolect.com/shopify-buyer-center/buyer/event/
 ||jolect.com/shopify-buyer-center/buyer/sg_event/
 ||js.cdn.applicationinsights.io/scripts/b/ai.3.gbl.min.js
@@ -7026,7 +7015,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||pings.vidpulse.com^
 ||pipe-collect.ebu.io^
 ||pipedream.wistia.com^
-||piratewires.substack.com/api/v1/firehose/islands/batch
 ||pix.hyj.mobi^
 ||pix.revjet.com^
 ||pix.spot.im^
@@ -7207,6 +7195,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sa.scorpion.co^
 ||saasexch.com/bapi/fe/usd/report/
 ||salescs.com/liveagent/scripts/track.js
+||salesforce.com/beacon/
 ||salesloft.com/sl.js
 ||salesmartly.com/client/log/
 ||salesmartly.com/client/station/log?
@@ -8758,6 +8747,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||daioncdn.net/events?
 ||kolayik.com/gjyo/
 ||log.collectaction.com^
+||sayac.kapital.com.tr^
 ||statistics.daktilo.com^
 ||stats.vidyome.com^
 ||tp.myikas.com^
@@ -9206,7 +9196,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||homedepot.ca/mr/thd-ca-prod.js
 ||hopper.com/api/v0/tracking/event
 ||hotels.com/api/bucketing/v1/evaluateExperimentsAndLog
-||hotels.com/tagging-client
 ||hqq.to/cdn-cgi/trace
 ||hqq.tv/cdn-cgi/trace
 ||htrace.wetvinfo.com^
@@ -9388,6 +9377,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||oracleimg.com/us/assets/metrics/ora_docs.js
 ||otel-gw.booking.com^
 ||otel-mobile.doordash.com^
+||p.codio.com^
 ||p.controld.com^
 ||p.sfx.ms/is/invis.gif
 ||p.teamily.ai^
@@ -9528,7 +9518,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||snapchat.com/web/metrics
 ||sofire.terabox.app^
 ||solarwinds.com/ra-$script
-||sonic.fdp.api.flipkart.com/4/data/collector/
 ||soundcloud.com^$ping
 ||southwest.com/di/swadc/beacon/
 ||sp.justwatch.com^
@@ -9828,7 +9817,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cheaptickets.com/tagging-client
 ||expedia.*/tagging-client
 ||fewo-direkt.de/tagging-client
-||hotels.com/tagging-client
 ||hotwire.com/tagging-client
 ||orbitz.com/tagging-client
 ||stayz.*/tagging-client
@@ -9982,6 +9970,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||1bw7etm93lf.www.woodbrass.com^
 ||1eusy6.boxoffice.adventuretix.com^
 ||21fhq0t574p.talentkit.io^
+||2aa6f9qgrh9.acc.evservice.nl^
 ||2e718yf5jypb.test.digitalsurge.io^
 ||2rid9fii9chx.www.atlaslane.com^
 ||3wn3w3skxpym.round.t3.gg^
@@ -9990,15 +9979,17 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||9kkjfywjz50v.www.eventus.io^
 ||ac9kpxbans1l.staging.unstoppabledomains.com^
 ||av6fm8zw2cvz.furucombo.app^
+||b20p6lt350nt.app.polymersearch.com^
+||cqz6fn6aox.aporia.com^
 ||dsoxjxin5jji.controlconceptsusa.com^
 ||iwl2d7pa4yx1.www.logology.co^
 ||m3uef4b38brmbntdzx.franchiseplus.nl^
 ||omyvimmw9wsk.t.mahapowerex.eu^
-||soahu1wnmt6l.www.replai.io^
 ||u0crsrah75fy.camberlion.com^
 ||uhd5nn09mgml.fort-shop.kiev.ua^
 ||umylynsr9b.quira.sh^
 ||wayyaj8t094u.www.kodalia.com^
+||wiar9wff0ma9.ping.t3.gg^
 ||y4e04gql5o1b.www.nookgaming.com^
 ||1909a8.satofull.jp^
 ||a8-22.hana-yume.net^
@@ -11259,7 +11250,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||a8cv.zeal-shushoku-agent.com^
 ||a8cv.zeroen-denki.com^
 ||a8cv.zerorenovation.com^
-||a8cv.zoner.com^
 ||a8cv2.handmade-ch.jp^
 ||a8cv2.jm-neo.com^
 ||a8cv2.vapelog.jp^
@@ -11535,11 +11525,14 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||plausible.factly.in^
 ||plausible.lesbianromantic.com^
 ||plausible.myvirtualsuper.com^
+||plausible.nuqu.org^
 ||plausible.simplelogin.io^
 ||plausible.zorin.com^
 ||pstat.akathists.com^
+||s.repguard.uk^
 ||stat.landingpro.pl^
 ||stats.am.ai^
+||stats.andrewlevinson.me^
 ||stats.breathly.app^
 ||stats.connect.pm^
 ||stats.cremashop.se^
@@ -11548,6 +11541,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||stats.emailrep.io^
 ||stats.executebig.org^
 ||stats.faluninfo.at^
+||stats.finalrabiesgeneration.org^
 ||stats.frantic.im^
 ||stats.glyphs.fyi^
 ||stats.gslc.utah.edu^
@@ -11571,6 +11565,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||stats.world.hey.com^
 ||tics.techdirt.com^
 ||track.slickinbox.com^
+||varys.asongofzandc.xyz^
 ||71efe2183b8663ad5bf9d7a9320aeb48.leboncoin.fr^
 ||a.20minutes.fr^
 ||a.hellowork.com^
@@ -11658,17 +11653,22 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||a.acxiom.com^
 ||a.addskills.se^
 ||a.alzcombocare.com^
+||a.bigtennetwork.com^
 ||a.ekero.se^
 ||a.fox.com^
 ||a.foxsports.com^
 ||a.foxsportscarolinas.com^
 ||a.foxsportsdetroit.com^
 ||a.foxsportsflorida.com^
+||a.foxsportshouston.com^
+||a.foxsportsnorth.com^
 ||a.foxsportssandiego.com^
 ||a.foxsportssouth.com^
+||a.foxsportswest.com^
 ||a.fxnetworks.com^
 ||a.ipoque.com^
 ||a.koodomobile.com^
+||a.lls.org^
 ||a.medtronic.com^
 ||a.mercuriurval.com^
 ||a.munters.com.au^
@@ -11676,6 +11676,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||a.munters.jp^
 ||a.rohde-schwarz.com.cn^
 ||a.rohde-schwarz.com^
+||a.sj.se^
 ||a.telus.com^
 ||aa-metrics.aircard.jp^
 ||aa-metrics.airpayment.jp^
@@ -11700,7 +11701,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||aa.analog.com^
 ||aa.athome.com^
 ||aa.bathandbodyworks.com^
-||aa.cbsnews.com^
 ||aa.cbssports.com^
 ||aa.db-finanzberatung.de^
 ||aa.deutsche-bank.de^
@@ -11720,7 +11720,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||aa.dyson.se^
 ||aa.dysoncanada.ca^
 ||aa.fyrst.de^
-||aa.gamespot.com^
 ||aa.kyoceradocumentsolutions.com^
 ||aa.maxblue.de^
 ||aa.mclaren.com^
@@ -11729,19 +11728,18 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||aa.pacificdentalservices.com^
 ||aa.paramountplus.com^
 ||aa.postbank.de^
-||aa.reebok.com^
 ||aa.sparebank1.no^
 ||aa.tescomobile.com^
 ||aa.thedoctorstv.com^
 ||aa.tvguide.com^
 ||aa.wowma.jp^
-||aa.zdnet.com^
+||aadata.april-international.com^
 ||aainfo.anz.co.nz^
+||aametrics.aktia.fi^
 ||aamt.nbcnews.com^
 ||aamt.newsapp.telemundo.com^
 ||aamt.today.com^
 ||aanalytics.adelaide.edu.au^
-||aans.athome.com^
 ||aas.bellemaison.jp^
 ||aas.ismet.kz^
 ||aas.mclaren.com^
@@ -11760,9 +11758,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||adbedgeexp.aircanada.com^
 ||adbmetrics.abc.es^
 ||adbmetrics.blogasturias.com^
+||adbmetrics.caravantur.eus^
 ||adbmetrics.eldiariomontanes.es^
 ||adbmetrics.hoy.es^
 ||adbmetrics.hyundai.com^
+||adbmetrics.larioja.com^
 ||adbmetrics.lasprovincias.es^
 ||adbmetrics.laverdad.es^
 ||adbmetrics.miperiodicodigital.com^
@@ -11875,6 +11875,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||adtd.parfumdreams.fr^
 ||adtd.parfumdreams.ie^
 ||adtd.parfumdreams.it^
+||adtd.parfumdreams.nl^
 ||adtd.parfumdreams.se^
 ||aec-target.base.be^
 ||aec-target.telenet.be^
@@ -11895,12 +11896,14 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||an.constantcontact.com^
 ||an.mlb.com^
 ||an.sny.tv^
-||an.theblaze.com^
+||analytic.alabama.aaa.com^
 ||analytic.capitalgroup.com^
 ||analytic.cibc.com^
 ||analytic.hawaii.aaa.com^
+||analytic.texas.aaa.com^
 ||analytic.underarmour.com^
 ||analytics-lgs.corebridgefinancial.com^
+||analytics-nssl.bradyid.com^
 ||analytics-secure.dollargeneral.com^
 ||analytics.1800contacts.com^
 ||analytics.adultswim.co.uk^
@@ -12078,7 +12081,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||analyticsresults.datev.com^
 ||analyticsresults.datev.de^
 ||analyticsssl.forcepoint.com^
-||anl.footlocker.com^
 ||anmet.originenergy.com.au^
 ||ans.avast.com^
 ||ans.avast.ru^
@@ -12260,14 +12262,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||axp.yourcentralvalley.com^
 ||axp.yourerie.com^
 ||b.aecf.org^
-||b.escardio.org^
 ||b.fox.com^
 ||b.foxsports.com^
-||b.fxnetworks.com^
 ||b.koodomobile.com^
 ||b.law.com^
 ||b.medtronic.com^
-||b.parade.com^
 ||b.rwjf.org^
 ||b.snow.com^
 ||b.telus.com^
@@ -12312,6 +12311,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||collector.betway.com^
 ||collector.hippodromeonline.com^
 ||contoso-my.sharepoint.com^
+||cookies-adobe.kbc.be^
 ||cs.analytics.lego.com^
 ||csvti.intuit.ca^
 ||csvtq.intuit.co.uk^
@@ -12337,6 +12337,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||data.aem-sites-internal.adobe.com^
 ||data.ajostg.cfs.com.au^
 ||data.ajostg.colonialfirststate.com.au^
+||data.ajotest.cbussuper.com.au^
 ||data.alert.servicenow.com^
 ||data.americas.coca-cola.com^
 ||data.apac.coca-cola.com^
@@ -12346,7 +12347,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||data.au-guest.princess.com^
 ||data.autocasion.com^
 ||data.automaticas.realmadrid.com^
-||data.avid.com^
 ||data.b.information.blau.de^
 ||data.b2bmail.adobe.com^
 ||data.bioplanet.be^
@@ -12359,7 +12359,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||data.canon.club-news.com.hk^
 ||data.cart.metrobyt-mobile.com^
 ||data.carts.t-mobile.com^
-||data.chelseafc.com^
 ||data.client-comms.nedbank.co.za^
 ||data.cliente.clubeextra.com.br^
 ||data.clientemais.paodeacucar.com^
@@ -12367,6 +12366,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||data.club.costacoffee.in^
 ||data.club.costacoffee.pl^
 ||data.collectandgo.be^
+||data.colruyt.be^
 ||data.colruytgroup.com^
 ||data.comms.coca-cola.com^
 ||data.comms.pokerstars.com^
@@ -12410,6 +12410,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||data.dm.casio.com^
 ||data.dm.casio.info^
 ||data.dow.com^
+||data.dreambaby.be^
 ||data.e.adobe.com^
 ||data.e.ringcentral.com^
 ||data.e.visionmondiale.ca^
@@ -12485,6 +12486,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||data.emdev.officedepot.com^
 ||data.emea.coca-cola.com^
 ||data.eml.wegmans.com^
+||data.employercomms.aware.com.au^
 ||data.emx.nespresso.com^
 ||data.emy.nespresso.com^
 ||data.enl.nespresso.com^
@@ -12572,7 +12574,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||data.member.unitedhealthcare.com^
 ||data.message.aircanada.com^
 ||data.mkt.qb.intuit.com^
-||data.mktg.nfl.com^
 ||data.mmail.northeast.aaa.com^
 ||data.msg.wegmans.com^
 ||data.msgs.westpac.com.au^
@@ -12669,6 +12670,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||dc.stenaline.co.uk^
 ||dc.stenaline.de^
 ||dc.stenaline.dk^
+||dc.stenaline.fr^
 ||dc.stenaline.ie^
 ||dc.stenaline.lv^
 ||dc.stenaline.nl^
@@ -12828,11 +12830,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||dii4.zooplus.se^
 ||dm-target.fishersci.com^
 ||dm-target.thermofisher.com^
-||dtmssl.bobcat.com^
 ||dxaop.bcbsla.com^
-||dxop.bcbsla.com^
 ||ecn-analytics.emc.com^
-||ecu.hagerty.com^
 ||edge.afco.com^
 ||edge.bell.ca^
 ||edge.bigbrothercanada.ca^
@@ -12858,6 +12857,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||experience.amp.co.nz^
 ||experience.asb.co.nz^
 ||experience.deceuninck.be^
+||experiences.simplii.com^
 ||firstparty.alloyio.com^
 ||flashplayerfeedback.adobe.com^
 ||forbes.realclearpolitics.com^
@@ -12872,6 +12872,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||fpida.wacoal.co.jp^
 ||fpida.wacoalholdings.jp^
 ||fpida.yue-japan.com^
+||gms.greatschools.org^
 ||go2.ringcentral.com^
 ||hits.guardian.co.uk^
 ||hqmetrics.sony.com^
@@ -12996,19 +12997,18 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||lp.owarnersbdev.journeyusshared.adobe.com^
 ||lptest.email-mobiledx.cjm.adobe.com^
 ||m.delltechnologies.com^
-||m.edweek.org^
 ||m.sm.princess.com^
 ||m.trb.com^
 ||m.univision.com^
 ||maling.dn.no^
 ||matrix.hbo.com^
-||mcdmetric.aaa.com^
 ||mcdmetrics.aaa.com^
 ||mcdmetrics2.aaa.com^
+||mdws.cdcu.com^
 ||mdws.chinookfinancial.com^
 ||mdws.communitycreditunion.ns.ca^
-||mdws.cua.com^
 ||mdws.ekccu.com^
+||mdws.enderbycreditunion.com^
 ||mdws.ldcu.ca^
 ||mdws.leroycu.ca^
 ||mdws.northerncu.com^
@@ -13017,7 +13017,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||med.myandroderm.com^
 ||med.namzaric.com^
 ||med.savellahcp.com^
-||med.vraylar.com^
 ||met.jasperforge.org^
 ||met1.hp.com^
 ||met2.hp.com^
@@ -13036,6 +13035,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metric.ing.es^
 ||metric.ingdirect.es^
 ||metric.jeppesen.com^
+||metric.longhornsteakhouse.com^
 ||metric.mars.com^
 ||metric.morganshotelgroup.com^
 ||metric.napster.com^
@@ -13043,14 +13043,12 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metric.nissan.lt^
 ||metric.nissan.no^
 ||metric.olivegarden.com^
-||metric.optum.com^
 ||metric.rent.com^
 ||metric.samsclub.com^
 ||metric.schooloutfitters.com^
 ||metric.schwab.com^
 ||metric.schwabinstitutional.com^
 ||metric.timewarnercable.com^
-||metric.trulia.com^
 ||metric.tsite.jp^
 ||metric.vodacom.co.za^
 ||metric.vodafone.com.eg^
@@ -13062,17 +13060,14 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics-target.siriusxm.com^
 ||metrics.28degreescard.com.au^
 ||metrics.3838.com^
-||metrics.3m.com^
 ||metrics.aa.com^
 ||metrics.aavacations.com^
-||metrics.abbott.com^
 ||metrics.abbott^
 ||metrics.abbvie.com^
 ||metrics.abercrombie.com^
 ||metrics.accuweather.com^
 ||metrics.acehardware.com^
 ||metrics.activase.com^
-||metrics.adage.com^
 ||metrics.adelaidenow.com.au^
 ||metrics.adobe.nb.com^
 ||metrics.adobe.nbprivatewealth.com^
@@ -13094,7 +13089,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.ancestry.com^
 ||metrics.angi.com^
 ||metrics.angieslist.com^
-||metrics.ansys.com^
 ||metrics.anthem.com^
 ||metrics.apartments.com^
 ||metrics.argenta.be^
@@ -13104,17 +13098,13 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.armstrongceilings.com^
 ||metrics.armstrongflooring.com^
 ||metrics.army.mod.uk^
-||metrics.as.com^
 ||metrics.asos.com^
 ||metrics.assurances-bnc.ca^
 ||metrics.assurancewireless.com^
 ||metrics.astrogaming.com^
 ||metrics.asurion.com^
-||metrics.au.com^
 ||metrics.australiansuper.com^
 ||metrics.avastin-hcp.com^
-||metrics.avnet.com^
-||metrics.axs.com^
 ||metrics.baitoru-id.com^
 ||metrics.baitoru.com^
 ||metrics.baitorupro.com^
@@ -13137,7 +13127,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.blackbaud.com^
 ||metrics.blackrock.com^
 ||metrics.bmc.com^
-||metrics.bmo.com^
 ||metrics.bmwusa.com^
 ||metrics.bodyandsoul.com.au^
 ||metrics.boq.com.au^
@@ -13168,7 +13157,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.carnival.com^
 ||metrics.carters.com^
 ||metrics.cathflo.com^
-||metrics.cb2.com^
 ||metrics.cbc.ca^
 ||metrics.cbc.youtube.mercedes-benz.com^
 ||metrics.cbn.com^
@@ -13177,6 +13165,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.census.gov^
 ||metrics.chapters.indigo.ca^
 ||metrics.chipotle.com^
+||metrics.churchill.com^
 ||metrics.citi.com^
 ||metrics.citibank.com^
 ||metrics.citizensbank.com^
@@ -13204,13 +13193,10 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.couriermail.com.au^
 ||metrics.crateandbarrel.com^
 ||metrics.creditacceptance.com^
-||metrics.crocs.com^
-||metrics.cru.org^
 ||metrics.csmonitor.com^
 ||metrics.cvs.com^
 ||metrics.dailytelegraph.com.au^
 ||metrics.dairyreporter.com^
-||metrics.darty.com^
 ||metrics.delicious.com.au^
 ||metrics.delta.com^
 ||metrics.dertour.de^
@@ -13221,7 +13207,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.dish.co^
 ||metrics.dish.com^
 ||metrics.diy.com^
-||metrics.dockers.com^
 ||metrics.dollargeneral.com^
 ||metrics.dreamvacationweek.com^
 ||metrics.droidsc.rbs.co.uk^
@@ -13253,12 +13238,13 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.egencia.pl^
 ||metrics.egencia.se^
 ||metrics.ehealthinsurance.com^
+||metrics.ehstoday.com^
 ||metrics.einsure.com.au^
 ||metrics.eiu.com^
 ||metrics.el-mundo.net^
-||metrics.elal.com^
 ||metrics.elpais.com^
 ||metrics.elsevier.com^
+||metrics.emdeon.com^
 ||metrics.emicizumabinfo.com^
 ||metrics.emirates.com^
 ||metrics.energyaustralia.com.au^
@@ -13282,7 +13268,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.fcbarcelona.com^
 ||metrics.fedex.com^
 ||metrics.ferguson.com^
-||metrics.fetnet.net^
 ||metrics.fifa.com^
 ||metrics.filemaker.com^
 ||metrics.finn.no^
@@ -13302,12 +13287,10 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.foxbusiness.com^
 ||metrics.foxnews.com^
 ||metrics.foxsports.com.au^
-||metrics.fpl.com^
 ||metrics.fressnapf.at^
 ||metrics.fressnapf.ch^
 ||metrics.fressnapf.de^
 ||metrics.frontier.com^
-||metrics.ftd.com^
 ||metrics.fuzeon.com^
 ||metrics.galicia.ar^
 ||metrics.gap.co.uk^
@@ -13334,10 +13317,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.hatarako.net^
 ||metrics.hbogo.com^
 ||metrics.hbogola.com^
-||metrics.hbr.org^
 ||metrics.health.com^
 ||metrics.healthpartners.com^
-||metrics.helpguide.sony.net^
 ||metrics.helvetia.com^
 ||metrics.her2treatment.com^
 ||metrics.heraldsun.com.au^
@@ -13345,7 +13326,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.herceptinhylecta.com^
 ||metrics.hgtv.com^
 ||metrics.hm.com^
-||metrics.hmhco.com^
 ||metrics.hollisterco.com^
 ||metrics.homeadvisor.com^
 ||metrics.hoseasons.co.uk^
@@ -13356,7 +13336,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.huntingtonsdiseasehcp.com^
 ||metrics.hyundaiusa.com^
 ||metrics.iconfitness.com^
-||metrics.ifc.org^
 ||metrics.ikea.com^
 ||metrics.illinois.gov^
 ||metrics.ing.es^
@@ -13383,7 +13362,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.joefresh.com^
 ||metrics.johnhancock.com^
 ||metrics.judgemathistv.warnerbros.com^
-||metrics.kao.com^
 ||metrics.kawai-juku.ac.jp^
 ||metrics.kennethcole.com^
 ||metrics.keno.com.au^
@@ -13395,7 +13373,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.kipling-usa.com^
 ||metrics.kirklands.com^
 ||metrics.kpmg.com^
-||metrics.kristinehamn.se^
 ||metrics.kumon.com^
 ||metrics.kunilexusofcoloradosprings.com^
 ||metrics.labcorp.com^
@@ -13407,14 +13384,12 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.latitudefinancial.com.au^
 ||metrics.latitudepay.com^
 ||metrics.learning.monster.com^
-||metrics.levi.com^
 ||metrics.lexus.com^
 ||metrics.lifetime.life^
 ||metrics.liverpool.com.mx^
 ||metrics.loblaws.ca^
 ||metrics.londoncoffeefestival.com^
 ||metrics.lowes.com^
-||metrics.lpl.com^
 ||metrics.lucentis.com^
 ||metrics.lululemon.co.jp^
 ||metrics.lululemon.co.kr^
@@ -13431,7 +13406,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.marcus.com^
 ||metrics.marksandspencer.eu^
 ||metrics.marriott.com^
-||metrics.mars.com^
 ||metrics.mastercard.com^
 ||metrics.mastercardbusiness.com^
 ||metrics.mastercardintl.com^
@@ -13454,7 +13428,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.miniusa.com^
 ||metrics.missselfridge.com^
 ||metrics.misumi-ec.com^
-||metrics.moen.com^
 ||metrics.moneta.cz^
 ||metrics.moodys.com^
 ||metrics.morganshotelgroup.com^
@@ -13467,7 +13440,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.myspringfield.com^
 ||metrics.mytributes.com.au^
 ||metrics.myvi.in^
-||metrics.nascar.com^
 ||metrics.nationalconvenienceshow.co.uk^
 ||metrics.nationalgeographic.com^
 ||metrics.nationalrestaurantawards.co.uk^
@@ -13485,7 +13457,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.nfl.com^
 ||metrics.nflextrapoints.com^
 ||metrics.nfm.com^
-||metrics.nfpa.org^
 ||metrics.nhm.ac.uk^
 ||metrics.nhmshop.co.uk^
 ||metrics.nintendo.com^
@@ -13501,7 +13472,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.nutraingredientsasia-awards.com^
 ||metrics.nutropin.com^
 ||metrics.nvidia.com^
-||metrics.nycgo.com^
 ||metrics.o2online.de^
 ||metrics.ocrelizumabinfo.com^
 ||metrics.ocrevus.com^
@@ -13509,7 +13479,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.omya.com^
 ||metrics.oreilly.com^
 ||metrics.pacsun.com^
-||metrics.panasonic.com^
 ||metrics.pandora.com^
 ||metrics.parcelforce.com^
 ||metrics.patientsatheart.com^
@@ -13522,7 +13491,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.perjeta.com^
 ||metrics.petco.com^
 ||metrics.petsmart.com^
-||metrics.pfizer.com^
+||metrics.pgs.com^
 ||metrics.photos.com^
 ||metrics.pinkribbonbottle.com^
 ||metrics.plusrewards.com.au^
@@ -13543,19 +13512,15 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.purinamills.com^
 ||metrics.puritan.com^
 ||metrics.questrade.com^
-||metrics.quill.com^
 ||metrics.quiltingcompany.com^
 ||metrics.radissonhotels.com^
 ||metrics.ralphlauren.com^
 ||metrics.rarediseasesignup.com^
-||metrics.rci.com^
 ||metrics.rcn.com^
 ||metrics.rcsmetrics.it^
 ||metrics.realsimple.com^
 ||metrics.refinitiv.com^
 ||metrics.regions.com^
-||metrics.renfe.com^
-||metrics.rent.com^
 ||metrics.restaurantonline.co.uk^
 ||metrics.retail-week.com^
 ||metrics.rethinksma.com^
@@ -13624,7 +13589,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.supercoach.com.au^
 ||metrics.svd.se^
 ||metrics.synopsys.com^
-||metrics.sysco.com^
 ||metrics.t-mobile.com^
 ||metrics.tagesspiegel.de^
 ||metrics.takami-labo.com^
@@ -13636,7 +13600,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.tbs.com^
 ||metrics.tcm.com^
 ||metrics.td.com^
-||metrics.te.com^
 ||metrics.teampages.com^
 ||metrics.teamviewer.cn^
 ||metrics.teamviewer.com^
@@ -13666,14 +13629,12 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.timberland.de^
 ||metrics.timberland.es^
 ||metrics.timberland.it^
-||metrics.time.com^
 ||metrics.timewarnercable.com^
 ||metrics.tips.com.au^
 ||metrics.tlc.com^
 ||metrics.tmz.com^
 ||metrics.tnkase.com^
 ||metrics.tntdrama.com^
-||metrics.tommy.com^
 ||metrics.tomsofmaine.com^
 ||metrics.toofab.com^
 ||metrics.top50boutiquehotels.com^
@@ -13697,7 +13658,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.tv2.dk^
 ||metrics.tyrashow.warnerbros.com^
 ||metrics.tysonfoodservice.com^
-||metrics.ubi.com^
 ||metrics.uhc.com^
 ||metrics.ukfoodanddrinkshows.co.uk^
 ||metrics.ulsterbank.com^
@@ -13710,10 +13670,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.venclextahcp.com^
 ||metrics.verizon.com^
 ||metrics.vero.co.nz^
-||metrics.viasat.com^
 ||metrics.virginaustralia.com^
 ||metrics.virginmedia.com^
-||metrics.vitas.com^
 ||metrics.vodafone.co.uk^
 ||metrics.vodafone.com.eg^
 ||metrics.vodafone.hu^
@@ -13721,7 +13679,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.vogue.com.au^
 ||metrics.volusion.com^
 ||metrics.vonage.com^
-||metrics.vw.com^
 ||metrics.vwfs.com.br^
 ||metrics.vwfs.com^
 ||metrics.vwfs.cz^
@@ -13738,7 +13695,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.walmart.com^
 ||metrics.washingtonpost.com^
 ||metrics.watch.nba.com^
-||metrics.wdc.com^
 ||metrics.weeklytimesnow.com.au^
 ||metrics.westernunion.com^
 ||metrics.westmarine.com^
@@ -13764,7 +13720,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metrics.xolairhcp.com^
 ||metrics.yellowbook.com^
 ||metrics.yellowpages.com^
-||metrics.zacks.com^
 ||metrics1.citi.com^
 ||metrics1.citibank.com^
 ||metrics1.citibankonline.com^
@@ -13776,7 +13731,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||metricssecure.luna.com^
 ||metricssecure.nmfn.com^
 ||metricssecure.northwesternmutual.com^
-||metrix.avon.uk.com^
 ||metrix.publix.com^
 ||metrix.youravon.com^
 ||mktg.aa.f5.com^
@@ -13787,7 +13741,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||mtx.lastminute.com.au^
 ||my.iheart.com^
 ||myhome.usg.com^
-||n.earthlink.net^
 ||n.toyotafinancial.com^
 ||nats.xing.com^
 ||natsp.xing.com^
@@ -13800,7 +13753,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||nossl.aafpfoundation.org^
 ||nossl.basco.com^
 ||notice-tmo.notice.assurancewireless.com^
-||nsc.natwest.com^
 ||nsc.natwestgroup.com^
 ||nsc.natwestgroupremembers.com^
 ||nsc.natwestinternational.com^
@@ -13812,7 +13764,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||nsmetrics.dailytelegraph.com.au^
 ||nsmetrics.geelongadvertiser.com.au^
 ||nsmetrics.heraldsun.com.au^
-||nsmetrics.levi.com^
 ||nsmetrics.ni.com^
 ||nsmetrics.theaustralian.com.au^
 ||nsmetrics.themercury.com.au^
@@ -13827,7 +13778,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||o.webmd.com^
 ||o.xbox.com^
 ||o8.hyatt.com^
-||ocs.hagerty.com^
 ||odc.1und1.de^
 ||oimg.nbcsports.com^
 ||oimg.nbcuni.com^
@@ -13859,7 +13809,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||ometrics.wb.com^
 ||omn.americanexpress.com^
 ||omn.crackle.com^
-||omn.hasbro.com^
 ||omn.rockwool.com^
 ||omn.sonypictures.com^
 ||omn2.hasbro.com^
@@ -13906,7 +13855,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||omniture.scotiabank.com^
 ||omniture.stuff.co.nz^
 ||omniture.theglobeandmail.com^
-||omniture.waff.com^
 ||omniture.wal-mart.com^
 ||omniture.walmart.ca^
 ||omniture.yell.com^
@@ -13920,7 +13868,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||oms.avira.com^
 ||oms.barrons.com^
 ||oms.ccleaner.com^
-||oms.chatelaine.com^
 ||oms.chatrwireless.com^
 ||oms.citynews.ca^
 ||oms.dowjones.com^
@@ -13951,7 +13898,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||omtrdc.jobstreet.com.ph^
 ||omtrdc.jobstreet.com.sg^
 ||omtrdc.jobstreet.com^
-||opt.delta.com^
 ||optimisation.co-oplegalservices.co.uk^
 ||optimisation.coop.co.uk^
 ||optimisation.data.lloydsbankinggroup.com^
@@ -13974,7 +13920,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||otracks.workday.com^
 ||ou.shutterfly.com^
 ||outrigger-a.outrigger.com^
-||owa.carhartt.com^
 ||owss.ihs.com^
 ||p1.danskebank.dk^
 ||p2.danskebank.co.uk^
@@ -13985,6 +13930,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||page.email.key.com^
 ||pages.email.princess.com^
 ||pages.guest.princess.com^
+||pages.info.ficohsa.com.pa^
 ||pages.newsletter.avianca.com^
 ||pbstats.jpmorgan.com^
 ||pc.personalcreations.com^
@@ -14005,12 +13951,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||purpose.maxizoo.fr^
 ||purpose.maxizoo.ie^
 ||purpose.maxizoo.pl^
-||re.stjude.org^
 ||repdata.app.com^
+||repdata.coloradoan.com^
 ||repdata.northjersey.com^
 ||repdata.usatoday.com^
 ||repdata.wcsh6.com^
-||repdata.ydr.com^
 ||repdata.yorkdispatch.com^
 ||rpt.kidsfootlocker.com^
 ||s-adobe.wacoal.jp^
@@ -14062,7 +14007,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||s.waterloochronicle.ca^
 ||s.wellandtribune.ca^
 ||s.yorkregion.com^
-||s02.bestsecret.com^
 ||s1.subaru.com^
 ||sa.adidas.ae^
 ||sa.adidas.be^
@@ -14100,10 +14044,10 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sa.discovery.com^
 ||sa.discoveryplus.com^
 ||sa.discoveryplus.in^
-||sa.diynetwork.com^
 ||sa.dyson.no^
 ||sa.eurosport.co.uk^
 ||sa.eurosport.com^
+||sa.fchp.org^
 ||sa.foodnetwork.com^
 ||sa.hgtv.com^
 ||sa.investigationdiscovery.com^
@@ -14170,7 +14114,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||saa.irvinecompanyapartments.com^
 ||saa.last.fm^
 ||saa.maxpreps.com^
-||saa.metacritic.com^
 ||saa.paramountplus.com^
 ||saa.paramountpressexpress.com^
 ||saa.pluto.tv^
@@ -14279,7 +14222,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sadobemetrics.la-z-boy.com^
 ||saec-metrics.base.be^
 ||saec-metrics.telenet.be^
-||sal.milanoo.com^
 ||samc.swisscanto.com^
 ||samc.zkb.ch^
 ||samc.zuerilaufcup.ch^
@@ -14347,6 +14289,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sanalytics.makro.pt^
 ||sanalytics.metro.co.in^
 ||sanalytics.metro.de^
+||sanalytics.metro.it^
 ||sanalytics.mondotv.jp^
 ||sanalytics.mopo.de^
 ||sanalytics.nba.com^
@@ -14360,7 +14303,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sanalytics.radiokoeln.de^
 ||sanalytics.radioleverkusen.de^
 ||sanalytics.radiorur.de^
-||sanalytics.rbs.com^
 ||sanalytics.rundschau-online.de^
 ||sanalytics.skinny.co.nz^
 ||sanalytics.southpointcasino.com^
@@ -14438,7 +14380,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sc.paramount.com^
 ||sc.rbs.co.uk^
 ||sc.rbs.com^
-||sc.rhapsody.com^
 ||sc.supertv.it^
 ||sc.ulsterbank.co.uk^
 ||sc.ulsterbank.ie^
@@ -14539,6 +14480,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||securedata.colruytgroupacademy.be^
 ||securedata.cru.be^
 ||securedata.dats24.be^
+||securedata.dreambaby.be^
 ||securedata.dreamland.be^
 ||securedata.mijnspar.be^
 ||securedata.monspar.be^
@@ -14582,7 +14524,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||serviceo.xfinity.com^
 ||serviceos.comcast.net^
 ||serviceos.xfinity.com^
-||sfirst.penfed.org^
 ||sfirstparty.here.com^
 ||sgw-analytics.panasonic.com^
 ||shqmetrics.sony.com^
@@ -14604,7 +14545,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sit-metrics.nab.com.au^
 ||sit-smetrics.nab.com.au^
 ||site.emarketer.com^
-||site.waitrose.com^
 ||sitecat.eset.com^
 ||sitecat.troweprice.com^
 ||sitecatalyst.smartsource.com^
@@ -14723,6 +14663,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.activecommunities.com^
 ||smetrics.activenetwork.com^
 ||smetrics.adage.com^
+||smetrics.adiglobal.us^
 ||smetrics.adnradio.cl^
 ||smetrics.adt.com^
 ||smetrics.advancedmd.com^
@@ -14799,6 +14740,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.asgrow.com.mx^
 ||smetrics.asics.com^
 ||smetrics.assurancewireless.com^
+||smetrics.asteronlife.com.au^
 ||smetrics.atlantic.caa.ca^
 ||smetrics.atlanticsuperstore.ca^
 ||smetrics.atomic.com^
@@ -14874,6 +14816,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.bbvanet.com.co^
 ||smetrics.bbvanet.com.mx^
 ||smetrics.bbvanetcash.pe^
+||smetrics.bbvaopenmind.com^
 ||smetrics.bbvaresearch.com^
 ||smetrics.bbvaseguros.mx^
 ||smetrics.bcbsm.com^
@@ -14955,6 +14898,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.business.comcast.com^
 ||smetrics.buyagift.co.uk^
 ||smetrics.buyersedge.com.au^
+||smetrics.bzees.com^
 ||smetrics.cadenadial.com^
 ||smetrics.cadenaser.com^
 ||smetrics.caesars.com^
@@ -15047,7 +14991,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.cnb.com^
 ||smetrics.cnn.com^
 ||smetrics.cnr.com^
-||smetrics.coach.com^
 ||smetrics.coca-cola.com^
 ||smetrics.coca-colaentuhogar.com^
 ||smetrics.coke2home.com^
@@ -15100,6 +15043,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.crainscleveland.com^
 ||smetrics.crainsdetroit.com^
 ||smetrics.crainsnewyork.com^
+||smetrics.creditscore.com^
 ||smetrics.crocs.com^
 ||smetrics.croma.com^
 ||smetrics.cru.org^
@@ -15110,6 +15054,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.csu.edu.au^
 ||smetrics.ctm.uhc.com^
 ||smetrics.ctshirts.com^
+||smetrics.ctv.ca^
 ||smetrics.cultura.com^
 ||smetrics.cupraofficial.com^
 ||smetrics.cupraofficial.de^
@@ -15122,6 +15067,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.daiwa-grp.jp^
 ||smetrics.daiwa.jp^
 ||smetrics.daiwatv.jp^
+||smetrics.dallasmidwest.com^
 ||smetrics.dandh.com^
 ||smetrics.darty.com^
 ||smetrics.dashandstars.com^
@@ -15239,6 +15185,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.extranetperu.grupobbva.pe^
 ||smetrics.ey.com^
 ||smetrics.faceipf.com^
+||smetrics.familiaynutricion.com.co^
 ||smetrics.famousfootwear.ca^
 ||smetrics.famousfootwear.com^
 ||smetrics.fancl.co.jp^
@@ -15292,6 +15239,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.fnacpro.com^
 ||smetrics.folksam.se^
 ||smetrics.folksamlopension.se^
+||smetrics.fondation.pwc.fr^
 ||smetrics.ford.ca^
 ||smetrics.ford.com^
 ||smetrics.fortinos.ca^
@@ -15430,19 +15378,18 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.hpe.com^
 ||smetrics.hrblock.com^
 ||smetrics.hsamuel.co.uk^
-||smetrics.htc.com^
 ||smetrics.hubbl.com.au^
 ||smetrics.huffingtonpost.es^
 ||smetrics.humana.com^
 ||smetrics.huntington.com^
 ||smetrics.huntingtonsdiseasehcp.com^
+||smetrics.hydraulicspneumatics.com^
 ||smetrics.hypedc.com^
 ||smetrics.hyundaiusa.com^
 ||smetrics.i-law.com^
 ||smetrics.i22.nadro.mx^
 ||smetrics.ibercaja.es^
 ||smetrics.ibfd.org^
-||smetrics.ice.gov^
 ||smetrics.icicibank.com^
 ||smetrics.iconfitness.com^
 ||smetrics.icorner.ch^
@@ -15456,6 +15403,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.illumina.com^
 ||smetrics.ilovematlab.cn^
 ||smetrics.ilyouthcare.com^
+||smetrics.immunooncology.be^
 ||smetrics.infinitiusa.com^
 ||smetrics.ingdirect.it^
 ||smetrics.insight.com^
@@ -15471,6 +15419,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.interestfree.com.au^
 ||smetrics.intermountainhealthcare.org^
 ||smetrics.internetbanka.cz^
+||smetrics.intervalresortsupport.com^
 ||smetrics.intervalworld.com^
 ||smetrics.intralinks.com^
 ||smetrics.iowatotalcare.com^
@@ -15488,6 +15437,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.jcrew.com^
 ||smetrics.jergens.com^
 ||smetrics.jetblue.com^
+||smetrics.jeugdbibliotheek.nl^
 ||smetrics.jewson.co.uk^
 ||smetrics.jimwilsonchevrolet.com^
 ||smetrics.jjill.com^
@@ -15526,6 +15476,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.kelownachev.com^
 ||smetrics.kenwood.com^
 ||smetrics.kerry.com^
+||smetrics.keysight.co.kr^
 ||smetrics.keysight.com^
 ||smetrics.kioxia-holdings.com^
 ||smetrics.kioxia-iwate.co.jp^
@@ -15535,15 +15486,14 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.kmshair.com^
 ||smetrics.kone.at^
 ||smetrics.kone.cn^
+||smetrics.kone.co.il^
 ||smetrics.kone.com.cy^
 ||smetrics.kone.com^
 ||smetrics.kone.fr^
 ||smetrics.kone.in^
 ||smetrics.kone.sk^
-||smetrics.kone.us^
 ||smetrics.kone.vn^
 ||smetrics.kpmg.com^
-||smetrics.kpmg.us^
 ||smetrics.labaie.com^
 ||smetrics.lacounty.gov^
 ||smetrics.ladbrokes.be^
@@ -15668,6 +15618,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.marketing.lighting.philips.hu^
 ||smetrics.marketing.lighting.philips.it^
 ||smetrics.marketing.lighting.philips.lt^
+||smetrics.marketing.lighting.philips.lv^
 ||smetrics.marketing.lighting.philips.nl^
 ||smetrics.marketing.lighting.philips.pl^
 ||smetrics.marketing.lighting.philips.pt^
@@ -15797,6 +15748,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.napaprolink.com^
 ||smetrics.nascar.com^
 ||smetrics.nationalgeneral.com^
+||smetrics.nationalgrid.com^
 ||smetrics.nationalhogfarmer.com^
 ||smetrics.nationaltrust.org.uk^
 ||smetrics.nationwide.co.uk^
@@ -15847,7 +15799,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.oakleysi.com^
 ||smetrics.obirin.ac.jp^
 ||smetrics.oceaniacruises.com^
-||smetrics.oclc.org^
 ||smetrics.ocrevus.com^
 ||smetrics.oerproject.com^
 ||smetrics.officeworks.com.au^
@@ -15880,6 +15831,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.packersproshop.com^
 ||smetrics.pacsun.com^
 ||smetrics.pahealthwellness.com^
+||smetrics.palopmed.com^
 ||smetrics.panasonic.com^
 ||smetrics.panasonic.jp^
 ||smetrics.panasonic.net^
@@ -15939,7 +15891,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.plymouthrock.com^
 ||smetrics.pmis.abbott.com^
 ||smetrics.podiumpodcast.com^
-||smetrics.pods.com^
 ||smetrics.politico.com^
 ||smetrics.politico.eu^
 ||smetrics.politicopro.com^
@@ -15950,7 +15901,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.potterybarnkids.com^
 ||smetrics.power97.com^
 ||smetrics.powerelectronics.com^
-||smetrics.prada.com^
 ||smetrics.prado.com.sv^
 ||smetrics.prd.base.be^
 ||smetrics.prd.telenet.be^
@@ -15980,7 +15930,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.purinamills.com^
 ||smetrics.puritan.com^
 ||smetrics.purolatornow.com^
-||smetrics.pvh.com^
 ||smetrics.pwc.at^
 ||smetrics.pwc.be^
 ||smetrics.pwc.ch^
@@ -16175,7 +16124,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.schindler.ma^
 ||smetrics.schindler.mx^
 ||smetrics.schindler.my^
-||smetrics.schindler.nl^
 ||smetrics.schindler.pe^
 ||smetrics.schindler.pl^
 ||smetrics.schindler.pt^
@@ -16225,7 +16173,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.shihangjituan.org^
 ||smetrics.shionogi.co.jp^
 ||smetrics.shionogi.tv^
-||smetrics.sho.com^
 ||smetrics.shopjapan.co.jp^
 ||smetrics.shopmyexchange.com^
 ||smetrics.shoppersdrugmart.ca^
@@ -16318,7 +16265,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.srpnet.com^
 ||smetrics.ssfcu.org^
 ||smetrics.ssga.com^
-||smetrics.standardandpoors.com^
 ||smetrics.stanfordchildrens.org^
 ||smetrics.stanfordhealthcare.org^
 ||smetrics.staples.com^
@@ -16378,6 +16324,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.tecentriq-hcp.com^
 ||smetrics.tecentriq.com^
 ||smetrics.techdata.com^
+||smetrics.tecoloco.com^
 ||smetrics.teeoff.com^
 ||smetrics.telecel.com.gh^
 ||smetrics.telegraph.co.uk^
@@ -16397,6 +16344,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.thefa.com^
 ||smetrics.thelawyer.com^
 ||smetrics.thespacecinema.it^
+||smetrics.thespecialeventshow.com^
 ||smetrics.thetruth.com^
 ||smetrics.thewhitecompany.com^
 ||smetrics.thewolf.ca^
@@ -16471,7 +16419,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.uhc.com^
 ||smetrics.undercovertourist.com^
 ||smetrics.unipolsai.it^
-||smetrics.unitymediabusiness.de^
 ||smetrics.upc.ch^
 ||smetrics.ups.com^
 ||smetrics.us.playstation.com^
@@ -16594,6 +16541,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.wimbledon.com^
 ||smetrics.winc.com.au^
 ||smetrics.winfieldunited.com^
+||smetrics.wireimage.com^
 ||smetrics.wirmagazin.de^
 ||smetrics.wixfilters.com^
 ||smetrics.wm.com^
@@ -16619,7 +16567,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||smetrics.wu.com^
 ||smetrics.www.vwfs.de^
 ||smetrics.wyndhamhotels.com^
-||smetrics.xe.com^
 ||smetrics.xofluza.com^
 ||smetrics.xolairhcp.com^
 ||smetrics.y108.ca^
@@ -16659,7 +16606,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sms.em.officedepot.com^
 ||sms.email-disney.cjm.adobe.com^
 ||sms.email-mobiledx.cjm.adobe.com^
-||sms.info.smart.com^
 ||sms.mcafee.com^
 ||sms.nespresso.com^
 ||sms.notice.assurancewireless.com^
@@ -16692,7 +16638,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||so.sunrise.ch^
 ||so.swisscom.ch^
 ||so8.hyatt.com^
-||socs.hagerty.com^
 ||som.abritel.fr^
 ||som.athenahealth.com^
 ||som.cbsi.com^
@@ -16728,7 +16673,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||somni.creditonebank.com^
 ||somni.csc.com^
 ||somni.deere.com^
-||somni.dispatch.com^
 ||somni.dsw.com^
 ||somni.genworth.com^
 ||somni.getscarlet.com^
@@ -16737,6 +16681,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||somni.huk.de^
 ||somni.huk24.de^
 ||somni.lightstream.com^
+||somni.mapac.thermofisher.com^
 ||somni.moneytips.com^
 ||somni.myrocket.com^
 ||somni.myspendwell.com^
@@ -16779,6 +16724,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||somnistats.jetblue.com^
 ||somnit.blinkfitness.com^
 ||somnit.equinox.com^
+||somniture.chip.de^
+||somniture.compactappliance.com^
 ||somniture.faucetdirect.com^
 ||somniture.lightingdirect.com^
 ||somniture.scotiabank.com^
@@ -16799,7 +16746,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||spscas.hitachi-solutions.co.jp^
 ||srepdata.app.com^
 ||srepdata.caller.com^
-||srepdata.freep.com^
 ||srepdata.guampdn.com^
 ||srepdata.kens5.com^
 ||srepdata.kgw.com^
@@ -16809,7 +16755,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||srepdata.news-leader.com^
 ||srepdata.newsleader.com^
 ||srepdata.publicopiniononline.com^
-||srepdata.rgj.com^
 ||srepdata.usatoday.com^
 ||srepdata.ydr.com^
 ||srepdata.yorkdispatch.com^
@@ -16948,7 +16893,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||ssdc.bawag.com^
 ||ssite.johnlewis.com^
 ||ssite.johnlewisfinance.com^
-||ssite.waitrose.com^
 ||ssitecat.eset.com^
 ||ssitectlyst.saksfifthavenue.com^
 ||ssl-metrics.tim.it^
@@ -16963,7 +16907,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||ssl.o.globalacademycme.com^
 ||ssl.o.jim.fr^
 ||ssl.o.mdedge.com^
-||ssl.o.medhelp.org^
 ||ssl.o.medicinenet.com^
 ||ssl.o.medscape.co.uk^
 ||ssl.o.medscape.com^
@@ -16996,7 +16939,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sslstats.ssl.postescanada-canadapost.ca^
 ||ssmr.nuro.jp^
 ||ssmr.so-net.ne.jp^
-||sstat.gilt.com^
 ||sstat.ncl.com^
 ||sstat.outrigger.com^
 ||sstatistikk.telenor.no^
@@ -17016,10 +16958,12 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sstats.bnpparibasfortis.be^
 ||sstats.bookhostels.com^
 ||sstats.bridgetrusttitle.com^
+||sstats.buycostumes.com^
 ||sstats.cafo.com^
 ||sstats.cartoonnetwork.com^
 ||sstats.celcom.com.my^
 ||sstats.condenast.com^
+||sstats.cookmedical.com^
 ||sstats.coop.dk^
 ||sstats.cotswoldoutdoor.com^
 ||sstats.deloitte.com^
@@ -17054,8 +16998,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sstats.glamour.com^
 ||sstats.golfdigest.com^
 ||sstats.grandbridge.com^
+||sstats.hannaandersson.com^
 ||sstats.harlequin.com^
-||sstats.harrods.com^
 ||sstats.hellobank.be^
 ||sstats.hostplus.com.au^
 ||sstats.investors.com^
@@ -17117,13 +17061,13 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sstats.truistleadershipinstitute.com^
 ||sstats.truistsecurities.com^
 ||sstats.uascrubs.com^
+||sstats.vattenfall.nl^
 ||sstats.vattenfall.se^
 ||sstats.vizergy.com^
 ||sstats.vogue.com^
 ||sstats.webresint.com^
 ||sstats.wired.com^
 ||sstats.www.o2.cz^
-||sstats2.allure.com^
 ||sstats2.golfdigest.com^
 ||sstats2.gq.com^
 ||sstatstest.adobe.com^
@@ -17135,7 +17079,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||st.fahrkartenshop2-bahn.de^
 ||st.iceportal.de^
 ||st.img-bahn.de^
-||st.mashable.com^
 ||st.mazdausa.com^
 ||st.newyorklife.com^
 ||st.newyorklifeinvestments.com^
@@ -17162,6 +17105,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||starget.mathworks.com^
 ||starget.morganstanley.com^
 ||starget.nabtrade.com.au^
+||starget.orlandofuntickets.com^
 ||starget.panerabread.com^
 ||starget.plumbenefits.com^
 ||starget.ticketsatwork.com^
@@ -17247,7 +17191,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||stats.telenor.se^
 ||stats.tou.tv^
 ||stats.truist.com^
-||stats.vattenfall.nl^
 ||stats.vattenfall.se^
 ||stats.voyages-sncf.com^
 ||stats.vulture.com^
@@ -17279,7 +17222,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||stbg.standardlesothobank.co.ls^
 ||std.o.globalacademycme.com^
 ||std.o.medscape.com^
-||std.o.rxlist.com^
 ||stel.telegraaf.nl^
 ||stereos2s.crutchfield.ca^
 ||stereos2s.crutchfield.com^
@@ -17297,7 +17239,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||stnt.sky.de^
 ||str2-bbyca-track.bestbuy.com^
 ||str2-fsca-track.bestbuy.com^
-||strack.aetna.com^
 ||strack.allianz.at^
 ||strack.allianz.ch^
 ||strack.bestbuy.ca^
@@ -17478,7 +17419,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||t.biooncology.com^
 ||t.cathflo.com^
 ||t.cellcept.com^
-||t.emusic.com^
 ||t.erivedge.com^
 ||t.fuzeon.com^
 ||t.gazyva.com^
@@ -17489,7 +17429,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||t.lucentis.com^
 ||t.lucentisdirect.com^
 ||t.mazdausa.com^
-||t.nordea.com^
 ||t.nordea.dk^
 ||t.nordea.fi^
 ||t.nordea.no^
@@ -17505,7 +17444,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||t.valcyte.com^
 ||t.xolairhcp.com^
 ||t4e.sainsburys.co.uk^
-||tags.esri.com^
 ||tags.esri.rw^
 ||tags.igeo.com.bo^
 ||target-omtrdc.deka.de^
@@ -17677,7 +17615,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||target.ultramarfleet.ca^
 ||target.veeam.com^
 ||target.volkswagenfinancialservices.nl^
-||target.vudu.com^
 ||target.vwfs.co.uk^
 ||target.vwfs.com^
 ||target.vwfs.cz^
@@ -17728,9 +17665,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||tracking.cspire.com^
 ||tracking.lg.com^
 ||tracking.m.mercedes-benz.com.cn^
+||tracking.m.mercedes-benz.com.sg^
 ||tracking.m.mercedes-benz.ru^
 ||tracking.mb.mercedes-benz.com^
 ||tracking.redbutton.de^
+||tracking.rogers.com^
 ||tracking.t.mercedes-benz.com.cn^
 ||tracking.techcenter.mercedes-benz.com^
 ||tracking.trutv.com^
@@ -17765,7 +17704,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||wa.and.co.uk^
 ||wa.bol.com^
 ||wa.devolksbank.nl^
-||wa.epson.com^
 ||wa.gifts.com^
 ||wa.nxp.com^
 ||wa.personalcreations.com^
@@ -17786,7 +17724,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||web.ajostg.colonialfirststate.com.au^
 ||web.campaign.cfs.com.au^
 ||web.campaigns.colonialfirststate.com.au^
-||web.ulta.com^
 ||webanalytics.astrogaming.com^
 ||webanalytics.logicool.co.jp^
 ||webanalytics.logitech.com.cn^
@@ -17800,7 +17737,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||webstats.americanbar.org^
 ||webstats.cbre.com^
 ||webstats.channel4.com^
-||webstats.imf.org^
+||webstats.kronos.com^
 ||webstats.vodafone.com^
 ||webtarget.astrogaming.com^
 ||webtarget.logicool.co.jp^
@@ -17811,10 +17748,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||webtraffic.executiveboard.com^
 ||worldmtcs.nhk.jp^
 ||ww0s.airtours.de^
-||ww0s.tui.com^
 ||ww8.kohls.com^
 ||ww9.kohls.com^
-||wwu.jjill.com^
 ||wwv.jjill.com^
 ||www-171.aig.com^
 ||www-172.aig.com^
@@ -17884,6 +17819,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||acton.trefis.com^
 ||actonhrm.mercuryhealthcare.com^
 ||adm.adminstrumentengineering.com.au^
+||administrator.pnclassaction.com^
 ||admissions.easterncollege.ca^
 ||admissions.trios.com^
 ||advisers.kingstonsmith.co.uk^
@@ -17893,8 +17829,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||allinsurance.allinsure.ca^
 ||ao-marketing.essendant.com^
 ||ao-mkt.tableausoftware.com^
-||aom.smartbrief.com^
-||aon.smartbrief.com^
 ||aooptout.zoominformation.com^
 ||apply.maxlend.com^
 ||asc.asc-net.com^
@@ -17937,11 +17871,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||communications.ypo.org^
 ||community.actonline.org^
 ||community.axiscapital.com^
+||compliance.govdocs.com^
 ||complianceupdates.aem.org^
 ||connect.businessldn.co.uk^
 ||connect.chiropractic.ac.nz^
 ||connect.ciena.com^
-||connect.dcblox.com^
 ||connect.dexterchaney.com^
 ||connect.digi.com^
 ||connect.frontier.com^
@@ -17976,7 +17910,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||corporatecommunications.bvifsc.vg^
 ||crm.toyotago.com.ec^
 ||customerrelations.theinstitutes.org^
-||cxm.ingeniux.com^
+||dav.davrontech.com^
 ||de.bca-news.com^
 ||dealerrelations.cargurus.com^
 ||devotionalclicks.amazingfacts.org^
@@ -18006,7 +17940,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||engage.td.org^
 ||engage.tines.com^
 ||engage.us.victorinsurance.com^
-||enrolldi.glic.com^
 ||enterpriseimaging.agfahealthcare.com^
 ||epicgolive.rainresources.com^
 ||equity.e2g.com^
@@ -18016,7 +17949,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||experience.rochesterregional.org^
 ||experts.cutter.com^
 ||explore.coursefinders.com^
-||expo.nada.org^
 ||fastenermkt.averydennison.com^
 ||fi.on-channel.com^
 ||fiber.zayo.com^
@@ -18031,15 +17963,12 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||franchising.mcdonalds.ca^
 ||franchising.pizzapizza.ca^
 ||fundraising.centuryresources.com^
-||get.nuapay.com^
 ||globalcommunications.sc.com^
 ||go.acelisconnectedhealth.com^
 ||go.bciburke.com^
-||go.bitnami.com^
 ||go.brunswickgroup.com^
 ||go.carlisleft.com^
 ||go.delve.com^
-||go.eapps.com^
 ||go.foremostmedia.com^
 ||go.gpcom.com^
 ||go.mitchell1.com^
@@ -18056,8 +17985,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||go.tdyne.com^
 ||go.unitusccu.com^
 ||go.uscad.com^
+||go.wireco.com^
 ||go.wtcmachinery.com^
-||go2.altaro.com^
 ||hello.highlandsolutions.com^
 ||hi.bigduck.com^
 ||hrm.healthgrades.com^
@@ -18076,6 +18005,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.aiabrg.aleragroup.com^
 ||info.americanroller.com^
 ||info.apbspeakers.com^
+||info.applied.com^
 ||info.ardentsolutionsllc.aleragroup.com^
 ||info.ascassociation.org^
 ||info.aspcapro.org^
@@ -18088,18 +18018,15 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.beaumont.org^
 ||info.benico.aleragroup.com^
 ||info.biafs.aleragroup.com^
-||info.blazecu.com^
 ||info.briefing.com^
 ||info.brilliantfs.com^
 ||info.bris.bdo.com.au^
-||info.cafonline.org^
 ||info.calnexsol.com^
 ||info.canterburyconsulting.com^
 ||info.capsresearch.org^
 ||info.ccbjournal.com^
 ||info.charityvillage.com^
 ||info.chat-desk.com^
-||info.clariant.com^
 ||info.cleanharbors.com^
 ||info.constellationbehavioralhealth.com^
 ||info.cpihr.aleragroup.com^
@@ -18128,7 +18055,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.frenchgerleman.com^
 ||info.furykeywest.com^
 ||info.gcgfinancial.aleragroup.com^
-||info.gkg.net^
 ||info.gluware.com^
 ||info.goldmine.com^
 ||info.gravie.com^
@@ -18202,7 +18128,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.ngfcu.us^
 ||info.northeast.aleragroup.com^
 ||info.nvtc.org^
-||info.ochsner.org^
 ||info.ortecfinance.com^
 ||info.osufoundation.org^
 ||info.parivedasolutions.com^
@@ -18211,6 +18136,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.phsmobile.com^
 ||info.pittsburgh.aleragroup.com^
 ||info.pmg360research.com^
+||info.pmhsi.com^
 ||info.prep101.com^
 ||info.prosperafinancial.com^
 ||info.rates.ca^
@@ -18219,12 +18145,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.recoverypoint.com^
 ||info.relphbenefit.aleragroup.com^
 ||info.relphbenefitadvisors.aleragroup.com^
-||info.rescignos.com^
 ||info.sagewater.com^
-||info.savesfbay.org^
 ||info.scoopinsurance.ca^
 ||info.scriptel.com^
 ||info.secotools.com^
+||info.sherriffhealthcaresearch.com^
 ||info.shirazi.aleragroup.com^
 ||info.siglentna.com^
 ||info.skystem.com^
@@ -18240,6 +18165,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.theaba.org^
 ||info.thecentennial.aleragroup.com^
 ||info.themyersbriggs.com^
+||info.thepgaofamerica.com^
 ||info.thomsonlinear.com^
 ||info.tmlt.org^
 ||info.touchtown.us^
@@ -18252,7 +18178,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.tyfone.com^
 ||info.uila.com^
 ||info.veoci.com^
-||info.virtela.net^
 ||info.virtusbenefits.aleragroup.com^
 ||info.visitorlando.com^
 ||info.washingtoninstitute.org^
@@ -18260,7 +18185,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.zelmanassociates.com^
 ||info.zoominfotechnologies.com^
 ||info.zuidema.nl^
-||info01.on24.com^
 ||infontx.readingpartners.org^
 ||infonyc.readingpartners.org^
 ||information.cleanservices.co.uk^
@@ -18279,6 +18203,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||insights.jabian.com^
 ||insights.journey.world^
 ||insurance.caainsurancecompany.com^
+||int.deltafaucet.com^
 ||internalcomms.hubinternational.com^
 ||jeedmact.sc.com^
 ||join.opencare.com^
@@ -18316,7 +18241,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.a1cu.org^
 ||marketing.a2btracking.com^
 ||marketing.aaaflag.com^
-||marketing.aad.org^
 ||marketing.aamcompany.com^
 ||marketing.acadian-asset.com^
 ||marketing.accuride.com^
@@ -18345,6 +18269,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.asteracu.com^
 ||marketing.astm.org^
 ||marketing.aten.com^
+||marketing.attivoconsulting.com^
 ||marketing.attocube.com^
 ||marketing.avantage.nl^
 ||marketing.ayesa.com^
@@ -18371,6 +18296,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.caldwell.com^
 ||marketing.caldwellpartners.com^
 ||marketing.callahan.agency^
+||marketing.campusadv.com^
 ||marketing.candorcircuitboards.com^
 ||marketing.careservicesllc.com^
 ||marketing.careworks.com^
@@ -18451,7 +18377,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.exploreedmonton.com^
 ||marketing.explorenorthmyrtlebeach.com^
 ||marketing.explorestlouis.com^
-||marketing.external.xerox.com^
 ||marketing.extremenetworks.com^
 ||marketing.ezicarrental.co.nz^
 ||marketing.fedsched.com^
@@ -18515,6 +18440,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.jtsa.edu^
 ||marketing.keylane.com^
 ||marketing.kingsiii.com^
+||marketing.kisales.com^
 ||marketing.knoxville.org^
 ||marketing.konecranes.com^
 ||marketing.kpfilms.com^
@@ -18535,6 +18461,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.mainstream-tech.com^
 ||marketing.mapleleafpromotions.com^
 ||marketing.martorusa.com^
+||marketing.marusyngro.com^
 ||marketing.mba.hkust.edu.hk^
 ||marketing.medata.com^
 ||marketing.medical.averydennison.com^
@@ -18593,6 +18520,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.realstorygroup.com^
 ||marketing.recarroll.com^
 ||marketing.redlion.net^
+||marketing.rfl.uk.com^
 ||marketing.riverfrontig.com^
 ||marketing.rmhoist.com^
 ||marketing.roxtec.com^
@@ -18635,6 +18563,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.superiorrecreationalproducts.com^
 ||marketing.surfcityusa.com^
 ||marketing.taos.com^
+||marketing.tba.group^
 ||marketing.technologyadvice.com^
 ||marketing.tengointernet.com^
 ||marketing.testforce.com^
@@ -18757,6 +18686,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||mbopt.bruker.com^
 ||media.fsctrust.com^
 ||media.gstoneinc.com^
+||media.leahy-ifp.com^
 ||media.pirtek.co.uk^
 ||media.pirtek.nl^
 ||member.usenix.org^
@@ -18767,7 +18697,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||mkt.animalsafety.neogen.com^
 ||mkt.emea.neogen.com^
 ||mktg.aicipc.com^
-||mktg.alphawire.com^
 ||mktg.laresdental.com^
 ||mktg.senneca.com^
 ||mktg.ummhealth.org^
@@ -18799,7 +18728,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||news.mecktimes.com^
 ||news.milawyersweekly.com^
 ||news.molawyersmedia.com^
-||news.nada.org^
 ||news.neworleanscitybusiness.com^
 ||news.njbiz.com^
 ||news.nydailyrecord.com^
@@ -18810,7 +18738,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||news.thedailyrecord.com^
 ||news.thedolancompany.com^
 ||news.valawyersweekly.com^
-||news.verimatrix.com^
+||newsletter.bcautoencheres.fr^
 ||newsletter.davey.com^
 ||now.tana.fi^
 ||nra.locktonaffinity.net^
@@ -18842,7 +18770,9 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||research.insidesales.com^
 ||resources.acarasolutions.com^
 ||resources.acarasolutions.in^
+||resources.activatems.com^
 ||resources.aldec.com^
+||resources.biz-tech-insights.com^
 ||resources.broadleafresults.com^
 ||resources.davey.com^
 ||resources.faronics.com^
@@ -18859,6 +18789,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||seahorseinfo.agilent.com^
 ||sedgwickpooling.sedgwick.com^
 ||seniorliving.artisseniorliving.com^
+||seniorliving.capitalmanor.com^
 ||seniorliving.casadelascampanas.com^
 ||seniorliving.friendshipvillageaz.com^
 ||seniorliving.heronskey.org^
@@ -18873,14 +18804,15 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||seniorliving.thechesapeake.org^
 ||seniorliving.theheritagelcs.com^
 ||seniorliving.thewoodlandsatfurman.org^
+||seniorliving.timberridgelcs.com^
 ||seniorliving.trilliumwoodslcs.com^
 ||seniorliving.vantagehouse.org^
 ||seniorliving.welcometomonarchlanding.com^
+||seniorliving.westminsteraustintx.org^
 ||seniorliving.whitneycenter.com^
 ||seniorliving.winchestergardens.com^
 ||servcliente.marathon-sports-ec.com^
 ||servicing.unitedautocredit.net^
-||sfsinfo.sabic.com^
 ||shop.iwantclips.com^
 ||simple.siegelgale.com^
 ||smuengage.smu.edu.sg^
@@ -18899,6 +18831,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||system.nefiber.com^
 ||t.ao.consumerfinancereport.com^
 ||technical.kyzen.com^
+||techservices.trapptechnology.com^
+||teyourmarketing.trungaleegan.com^
 ||thequickbooksteam.intuit.ca^
 ||think.phdinc.com^
 ||tls.thelibrarystore.com^
@@ -18937,11 +18871,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||www2.esri.se^
 ||www2.senetas.com^
 ||www2.tyrens.se^
-||www3.bimobject.com^
 ||www3.strsoftware.com^
 ||www4.bimobject.com^
-||www5.bimobject.com^
-||www8.bimobject.com^
 ||yourcare.pennstatehealth.org^
 ||yourhealth.bassett.org^
 ||yourhealth.cooperhealth.org^
@@ -19034,6 +18965,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||marketing.net.gafas.es^
 ||marketing.net.home24.fr^
 ||marketing.net.home24.nl^
+||marketing.net.idealo-partner.com^
 ||marketing.net.occhiali24.it^
 ||mcfeely.net.mydays.de^
 ||mdtnjvcsdbc02-eth1-0.net.mydays.de^
@@ -19281,6 +19213,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||tr.emailing.cifea-mkg.com^
 ||tr.emailing.cnam-paysdelaloire.fr^
 ||tr.emailing.grassavoye.com^
+||tr.emailing.studiocanal.com^
 ||tr.emailium.fr^
 ||tr.emc.moethennessy.com^
 ||tr.enedis-infos.fr^
@@ -19630,6 +19563,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||tr.news5.cdiscount.com^
 ||tr.news6.cdiscount.com^
 ||tr.newsletter-stressless.com^
+||tr.newsletter.bauermedia.fr^
 ||tr.newsletter.bouygues.com^
 ||tr.newsletter.capdecision.fr^
 ||tr.newsletter.cuisine-plus.tv^
@@ -19637,6 +19571,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||tr.newsletter.leocare.eu^
 ||tr.newsletter.location.boulanger.com^
 ||tr.newsletter.milleis.fr^
+||tr.newsletter.monmedium.com^
 ||tr.newsletter.np6.com^
 ||tr.newsletter.opcoep.fr^
 ||tr.newsletters-bonpoint.com^
@@ -19800,7 +19735,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||tr1.mailperf.com^
 ||tr1.mailperformance.com^
 ||tr1.peugeot-ipsos.com^
-||tr4.mailperf.com^
 ||tr5.mailperf.com^
 ||tracking.allopneus.com^
 ||www.bfc-mp.caisse-epargne.fr^
@@ -19846,7 +19780,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||ajgkdt.eazy.de^
 ||ajigzt.lampenwelt.de^
 ||ajvzis.triumph.com^
-||akgnwd.tocris.com^
 ||akkieh.yumeyakata.com^
 ||aknzmq.divvino.com.br^
 ||akpiug.rarecarat.com^
@@ -19870,6 +19803,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||appgax.optica-optima.com^
 ||apqcjj.celford.com^
 ||aqbron.battlepage.com^
+||aqmzbk.avectoi.kr^
 ||arigng.door.ac^
 ||arphzc.woodica.pl^
 ||arsaqf.yukoyuko.net^
@@ -19909,7 +19843,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||basuey.toyscenter.it^
 ||bbagnw.sedaily.com^
 ||bbbihe.vertbaudet.es^
-||bbubuq.aftco.com^
 ||bbwqcs.vidaxl.ee^
 ||bcfgwi.skidxb.com^
 ||bcsjcj.nasdaq.com^
@@ -19935,6 +19868,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||bkmzhr.joint-space.co.jp^
 ||bknqpb.dobredomy.pl^
 ||bkpoef.jules.com^
+||blmjbp.casamundo.pl^
 ||blsoof.wirwinzer.de^
 ||blziha.intimissimi.com^
 ||bmjmse.softsurroundings.com^
@@ -19948,7 +19882,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||bombrw.netshoes.com.br^
 ||boqufs.2nn.jp^
 ||bpgbcl.coconala.com^
-||bppbnn.vacanceole.com^
 ||bqacmp.vidaxl.no^
 ||bqvndd.ifood.com.br^
 ||brgrwd.dansko.com^
@@ -19966,7 +19899,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||bugdsm.buffalo-boots.com^
 ||bulozc.tui.be^
 ||busrol.st-eustachenissan.com^
-||bvbqyq.odalys-vacances.com^
 ||bvubje.leboncoin.fr^
 ||bwkpkx.projectxparis.com^
 ||bwmxdg.kimono-365.jp^
@@ -20007,7 +19939,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||cgsisl.owllabs.com^
 ||cikvwv.dsdamat.com^
 ||cilvph.smartbuyglasses.com^
-||cjcqls.onbuy.com^
 ||cjejjz.thelasthunt.com^
 ||cjlekm.correiodopovo.com.br^
 ||cjnbqe.glamira.com.mx^
@@ -20053,7 +19984,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||cooyxg.tennis-point.de^
 ||counmg.greatvaluevacations.com^
 ||coyizl.embracon.com.br^
-||cploms.hipicon.com^
 ||cqbbpf.geewiz.co.za^
 ||cqbkhv.anacapri.com.br^
 ||cqishr.mobile.de^
@@ -20074,13 +20004,13 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||cspmkl.gruppal.com^
 ||csymrm.24mx.fr^
 ||ctiegx.kagu-wakuwaku.com^
-||ctjfdn.sandals.com^
 ||ctlayn.talbots.com^
 ||ctwqxs.autoscout24.at^
 ||ctyjsf.cellphones.com.vn^
 ||ctyojp.kibek.de^
 ||cudgoz.mifcom.de^
 ||cudrqv.sts.pl^
+||cueohf.forumactif.com^
 ||cueohf.forumieren.com^
 ||cueohf.forumieren.de^
 ||cueohf.forumotion.com^
@@ -20105,7 +20035,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||dbmyvl.apartmentfinder.com^
 ||dbpbyh.americanas.com.br^
 ||dbzpek.nike.com^
-||dccfog.petco.com^
 ||dcclaa.bunte.de^
 ||dcclaa.daskochrezept.de^
 ||dcclaa.einfachbacken.de^
@@ -20121,7 +20050,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||detnmz.livestrong.com^
 ||detnmz.sapling.com^
 ||detnmz.techwalla.com^
-||dffpxg.targus.com^
 ||dfigxb.underarmour.com.mx^
 ||dfitgc.yamamay.com^
 ||dgkpzy.2ch2.net^
@@ -20135,7 +20063,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||dhwmtx.stylewe.com^
 ||diboji.class101.net^
 ||dioqto.totaljobs.com^
-||diypxh.tillys.com^
 ||djmzap.gamivo.com^
 ||djnqoe.rani.com.tr^
 ||djxjti.oil-stores.gr^
@@ -20154,6 +20081,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||dnecea.vacances-lagrange.com^
 ||dngpzy.bfmtv.com^
 ||dngpzy.tradingsat.com^
+||dngpzy.zone-turf.fr^
 ||dnhrxt.kintetsu-re.co.jp^
 ||doabqu.s3.com.tw^
 ||doagpm.promart.pe^
@@ -20167,11 +20095,9 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||dshcej.aosom.co.uk^
 ||dtzrrz.green-japan.com^
 ||dujgiq.trendhim.pl^
-||duqqrl.jefchaussures.com^
 ||dvrxgs.fc-moto.de^
 ||dvvkov.agrieuro.de^
 ||dwbotr.ssg.com^
-||dwglgp.dunelm.com^
 ||dxkuwz.domyown.com^
 ||dxpxgy.jdsports.com^
 ||dxrkvm.cheryls.com^
@@ -20223,12 +20149,14 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||ejimtl.costway.com^
 ||ejkmld.tradus.com^
 ||ejrbgi.tous.com^
+||ekfwof.finnishdesignshop.fi^
 ||eklexu.kibuba.com^
 ||eltlio.boribori.co.kr^
 ||elyxvt.wilsonamplifiers.com^
 ||embknh.perriconemd.com^
 ||emdlqs.longtallsally.com^
 ||emrdnt.sumaity.com^
+||enbazj.ilbianconero.com^
 ||endljp.abv.bg^
 ||endljp.activenews.ro^
 ||endljp.bazar.bg^
@@ -20243,7 +20171,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||endljp.vesti.bg^
 ||endljp.ziuaconstanta.ro^
 ||eniobs.moncler.com^
-||eofwfj.ria.com^
 ||eokzre.jd-sports.com.au^
 ||eolvci.olx.ro^
 ||eonmxd.urban-research.jp^
@@ -20265,6 +20192,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||evrget.nikkan-gendai.com^
 ||ewalxb.epicsports.com^
 ||ewfarp.kappa.com^
+||ewfrnd.stockmann.ru^
 ||eworfe.babyartikel.de^
 ||exbujk.glamood.com^
 ||exxwhi.jmty.jp^
@@ -20304,12 +20232,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||fgjfwz.legami.com^
 ||fgmaal.u-canshop.jp^
 ||fgosob.unhcr.it^
+||fgqxcz.thehipstore.co.uk^
 ||fhdnds.mrmarvis.com^
-||fhqrnb.feelway.com^
 ||fhrpqp.futfanatics.com.br^
 ||fiawmk.empik.com^
 ||fiimox.lebenskraftpur.de^
-||fimyxg.bloomberght.com^
 ||fimyxg.haberturk.com^
 ||firurx.invia.hu^
 ||fjdzgn.paulfredrick.com^
@@ -20493,8 +20420,10 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||hmakpa.saksoff5th.com^
 ||hmcncq.pierreetvacances.com^
 ||hmeagu.e87.com^
+||hmeoda.restplatzboerse.ch^
 ||hmfnaj.notino.bg^
 ||hmgnjf.autoscout24.it^
+||hmjyvj.glamira.it^
 ||hmvbmf.vidaxl.es^
 ||hmyjoj.5-fifth.com^
 ||hnibej.transat.com^
@@ -20557,7 +20486,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||idbkfy.kango-roo.com^
 ||idianw.warmteservice.nl^
 ||idndlc.kango-oshigoto.jp^
-||idqwqm.kkday.com^
 ||iegwze.goldcar.es^
 ||iepfcy.farmandfleet.com^
 ||iesbpm.novasol.dk^
@@ -20589,7 +20517,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||ilfmju.right-on.co.jp^
 ||ilnfdq.cybozu.co.jp^
 ||iltcaf.immobilienscout24.de^
-||imhwzc.blibli.com^
 ||imjsfy.allbeauty.com^
 ||indiyo.38-8931.com^
 ||inpney.warehouse-one.de^
@@ -20683,6 +20610,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||jfyecc.machineseeker.com^
 ||jgzhsu.caterer.com^
 ||jhnmpm.kiwoko.com^
+||jhprvk.skstoa.com^
 ||jhpwrn.laredoute.ch^
 ||jhrewn.venezia.pl^
 ||jifjai.instamotion.com^
@@ -20768,7 +20696,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||kjmaoi.babor.com^
 ||kjxmcn.eset.com^
 ||kkcmcp.printemps.com^
-||kksuce.hankoya.com^
 ||kkznoe.autouncle.ch^
 ||kkznoe.autouncle.it^
 ||kkzpde.aboutyou.lt^
@@ -20822,6 +20749,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||lcodff.uta-net.com^
 ||lcsopa.onamae.com^
 ||lctfgw.evernew.ca^
+||lcztnn.asics-trading.co.jp^
 ||ldckmk.divarese.com.tr^
 ||ldinry.drinks.ch^
 ||ldxpmz.people.com^
@@ -20874,7 +20802,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||lpygsq.dorita.se^
 ||lpzxed.em.com.br^
 ||lpzxed.uai.com.br^
-||lqpzdi.coppel.com^
 ||lqvfkk.sosyopix.com^
 ||lqxjrk.fbs.com^
 ||lrdnuu.shopee.co.th^
@@ -20930,7 +20857,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||majdmw.gigasport.at^
 ||maxtat.55truck.com^
 ||mbelia.underarmour.co.uk^
-||mccntp.raen.com^
 ||mchtna.fashionplus.co.kr^
 ||mckbpe.united-arrows.co.jp^
 ||mckiey.thun.com^
@@ -20938,6 +20864,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||mczqzk.yves-rocher.hu^
 ||mdokua.shiseido.co.jp^
 ||mdxhon.allhomes.com.au^
+||mfxtlm.mobiup.ro^
 ||mgbivj.hintaopas.fi^
 ||mgclyt.costacruceros.es^
 ||mgcnid.aboutyou.cz^
@@ -20986,6 +20913,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||mwbilx.pisos.com^
 ||mxdzxd.mister-auto.com^
 ||mxhunv.kurz-mal-weg.de^
+||myakiu.trendhim.ch^
+||myxuak.mir-kubikov.ru^
 ||mzldzb.crocs.pl^
 ||mzwkss.chiccousa.com^
 ||namcah.alipearlhair.com^
@@ -21001,6 +20930,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||nekgtz.bluestoneperennials.com^
 ||nerldv.ullapopken.pl^
 ||nffxqi.jorgebischoff.com.br^
+||nflxjp.residences-immobilier.com^
 ||nfptar.giordanoshop.com^
 ||ngghll.me.co.kr^
 ||ngueja.2ememain.be^
@@ -21047,7 +20977,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||nxnszu.ettoday.net^
 ||nxovay.fo-online.jp^
 ||nzmkzl.mytheresa.com^
-||nzueib.dice.com^
 ||nzuwat.miliboo.it^
 ||nzzvvf.goldengoose.com^
 ||oabnmx.jewelryexchange.com^
@@ -21156,6 +21085,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||pjbncv.ode.co.kr^
 ||pjgaez.autouncle.at^
 ||pjtshn.floraprima.de^
+||pkhevp.suplinx.com^
 ||pkiawn.konvy.com^
 ||pkimbc.bestsecret.com^
 ||pkmvjx.my-store.ch^
@@ -21192,7 +21122,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||pxbnou.ig.com.br^
 ||pxgpnp.angara.com^
 ||pxjkbj.bostonproper.com^
-||pxmzlk.redfin.com^
 ||pxxhbz.apamanshop.com^
 ||pydnsv.ejobs.ro^
 ||pywiia.lfmall.co.kr^
@@ -21390,14 +21319,12 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sohiuc.sheego.de^
 ||soxnwz.lg.com^
 ||spigte.shopee.tw^
-||spjysa.only.com^
 ||spmaeu.gumtree.com.au^
 ||sqdgwx.jobrapido.com^
 ||sqdljj.kijiji.ca^
 ||sqripu.selsey.pl^
 ||sqtivj.vidaxl.hr^
 ||srmdvb.ekohealth.com^
-||ssgamf.stories.com^
 ||sshhfy.ray-ban.com^
 ||ssjqkt.ekosport.it^
 ||sspkbf.ragtag.jp^
@@ -21448,11 +21375,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sxjfhh.news-press.com^
 ||sxjfhh.northjersey.com^
 ||sxjfhh.oklahoman.com^
+||sxjfhh.packersnews.com^
 ||sxjfhh.pnj.com^
 ||sxjfhh.poughkeepsiejournal.com^
 ||sxjfhh.press-citizen.com^
 ||sxjfhh.pressconnects.com^
-||sxjfhh.redding.com^
 ||sxjfhh.rgj.com^
 ||sxjfhh.sctimes.com^
 ||sxjfhh.sheboyganpress.com^
@@ -21462,6 +21389,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sxjfhh.tennessean.com^
 ||sxjfhh.thespectrum.com^
 ||sxjfhh.thetimesherald.com^
+||sxjfhh.thetowntalk.com^
 ||sxjfhh.timesrecordnews.com^
 ||sxjfhh.usatoday.com^
 ||sxjfhh.vcstar.com^
@@ -21503,7 +21431,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||tkvxdj.cars.com^
 ||tltkpu.jagran.com^
 ||tltpyy.saatchiart.com^
-||tmhgma.juwelo.de^
 ||tmwkya.jh-profishop.at^
 ||tmxjdr.benaza.ro^
 ||tncpzu.marelbo.com^
@@ -21516,7 +21443,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||tqxpnv.bauhaus.info^
 ||trccvt.dhc.co.jp^
 ||trkpzz.dcinside.com^
-||trpzjj.hrkgame.com^
 ||trvonu.k-manga.jp^
 ||tsbkht.puritan.com^
 ||tsedvc.aboutyou.ch^
@@ -21573,7 +21499,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||ugkray.theloom.in^
 ||uglwov.logic-immo.com^
 ||ugzbsu.klimaworld.com^
-||uhenqb.manning.com^
 ||uhlkij.bonprix.it^
 ||uhmpda.sunlocation.com^
 ||uhrsek.shoemarker.co.kr^
@@ -21633,6 +21558,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||vdmvyu.falk.de^
 ||vdrigb.8190.jp^
 ||vdrxia.farmacosmo.it^
+||vdvdjf.remotepc.com^
 ||vdzrjr.kenminkyosai.or.jp^
 ||vedznh.cumhuriyet.com.tr^
 ||veosfi.woonexpress.nl^
@@ -21664,6 +21590,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||vnzwxk.e-bebek.com^
 ||vonvdn.garden.ne.jp^
 ||voroud.wine.com.br^
+||vouzpu.tokyolife.co.jp^
 ||vpemsb.autocasion.com^
 ||vphsiv.gsshop.com^
 ||vpivyf.meshki.com.au^
@@ -21680,7 +21607,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||vtodss.livenation.com^
 ||vttics.world.co.jp^
 ||vuypew.ikks.com^
-||vvaaol.enuygun.com^
 ||vvikao.brighton.com^
 ||vvktyh.yotsuyagakuin.com^
 ||vvnhhb.mebeles1.lv^
@@ -21708,6 +21634,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||wamahe.wokularach.pl^
 ||warrjy.feiler.jp^
 ||wavrlh.cedok.cz^
+||wavzlt.michaelstars.com^
 ||wbcygu.wardow.com^
 ||wbkval.ecco.com^
 ||wboeot.shop2gether.com.br^
@@ -21717,7 +21644,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||wdsgpy.lekarna.cz^
 ||wdukge.midwayusa.com^
 ||wejpuy.factor75.com^
-||wemqip.misli.com^
 ||weoccn.bonito.pl^
 ||wesbgz.travel.co.jp^
 ||wevbgr.vidaxl.it^
@@ -21756,9 +21682,9 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||wpgobx.feber.se^
 ||wpgobx.marcusoscarsson.se^
 ||wqfflc.fupa.net^
+||wqudcv.finnishdesignshop.com^
 ||wrlnvt.pepita.hu^
 ||wrugwj.bakerross.de^
-||wsuqzu.armani.com^
 ||wtgnmr.golfdigest.co.jp^
 ||wttbup.novasol.de^
 ||wvlirb.lexoffice.de^
@@ -21777,7 +21703,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||wyelmp.vidaxl.si^
 ||wywvyf.discuss.com.hk^
 ||wywvyf.price.com.hk^
-||wyzdlu.arhaus.com^
 ||wzcnha.lenspure.com^
 ||wzkhzb.cantao.com.br^
 ||wzyjup.patch.com^
@@ -21824,7 +21749,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||xpcpmr.gsm55.com^
 ||xpzswr.shasa.com^
 ||xqdwwj.medpeer.jp^
-||xqslse.annadiva.nl^
 ||xqtcur.kirklands.com^
 ||xscmzs.tenki.jp^
 ||xslmpq.ohou.se^
@@ -23094,6 +23018,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||engage.ferguson.com^
 ||engage.hamiltoncaptel.com^
 ||engage.jlclive.com^
+||engage.marketone.com^
 ||engage.neogen.com^
 ||engage.poolspapatio.com^
 ||engage.richardsonrfpd.com^
@@ -23200,6 +23125,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||food.pentonmarketingsvcs.com^
 ||foodbrochure.advancedtech.com^
 ||form.fusesource.com^
+||form.harvardbusiness.org^
 ||form.vocalink.com^
 ||forms-emea.lenovo.com^
 ||forms.anthology.com^
@@ -23215,7 +23141,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||forms.executiveboard.com^
 ||forms.fidelity.ca^
 ||forms.flightglobal.com^
-||forms.icis.com^
 ||forms.infor.com^
 ||forms.irdeto.com^
 ||forms.juniper.net^
@@ -23231,6 +23156,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||forms.telstraglobal.com^
 ||forms.trendmicro.co.jp^
 ||forms.web.roberthalf.com^
+||forms.xtralis.com^
 ||fpc.acpinternist.org^
 ||fpc.acpjournals.org^
 ||fpc.acponline.org^
@@ -23327,12 +23253,10 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||go.int.vsp.com^
 ||go.itsehoitoapteekki.fi^
 ||go.klauke.emerson.com^
-||go.kurumsal.vodafone.com.tr^
 ||go.l-com.com^
 ||go.labcorp.com^
 ||go.lasvegasaces.com^
 ||go.laurelsprings.com^
-||go.mashery.com^
 ||go.metallic.com^
 ||go.mge.com^
 ||go.morningstar.com^
@@ -23356,7 +23280,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||go.ukg.com^
 ||go.ultimatesoftware.com^
 ||go.vitalitybrasil.com^
-||go.wacom.com^
 ||go.www4.earlywarning.com^
 ||go.zellepay.com^
 ||go.zendesk.com^
@@ -23368,7 +23291,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||government.informaengage.com^
 ||governmentcloud.avaya.com^
 ||gp.oddo-bhf.com^
-||gr-business.vodafone.com^
 ||gr-go.experian.com^
 ||gsasolutionssecure.gsa.gov^
 ||gslive.edm.globalsources.com^
@@ -23378,6 +23300,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||happyholidays.coniferhealth.com^
 ||hasslefree.redwingshoes.com^
 ||health.aonunited.com^
+||health.atlanticgeneral.org^
 ||healthcare.fishersci.com^
 ||healthcare.mcgladrey.com^
 ||healthcare.oakstreethealth.com^
@@ -23450,16 +23373,16 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||images.directvbiz.att-mail.com^
 ||images.dm.itesm.mx^
 ||images.donotreply.prudential.com^
+||images.e-mail.deloittecomunicacao.com.br^
 ||images.e.bengals.com^
-||images.e.bulls.com^
 ||images.e.chiefs.com^
 ||images.e.denverbroncos.com^
+||images.e.environicsanalytics.com^
 ||images.e.gallup.com^
 ||images.e.hillsbank.com^
 ||images.e.ice.com^
 ||images.e.midmark.com^
 ||images.e.mylanlabs.com^
-||images.e.pcm.com^
 ||images.e.transunion.com^
 ||images.e2.aig.com^
 ||images.e3.aig.com^
@@ -23483,7 +23406,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||images.explore.behr.com^
 ||images.explore.editionhotels.com^
 ||images.frbusiness.samsung.com^
-||images.gcom.cigna.com^
 ||images.get.kareo.com^
 ||images.globalempcomm.visa.com^
 ||images.go.bge.com^
@@ -23512,6 +23434,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||images.info.acelatinamerica.com^
 ||images.info.alibabacloud.com^
 ||images.info.amexgbt.com^
+||images.info.aviationweek.com^
 ||images.info.clubcorp.com^
 ||images.info.coopenae.fi.cr^
 ||images.info.dfsco.com^
@@ -23569,6 +23492,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||images.marketing.zeusinc.com^
 ||images.max.max-finance.co.il^
 ||images.mdtinternal.com^
+||images.mkt.movida.com.br^
 ||images.mkt.zte.com.cn^
 ||images.mktg.dynabook.com^
 ||images.mktgassets.symantec.com^
@@ -23656,7 +23580,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.bendigotafe.edu.au^
 ||info.boozallen.com^
 ||info.box.net^
-||info.cargoexpreso.com^
 ||info.cellmedicine.com^
 ||info.cengage.com^
 ||info.christus.mx^
@@ -23669,10 +23592,8 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.dailyfx.com^
 ||info.darnelgroup.com^
 ||info.deutscher-ausbildungsleiterkongress.de^
-||info.dowjones.com^
 ||info.e.royalmail.com^
 ||info.edb.gov.sg^
-||info.eedinc.com^
 ||info.elliemae.com^
 ||info.engage.3m.com^
 ||info.entega.de^
@@ -23706,7 +23627,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.philadelphiaunion.com^
 ||info.questoraclecommunity.org^
 ||info.quova.com^
-||info.refinitiv.com^
 ||info.restek.com^
 ||info.reutersagency.com^
 ||info.revvity.com^
@@ -23721,6 +23641,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||info.ubmamevents.com^
 ||info.uconnhuskies.com^
 ||info.unis.edu.gt^
+||info.vaadsheli.co.il^
 ||info.venyu.com^
 ||info.wkf.fr^
 ||info.wolterskluwer.nl^
@@ -23773,12 +23694,13 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||jlfiber.advancedtech.com^
 ||join.brandlicensing.eu^
 ||join.coteriefashionevents.com^
+||join.figlobal.com^
 ||join.informa-events.com^
 ||join.magicfashionevents.com^
 ||join.myfashionevents.com^
+||join.pharmapackeurope.com^
 ||join.projectfashionevents.com^
 ||join.safety-health-expo.co.uk^
-||join.stratfor.com^
 ||join.zendesk.com^
 ||join02.informamarkets.com^
 ||jp-go.experian.com^
@@ -23825,6 +23747,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||leadmanagement.leads360.com^
 ||leadmanagement.velocify.com^
 ||leads.commercial.keurig.com^
+||learn.aiu.edu.au^
 ||learn.anthology.com^
 ||learn.armanino.com^
 ||learn.fhlbny.com^
@@ -24069,7 +23992,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||obrazy.dlabiznesu.pracuj.pl^
 ||oci.dyn.com^
 ||ocpi.americanexpress.ca^
-||offer.coface.com^
 ||offers.desertschools.org^
 ||offers.la-z-boy.com^
 ||oiat.dow.com^
@@ -24167,6 +24089,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||preferencecentre.americanexpress.se^
 ||preferences.acspubs.org^
 ||preferences.deloitte.ca^
+||preferences.heatexperience.com^
 ||preferences.la-lakers.com^
 ||preferences.lakersgaming.com^
 ||preferences.marketone.com^
@@ -24196,7 +24119,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||programs.mellanox.com^
 ||promo.batesville.com^
 ||promotion.lginnotek.com^
-||promotion.sedo.com^
 ||promotions.kangan.edu.au^
 ||promotions.thermofisher.com^
 ||publicidad.davivienda.com.pa^
@@ -24263,6 +24185,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||resources.xo.com^
 ||respons.intern.schibsted.no^
 ||response.abrdn.com^
+||response.careerstructure.com^
 ||response.caterer.com^
 ||response.catererglobal.com^
 ||response.deloittedigital.com^
@@ -25356,7 +25279,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||trk.speedbumpsandhumps.com^
 ||trk.spsglobal.com^
 ||trk.supermarketnews.com^
-||trk.tbivision.com^
 ||trk.telecoms.com^
 ||trk.thea.at^
 ||trk.theaisummit.com^
@@ -25420,7 +25342,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||us.ricoh-usa.com^
 ||ut.econnect.utexas.edu^
 ||uxplora.davivienda.com^
-||vge-business.vodafone.com^
 ||vge-mktg-secure.vodafone.com^
 ||vge-mktg.vodafone.com^
 ||videos.adp.ca^
@@ -25470,9 +25391,9 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||web8.perkinelmer.com^
 ||webcasts.de.ni.com^
 ||webinars.att.com^
-||webinars.cigna.com^
 ||webinars.elliemae.com^
 ||webinars.monster.com^
+||webinars.oncourselearning.com^
 ||webinars.thermofisher.com^
 ||website-security.geotrust.com^
 ||website-security.rapidssl.com^
@@ -25486,6 +25407,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||webtracking.oncourselearning.com^
 ||webtrackingvet.rossu.edu^
 ||welcome.ciscopowerofpartnership.com^
+||welcome.e.chiefs.com^
 ||welcome.item24.be^
 ||welcome.item24.ch^
 ||welcome.item24.com^
@@ -25516,6 +25438,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||www-110.aig.com^
 ||www.acpprograms.org^
 ||www.aonunited.com^
+||www.enterprises.proximus.com^
 ||www.gaylordhotelsnews.com^
 ||www.get.ukg.com^
 ||www.glf.mt.com^
@@ -25525,6 +25448,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||www.ma-catinfo.com^
 ||www.medtronicsolutions.com^
 ||www.mkt.uvg.edu.gt^
+||www.newsplusultra.es^
 ||www.orionkeraily.fi^
 ||www.secure.rc-club.ricoh.co.jp^
 ||www.service.cz.nl^
@@ -25570,6 +25494,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||ad.320320.net^
 ||ad.aim-universe.co.jp^
 ||ad.aucfan.com^
+||ad.aucview.com^
 ||ad.autorace.jp^
 ||ad.ordersuit.info^
 ||ad.takasu.co.jp^
@@ -25629,6 +25554,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||adebis.satori.marketing^
 ||adebis.sbishinseibank.co.jp^
 ||adebis.sbpayment.jp^
+||adebis.shinseibank.com^
 ||adebis.shiseido.co.jp^
 ||adebis.shopserve.jp^
 ||adebis.sokamocka.com^
@@ -25639,6 +25565,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||adebis.toushi-up.com^
 ||adebis.tspot.co.jp^
 ||adebis.urban-research.jp^
+||adebis.zenyaku-hbshop.com^
 ||adebis01.job-con.jp^
 ||adebis02.juku.st^
 ||adebis0508.brain-sleep.com^
@@ -25681,7 +25608,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||eb.o-b-labo.com^
 ||ebis-cname.mirai-japan.co.jp^
 ||ebis-tracking.tcb-beauty.net^
-||ebis.2jikaikun.com^
 ||ebis.aibashiro.jp^
 ||ebis.as-1.co.jp^
 ||ebis.ayura.co.jp^
@@ -25754,6 +25680,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||seo.tkc110.jp^
 ||sep02.hinagiku-life.jp^
 ||tracking.mysurance.co.jp^
+||tracking.wao-corp.com^
 ||ureruadebis.papawash.com^
 ||urerucname.manara.jp^
 ||ureruebis.nintama.co.jp^
@@ -25778,7 +25705,9 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||a.perfumesclub.pl^
 ||a.perfumesclub.pt^
 ||a.weareknitters.co.uk^
+||a.weareknitters.de^
 ||a.weareknitters.es^
+||a.weareknitters.nl^
 ||a.weareknitters.no^
 ||a.weareknitters.pl^
 ||a7e.monnierfreres.de^
@@ -26129,7 +26058,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||click-ext.anxa.com^
 ||clk.ubi.com^
 ||k.brandalley.fr^
-||k.flynas.com^
 ||k.hofmann.es^
 ||k.laredoute.com^
 ||k.laredoute.es^
@@ -26153,13 +26081,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||telemetry.sdk.inmobi.com^
 ||a.hrewards.com^
 ||a.jaz-hotel.com^
-||a.maxxhotel.com^
 ||analytics.myhermes.de^
 ||app03.ikk-classic.de^
 ||cdn7.baunetz.de^
 ||ctdfm.ilgiornale.it^
 ||da.hornbach.de^
-||data.adlermode.com^
 ||data.allgaeuer-zeitung.de^
 ||data.babista.de^
 ||data.campaign.prenatal.com^
@@ -26640,7 +26566,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||utiq.eldia.es^
 ||utiq.eldiario.es^
 ||utiq.eldiariomontanes.es^
-||utiq.elmueble.com^
 ||utiq.elmundo.es^
 ||utiq.elnacional.cat^
 ||utiq.elnortedecastilla.es^
@@ -26667,13 +26592,11 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||utiq.football365.fr^
 ||utiq.fr.de^
 ||utiq.frandroid.com^
-||utiq.fuehrerscheintest-online.de^
 ||utiq.funandnews.de^
 ||utiq.futurezone.de^
 ||utiq.gala.fr^
 ||utiq.gamekult.com^
 ||utiq.genbeta.com^
-||utiq.genialetricks.de^
 ||utiq.geo.fr^
 ||utiq.giessener-allgemeine.de^
 ||utiq.giga.de^
@@ -26689,7 +26612,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||utiq.helpster.de^
 ||utiq.hersfelder-zeitung.de^
 ||utiq.hna.de^
-||utiq.hola.com^
 ||utiq.hoy.es^
 ||utiq.huelva24.com^
 ||utiq.ideal.es^
@@ -26723,7 +26645,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||utiq.lavoixdunord.fr^
 ||utiq.lavozdigital.es^
 ||utiq.le10sport.com^
-||utiq.lecturas.com^
 ||utiq.lefigaro.fr^
 ||utiq.lejournaldelamaison.fr^
 ||utiq.lemessager.fr^
@@ -26745,7 +26666,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||utiq.marca.com^
 ||utiq.marmiton.org^
 ||utiq.meine-anzeigenzeitung.de^
-||utiq.melty.fr^
 ||utiq.merkur.de^
 ||utiq.midilibre.fr^
 ||utiq.millenium.gg^
@@ -26762,7 +26682,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||utiq.nostalgie.fr^
 ||utiq.nrj.fr^
 ||utiq.nrpyrenees.fr^
-||utiq.numerama.com^
 ||utiq.oberhessische-zeitung.de^
 ||utiq.op-online.de^
 ||utiq.ouest-france.fr^
@@ -26809,12 +26728,10 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||utiq.techbook.de^
 ||utiq.telefonica.com^
 ||utiq.telekom.de^
-||utiq.telva.com^
 ||utiq.thestar.com^
 ||utiq.thueringen24.de^
 ||utiq.tierfans.net^
 ||utiq.todoalicante.es^
-||utiq.topsante.com^
 ||utiq.travelbook.de^
 ||utiq.trendencias.com^
 ||utiq.tvspielfilm.de^
@@ -27411,7 +27328,6 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 @@||att.com/scripts/adobe/virtual/detm-container-hdr.js$~third-party
 @@||att.com/ui/services_co_myatt_common/$script,~third-party
 @@||bankrate.com/cohesion/cohesion-latest.min.js$script,domain=bankrate.com
-@@||bgp.he.net/images/flags/*.gif?$image,~third-party
 @@||blackcircles.ca^$script,~third-party
 @@||blueconic.net/bostonglobemedia.js$domain=bostonglobe.com
 @@||browser.covatic.io/sdk/v1/bauer.js$script,domain=hellorayo.co.uk
