@@ -1,14 +1,14 @@
-! Checksum: TYIm8sAKhFQT+dAlICTN3g
-! Diff-Path: ../patches/243/243-s-1797338786-14400.patch
+! Checksum: 5+F4P4j8mEJPsbG1kAvj8A
+! Diff-Path: ../patches/243/243-s-1797496621-14400.patch
 ! Title: Frellwit's Swedish Filter
 ! Description: Filter that aims to remove regional Swedish ads, tracking, social media, annoyances, sponsored articles etc.
-! Version: 2.0.26.10
-! TimeUpdated: 2026-12-15T12:45:50+00:00
+! Version: 2.0.26.11
+! TimeUpdated: 2026-12-17T08:36:26+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Frellwit's Swedish Filter
 ! Expires: 4 days
-! Last modified: 2026-12-15 10:37:23 CET
+! Last modified: 2026-12-17 07:47:58 CET
 ! Homepage: https://github.com/lassekongo83/Frellwits-filter-lists
 ! Description: A filter for uBlock Origin that aims to remove regional Swedish ads, tracking, annoyances, scams + badware, and unnecessary bloat.
 ! License: GPL3 - https://github.com/lassekongo83/Frellwits-filter-lists/blob/master/LICENSE
@@ -558,6 +558,7 @@ fastighetstidningen.se##.adspace, a[class*="annons"]
 fastighetsvarlden.se##a.entry__link[href*="/native/"]
 fastighetsvarlden.se##.widget_custom_html:has(.ad-text)
 fasting.nu#$#body { display:unset!important }
+feber.se,tjock.se#?#article[data-native="true"]:upward(1)
 feber.se,tjock.se#?#div[class$="_adstripeBox"]:upward(article)
 feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider
 feber.se,tjock.se#%#//scriptlet('ubo-json-prune', 'event')
@@ -845,7 +846,7 @@ icagruppen.se##div[ng-show*="isUiDisabled"]
 ica.se,apotekhjartat.se,tele2.se###onetrust-consent-sdk
 ica.se,naringslivetvgl.se,dalarnasaffarer.se,stockholmsaffarer.se,jamtlandsaffarer.se,hallandsnaringsliv.se,sjuharadsnaringsliv.se##.banner-area
 idrottensaffarer.se##.bg-card:has(a[rel*="sponsored"])
-idrottsbranschen.se,axess.se###newsletter-popup
+idrottsbranschen.se##.ib-annons, .ib-samtycke, .ib-start-sponsrat
 ifiske.se##.cc_banner-wrapper
 ifkgoteborg.se##.ifk-3-ads, .site-footer__partners
 improveme.se##.banner-center, .banner-center ~ br, div[class^="ad-container"]
@@ -949,7 +950,7 @@ kompanjoner.se##.site-loader
 komponentkoll.se##.gdpr-wide
 konsten.net##div[id^="konst-"]
 konstperspektiv.nu##a[target="_blank"][rel]
-konsumentmagasinet.se##.pricerunner, #Conzent, .conzent-modal, .price-part
+konsumentmagasinet.se##.samtyk-root
 korledare.myclub.se##.sponsors
 kristendate.se##div[id^="adv"], #site-right-col-wrapper a[target] img
 kritiker.se##div.recad, div.adhor, div.stickyad, div[data-ad-slot-wrapper]
@@ -2058,7 +2059,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 &autoplay$subdocument,removeparam=autoplay,domain=di.se|expressen.se
 &displayMode=modal$domain=dagen.se
 *$subdocument,third-party,redirect=click2load.html,domain=alltomsallskapsspel.se
-*$ping,domain=nordicinformer.com|fiskejournalen.se|fordonsteknik.net|byggteknik.org|forestindustry.org|autoteknik.net|entreprenoren.net|byggforum.net|feber.se|tjock.se|guldkanalen.se|butikstrender.se|pepperdeals.se|recipify.com|inkopsradet.se|upphandling24.se|svenskverkstad.se|samfalligheterna.se|transportnytt.se
+*$ping,domain=nordicinformer.com|fiskejournalen.se|fordonsteknik.net|byggteknik.org|forestindustry.org|autoteknik.net|entreprenoren.net|byggforum.net|feber.se|tjock.se|guldkanalen.se|butikstrender.se|pepperdeals.se|recipify.com|inkopsradet.se|upphandling24.se|svenskverkstad.se|samfalligheterna.se|idrottsbranschen.se|transportnytt.se
 *$script,~third-party,domain=hrsvepet.se|cfosvepet.se|vdsvepet.se
 *$script,redirect-rule=noopjs,domain=elevspel.se
 *$xmlhttprequest,third-party,domain=skargarden.se
@@ -2583,7 +2584,6 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /plugins/content-hub-wp-plugin/assets/js/hub-time-spent
 /plugins/convertplug
 /plugins/convertpro
-/plugins/conzent$script,domain=konsumentmagasinet.se
 /plugins/cookies-and-content-security-policy$script,domain=fysioterapi.se
 /plugins/cookie-notice$script,domain=bildobubbla.se|zeromagazine.nu|sverigespringer.se|sillyseason.se|gentlemannaguiden.com|svensktidskrift.se|schack.se|kobe.se|tidningenproffs.se|underbaraclaras.se|dalabygden.se|lansposten.se|sormlandsbygden.se|rockbladet.se|globalbar.se|seniornet.se|skellefteamedia.se|sillybladet.se|zlatanism.se|fotbollsnytt.nu|voov.nu|matochdrycker.se|ladiesabroad.se|villatidningen.se|itgurun.se|riktpunkt.nu|matnytt.com|serieframjandet.se|teknikhandboken.se|doku.nu|sandaren.se|dagensmuslim.se
 /plugins/cookie-samtycke$script,domain=storstad.se
@@ -2661,14 +2661,13 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /plugins/popups/*$script,domain=svenskhistoria.se|bugburger.se
 /plugins/popup$domain=ordfrontmagasin.se|snowmobile.se|forvaltarforum.se|it-finans.se|it-halsa.se|it-kanalen.se|it-pedagogen.se|it-retail.se|jobsinsweden.se|magasinetkonkret.se
 /plugins/pressidium-cookie-consent$script,domain=undervarttak.se
-/plugins/proposition-cookie-consent$script,domain=samfalligheterna.se|idrottsbranschen.se
 /plugins/pum-$script,domain=snowmobile.se|it-finans.se|it-halsa.se|it-kanalen.se|it-pedagogen.se|it-retail.se
 /plugins/qte-native-ads$script
 /plugins/quantcast-choice$script,domain=javligtgott.se|villalivet.se
 /plugins/quick-adsense
 /plugins/r9-analytics
 /plugins/random-banner
-/plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|namnmarkning.se|gobokhandeln.se
+/plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|gobokhandeln.se
 /plugins/sandviks-weblog$script,domain=bebisvarlden.se
 /plugins/sassy-social-share/*$script,domain=~nova.rs
 /plugins/sdep-annons$script
@@ -2966,6 +2965,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /wp-content/uploads/*unibet$image
 /wp-content/uploads/*/public/assets/js/advanced.js$script
 /wp-content\/uploads\/[0-9]+/$script,domain=skanesport.se|tidningenproffs.se|densistavilan.se|universitetslararen.se|alekuriren.se|branschaktuellt.se|svenskamagasinet.nu|cannabisifokus.se
+/wp-content\/uploads\/[a-f0-9]+\/dist/$script,domain=namnmarkning.se
 /wp-json/burst/*/track
 /wp-json/wpstatistics
 /wp-json/wp-statistics
@@ -3001,8 +3001,9 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /@sentry$script,domain=aftonbladet.se|svd.se
 /^(https?:\/\/)?(?!www\.)[a-zA-Z]+\.svenskhandel\.se\/.*\.js/$script,domain=svenskhandel.se
 /_adsmodern/*$image
-/_astro/AdSlot$domain=samfalligheterna.se
-/_astro/ConsentBanner$domain=samfalligheterna.se
+/_astro/AdSlot$domain=samfalligheterna.se|idrottsbranschen.se
+/_astro/ArticlePaywall$domain=samfalligheterna.se|idrottsbranschen.se
+/_astro/ConsentBanner$domain=samfalligheterna.se|idrottsbranschen.se
 /_astro/InitializeAdverts$domain=aftonbladet.se|svd.se
 /_astro/Sifo$domain=aftonbladet.se|svd.se
 /_astro/Takeover$domain=svd.se
@@ -3716,6 +3717,7 @@ _banner.php?$domain=tvmatchen.nu
 ||wayke.se^$third-party,domain=siljannews.se
 ||wb-analytics.onecruiter.com^
 ||wct-1.com^$third-party
+||wct-3.com^$third-party
 ||webbannons.ntm.eu^$subdocument
 ||webbjobb.io^*/abb-$script
 ||webformscr.com/apps/fc3/build/default-handler.js

@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.6",
-			"timeUpdated": "2026-12-17T04:36:06+0000",
+			"version": "2.2.3.7",
+			"timeUpdated": "2026-12-17T08:35:34+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.6",
-			"timeUpdated": "2026-12-17T04:36:06+0000",
+			"version": "2.2.3.7",
+			"timeUpdated": "2026-12-17T08:35:35+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1051,8 +1051,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://www.zoso.ro/pages/rolist.txt",
 			"trustLevel": "low",
-			"version": "2.0.1.57",
-			"timeUpdated": "2026-04-23T20:46:35+0000",
+			"version": "2.0.1.58",
+			"timeUpdated": "2026-12-17T08:35:37+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1360,8 +1360,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.10",
-			"timeUpdated": "2026-12-15T12:45:50+0000",
+			"version": "2.0.26.11",
+			"timeUpdated": "2026-12-17T08:36:26+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.37",
-			"timeUpdated": "2026-12-17T04:37:11+0000",
+			"version": "2.0.96.38",
+			"timeUpdated": "2026-12-17T08:36:31+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.78",
-			"timeUpdated": "2026-12-16T08:38:04+0000",
+			"version": "2.0.9.79",
+			"timeUpdated": "2026-12-17T08:36:35+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
