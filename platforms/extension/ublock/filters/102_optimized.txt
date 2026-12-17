@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: SJ7xItBGiRGGksCzRkQaWg
-! Diff-Path: ../patches/102_optimized/102_optimized-s-1797352991-14400.patch
+! Checksum: nRNc6LpRv296IrDvYus6cw
+! Diff-Path: ../patches/102_optimized/102_optimized-s-1797511061-14400.patch
 ! Title: ABPindo (Optimized)
 ! Description: Additional filter list for websites in Indonesian and Malay.
-! Version: 2.0.10.93
-! TimeUpdated: 2026-12-15T16:41:29+00:00
+! Version: 2.0.10.94
+! TimeUpdated: 2026-12-17T12:36:19+00:00
 ! Expires: 5 days (update frequency)
 ||accesstrade.co.id^$3p
 ||ad-loupe.com^$3p
@@ -84,11 +84,14 @@
 ||ads.mssb.cloud^$3p
 ||afbcashidr.com^$popup,3p
 ||aurum.tirto.id^
+||bmadss.com^
 ||bondeddarkenedswerve.com^$popup
 ||brand.ad^$3p
+||colyoneabassin.com^
 ||dairouzy.net^$popup,3p
 ||decafeligiblyhad.com^$popup
 ||doathair.com^$3p
+||driverhugoverblown.com^
 ||edomz.com^$3p
 ||filebanner.com^$3p
 ||gajukogyxywahu.com^
@@ -104,6 +107,7 @@
 ||theme-sphere.com^$image,3p
 ||villainoussession.com^$popup
 ||vkwaeo.com^$3p
+||whalpacceded.com^
 ||yllix.com^$popup,3p
 ||archivehub.com.ng^$3p
 ||atgroup-link.id^$3p
@@ -119,7 +123,6 @@
 ||huntfishbrag.store^$3p
 ||injd.site^$3p
 ||inshorturl.com^$3p
-||jsc.mgid.com^$3p
 ||klik4.me^$3p
 ||layarotaku.id^$3p
 ||moneyfree.co^$3p
@@ -127,7 +130,6 @@
 ||rts.gdn^$3p
 ||safelinkearn.com^$3p
 ||scripts.jixie.media^$3p
-||servedby.mgid.com^$3p
 ||statics1.tceru134gsur.ru^$3p
 ||sv.sleeklyyallaer.com^$3p
 ||terbit21.gdn^$3p
@@ -319,8 +321,6 @@ _iklantengah_
 $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|mangakita.id|wrt.my.id
 .gif$image,domain=anichin.watch|baladfilm.*|cosmicscans.*|kiryuu.*|kiryuu03.*|kuramanime.*|mangakita.*|movieku.*|nontondrama.*|okestream.*|oploverz.*|shinigami.*|shinigami09.com|winbu.*
 ||1cak.com/shopee
-||a-ads.com^$3p,domain=mirrorkomik.info
-||acceptable.a-ads.com^$3p,domain=mirrorkomik.info
 ||ads.shinigami.io^
 ||adsafelink.com/js/webscript.js$script,3p
 ||angel.exabytes.com.my/banners/
@@ -503,6 +503,12 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||yourjavascript.com/0653544211/lompatin.js
 ||yourjavascript.com/1411253239/itu-domino-popup-script.js
 ||yourjavascript.com/9422241923/iklan-popweb-goalcoid.js
+/wp-content/uploads/*$media,redirect=noop-1s.mp4,domain=nokephub.*
+||animekompi.sbs/wp-content/uploads/$media,redirect=noop-1s.mp4
+||bk21.net/*.mp4$media,redirect=noop-1s.mp4,domain=juragan.film
+||digitaloceanspaces.com/nokephub/$media,redirect=noop-1s.mp4
+||r2.dev/*.mp4$media,redirect=noop-1s.mp4,domain=nokephub.*
+||serverx16.online/hls/$media,redirect=noop-1s.mp4
 semprot.com##+js(abort-current-script, Math.random, arv_24)
 dicrotin.*,nokephub.*##+js(abort-on-property-read, SGPB_POPUP_PARAMS)
 animekompi.*##+js(abort-on-property-write, MutationObserver)
@@ -514,12 +520,17 @@ doroni.me##+js(acs, getComputedStyle, , cpm)
 01ntn.top,02.cosmicscans.to,91porn.com,bokepindo24.com,luciferdonghua.in,okepindo.com##+js(aeld)
 info.vebma.com##+js(aeld, click, linkOpened)
 websitebokep.com##+js(aeld, click, player.seeking)
+videyindo.space##+js(aeld, click, popMagic)
 komikdewasa.art##+js(aeld, click, tampilkanUrl)
+doujin.desu.xxx##+js(aeld, contextmenu)
 moutogami.com##+js(aeld, load, /adblock/i)
 3gpterbaru.com##+js(aopr, LieDetector)
 gudangmovies21.chat##+js(aopr, SGPB_POPUP_PARAMS)
 simontokx.tv##+js(aopr, ujiPopups)
+madouqu.com##+js(aopw, HTMLAnchorElement.prototype.target)
+info-menarik.net##+js(aopw, ai_front)
 i-jav.space,pemersatu.*##+js(aopw, document.body.innerHTML)
+mamsflix.my.id##+js(aost, document.createElement, /runBreak|runAd/)
 bahasteknologi.com,jenismac.com##+js(nano-sib)
 mudah.my##+js(no-fetch-if, ads.google.com)
 thejakartapost.com##+js(no-fetch-if, adsbygoogle)
@@ -527,14 +538,17 @@ netq.me##+js(no-fetch-if, clarity.ms)
 moenime.com##+js(no-fetch-if, trafficbass.com)
 jurnalistekno.id,tutwuri.id##+js(no-xhr-if, googlesyndication)
 193.142.147.230,5.253.86.213,ainzscans.net,jenismac.com##+js(noeval-if, /chp_?ad/)
+crotpedia.net##+js(noeval-if, ads)
 netq.me##+js(nostif, console)
 moviekhhd.biz##+js(nostif, location.href, 3000)
-123av.com,anichin.moe,anichin.top,bokepindo69.*,brobokep.org,cosmicscans.*,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,westmanga.*##+js(nowoif)
+123av.com,anichin.moe,anichin.top,bokepindo69.*,bokepindo69.live,bokeptod.in,brobokep.org,cosmicscans.*,dodz.pro,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kimcilonly.de,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,morencius.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,videyindo.space,westmanga.*##+js(nowoif)
 video.pemersatu.org##+js(rc, ad, div, stay)
 okezone.com##+js(rc, content-wrap)
 inews.id##+js(rc, content-wrap|wrap-all)
+pemersatufun.site##+js(rc, kamucurang|kamucurang-fader, div, stay)
 sindonews.com##+js(rc, t480)
 tipskerja.com##+js(refresh-defuser)
+madouqu.com##+js(remove-attr, target, .pagination a\, end stay)
 3gpterbaru.com,duniaseksi.com##+js(rmnt, script, /decodeURIComponent\(escape|fairAdblock/)
 pemersatu.link##+js(rmnt, script, __PEX__)
 almaftuchin.com,indokontraktor.com,niadi.net##+js(rmnt, script, adblock)
@@ -543,26 +557,11 @@ katadata.co.id##+js(rmnt, script, modalAdsPopup)
 kisahterlarang.site,layarwibu.com,sukasex.net,sukasex.tv##+js(rmnt, script, popupUrl)
 gramedia.com##+js(rmnt, script, replaceState, condition, shope.ee)
 carisinyal.com##+js(rmnt, script, showModal)
+dodz.pro##+js(set-constant, bait_b3j4hu231, true)
 sukasex.tv##.responsive-player > iframe + div[style*="z-index"]
 anichin.watch##a:has(img[src$=".gif"])
 anichin.co,idlixku.com##a[target*="blank"]:has(> img)
-videyindo.space##+js(aeld, click, popMagic)
-doujin.desu.xxx##+js(aeld, contextmenu)
-madouqu.com##+js(aopw, HTMLAnchorElement.prototype.target)
-info-menarik.net##+js(aopw, ai_front)
-mamsflix.my.id##+js(aost, document.createElement, /runBreak|runAd/)
-crotpedia.net##+js(noeval-if, ads)
-bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,morencius.com,videyindo.space##+js(nowoif)
-pemersatufun.site##+js(rc, kamucurang|kamucurang-fader, div, stay)
-madouqu.com##+js(remove-attr, target, .pagination a\, end stay)
-dodz.pro##+js(set-constant, bait_b3j4hu231, true)
-/wp-content/uploads/*$media,redirect=noop-1s.mp4,domain=nokephub.*
 gendis.id##style:contains(mgwidget)
-||animekompi.sbs/wp-content/uploads/$media,redirect=noop-1s.mp4
-||bk21.net/*.mp4$media,redirect=noop-1s.mp4,domain=juragan.film
-||digitaloceanspaces.com/nokephub/$media,redirect=noop-1s.mp4
-||r2.dev/*.mp4$media,redirect=noop-1s.mp4,domain=nokephub.*
-||serverx16.online/hls/$media,redirect=noop-1s.mp4
 ||animekompi.sbs/wp-content/uploads/$media,redirect=noop-1s.mp4,domain=animekompi.sbs
 ||animeku.org/public/vid/$media,redirect=noop-1s.mp4,domain=kuronime.*
 ||asia9sports.com/wp-content/uploads/$media,redirect=noop-1s.mp4,3p,domain=idlixku.*
@@ -9906,30 +9905,24 @@ totojitu.gif|$image
 ||143flix.com/matomo.js$script,domain=kayatan.vip|sebokep.vip
 ||1a-1791.com/video/$media,redirect=noop-1s.mp4,domain=anichin.*
 ||blogger.googleusercontent.com/img/$image,domain=igodesu.tv
-||bmadss.com^
 ||cableav.video/go/ad/
 ||cableav.video/static/js/global-popunder.js
 ||cableav.video/static/js/popunder.js
 ||cableav.video/uploads/ads/
 ||ceritanakal.com/wp-content/uploads/2025/06/GIF-*.gif$image
-||colyoneabassin.com^
 ||desu.xxx/content/banner/
-||driverhugoverblown.com^
 ||earmuffpostnasalrisotto.com^
-||go.greentrafsa.com/smartpop/
 ||goshort.info^$all,domain=jepangbasah.com|jepangkawai.com|jepangmaniak.com|jepangmantap.com
 ||imgur.com/*.gif$image,domain=gocrot.*
 ||jepangbasah.com/ads/$image
 ||jepangmaniak.com/ads/$image
-||juicyads.com^,domain=bokepi.com
-||juicyads.com^,domain=kurakura21.net
+||juicyads.com^$domain=bokepi.com|kurakura21.net
 ||kayatan.vip/api/crossfeed$xhr
 ||kayatan.vip/crossfeed.js$script
 ||komikdoujin.com^$3p
 ||linksaya.com/storage/*/iklan_
 ||lockerimage.com^*/banner-$3p
 ||nekopoi.care/wp-content/uploads/*.gif$image,~3p
-||pic.desu.xxx/content/banner/$image
 ||play.simplepaste.site/embed$script,domain=simontok.vu
 ||rou.video/js/clickadu.js
 ||rou.video/js/hilltop.js
@@ -9937,7 +9930,6 @@ totojitu.gif|$image
 ||sebokep.vip/crossfeed.js$script
 ||simplepaste.site/p/pop/
 ||sjav.net/storage/ads/
-||whalpacceded.com^
 wisatabkpindo.*###Floating-footer-banner
 igo-bokep.bond###GLOBAL-ADS-CLOSE
 igo-bokep.*,igobokep.*###GLOBAL-ADS-FLOAT
@@ -10144,8 +10136,7 @@ nokephub.com##a[href^="https://genec77.space/"]
 anoboy.*,manhwadesu.im,manhwadesu.org##a[href^="https://klik.gg/"]
 18subindo.com##a[href^="https://tinyurl.com/"]
 kebokepanku.com##a[id="tracking-url"][target="_blank"]
-animekompi.*,artisbokep.*,artisbokep.online,doujin.desu.xxx,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.*,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
-doujin.desu.xxx##a[target*="blank"]:has(> img):not(.btn-link)
+animekompi.*,artisbokep.*,doujin.desu.xxx,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.*,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
 bokepbox.co,pukihot.surf##a[target*="blank"]:has(img)
 kayatan.vip##aside > div > .mt-4
 bokep.pemersatu.top##body.age-gate-open:style(overflow: auto !important;)
@@ -10186,7 +10177,6 @@ igo.desu.xxx##uads_300x250
 ||88togel.com^$3p
 ||acquaintjokinglyscoring.com^
 ||acquaintjokinglyscoring.com^$popup
-||acrossexterminatorfoggy.com^$3p
 ||actionpoker.com^$3p
 ||adroitdeceitcongestion.com^$3p
 ||afapoker.com^$popup
@@ -10218,14 +10208,12 @@ igo.desu.xxx##uads_300x250
 ||bbm88.org^$3p
 ||bebasjudi.com^$popup
 ||belitogel.com^$3p
-||bellsgirdles.com^$3p
 ||beritaagenjudi.com^$3p
 ||bio.wgauhh.xyz^$3p
 ||biotogel.com^$3p
 ||bisnis4d.bio^$3p
 ||blindbetpoker.com^$3p
 ||bmbg.web.id^$3p
-||boingbroggle.qpon^$3p
 ||bojo.rajatravel.online^$3p
 ||bokep.work/*.gif
 ||breedsmuteexams.com^$3p
@@ -10234,7 +10222,6 @@ igo.desu.xxx##uads_300x250
 ||caramenangtogel.com^$3p
 ||casinoclubpoker.com^$3p
 ||cdn.assetcsn.site^$3p
-||cdn4ads.com^$3p
 ||cdpoker.com^$3p
 ||cek.to^$3p
 ||celebpoker.com^$3p
@@ -10253,9 +10240,7 @@ igo.desu.xxx##uads_300x250
 ||deltatoto.com^$3p
 ||dewijudi.com^$3p
 ||dewitogel.com^$3p
-||directyp.org^$3p
 ||displayendpointstarring.com^
-||dtscout.com^$3p
 ||dutatoto.com^$3p
 ||dwabt.pro^$3p
 ||dwagg.me^$3p
@@ -10268,7 +10253,6 @@ igo.desu.xxx##uads_300x250
 ||farflung-permission.com^
 ||feltpoker.com^$3p
 ||file-assist.xuzor.com^$3p
-||fozekikikiminu.com^$3p
 ||fulahunslack.com^$3p
 ||gacor.vin^$3p
 ||gacor.zone^$3p
@@ -10279,7 +10263,6 @@ igo.desu.xxx##uads_300x250
 ||goldentigerpoker.com^$3p
 ||goldentoto.com^$3p
 ||goldtoto.com^$3p
-||greentrafsa.com^$3p
 ||histats.com^$3p
 ||hokijudi99.com^$3p
 ||hokitogel.com^$3p

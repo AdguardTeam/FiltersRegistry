@@ -1,15 +1,15 @@
-! Checksum: qqS3PlPD1hwTEaZ1EW6jIA
-! Diff-Path: ../patches/102/102-s-1797352976-14400.patch
+! Checksum: WRyNoBRnQp6S0efUmin0WQ
+! Diff-Path: ../patches/102/102-s-1797511048-14400.patch
 ! Title: ABPindo
 ! Description: Additional filter list for websites in Indonesian and Malay.
-! Version: 2.0.10.93
-! TimeUpdated: 2026-12-15T16:41:29+00:00
+! Version: 2.0.10.94
+! TimeUpdated: 2026-12-17T12:36:19+00:00
 ! Expires: 5 days (update frequency)
 !
-! OriginalVersion: 202612151413
+! OriginalVersion: 202612171200
 ! Title: ABPindo
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 15 Dec 2026 14:13 UTC
+! Last modified: 17 Dec 2026 12:00 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -100,11 +100,14 @@
 ||ads.mssb.cloud^$third-party
 ||afbcashidr.com^$popup,third-party
 ||aurum.tirto.id^
+||bmadss.com^
 ||bondeddarkenedswerve.com^$popup
 ||brand.ad^$third-party
+||colyoneabassin.com^
 ||dairouzy.net^$popup,third-party
 ||decafeligiblyhad.com^$popup
 ||doathair.com^$third-party
+||driverhugoverblown.com^
 ||edomz.com^$third-party
 ||filebanner.com^$third-party
 ||gajukogyxywahu.com^
@@ -120,6 +123,7 @@
 ||theme-sphere.com^$image,third-party
 ||villainoussession.com^$popup
 ||vkwaeo.com^$third-party
+||whalpacceded.com^
 ||yllix.com^$popup,third-party
 ! *** abpindo:src/advert/thirdparty.txt ***
 ||archivehub.com.ng^$third-party
@@ -136,7 +140,6 @@
 ||huntfishbrag.store^$third-party
 ||injd.site^$third-party
 ||inshorturl.com^$third-party
-||jsc.mgid.com^$third-party
 ||klik4.me^$third-party
 ||layarotaku.id^$third-party
 ||moneyfree.co^$third-party
@@ -144,7 +147,6 @@
 ||rts.gdn^$third-party
 ||safelinkearn.com^$third-party
 ||scripts.jixie.media^$third-party
-||servedby.mgid.com^$third-party
 ||statics1.tceru134gsur.ru^$third-party
 ||sv.sleeklyyallaer.com^$third-party
 ||terbit21.gdn^$third-party
@@ -338,8 +340,6 @@ _iklantengah_
 $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|mangakita.id|wrt.my.id
 .gif$image,domain=anichin.watch|baladfilm.*|cosmicscans.*|kiryuu.*|kiryuu03.*|kuramanime.*|mangakita.*|movieku.*|nontondrama.*|okestream.*|oploverz.*|shinigami.*|shinigami09.com|winbu.*
 ||1cak.com/shopee
-||a-ads.com^$third-party,domain=mirrorkomik.info
-||acceptable.a-ads.com^$third-party,domain=mirrorkomik.info
 ||ads.shinigami.io^
 ||adsafelink.com/js/webscript.js$script,third-party
 ||angel.exabytes.com.my/banners/
@@ -528,10 +528,11 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ! Rules using uBO-only modifiers: redirect, redirect-rule, to, and scriptlets.
 ! These are excluded from main filter files to keep AGLint strict on ABP syntax.
 ! --------------------------------------------------------------------------- !
+! --- network rules with redirect/redirect-rule/to --------------------------- !
+!
 sukasex.tv##.responsive-player > iframe + div[style*="z-index"]
 anichin.watch##a:has(img[src$=".gif"])
 anichin.co,idlixku.com##a[target*="blank"]:has(> img)
-! --- network rules with redirect/redirect-rule/to --------------------------- !
 ! *** abpindo:src/advert/adblockplus.txt ***
 ! aglint "invalid-modifiers":"off"
 ! Title: ABPindo – Adblock Plus specific rules
@@ -9855,29 +9856,23 @@ totojitu.gif|$image
 ! *** abpindo:src/adult/adult_specific_block.txt ***
 ||143flix.com/matomo.js$script,domain=kayatan.vip|sebokep.vip
 ||blogger.googleusercontent.com/img/$image,domain=igodesu.tv
-||bmadss.com^
 ||cableav.video/go/ad/
 ||cableav.video/static/js/global-popunder.js
 ||cableav.video/static/js/popunder.js
 ||cableav.video/uploads/ads/
 ||ceritanakal.com/wp-content/uploads/2025/06/GIF-*.gif$image
-||colyoneabassin.com^
 ||desu.xxx/content/banner/
-||driverhugoverblown.com^
 ||earmuffpostnasalrisotto.com^
-||go.greentrafsa.com/smartpop/
 ||imgur.com/*.gif$image,domain=gocrot.*
 ||jepangbasah.com/ads/$image
 ||jepangmaniak.com/ads/$image
-||juicyads.com^,domain=bokepi.com
-||juicyads.com^,domain=kurakura21.net
+||juicyads.com^$domain=bokepi.com|kurakura21.net
 ||kayatan.vip/api/crossfeed$xmlhttprequest
 ||kayatan.vip/crossfeed.js$script
 ||komikdoujin.com^$third-party
 ||linksaya.com/storage/*/iklan_
 ||lockerimage.com^*/banner-$third-party
 ||nekopoi.care/wp-content/uploads/*.gif$image,~third-party
-||pic.desu.xxx/content/banner/$image
 ||play.simplepaste.site/embed$script,domain=simontok.vu
 ||rou.video/js/clickadu.js
 ||rou.video/js/hilltop.js
@@ -9885,7 +9880,6 @@ totojitu.gif|$image
 ||sebokep.vip/crossfeed.js$script
 ||simplepaste.site/p/pop/
 ||sjav.net/storage/ads/
-||whalpacceded.com^
 ! *** abpindo:src/adult/adult_specific_hide.txt ***
 wisatabkpindo.*###Floating-footer-banner
 igo-bokep.bond###GLOBAL-ADS-CLOSE
@@ -10086,8 +10080,7 @@ nokephub.com##a[href^="https://genec77.space/"]
 anoboy.*,manhwadesu.im,manhwadesu.org##a[href^="https://klik.gg/"]
 18subindo.com##a[href^="https://tinyurl.com/"]
 kebokepanku.com##a[id="tracking-url"][target="_blank"]
-animekompi.*,artisbokep.*,artisbokep.online,doujin.desu.xxx,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.*,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
-doujin.desu.xxx##a[target*="blank"]:has(> img):not(.btn-link)
+animekompi.*,artisbokep.*,doujin.desu.xxx,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.*,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
 bokepbox.co,pukihot.surf##a[target*="blank"]:has(img)
 kayatan.vip##aside > div > .mt-4
 pemersatu.*##div.ad iframe
@@ -10121,7 +10114,6 @@ igo.desu.xxx##uads_300x250
 ||88togel.com^$third-party
 ||acquaintjokinglyscoring.com^
 ||acquaintjokinglyscoring.com^$popup
-||acrossexterminatorfoggy.com^$third-party
 ||actionpoker.com^$third-party
 ||adroitdeceitcongestion.com^$third-party
 ||afapoker.com^$popup
@@ -10153,14 +10145,12 @@ igo.desu.xxx##uads_300x250
 ||bbm88.org^$third-party
 ||bebasjudi.com^$popup
 ||belitogel.com^$third-party
-||bellsgirdles.com^$third-party
 ||beritaagenjudi.com^$third-party
 ||bio.wgauhh.xyz^$third-party
 ||biotogel.com^$third-party
 ||bisnis4d.bio^$third-party
 ||blindbetpoker.com^$third-party
 ||bmbg.web.id^$third-party
-||boingbroggle.qpon^$third-party
 ||bojo.rajatravel.online^$third-party
 ||bokep.work/*.gif
 ||breedsmuteexams.com^$third-party
@@ -10169,7 +10159,6 @@ igo.desu.xxx##uads_300x250
 ||caramenangtogel.com^$third-party
 ||casinoclubpoker.com^$third-party
 ||cdn.assetcsn.site^$third-party
-||cdn4ads.com^$third-party
 ||cdpoker.com^$third-party
 ||cek.to^$third-party
 ||celebpoker.com^$third-party
@@ -10188,9 +10177,7 @@ igo.desu.xxx##uads_300x250
 ||deltatoto.com^$third-party
 ||dewijudi.com^$third-party
 ||dewitogel.com^$third-party
-||directyp.org^$third-party
 ||displayendpointstarring.com^
-||dtscout.com^$third-party
 ||dutatoto.com^$third-party
 ||dwabt.pro^$third-party
 ||dwagg.me^$third-party
@@ -10203,7 +10190,6 @@ igo.desu.xxx##uads_300x250
 ||farflung-permission.com^
 ||feltpoker.com^$third-party
 ||file-assist.xuzor.com^$third-party
-||fozekikikiminu.com^$third-party
 ||fulahunslack.com^$third-party
 ||gacor.vin^$third-party
 ||gacor.zone^$third-party
@@ -10214,7 +10200,6 @@ igo.desu.xxx##uads_300x250
 ||goldentigerpoker.com^$third-party
 ||goldentoto.com^$third-party
 ||goldtoto.com^$third-party
-||greentrafsa.com^$third-party
 ||histats.com^$third-party
 ||hokijudi99.com^$third-party
 ||hokitogel.com^$third-party
