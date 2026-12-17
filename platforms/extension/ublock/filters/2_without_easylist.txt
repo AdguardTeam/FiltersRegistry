@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: MTRSzqVlbuRUXQZD2se0nA
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797488083-3600.patch
+! Checksum: KE81NE3H3WEn/PiZoaqq9g
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797491395-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.12.15
-! TimeUpdated: 2026-12-17T06:13:35+00:00
+! Version: 2.5.12.16
+! TimeUpdated: 2026-12-17T07:08:41+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -42710,6 +42710,7 @@ _ad_content.
 !+ NOT_PLATFORM(ext_safari, ios)
 /tghr.js$script
 !
+/wp-content/plugins/host-links-manager/assets/hlm-ads.js^
 ://link-file-*.*.*/*/$popup
 /services/*^ix=*&rt=$3p,script
 /wp-content/plugins/bw-newstack-addon-monetization/*
@@ -43389,6 +43390,12 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+repack-games.com##.manual-ad-slot
+repack-games.com##.widget_recent_entries ~ .widget_text:has(> .textwidget > p > a[href][target="_blank"])
+nyxporn.com,pornwatch.ws,speedporn.net,xtapes.me,adultdvdparadise.org,watchfreexxx.net##+js(set-constant, UAMD.u, undefined)
+nyxporn.com,pornwatch.ws,speedporn.net,xtapes.me,adultdvdparadise.org,watchfreexxx.net##.zn
+nyxporn.com,pornwatch.ws,speedporn.net,xtapes.me,adultdvdparadise.org,watchfreexxx.net##.card--zn
+nyxporn.com,pornwatch.ws,speedporn.net,xtapes.me,adultdvdparadise.org,watchfreexxx.net##.hlm-pop
 94hiphop.com##.widget_text a[href^="https://wayshare.cc/"]
 koreanbj.club##+js(no-setTimeout-if, delayed-ad)
 koreanbj.club###delayed-ad
@@ -45107,7 +45114,7 @@ publishersweekly.com###right-column-boom-box
 ipaomtk.com##.ipaomtk-ad-slot
 wiirom.com##button.file-download-btnn
 multiup.io##+js(abort-current-script, window.atob, )
-zpaste.net,datavaults.co,fuckingfast.net,fuckingfast.co,uploadrar.com##+js(abort-current-script, document.defaultView.atob, )
+repack-games.com,zpaste.net,datavaults.co,fuckingfast.net,fuckingfast.co,uploadrar.com##+js(abort-current-script, document.defaultView.atob, )
 missav.*##div[style="width: 300px; height: 100px;"]
 onedio.co###masthead-background
 onedio.co###masthead-container
