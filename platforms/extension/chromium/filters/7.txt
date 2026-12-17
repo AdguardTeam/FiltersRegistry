@@ -1,9 +1,9 @@
-! Checksum: CfThGpeD+rBNYvHTlgioCQ
-! Diff-Path: ../patches/7/7-s-1797505747-3600.patch
+! Checksum: WR0CcYbbwQOF7UtZLOgsKQ
+! Diff-Path: ../patches/7/7-s-1797531015-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.40
-! TimeUpdated: 2026-12-17T11:08:35+00:00
+! Version: 2.0.79.41
+! TimeUpdated: 2026-12-17T18:09:52+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2014,6 +2014,9 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+world-tt.com##[aria-label="Advertisement"]
+world-tt.com##div[class$="_ad"]
+world-tt.com##div[class$="Slot"]:not(#okoku-article-ad-pc-host)
 bcnretail.com##.textBanner
 goxfile.net##.ad-preview-overlay
 ||goxfile.net/pc-runtime/*/insight/bnctag.js
@@ -12635,6 +12638,8 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_ext
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249859
+@@||cdn.adwell.app/thank-images/$domain=world-tt.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247876
 @@||i.daily.jp/Koukoku/Images/2026_tigers_slogan400x222.webp
 @@||i.daily.jp/Koukoku/Images/vsc_logo900x136.png
