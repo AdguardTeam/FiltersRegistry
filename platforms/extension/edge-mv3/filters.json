@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.12",
-			"timeUpdated": "2026-12-18T04:36:09+0000",
+			"version": "2.2.3.13",
+			"timeUpdated": "2026-12-18T08:35:33+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.12",
-			"timeUpdated": "2026-12-18T04:36:10+0000",
+			"version": "2.2.3.13",
+			"timeUpdated": "2026-12-18T08:35:34+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1283,8 +1283,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.64",
-			"timeUpdated": "2026-12-18T04:36:52+0000",
+			"version": "2.0.26.65",
+			"timeUpdated": "2026-12-18T08:36:06+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1360,8 +1360,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.11",
-			"timeUpdated": "2026-12-17T08:36:26+0000",
+			"version": "2.0.26.12",
+			"timeUpdated": "2026-12-18T08:36:14+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.43",
-			"timeUpdated": "2026-12-18T04:37:09+0000",
+			"version": "2.0.96.44",
+			"timeUpdated": "2026-12-18T08:36:18+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.79",
-			"timeUpdated": "2026-12-17T08:36:35+0000",
+			"version": "2.0.9.80",
+			"timeUpdated": "2026-12-18T08:36:21+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
