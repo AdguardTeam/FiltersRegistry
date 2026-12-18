@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.14",
-			"timeUpdated": "2026-12-18T12:38:12+0000",
+			"version": "2.2.3.15",
+			"timeUpdated": "2026-12-18T16:35:14+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.14",
-			"timeUpdated": "2026-12-18T12:38:13+0000",
+			"version": "2.2.3.15",
+			"timeUpdated": "2026-12-18T16:35:14+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.45",
-			"timeUpdated": "2026-12-18T12:39:03+0000",
+			"version": "2.0.96.46",
+			"timeUpdated": "2026-12-18T16:36:10+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1532,8 +1532,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
 			"trustLevel": "low",
-			"version": "2.0.13.40",
-			"timeUpdated": "2026-12-18T00:46:04+0000",
+			"version": "2.0.13.41",
+			"timeUpdated": "2026-12-18T16:36:13+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
