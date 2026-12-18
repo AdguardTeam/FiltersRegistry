@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.12.53",
-			"timeUpdated": "2026-12-18T22:08:44+0000",
+			"version": "2.5.12.54",
+			"timeUpdated": "2026-12-18T23:08:10+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.45.79",
-			"timeUpdated": "2026-12-18T21:07:59+0000",
+			"version": "2.1.45.80",
+			"timeUpdated": "2026-12-18T23:07:29+0000",
 			"languages": [],
 			"tags": [
 				45,
