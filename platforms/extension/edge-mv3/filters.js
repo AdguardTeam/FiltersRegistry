@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.11",
-			"timeUpdated": "2026-12-18T00:45:18+0000",
+			"version": "2.2.3.12",
+			"timeUpdated": "2026-12-18T04:36:09+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.11",
-			"timeUpdated": "2026-12-18T00:45:18+0000",
+			"version": "2.2.3.12",
+			"timeUpdated": "2026-12-18T04:36:10+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1168,8 +1168,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 			"trustLevel": "high",
-			"version": "2.0.47.45",
-			"timeUpdated": "2026-12-17T04:36:47+0000",
+			"version": "2.0.47.46",
+			"timeUpdated": "2026-12-18T04:36:45+0000",
 			"deprecated": false,
 			"languages": [
 				"vi"
@@ -1283,8 +1283,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.63",
-			"timeUpdated": "2026-12-16T16:36:33+0000",
+			"version": "2.0.26.64",
+			"timeUpdated": "2026-12-18T04:36:52+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.42",
-			"timeUpdated": "2026-12-18T00:46:02+0000",
+			"version": "2.0.96.43",
+			"timeUpdated": "2026-12-18T04:37:09+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
