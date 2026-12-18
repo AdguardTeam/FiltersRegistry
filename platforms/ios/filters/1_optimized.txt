@@ -1,5 +1,5 @@
-! Checksum: gaaCp0FnVqp0oGhB9Csk2w
-! Diff-Path: ../patches/1_optimized/1_optimized-s-1797498660-3600.patch
+! Checksum: PlPtQJQjCHO7Wxx8PBs3Cw
+! Diff-Path: ../patches/1_optimized/1_optimized-s-1797559904-3600.patch
 ! Title: AdGuard Russian filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Russian language.
 ! Version: 2.1.10.32
@@ -366,6 +366,7 @@ ucoz.ru/informer/
 ##.adsbyyottos
 ###Ad_Top
 ###Adfox_Banner
+###Advertisement
 ###BannerDiv
 ###ad-content
 ###ad-slides
@@ -1183,6 +1184,7 @@ ucoz.ru/informer/
 ||inetlog.ru^$third-party
 ||informers.ukr.net^$third-party
 ||intencysrv.com^$third-party
+||intimshop.ru^$script,third-party
 ||ipgold.ru^$third-party
 ||it-pearl.com^$third-party
 ||jsc.idealmedia.io^$third-party
@@ -1262,7 +1264,6 @@ ucoz.ru/informer/
 ||placeoff.ru^$third-party
 ||pokrutim.ru^$third-party
 ||popunder.$third-party
-||popupclick.$third-party
 ||puls.lv/$third-party
 ||rb*.design.ru^
 ||rb.rfn.ru^
@@ -1526,7 +1527,6 @@ epravda.com.ua,glianec.com,meteofor.com.ua,gismeteo.ua,dengi.ua,eurointegration.
 zdorovia.com.ua,tvoymalysh.com.ua,i.factor.ua,kriminal.tv,i.ua,lifedon.com.ua,football24.ua,vsetv.com,gorod.dp.ua,autoua.net,beauty.ua,besplatka.ua,enovosty.com,facenews.ua,forumodua.com,hvylya.net,kolobok.ua,kp.ua,liga.net,orakul.com,real-vin.com,tv.ua,vgorode.ua#$?#body iframe[name]:not([class]):not([id]):not([src]) { remove: true; }
 newsyou.info,4mama.ua,autoua.net,censor.net,eurointegration.com.ua,gagadget.com,internetua.com,okino.ua,orakul.com,ringside24.com,toneto.net#$?#head > iframe[name]:not([class]):not([id]):not([src]) { remove: true; }
 kinonox.com#@#ins.adsbygoogle[data-ad-client]
-||kabanychrr4.com/site-support-guard.js
 ani5.top,ani7.top,jut-su.online#%#//scriptlet('google-ima3')
 questtime.net#%#//scriptlet('abort-on-property-read', 'pageVars.itemAc')
 questtime.net#@#.ad-unit:not(.textads)
@@ -1879,7 +1879,6 @@ forum.ixbt.com#$#.deskadv { position: absolute !important; top: -9999px !importa
 proshivkis.ru#%#window.ab = false;
 openssource.biz#@#.reklama
 auto62rus.ru#%#window.aadnet = {};
-rango-hack.ru##.svg-adblock
 @@||track24.ru$generichide
 api.ekranka.tv#@#.ad_content
 !+ NOT_PLATFORM(windows, mac, android, cli)
@@ -2908,6 +2907,7 @@ euroauto.ru##.promo-banner__container
 ||file.euroauto.ru/*file/promotion/
 ||cpa-elements.rambler.ru/info-banner/sdk.js
 ||hi-fi.ru/js/bidding.js
+7kanal.co.il###banner-sticky
 api.ortified.ws#%#//scriptlet('set-constant', 'adsConfig.pre', 'emptyObj')
 api.ortified.ws#%#//scriptlet('set-constant', 'adsConfig.middle', 'emptyObj')
 api.ortified.ws#%#//scriptlet('set-constant', 'adsConfig.post', 'emptyObj')
@@ -3033,6 +3033,7 @@ platformaofd.ru###cheque_html_block > table:not([class]):has(#big_data_container
 ||statics.dmclk.ru/web-ui-library/images/topline/banners/
 yapx.ru##main > div[class]:has(> div[caramel-id])
 realty.yandex.ru##div[class^="container-"][class*="root-"][class*="sizeSmall-"]:has(> .VertisAds)
+shazoo.ru##.Entry__content-container > div:has(> div[id^="yandex_rtb_"])
 amd.online##.ya-rtb-block
 tech.onliner.by,people.onliner.by,money.onliner.by##.news-promo
 ||gastronom.ru/api/v1/content-groups/*/brandings/
@@ -3212,7 +3213,6 @@ mirf.ru##.advt-mf
 tvspb.ru##.main-sidebar-block > div[style]:has(> a[href] img[src^="/images/banner/"])
 ||tvspb.ru/images/banner/
 metaratings.ru##[class^="Branding"]
-metaratings.ru##a[href="https://metaratings.ru/bonuses/promokod-v-vinlain-fribet-i-sertifikat-v-ozon/"]
 metaratings.ru##div[class^="MultiPromoButtons_dropdown"]
 metaratings.ru##.workarea-text > div[class^="Button_button"]:has(> a[href^="/promo"])
 metaratings.ru##div[class^="Bonuses"]
@@ -3748,6 +3748,7 @@ fotostrana.ru##div[id*="-reklama"]
 uteka.ru#?#.home-page-simple-banners a.home-page-simple-banner:has(div.advertising-popover)
 litres.ru##div[class^="MainPromoBanner-module__wrapper_"]
 lenta.ru##.ya-market-popup
+moiprogrammy.com##div[style^="width:728px;height:90px;"]
 ||football.kulichki.net/geo_r*/$script
 ||football.kulichki.net/banner/$~image
 football.kulichki.net#?#td[align="left"] > p:has(> a[href="http://www.kulichki.com/advert"]) ~ p
@@ -3780,7 +3781,6 @@ kino-teatr.ru#?#.content_block:has(> div.block_okkko)
 /jquery.li.js$domain=cc-fan.tv|cn-fan.tv|fox-fan.tv|nf-fan.tv
 apteka.ru##div[class^="banners"]
 f1news.ru###b2-container
-apteka.ru##.OrderCreatedPopup__banner
 ||rutor.org.ru/download*.png
 kino-teatr.ru#?#.all_content > div[align="center"]:has(> div[align="center"] > advertronic-slot)
 kino-teatr.ru###top_line
@@ -4043,7 +4043,6 @@ serveradmin.ru#?#.theiaStickySidebar > div[id^="text-html-widget-"]:has(> div.wi
 glianec.com#?##col-right > div:not([class^="bl-middle"]:has(> h4 > strong:contains(/Додати|^Твій$/)))
 glianec.com#?##col-left > div[class]:has(> h4 > strong:contains(/Новин[к]?и|Join/))
 okko.sport#?#button:has(> span:contains(/^прогнозы$/))
-okko.sport##div[class]:has(> iframe[src^="https://clients-static.okko.tv/web/banners/winline/"])
 rg.ru#?#div[class^="EditorialPageArticleAside_aside"] > div[class^="EditorialPageArticleAside_item"]:has(> div[id].page_article)
 weekend.rambler.ru#$?#.swiper-wrapper > div.gallery__recomendation-content { remove: true; }
 infox.ru#?#.row div.stlt:contains(Реклама)
@@ -4600,6 +4599,7 @@ cheb.ru,radiorecord.ru##a[href^="https://ad.adriver.ru/"]
 cheb.ru##noindex > a[target="_blank"][rel="nofollow"]
 yaplakal.com,yap.ru##div[id^="MF_"]
 zoneofgames.ru##div[id^="adv-"]
+sber-zvuk.com##a[target="_blank"][rel="noreferrer"] > img[src^="https://sber-zvuk.com/static/avatar/banner/"]
 cnews.ru##.google_bottom_line
 timeweb.com##.cm-represent
 gazeta.ru##a[href^="https://sber180.lenta.ru/"]
@@ -4642,7 +4642,6 @@ thelastgame.ru##[class^="wogame"]
 convertlive.com##div[id^="da-"]
 muzofond.fm##.playOther
 muzofond.fm##.endItem > div.download
-gdz.ru##.store-eurobyte
 gdz.ru##.store-vopros
 gdz.ru##body .media
 internet-law.ru##p[style="font-size:8pt;"]
@@ -4984,7 +4983,6 @@ webos-forums.ru###page-body > #p + .divider
 alau.kz##a[href^="https://wa.me/"]
 novate.ru##.native > h2[style="font-size: 130%"]
 7dach.ru##.offer-item
-||trandinvest.ru/wp-content/uploads/*/728-
 zoneofgames.ru##.nRentBnUnit
 zoneofgames.ru##.videoBanner
 maximonline.ru,woman.ru,parents.ru,vokrugsveta.ru,psychologies.ru,ellegirl.ru,wday.ru,marieclaire.ru##.articles-wrapper__creative-v2
@@ -5136,7 +5134,6 @@ basicweb.ru##.g_advert
 lenta.ru##.item.with-partners
 rivne1.tv##.info > a[rel="nofollow"] > img
 sport-24tv.ru###HTML3
-thebell.io##.roxotDynamic
 khl.ru##.fonbet
 3dnews.ru##.vivo-wide
 3dnews.ru##.huawei-menu
@@ -5513,7 +5510,6 @@ onedio.ru##.scrollhelper
 mastergrad.com##.section-body > div[style^="margin-bottom: 15px;"]:not([class*="post "])
 subscribe.ru##.sendsay_adv
 minval.az,grodnonews.by,cossa.ru,mos.news,bankrotstvo.info##.side-banner
-lifehacker.ru##.side-banner > div.widget_custom_html
 drive.ru##.side-dv
 edu.ru##.side-navi__banner
 1tv.ru##.side-promo-place-right
@@ -5643,6 +5639,7 @@ kvnews.ru##div[class^="banner__block"]
 forum.saransk.ru##div[class^="banner_zone"]
 wincore.ru##div[class^="bannerblock"]
 slutsk-gorod.by,windxp.com.ru##div[class^="bannergroup"]
+webmasters.ru##div[class^="bannerheader"]
 3dtoday.ru##div[class^="block_1"]
 libraryno.ru##div[class^="br_goo_"]
 gametech.ru##div[class^="brand_zone"]
@@ -6247,7 +6244,6 @@ fishki.net##.adv-placeholder
 fishki.net##body > div[class="loaded"][id] > div[id$="-close"]
 !+ PLATFORM(ios, ext_opera, ext_ff, android)
 fishki.net##div[id^="yandex_ad_"]
-meduza.io##div[class^="style__BannerFeed-"]
 !+ NOT_OPTIMIZED
 meduza.io##.MaterialPanel-sticked
 !+ NOT_OPTIMIZED
@@ -6403,7 +6399,6 @@ otzovik.com##.produkt-cobtent div.product-nav-wrap + div[class] ~ div[class]:not
 otzovik.com##.produkt-cobtent div.review-contents + [class]
 otzovik.com##.produkt-cobtent div.review-contents > div.review-body > span[style]
 otzovik.com##.adbroun_block
-gorodrabot.ru###phone-container + [class="hidden-print"] > [id*="_"]
 livejournal.com##div[data-react-rcm-block]
 livejournal.com##.entry-wrap-promo
 livejournal.com##.video-autoplay-adv
@@ -6436,7 +6431,6 @@ comments.rambler.ru##div[id^="adv_container"]
 mail.rambler.ru##div[class^="AddBillboard-"]
 mail.rambler.ru##div[class^="AppContainer-adWrapper"]
 mail.rambler.ru##div[class^="Ad-direct-"]
-mail.rambler.ru##.virtualLettersTableWrap
 mail.rambler.ru##div[class^="Direct-root"]
 news.rambler.ru##article > div[aria-label="Виджеты"] > div[class]:has(> div[data-rcm-widget^="rcm_widget"])
 news.rambler.ru##article + div[data-superfooter] > div[class][style^="min-height:"]:has(> div[id^="capirs-"])
