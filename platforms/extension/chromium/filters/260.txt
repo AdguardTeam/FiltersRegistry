@@ -1,9 +1,9 @@
-! Checksum: reBAgeGtM2tWgiudLQru0Q
-! Diff-Path: ../patches/260/260-s-1797554783-14400.patch
+! Checksum: Mnr35OkhuoXbYsF+xk35+w
+! Diff-Path: ../patches/260/260-s-1797626231-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.4
-! TimeUpdated: 2026-12-18T00:46:06+00:00
+! Version: 2.0.4.5
+! TimeUpdated: 2026-12-18T20:36:51+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -4791,12 +4791,11 @@ www.youtube.com###video-summary
 m.youtube.com##ytm-expandable-metadata-renderer:has(.expandableMetadataRendererCollapsedLeftSectionSummary)
 ! "Ask" button below video
 www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
-www.youtube.com##.you-chat-entrypoint-button
+! * Hide with CSS styles to try and avoid buttons getting hidden on mobile.
+!   See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
+m.youtube.com,www.youtube.com#$#.you-chat-entrypoint-button { position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important }
 ! * Overflow ... menu if window size is too small
 www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
-! * Mobile
-!   Hide with CSS styles to try and avoid buttons getting hidden. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
-m.youtube.com#$#.you-chat-entrypoint-button { position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important }
 ! * Ask in overflow menu (...). Occurs on user-uploaded video
 m.youtube.com##yt-list-item-view-model:has([d^="M1 12c6.075 0 11 4.925 11 11 0-6.075"])
 ! Floating "Ask about this video" button over video
