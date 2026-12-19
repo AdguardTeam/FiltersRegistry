@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.12.76",
-			"timeUpdated": "2026-12-19T22:08:36+0000",
+			"version": "2.5.12.77",
+			"timeUpdated": "2026-12-19T23:08:30+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
