@@ -1,5 +1,5 @@
-! Checksum: 3g7WCiFSU26oo+Jxcqn5Rw
-! Diff-Path: ../patches/1_optimized/1_optimized-s-1797628206-3600.patch
+! Checksum: hSuCigB2OnP4pl+5x/iRNw
+! Diff-Path: ../patches/1_optimized/1_optimized-s-1797646298-3600.patch
 ! Title: AdGuard Russian filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Russian language.
 ! Version: 2.1.10.35
@@ -216,7 +216,6 @@ sb.php?s=$script
 /bannerbottom
 /BANNERI/*
 /bannermedia/*
-/bannerREK.gif
 /banners*swf$domain=~gnezdogluharya.ru
 /banneru/*
 /bannery-
@@ -1088,7 +1087,6 @@ ucoz.ru/informer/
 ||autodengi.com^$third-party
 ||avdego.net^$third-party
 ||awempire.com/ban/$third-party
-||azmnp.com^$third-party
 ||b.ddestiny.ru^
 ||b.dotbrataev.ru^$third-party
 ||b2bcontext.ru^$third-party
@@ -1260,6 +1258,7 @@ ucoz.ru/informer/
 ||rbnt.org^$third-party
 ||readme.ru^$third-party
 ||realbig.media^$third-party
+||realer.info^$third-party
 ||rebill.me$third-party
 ||redsurf.ru^$third-party
 ||redtram.com^$third-party
@@ -1859,7 +1858,6 @@ rustorka.com#@#.advert
 rustorka.com#@#.baner
 rustorka.com#@#.ad_box:not(.text-ad)
 monna2.top##body div[id^="tatus"]
-@@||ok-magazine.ru/sites/all/themes/*/ads.js
 @@||r2-item.ru^$generichide
 @@||kttc.ru^$generichide
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=kttc.ru
@@ -1923,7 +1921,6 @@ afisha.yandex.*##.adfox
 afisha.yandex.ru##div[data-component="Grid__Page"]:has(> div[class] > div.adfox)
 ||content.adfox.ru/*/branding*.html$domain=music.yandex.*
 ||strm.yandex.*/get/$media,domain=vh.yandex.*
-/public/prerolls/*.mp3$domain=music.yandex.*
 music.yandex.*##section[class^="SideAdvertBanner_root__"]
 music.yandex.*##.audio-advert__block
 music.yandex.*##div[class^="d-overhead"]
@@ -1942,8 +1939,6 @@ tv.yandex.*##div[class] > div[class^="grid"][class*=" "]:has(> div.channel_dbca)
 tv.yandex.*##.grid-chunk > div.grid-chunk__column-box:has(> div.grid-chunk__adv-column)
 travel.yandex.ru##div > ul > li[class]:not([class*=" "]):has(> div[id^=":"])
 travel.yandex.ru##noindex[id^="adfox_"]
-yandex.ru##.RealtyListing-SnippetsList > div.RealtySnippetCard:has(> div.OfferSnippet-ContentWrapper > div.OfferSnippet-TertiaryInfoWrapper span[class*="_variant_promo "])
-yandex.ru##.AdvPremium-List
 translate.yandex.ru##.page-content-wrapper + div[class*="-block"]:has(> div[id] button[aria-label="Скрыть рекламу"])
 ||yandex.ru/ads/system/context.js$domain=translate.yandex.ru
 translate.yandex.*###sidebar-direct
@@ -1990,10 +1985,10 @@ minfin.com.ua##body > div.mfz-section:has(> div.mfz-container > div.c-content-bn
 ||nikvesti.com/admin/advertisment/
 ||vgtimes.*/d/s?zones=
 shtampik.com##.sidebar > a[target="_blank"] > img
-048.ua##.row > div.card-wrapper:has(> amp-ad)
 ||ya.ru/ads/adfox/
 eurointegration.com.ua##div[style="min-height:280px"]
 nikvesti.com##.nv-ad
+nikvesti.com##.adfree-strip
 tribuna.com##div[class*="common_layout__right_column"]:has(> div[class^="Banner-module_"])
 tribuna.com##div[class^="Banner-module_"]
 tribuna.com##div[class^="_ideal-media_"]
@@ -2396,6 +2391,7 @@ iphones.ru##.advert-header-branding-union-wrapper
 radiokot.ru##.post.bg3:not([id])
 moskvichmag.ru##.banner-recommend
 moskvichmag.ru##.banner-full-width
+ru.bignox.com##.download-tip-section
 gooool365.com##.bg-ad
 ||gooool365.com/ggpop
 gooool365.com##div[class^="dle_b_gg"]
@@ -2440,7 +2436,6 @@ consumer.1-ofd.ru##con-banners
 consumer.1-ofd.ru##con-ad-banner
 consumer.1-ofd.ru##con-banner-btn
 otzyvru.com##body > div.body_wrapper:has(> div[id^="yandex_rtb_"])
-calc.by##.ads-block-
 ||static.ofd.ru/mail/all/*/banner*.png
 ofd.ru##a[href^="https://ofd.ru/ReceiptBanner/Click?"]
 platformaofd.ru###cheque_html_block > table:not([class]):has(#big_data_container)
@@ -2535,7 +2530,6 @@ ati.su##div[id*="Skeleton"]
 habr.com##.adfox-banner-placeholder
 ura.news##div[id^="above-comments-advertisement-"]
 ura.news##div[id^="in-page-advertisement-"]
-russeeders.top##a[href^="https://ya-browser.ru/"]
 downradar.ru##.one-half + div.one-half > a[target="_blank"]
 ||vbr.ru/next/api/v*/banner/
 ||vbr.ru/next/api/v*/banners/
@@ -2577,7 +2571,6 @@ animelib.org##._container--indent > div[style="margin-bottom: 15px;"]
 moneytimes.ru##.tr-ad
 loads.ati.su##div[class*="skeleton"]
 ||meduza.io/api/w*/banners
-promokodi.net##.cashback-store-leftcol-banner
 playground.ru###dfpPrerollDelay
 sci.rambler.ru##div[style][class*=" "]:not([id]):has(> div[id^="adfox"])
 bes.media##div[class^="ad-wrapper"]
@@ -2853,7 +2846,6 @@ super.ru##div[class^="styles_inread"]
 gotennis.ru##.banner-simple
 cubiq.ru##.recommend-holder
 others.name##.footadblock
-xn--90aqok.xn--p1ai##a[href^="https://trk.ppdu.ru/click/"]
 gogov.ru##.dox
 ||trk7.ru/upload/rk_video/
 trk7.ru##.rbanner
@@ -3102,6 +3094,7 @@ moiprogrammy.com##div[style^="width:728px;height:90px;"]
 ||football.kulichki.net/banner/$~image
 abw.by##div[class^="r-block"]
 abw.by##.aside-promo
+musictorrent.ru,redtorrent.org##a[href="/yan.php"]
 ||darktorrent.org/yabez*.png
 ont.by##.b-renommee__wrap
 rzd-partner.ru##.banner200
@@ -3650,7 +3643,6 @@ gorodkirov.ru,ko44.ru,33-news.ru,news-komi.ru,offside.kz,popcake.tv,holod.media,
 rainbowsky.ru##.mad
 poncy.ru##.media-ad
 vokrug.tv###GPM_vokrugtv_M_Top_Article:empty
-||mediabrest.by/system/Cover/images/*/brn/
 cher-poisk.ru,watchanimesub.net,vologda-poisk.ru,kaluga-poisk.ru,mediabrest.by##.brn-container
 sm.news##div[id^="prog_adv"]
 profile.ru##.special
@@ -3967,7 +3959,6 @@ esquire.ru,mhealth.ru##.a_-d-wrapper
 sptovarov.ru##.brands-button
 sptovarov.ru###moneywall
 sptovarov.ru##.advertising > noindex
-sportbox.ru,gazeta.ru,okko.sport##a[href^="https://winline.ru/"]
 rmnt.ru##div[id^="ad-in-content-"]
 starhit.ru##.hb-placeholder
 sovetromantica.com##.helkamaAnimeGoogle
@@ -4029,7 +4020,6 @@ govoritmoskva.ru##div[id^="infox_"]
 govoritmoskva.ru##.rightColumn > div.darkPart > a[href^="https://"][target="_blank"]
 windows64.net##a[onclick^="window.open("] > img
 nanoreview.net##.adsbyvli
-rufllmi.online###pageskin
 vadimrazumov.ru##.b-singlepost-bodybanner
 /images\/(lave[0-9]+|ban_stat[0-9]+|mediaget_rbt)\.(gif|png)/$domain=music-torrent.com
 irecommend.ru##.review-node > div#afterreview
@@ -4160,6 +4150,7 @@ banki.ru##div[data-dfp-container]
 ||severpost.ru/img/matrix51/
 ko44.ru,gorodkirov.ru,panorama.pub,5play.ru##.ad-container
 woman.ru##.placeholder__banner_margin
+||zviazda.by/banners/278x470.jpg
 webos-forums.ru###page-body > #p
 webos-forums.ru###page-body > #p + .divider
 alau.kz##a[href^="https://wa.me/"]
@@ -5089,6 +5080,7 @@ uhta24.ru##td[width="220"] a:not([href^="/"]) > img[alt]
 ||wowlol.ru/mmopay/
 ||xcelebs.ru/img/*.gif
 ||xt.ht/banner/
+||xumuk.ru/banners/
 ||xxx-tracker.com^$image,third-party
 ||yapfiles.ru/uploads/branddata/
 ||youhack.ru/stz/
@@ -5537,7 +5529,6 @@ horoscopes.rambler.ru##div[style="min-height: 400px;"]
 horoscopes.rambler.ru##div:has(> div > div > div[id^="hedux-"])
 auto.rambler.ru##div[id^="rambler-car-loan-calculator-container"]
 auto.rambler.ru,tsargrad.tv##.article__banner
-autorambler.ru##.banner-board
 beat.rambler.ru##div[data-beat^="rec::ad_partners"]
 comments.rambler.ru##div[id^="adv_container"]
 mail.rambler.ru##div[class^="AddBillboard-"]
