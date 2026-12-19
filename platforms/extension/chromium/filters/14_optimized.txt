@@ -1,9 +1,9 @@
-! Checksum: Jg872OGVpm1r/WlC2bSrtA
-! Diff-Path: ../patches/14_optimized/14_optimized-s-1797692968-3600.patch
+! Checksum: fC7+ZZoIMot5D+C6x8xE1w
+! Diff-Path: ../patches/14_optimized/14_optimized-s-1797714524-3600.patch
 ! Title: AdGuard Annoyances filter (Optimized)
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.47
-! TimeUpdated: 2026-12-19T15:07:37+00:00
+! Version: 2.2.90.48
+! TimeUpdated: 2026-12-19T21:07:17+00:00
 ! Expires: 10 days (update frequency)
 !#######################################################
 !######### General element hiding rules ################
@@ -3426,9 +3426,6 @@ playerok.com#%#//scriptlet('set-local-storage-item', 'cookie-сonsent', 'true')
 whitepapersonline.com,hacksawgaming.com###CookieConsentModal
 lebkuchen-schmidt.com#%#//scriptlet('trusted-click-element', '#usercentrics-root >>> button[data-testid="uc-deny-all-button"]')
 lit.dev##litdev-cookie-banner
-cdn.sirdata.eu#%#//scriptlet('trusted-replace-node-text', 'script', 'initSdVideoWall', 'if (!success)', 'if(!1)')
-cdn.sirdata.eu#%#//scriptlet('trusted-replace-node-text', 'script', 'initSdVideoWall', 'var consent = consents["marketing"];', 'var consent=!0;')
-cdn.sirdata.eu#%#(()=>{if(location.href.includes("cdn.sirdata.eu/load_with_tcf.php?url=https")){const a=new URLSearchParams(location.search).get("url");a&&location.assign(a)}})();
 ||ladies-forum.de/*/js/Cookie.js
 stepstone.de#%#//scriptlet('trusted-set-local-storage-item', 'consent_level', '{"isEssential":true,"isFunctional":false}')
 stepstone.de#%#//scriptlet('trusted-set-local-storage-item', 'consent_storage', '[1]')
@@ -13744,7 +13741,7 @@ cssreference.io###hello
 cx30-forum.de,telefon-treff.de#$#.adsbox.ads.adsbygoogle { display: block !important; }
 cx30-forum.de,telefon-treff.de#%#//scriptlet("set-constant", "cwAdblockDisabled1", "true")
 cx30-forum.de,telefon-treff.de#%#//scriptlet("set-constant", "cwAdblockDisabled2", "true")
-itscybertech.com,cxem.net###antiAdBlock
+cxem.net###antiAdBlock
 cyberpedia.su#%#//scriptlet('set-constant', 'adsbygoogle.loaded', 'true')
 dallasobserver.com#%#//scriptlet("set-constant", "VMG.Components.Adblock", "false")
 daz3d.ru#%#//scriptlet("prevent-setTimeout", "/function\(\)\{var.[a-z]\=[a-z]\.getElementById/", "3000")
@@ -28186,8 +28183,8 @@ zerkalo.io,sb.by##.b-youtube-sbscr
 ||connatix.com^$domain=lifehacker.com|thegatewaypundit.com|bleepingcomputer.com
 deccoria.pl,opracowania.pl,interia.pl,pomponik.pl##div.inpl-tout[data-theme]
 eurosport.ru#?#.col-content div[class] > div[class]:has(> a[data-testid="infographic-link"])
-www.wp.pl#%#!function(){if(decodeURIComponent(location.href).startsWith("https://www.wp.pl/?s=portal.abczdrowie.pl")||decodeURIComponent(location.href).startsWith("https://www.wp.pl/?s=parenting.pl"))try{var a=(new URL(window.location.href)).searchParams.get("s");location.replace("https://"+a)}catch(b){}}();
-wp.pl#%#!function(){if(decodeURIComponent(location.href).startsWith("https://www.wp.pl/?s=https://"))try{var a=(new URL(window.location.href)).searchParams.get("s");location.replace(a)}catch(b){}}();
+www.wp.pl#%#!(()=>{try{const u=new URL(location.href);if(u.origin!=="https://www.wp.pl")return;if(u.searchParams.getAll("s").length!==1)return;const a=u.searchParams.get("s");if(a!=="portal.abczdrowie.pl"&&a!=="parenting.pl")return;location.replace("https://"+a)}catch(e){}})();
+wp.pl#%#!(()=>{try{const raw=location.href;const u=new URL(raw);if(u.origin!=="https://www.wp.pl")return;if(!raw.startsWith("https://www.wp.pl/?s=https://"))return;const a=u.searchParams.get("s");if(!a)return;const v=new URL(a);if(v.protocol!=="http:"&&v.protocol!=="https:")return;location.replace(v.href)}catch(e){}})();
 kupidonia.ru##.zen-container
 ||download.skype.com/share/skypebuttons/js/skypeCheck.js
 vgorode.ua##.chatbot-sec
@@ -32081,8 +32078,6 @@ gawbne.com,forex-trnd.com#%#//scriptlet("adjust-setInterval", "count", "*", "0.0
 healthy4pepole.com#%#//scriptlet("adjust-setInterval", "counter", "*", "0.02")
 xmod.in#%#//scriptlet("adjust-setInterval", "updatePercentage", "100", "0.02")
 blisseyhusband.in#%#//scriptlet("adjust-setInterval", "downloadButton", "", "0.02")
-anime-sanka.com#%#//scriptlet("adjust-setInterval", "decodeURIComponent(link)", "", "0.02")
-ouo.io#%#(()=>{if(location.href.includes("?s=http")){const a=location.href.split("?s=").slice(1);try{location.assign(decodeURIComponent(a))}catch(a){}}})();
 modyolo.com#%#//scriptlet("adjust-setTimeout", "#download-loading", "*", "0.02")
 filemoon.sx#%#//scriptlet("adjust-setInterval", ".download", "", "0.02")
 uptomega.me#%#//scriptlet('adjust-setTimeout', 'Tick', '', '0.02')
@@ -32144,7 +32139,6 @@ samfirms.com#%#//scriptlet("adjust-setInterval", "downloadLinkButton", "*", "0.0
 4shared.com#%#//scriptlet("adjust-setTimeout", "goVideoJS", "*", "0.02")
 bingotingo.com#%#//scriptlet("adjust-setInterval", "downloadButton", "", "0.02")
 filessrc.com,srcimdb.com#%#//scriptlet("adjust-setInterval", "counter--", "", "0.02")
-askpaccosi.com#%#!function(){if(-1<location.href.indexOf("?wpsafelink=http")){var a=(new URL(window.location.href)).searchParams.get("wpsafelink");if(a)try{window.location.assign(a)}catch(b){}}}();
 mxdrop.click,m1xdrop.bz,mixdrop.*#%#//scriptlet('trusted-click-element', '.download-top .download-wrapper > a.download-btn:not([href])', '', '500')
 mxdrop.click,m1xdrop.*,md3b0j6hj.com,mixdrop21.net,mixdropjmk.pw,mdzsmutpcvykb.net,mdfx9dc8n.net,mixdrop.*#%#//scriptlet('adjust-setTimeout', 'Please wait', '*', '0.001')
 cararegistrasi.com#%#//scriptlet("adjust-setInterval", "timer", "1000", "0.02")
@@ -32200,9 +32194,6 @@ mcpedl.com#%#//scriptlet("adjust-setInterval", "countdown", "", "0.02")
 lostfilm.life,lostfilm.download,lostfilmtv5.site,lostfilm.pro,lostfilm.uno,lostfilm.today,lostfilm.tv#%#//scriptlet('remove-attr', 'style|oncontextmenu', '.body[itemprop]')
 majidzhacker.com#%#//scriptlet("adjust-setInterval", "gotolink", "", "0.02")
 majidzhacker.com#%#//scriptlet("adjust-setInterval", "btngetlink", "30", "0.02")
-itscybertech.com#%#!function(){if(-1<location.href.indexOf("?data=")){var b=(new URL(window.location.href)).searchParams.get("data");if(b)try{var a=atob(b);a=a.split("&ulink=")[1];a.startsWith("http")&&window.location.assign(a)}catch(c){}}}();
-itscybertech.com#%#//scriptlet("adjust-setInterval", "btn", "", "0.02")
-itscybertech.com#%#//scriptlet("adjust-setTimeout", "btn", "3000", "0.02")
 forexrw7.com,fx-22.com,linkjust.com#%#//scriptlet("adjust-setInterval", "sec--", "", "0.001")
 shtms.co,gitizle.vip,ay.live#%#//scriptlet("adjust-setInterval", "timer", "", "0.02")
 oiipdf.com#%#//scriptlet("adjust-setInterval", "timeinterval", "", "0.02")
@@ -32294,12 +32285,10 @@ uncensored-hentai.com#%#//scriptlet("adjust-setTimeout", "#counter", "", "0.02")
 desiupload.co#%#//scriptlet("adjust-setTimeout", "downloadbtn", "", "0.02")
 bdupload.asia#%#//scriptlet("adjust-setTimeout", "downloadbtn", "", "0.02")
 indishare.org#%#//scriptlet("adjust-setTimeout", "downloadbtn", "", "0.02")
-leechall.com#%#//scriptlet("adjust-setInterval", "dllink", "", "0.02")
-leechall.com#%#!function(){if(-1<location.href.indexOf("/aHR0c")){var a=location.href.split("/").pop();if(a&&a.includes("aHR0c"))try{location=decodeURIComponent(atob(a))}catch(b){}}}();
 w4files.ws#%#//scriptlet("adjust-setTimeout", "link_button", "", "0.02")
 easylinks.in#%#//scriptlet("adjust-setTimeout", "#get_btn", "", "0.02")
 kpopstan.com#%#//scriptlet("adjust-setInterval", "time--", "", "0.02")
-kpopstan.com#%#!function(){if(-1<window.location.href.indexOf("/gotothedl.html?url=")){var a=location.href.split("/gotothedl.html?url=");if(a&&a[1])try{var u=new URL(atob(a[1]),location.href);if(u.protocol==="http:"||u.protocol==="https:")window.location=u.href}catch(b){}}}();
+kpopstan.com#%#(()=>{try{const u=new URL(location.href);if(u.origin!=="https://kpopstan.com"&&u.origin!=="https://www.kpopstan.com")return;if(u.pathname!=="/gotothedl.html")return;const p=u.searchParams.getAll("url");if(p.length!==1||!p[0])return;const decoded=atob(p[0]);const target=new URL(decoded,location.origin);if(target.protocol!=="http:"&&target.protocol!=="https:")return;location.assign(target.href)}catch(e){}})();
 ouo.io#%#//scriptlet("adjust-setInterval", "stop()", "", "0.02")
 short-url.link#%#//scriptlet('adjust-setInterval', 'second', '1000', '0.02')
 findicons.com#%#//scriptlet("adjust-setInterval", "wait_seconds", "", "0.02")
@@ -32391,9 +32380,6 @@ thesimarchitect.com#%#(function(){var c=window.setInterval;window.setInterval=fu
 file4go.com,file4go.net#%#//scriptlet("set-constant", "time", "0")
 boost.ink#%#(()=>{const a=new MutationObserver(function(){const b=document.querySelector("script[src^=\"/assets/js/unlock.js\"]");if(b){a.disconnect();let c;for(let a of b.attributes)if(a.textContent.includes("aHR0c")){c=a.textContent;break}c&&setTimeout(function(){location.assign(atob(c))},500)}});a.observe(document,{childList:!0,subtree:!0})})();
 onet.pl#%#(()=>{document.addEventListener('DOMContentLoaded',()=>{if(-1!==window.location.href.indexOf("onet.pl/?utm_source=")){const o=new MutationObserver(function(){var e=document.querySelector('a[href][onclick*="Nitro_clickmore"][onclick*="czytaj_wiecej"], a[href][class^="NitroCard_sectionLink_"], article[class^="NitroCard_nitroCard__"] > a[href][class^="Common_sectionLink__"]:not([href^="undefined"])');e&&(o.disconnect(),location.replace(e.href))});o.observe(document,{childList:!0,subtree:!0}),setTimeout(function(){o.disconnect()},1e4)}})})();
-davisonbarker.pro,eloypatrick.pro,elbaestes.pro#%#!function(){if(-1<location.pathname.indexOf("/pushredirect/")){var url=new URL(window.location.href); var dest=url.searchParams.get('dest'); if(dest){location=dest;}}}();
-rudyvalencia.pro,ramirocampos.pro#%#!function(){if(-1<location.pathname.indexOf("/pushredirect/")){var url=new URL(window.location.href); var dest=url.searchParams.get('dest'); if(dest){location=dest;}}}();
-ecleneue.com#%#!function(){if(-1<location.pathname.indexOf("/pushredirect/")){var url=new URL(window.location.href); var dest=url.searchParams.get('dest'); if(dest){location=dest;}}}();
 win10.vn#%#//scriptlet("set-constant", "fiveSecs", "0")
 linkvertise.com,link-to.net#%#!function(){if(-1<window.location.href.indexOf("dynamic?r=")&&!/https?:\/\/(www\.)?h-gen\.xyz\//.test(document.referrer)){var a=location.href.split("?r=");if(a&&a[1])try{var u=new URL(atob(a[1]),location.href);if(u.protocol==="http:"||u.protocol==="https:")window.location=u.href}catch(b){}}}();
 linkvertise.com#%#//scriptlet("json-prune", "data.meta.require_addon data.meta.require_video data.meta.require_notifications data.meta.require_og_ads data.meta.require_web data.meta.require_countdown data.meta.require_related_topics data.meta.require_custom_ad_step data.meta.og_ads_offers data.displayAds data.linkCustomAdOffers")
