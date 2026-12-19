@@ -1,9 +1,9 @@
-! Checksum: Kk5ssQkOWQ7ru2GMbhnbVg
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1797641124-14400.patch
+! Checksum: NI+/KbXs/mwGymNxWv0epA
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1797655002-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.74.22
-! TimeUpdated: 2026-12-19T00:44:32+00:00
+! Version: 2.1.74.23
+! TimeUpdated: 2026-12-19T04:35:58+00:00
 ! Expires: 5 days (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -150,7 +150,6 @@ _social-bar/
 ###article-social-bar
 ###article-social-share
 ###articleShare
-###articleShareFloats
 ###article_share
 ###article_tools_share
 ###articlesocial
@@ -238,6 +237,7 @@ _social-bar/
 ###follow-widget
 ###followBar
 ###followBox
+###followGoogle
 ###followTwitter
 ###followUs
 ###follow_buttons
@@ -293,7 +293,6 @@ _social-bar/
 ###js-share
 ###js-share-links
 ###large_share_wrapper
-###left_socail
 ###likeThisPost
 ###linkedin_share
 ###main-article-social
@@ -342,7 +341,6 @@ _social-bar/
 ###post-share-icons
 ###post-social
 ###post_info_share
-###post_sharethis
 ###post_social
 ###rsociaux
 ###sb_instagram
@@ -833,6 +831,7 @@ _social-bar/
 ##.article-socials
 ##.article-subline-share
 ##.articleShare
+##.articleSharing
 ##.articleSocial
 ##.article__header__share
 ##.article__likes
@@ -859,7 +858,6 @@ _social-bar/
 ##.asset-inline-share-tools
 ##.at-share
 ##.at-share-btn
-##.au-share
 ##.author-bio__social
 ##.author-card__social
 ##.author-follow-button
@@ -894,6 +892,7 @@ _social-bar/
 ##.bd-socialicon
 ##.bdaia-social-io
 ##.beacon-social
+##.besocial
 ##.better-social-counter
 ##.bg-share
 ##.bgShare.fb
@@ -1424,7 +1423,6 @@ _social-bar/
 ##.gtm_footer_twitter
 ##.h-c-social
 ##.h-share
-##.haber-sosyal
 ##.has-button-share
 ##.hatena-bookmark-button
 ##.hatena-btn-icon
@@ -1630,6 +1628,7 @@ _social-bar/
 ##.jeg_share_button
 ##.jeg_share_top_container
 ##.jeg_sharelist
+##.jeg_socialcounter
 ##.jetpack-social-navigation
 ##.jetpack-social-widget-item
 ##.jetpack_widget_social_icons
@@ -1731,6 +1730,7 @@ _social-bar/
 ##.list_sns
 ##.listing-share
 ##.logo-social
+##.logo_social
 ##.lsi-social-icons
 ##.lst_social
 ##.lzd-follow-us-icon
@@ -2179,6 +2179,7 @@ _social-bar/
 ##.share-network-email
 ##.share-network-facebook
 ##.share-network-linkedin
+##.share-network-messenger
 ##.share-network-tumblr
 ##.share-network-twitter
 ##.share-network-whatsapp
@@ -2260,7 +2261,6 @@ _social-bar/
 ##.shareButtons-button
 ##.shareButtons-buttons
 ##.shareButtons-label
-##.shareComment
 ##.shareCon
 ##.shareContainer
 ##.shareContainerTop
@@ -2525,7 +2525,6 @@ _social-bar/
 ##.site-footer__social-links
 ##.site-footer__social-list
 ##.site-footer__socials
-##.site-header__social-icon
 ##.site-social
 ##.site-social-menu
 ##.sitewide-social-media
@@ -2807,7 +2806,6 @@ _social-bar/
 ##.social-widget
 ##.social-widget-sidebar
 ##.social-widgets
-##.social-wrap-outer
 ##.social-wrp
 ##.socialBanner
 ##.socialBar
@@ -3211,6 +3209,7 @@ _social-bar/
 ##.widget_follow_button_widget
 ##.widget_g1_socials
 ##.widget_jnews_social
+##.widget_jnews_social_counter
 ##.widget_novashare_follow_widget
 ##.widget_nypost_social_widget
 ##.widget_siliconcounters
@@ -3261,6 +3260,7 @@ _social-bar/
 ##SHARE-BUTTON
 ##SOCIAL-SHARING
 ##TWITTER-SHARE-BUTTON
+##[data-social="share"]
 ##[data-target="share-review"]
 ##[data-testid="prism-share"]
 ##[data-xtclick^="social::"]
@@ -3596,8 +3596,6 @@ kyivindependent.com##.c-share__wrapper
 mediaite.com##.c-youtube-subscribe
 cgdirector.com##.cgd-social-wrapper
 sqmagazine.co.uk##.child-theme-cta
-cheezburger.com##.chz-no-shrink
-cheezburger.com##.chz-round.chz-icon-btn
 theretailbulletin.com##.col2socials
 goal.com##.component-share
 goal.com##.component-social-twitter
@@ -3610,7 +3608,6 @@ euromaidanpress.com##.cs-meta-google-news
 drugs.com##.ddc-footer-column-social
 dailymail.co.uk##.dms-puff
 aciafrica.org,aciafrique.org,acidigital.com,acimena.com,aciprensa.com,acistampa.com,catholicnewsagency.com##.donation-box
-thefitcareerist.com,thewalrus.ca##.dpsp-network-list-item
 theverge.com,vox.com##.duet--article--share-buttons
 dailyboulder.com,echonewshub.com,jugomobile.com,scienceinhand.com,thartribune.com,thedailyadda.com,thegamepost.com,townflex.com##.e-shared-sec
 breakingdefense.com##.ea-share-count-wrap
@@ -3715,7 +3712,6 @@ indianweekender.co.nz##.iw-post-social-sharing
 businessday.ng##.join-whatsapp
 moneycontrol.com##.join_follow
 euronews.com##.js-c-article-partage-commentaire-share
-cheezburger.com##.js-chz-google-preferred
 buzzfeed.com##.js-inline-share-bar
 guide.michelin.com##.js-share-sticky
 myanimelist.net##.js-sns-icon-container
@@ -3778,8 +3774,6 @@ theroar.com.au##.pm-share-horizontal
 getcomics.org##.post-footer-shr
 wccftech.com##.post-google
 androidheadlines.com,bitcoinworld.co.in,bukvy.org,digitalinformationworld.com,douglasnow.com,earthsky.org,energy-reporters.com,gidhaur.com,san.com,watchinamerica.com##.post-share
-discussingfilm.net,douglasnow.com,energy-reporters.com,rockstarintel.com,thehoneypop.com,trustedreviews.com,watchinamerica.com##.post-share-float
-technastic.com##.post__share-div
 eurointegration.com.ua##.post__social
 cointelegraph.com##.post__socials-block
 pravda.com.ua##.post_social_item
@@ -3802,7 +3796,6 @@ sordum.org##.sbar_social_div
 fortnitetracker.com,tracker.gg,tracker.network##.scl-buttons
 oracle.com##.scl-icons
 kyivpost.com##.section-soc-icons
-shattered.io##.sh-preferred-sources
 sleepfoundation.org##.sh_space.share
 onlinelibrary.wiley.com##.share-access__ctrl
 hp.com##.share-action-button
@@ -3816,7 +3809,6 @@ dailymail.co.uk,thisismoney.co.uk##.share-fbmessenger
 dailymail.co.uk,thisismoney.co.uk##.share-flipboard
 digitimes.com##.share-frame
 cgtn.com,citynews.ca##.share-icon
-shattered.io##.share-icons
 mymodernmet.com##.share-it-side
 dailymail.co.uk,fundrazr.com,gizmodo.com,modernagejournal.com,nymag.com,thisismoney.co.uk,zapimoveis.com.br##.share-link
 middleeastmonitor.com##.share-link-btn
@@ -3861,7 +3853,6 @@ knowablemagazine.org,leouve.com.br,newskarnataka.com,ric.com.br,securityaffairs.
 adrenaline.com.br,bonsfluidos.com.br,bossip.com,brasil.perfil.com,glamurama.com.br,insidehpc.com,maisnovela.com.br,manequim.com.br,marciapiovesan.com.br,mundoconectado.com.br,sportsbusinessjournal.com,vivasaudedigital.com.br##.social-networks
 iflscience.com##.social-share-elements
 nashvillescene.com,stltoday.com##.social-share-links
-technastic.com##.social-share-mobile__wrap
 cio.com##.social-share-sticky-menu
 cnn.com##.social-share_labelled-list
 mirror.co.uk,themirror.com##.social-sites
@@ -3897,7 +3888,6 @@ hindustantimes.com##.subscribe-social
 locals.com##.support-now
 targettrend.com##.sws_supernormalaction
 gamingbolt.com##.tag-social-media
-celebs100.com##.tags-share-box
 notthebee.com##.take-shareables
 technobezz.com##.tb-ps-follow
 opindia.com##.tdi_134
@@ -3939,7 +3929,6 @@ aajtak.in,businesstoday.in##.whatsapp_channel
 business-standard.com##.whtsclick
 indiatoday.in##.whtspp_share
 androidheadlines.com##.widget-ahcount
-thehoneypop.com,trustedreviews.com##.widget-social-b
 fandom.com##.wikia-bar-anon
 windowslatest.com##.wl-floatbar
 vice.com##.wp-block-jetpack-sharing-buttons-wrapper
@@ -4140,6 +4129,8 @@ focus.de##.socFbLikeShare
 meteofrance.com###block-publicmenusocial
 radiofrance.fr##.ShareManager
 radiofrance.fr##.StationFooter-social
+lalibre.be##.ap-Button
+dhnet.be,lalibre.be##.ap-FollowList
 boursedirect.fr##.content-social
 lefigaro.fr##.fig-share-mobile-layer
 lefigaro.fr##.fig-sharebar
@@ -4317,7 +4308,6 @@ eldebate.com,eleconomista.com.mx,listindiario.com##.c-footer__share
 adslzone.net##.comments-social-share
 wapa.pe##.container_shared--internal
 elcolombiano.com##.contenedor-google-noticias
-elonce.com,portafolio.co##.footer__redes
 elperiodico.com,sport.es##.ft-mol-rrss-column
 milenio.com##.google-news-follow
 dolarhoy.com##.header__redes
