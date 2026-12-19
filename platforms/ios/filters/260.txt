@@ -1,9 +1,9 @@
-! Checksum: kybkLTfXX3K49niYBC0lWQ
-! Diff-Path: ../patches/260/260-s-1797669448-14400.patch
+! Checksum: 0B5/Lz0LgHwTRMfysdbPtw
+! Diff-Path: ../patches/260/260-s-1797712606-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.7
-! TimeUpdated: 2026-12-19T08:36:43+00:00
+! Version: 2.0.4.8
+! TimeUpdated: 2026-12-19T20:36:14+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -323,8 +323,16 @@ www.diy.com##[data-testid="hello-bq"]
 ||decagon.ai/demo/backbone$subdocument,domain=help.backbone.com
 ! === Back Market ===
 ! -- https://www.backmarket.com/en-us
+! Header - AI Shopping marquee banner text
+www.backmarket.com##[data-test="marquee-boundary"] [href="/en-us#assistant_open"]
+! Search bar (focused) - Ask Me
+www.backmarket.com##[data-test="search-with-ai"]
 ! Floating "Ask me" chatbot button
 www.backmarket.com##[data-test="shopping-assistant-fab"]
+! -- https://www.backmarket.com/en-us/search?q=test
+! "Picked just for you" AI response
+||www.backmarket.com/api/shopping-agent/v1/chats$xmlhttprequest,domain=www.backmarket.com
+www.backmarket.com##[data-test="product-results-refinement"] > div.mb-12.justify-between.lg\:mb-0.lg\:flex
 ! === Baidu ===
 ! -- https://www.baidu.com/
 ! "Wenxin" tab in top navbar
