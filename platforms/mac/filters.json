@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.12.64",
-			"timeUpdated": "2026-12-19T09:09:05+0000",
+			"version": "2.5.12.65",
+			"timeUpdated": "2026-12-19T10:08:44+0000",
 			"languages": []
 		},
 		{
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.90.44",
-			"timeUpdated": "2026-12-19T09:08:19+0000",
+			"version": "2.2.90.45",
+			"timeUpdated": "2026-12-19T10:07:47+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.2.41",
-			"timeUpdated": "2026-12-18T21:08:12+0000",
+			"version": "2.1.2.42",
+			"timeUpdated": "2026-12-19T10:08:06+0000",
 			"languages": []
 		},
 		{
@@ -1204,8 +1204,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/224.txt",
-			"version": "2.1.71.63",
-			"timeUpdated": "2026-12-19T09:08:48+0000",
+			"version": "2.1.71.64",
+			"timeUpdated": "2026-12-19T10:08:22+0000",
 			"languages": [
 				"zh"
 			]
