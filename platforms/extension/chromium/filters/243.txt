@@ -1,14 +1,14 @@
-! Checksum: xIy+aRdNu2LcjJmJvob96A
-! Diff-Path: ../patches/243/243-s-1797582999-14400.patch
+! Checksum: xYWN5R/I0YOLi7LLsjxP1g
+! Diff-Path: ../patches/243/243-s-1797669428-14400.patch
 ! Title: Frellwit's Swedish Filter
 ! Description: Filter that aims to remove regional Swedish ads, tracking, social media, annoyances, sponsored articles etc.
-! Version: 2.0.26.12
-! TimeUpdated: 2026-12-18T08:36:14+00:00
+! Version: 2.0.26.13
+! TimeUpdated: 2026-12-19T08:36:30+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Frellwit's Swedish Filter
 ! Expires: 4 days
-! Last modified: 2026-12-18 07:17:17 CET
+! Last modified: 2026-12-19 07:22:02 CET
 ! Homepage: https://github.com/lassekongo83/Frellwits-filter-lists
 ! Description: A filter for uBlock Origin that aims to remove regional Swedish ads, tracking, annoyances, scams + badware, and unnecessary bloat.
 ! License: GPL3 - https://github.com/lassekongo83/Frellwits-filter-lists/blob/master/LICENSE
@@ -106,7 +106,7 @@
 99.teknikveckan.se#?#.carousel-item-link:contains(Annons:)
 99.teknikveckan.se##.page-gutter.left, .page-gutter.right, [id^="bbPrisjakt"]
 100.se#?#:is(div[id^="100_desktop"], div[id^="100_mobil"]):upward(.hidden, .lg\:hidden)
-180.se##[class*="top-ad-"]
+180.se##[class*="top-ad-"], .ai-bottom-ad-container
 240x240px*.mp4$domain=fisheco.se
 2000tv.se###bannerbox
 Samarbetspartners$image,domain=svensksegling.se
@@ -1199,7 +1199,7 @@ nyadagbladet.se##.third-col, article[class*="sponsrad"], div[id^="nyd-"], .below
 nyadagbladet.se#?#.widget_media_image:contains(/annons/i)
 nyadagbladet.se,ff.se,rocknytt.net,magasink.se,butikstrender.se,mykitchenstories.se,transportnytt.se,inpress.com,lalinda.se,travelmore.se##.elementor-popup-modal
 nyan.ax##.gdpr
-nyan.ax##a[onclick*="banner"], .ad-follower, .own-ads, .own-ads-mobile
+nyan.ax##a[onclick*="banner"], .ad-follower, .own-ads, .own-ads-mobile, div[data-nad-group], .nad-article-injection, .nad-category-ad
 nyan.ax##.interscroller-wrapper:has(.followad)
 nyatider.nu##section.dce-visibility-event:has(a[href*="casino"])
 nyatider.nu##.elementor-popup-modal:has(a[href="/integritetspolicy"])
@@ -2124,6 +2124,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /adsWatcherListAndProductPage$domain=camping.se
 /adsaga.
 /adsense.index.js$domain=husbil.se
+/adserve$domain=nyan.ax
 /adsm.macro$script
 /ads$domain=allastudier.se|cirkulation.se|ordmedzcxy.se|rimlab.se|allaaktier.se|varldenom.com|kottchark.se|epochtimes.se|skippo.se|inblick.se|magazin24.se|husbilskompisar.se|powerbike.nu|thaimassageguiden.se
 /ads$xmlhttprequest,domain=stromsundsgratistidning.se
@@ -2143,6 +2144,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /advertisement_impression$domain=lumirinav.se
 /advertising$script,domain=goteborgnyheter.se
 /advertising-podlet$domain=blocket.se
+/adwall.js$domain=nyan.ax
 /ad-render$domain=internetmedicin.se
 /ad-slider.js$domain=samtiden.nu
 /ad-takeover
@@ -2406,7 +2408,6 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /https?:\/\/(www\.)?tranakampsport\.se\/[^\/]+\/[^\/]+\/?$/$script,domain=tranakampsport.se
 /iab/iab.js
 /identify/guest$domain=tv.nu
-/idle.min.js$domain=180.se
 /iframeadvloader.$script
 /illustrationer/annons_
 /images/BetLogos$domain=sporttv.nu
@@ -2511,6 +2512,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /nochain-sw.js$domain=skargarden.se
 /noview.$script,domain=trafikradion.se
 /now.js$domain=computersweden.se
+/nyan-ad-banners$domain=nyan.ax
 /nyheter/native.json$domain=epochtimes.se
 /nyhetsspalt_banner_js
 /offer?prod$popup
