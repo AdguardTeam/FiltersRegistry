@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/ios/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.12.55",
-			"timeUpdated": "2026-12-19T00:17:26+0000",
+			"version": "2.5.12.56",
+			"timeUpdated": "2026-12-19T01:09:18+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.45.80",
-			"timeUpdated": "2026-12-18T23:07:29+0000",
+			"version": "2.1.45.81",
+			"timeUpdated": "2026-12-19T01:08:32+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -1792,8 +1792,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/ios/filters/224_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.59",
-			"timeUpdated": "2026-12-18T16:10:04+0000",
+			"version": "2.1.71.60",
+			"timeUpdated": "2026-12-19T01:08:57+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
