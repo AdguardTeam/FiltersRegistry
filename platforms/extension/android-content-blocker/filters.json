@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/android-content-blocker/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.12.92",
-			"timeUpdated": "2026-12-20T14:11:25+0000",
+			"version": "2.5.12.93",
+			"timeUpdated": "2026-12-20T15:08:51+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.45.99",
-			"timeUpdated": "2026-12-20T13:07:40+0000",
+			"version": "2.1.46.0",
+			"timeUpdated": "2026-12-20T15:07:54+0000",
 			"languages": [],
 			"tags": [
 				45,
