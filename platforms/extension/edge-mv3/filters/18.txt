@@ -1,8 +1,8 @@
-! Checksum: NINMF/fmS5d/y7Zlto52GA
+! Checksum: 9KDBzCS36qWwH5eCDX8Skg
 ! Title: AdGuard Cookie Notices filter
 ! Description: Blocks cookie notices on web pages.
-! Version: 2.1.2.45
-! TimeUpdated: 2026-12-19T21:07:30+00:00
+! Version: 2.1.2.46
+! TimeUpdated: 2026-12-20T19:07:31+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -18563,7 +18563,7 @@ fansided.com##body > div[id^="img_"]:has(> div[aria-label="Cookie banner"])
 ! Fixes embedded content
 moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#$#.art_embed { height: auto !important; pointer-events: auto !important; }
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_safari)
-moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{window.addEventListener("DOMContentLoaded",(()=>{document.querySelectorAll(`.embed-container > [data-blocked-by-rodoguard="true"]`).forEach((e=>{const t=e.getAttribute("data-src")||e.getAttribute("src"),r=e.tagName.toLowerCase(),a=e.attributes;if(!t||!r)return;const o=document.createElement(r);if(o.setAttribute("src",t),"iframe"===r&&a.length)for(const e of a)"src"!==e.name&&"data-blocked-by-rodoguard"!==e.name&&o.setAttribute(e.name,e.value);e.replaceWith(o)}))}));})();')
+moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{const T=new Set(["embed","iframe","div","img"]),A=new Set(["allow","allowfullscreen","allowtransparency","class","frameborder","height","id","loading","name","referrerpolicy","sandbox","scrolling","style","title","width"]);window.addEventListener("DOMContentLoaded",(()=>{document.querySelectorAll(".embed-container > [data-blocked-by-rodoguard]").forEach((e=>{if("true"!==e.getAttribute("data-blocked-by-rodoguard"))return;const t=e.getAttribute("data-src")||e.getAttribute("src"),r=e.tagName.toLowerCase();if(!t||!T.has(r))return;let u;try{u=new URL(t,location.href)}catch(n){return}if("http:"!==u.protocol&&"https:"!==u.protocol)return;const o=document.createElement(r);if(o.setAttribute("src",u.href),"iframe"===r)for(const a of e.attributes)A.has(a.name)&&o.setAttribute(a.name,a.value);e.replaceWith(o)}))}));})();')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/210395
 !
 ! metaratings

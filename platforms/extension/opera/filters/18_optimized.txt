@@ -1,9 +1,9 @@
-! Checksum: RubvMfXOEsO/pgMY2fwmGQ
-! Diff-Path: ../patches/18_optimized/18_optimized-s-1797732776-3600.patch
+! Checksum: GTo8ydQz8wGfjF6tnBy1Mw
+! Diff-Path: ../patches/18_optimized/18_optimized-s-1797793748-3600.patch
 ! Title: AdGuard Cookie Notices filter (Optimized)
 ! Description: Blocks cookie notices on web pages.
-! Version: 2.1.2.45
-! TimeUpdated: 2026-12-19T21:07:30+00:00
+! Version: 2.1.2.46
+! TimeUpdated: 2026-12-20T19:07:31+00:00
 ! Expires: 10 days (update frequency)
 !#######################################################
 !######### General element hiding rules ################
@@ -9017,7 +9017,7 @@ mamazone.pl,vitashop.pl,budujmase.pl,wylecz.to#?#body > div[id][class] > div > d
 116.ru,14.ru,161.ru,164.ru,173.ru,26.ru,29.ru,35.ru,43.ru,45.ru,48.ru,51.ru,53.ru,56.ru,59.ru,60.ru,63.ru,68.ru,71.ru,72.ru,74.ru,76.ru,86.ru,89.ru,93.ru,chita.ru,e1.ru,fontanka.ru,ircity.ru,izh1.ru,mgorsk.ru,msk1.ru,ngs.ru,ngs22.ru,ngs24.ru,ngs42.ru,ngs55.ru,ngs70.ru,nn.ru,sochi1.ru,sterlitamak1.ru,tolyatty.ru,ufa1.ru,v1.ru,vladivostok1.ru,voronezh1.ru##.notify-messages-popups
 moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#$#.art_embed { height: auto !important; pointer-events: auto !important; }
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_safari)
-moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{window.addEventListener("DOMContentLoaded",(()=>{document.querySelectorAll(`.embed-container > [data-blocked-by-rodoguard="true"]`).forEach((e=>{const t=e.getAttribute("data-src")||e.getAttribute("src"),r=e.tagName.toLowerCase(),a=e.attributes;if(!t||!r)return;const o=document.createElement(r);if(o.setAttribute("src",t),"iframe"===r&&a.length)for(const e of a)"src"!==e.name&&"data-blocked-by-rodoguard"!==e.name&&o.setAttribute(e.name,e.value);e.replaceWith(o)}))}));})();')
+moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{const T=new Set(["embed","iframe","div","img"]),A=new Set(["allow","allowfullscreen","allowtransparency","class","frameborder","height","id","loading","name","referrerpolicy","sandbox","scrolling","style","title","width"]);window.addEventListener("DOMContentLoaded",(()=>{document.querySelectorAll(".embed-container > [data-blocked-by-rodoguard]").forEach((e=>{if("true"!==e.getAttribute("data-blocked-by-rodoguard"))return;const t=e.getAttribute("data-src")||e.getAttribute("src"),r=e.tagName.toLowerCase();if(!t||!T.has(r))return;let u;try{u=new URL(t,location.href)}catch(n){return}if("http:"!==u.protocol&&"https:"!==u.protocol)return;const o=document.createElement(r);if(o.setAttribute("src",u.href),"iframe"===r)for(const a of e.attributes)A.has(a.name)&&o.setAttribute(a.name,a.value);e.replaceWith(o)}))}));})();')
 telecomasia.net,metaratings.tj,metaratings.by,meta-ratings.kz,metaratings.ru##div[class^="CookieAllowance"]
 regio-guide.de#%#//scriptlet('abort-on-stack-trace', 'DOMTokenList.prototype.add', 'openConsentLayerNavigationModal')
 regio-guide.de#%#//scriptlet('trusted-click-element', '.consent-layer-modal #consent-layer-modal-nav ion-footer button.consent-layer__footer__button[aria-label="Weiter mit essenziellen Einstellungen"] > span')
