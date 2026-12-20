@@ -1,9 +1,9 @@
-! Checksum: MomhS8d0SOr4kqGb/1g4kw
-! Diff-Path: ../patches/6/6-s-1797783136-3600.patch
+! Checksum: hXJq9/y1BgniMrDYdCnndg
+! Diff-Path: ../patches/6/6-s-1797801010-3600.patch
 ! Title: AdGuard German filter
 ! Description: EasyList Germany + AdGuard German filter. Filter list that specifically removes ads on websites in German language.
-! Version: 2.0.55.41
-! TimeUpdated: 2026-12-20T16:11:33+00:00
+! Version: 2.0.55.42
+! TimeUpdated: 2026-12-20T21:09:47+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1013,16 +1013,9 @@ abendblatt.de#%#//scriptlet('set-constant', 'Spark.deactivateRubicon', 'true')
 !+ NOT_PLATFORM(ext_ff)
 player.motorsport-magazin.com#%#(()=>{document.addEventListener("DOMContentLoaded",(()=>{"function"==typeof initPage&&initPage()}));})();
 ! https://github.com/AdguardTeam/AdguardFilters/issues/198374
-! It looks like that PHPSESSID is checked on the server side
-! I guess that it works like that - if specific PHPSESSID was registered and few/several seconds passed (I suppose 10 seconds or so)
-! then it redirects to video content, otherwise it displays ads
-! So, as a workaround a PHPSESSID is set to 1 for every video
-! and it checks if the video content is available, if not, it tries again after 10 seconds,
-! if it's available, it redirects to the video content
-filstalwelle.de#$##mejsplayer:has(> video > source[src^="/video/content/a/"]) { display: none !important; }
-filstalwelle.de#%#//scriptlet('trusted-replace-node-text', 'div', 'WERBUNG', 'WERBUNG', 'Trying to skip ads...')
-filstalwelle.de#%#//scriptlet("trusted-replace-node-text", "script", "doPostRoll", "/\?PHPSESSID=.*?'/", "?PHPSESSID=1'")
-filstalwelle.de#%#//scriptlet("trusted-create-element", "head", "script", "", "(()=>{if(!location.pathname.includes('/video/video'))return;let e=0;const t=async o=>{const c=await fetch(o);!(await c.text()).match(/src=.content\//)||document.querySelector('.mejs__video video > source[src^=\"content/\"]')?e<=2&&(e++,setTimeout(t,1e4,o)):location.replace(o)};window.addEventListener('load',(()=>{const e=document.querySelector('body > :is(.mejs__video, #mejsplayer) ~ script:not([type], [src])'),o=e?.textContent.match(/\$\('#bodyTarget'\)\.load\('(.+?)'.+?\);/)?.[1];if(o){let e=location.href.replace(/videoin\.php\?video=.*/,o);e=e.replace(/PHPSESSID=.*/,'PHPSESSID=1');const c=document.querySelector('.mejs__video video:has(> source[src^=\"/video/content/a/\"])');c&&(c.muted=!0),t(e)}else console.debug('Required part not found in the script.')}))})();")
+filstalwelle.de#%#//scriptlet('trusted-set-constant', 'noads', 'true')
+filstalwelle.de#%#//scriptlet('trusted-set-constant', 'postRolled', 'true')
+filstalwelle.de#%#//scriptlet('trusted-replace-argument', 'XMLHttpRequest.prototype.open', '1', 'replace:/PHPSESSID=[^&]+/PHPSESSID=1/', '/video\d+\.php\?PHPSESSID=/')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/190034
 promiflash.de#%#//scriptlet('set-constant', 'adHandler.service', 'emptyObj')
 promiflash.de#%#//scriptlet('set-constant', 'adHandler.service.destroy', 'noopFunc')
