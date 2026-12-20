@@ -1,9 +1,9 @@
-! Checksum: nSO9Itsv0VSC0eJRjg8BCA
-! Diff-Path: ../patches/7_optimized/7_optimized-s-1797603021-3600.patch
+! Checksum: tpuk5Dde9YpuAXky55phJA
+! Diff-Path: ../patches/7_optimized/7_optimized-s-1797772170-3600.patch
 ! Title: AdGuard Japanese filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.44
-! TimeUpdated: 2026-12-18T14:09:48+00:00
+! Version: 2.0.79.45
+! TimeUpdated: 2026-12-20T13:08:56+00:00
 ! Expires: 10 days (update frequency)
 ||ias.rakuten.co.jp^$third-party,domain=~rakuten-co.jp|~rakuten.ne.jp
 ||stralia.link^$third-party
@@ -428,8 +428,8 @@ pointmall.aeon.co.jp#%#//scriptlet('prevent-fetch', '/geniee\.jp|securepubads\.g
 pointmall.aeon.co.jp#$#.adsbox.ad-unit.adsbygoogle { display: block !important; }
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=e-words.jp
 e-words.jp###abmessage
-tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('prevent-fetch', '/\?abg=|adsbygoogle|tpc\.googlesyndication\.com|doubleclick\.net|googleadservices\.com/')
-tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('prevent-element-src-loading', 'script', '/adsbygoogle|tpc\.googlesyndication\.com|doubleclick\.net|googleadservices\.com|google-analytics\.com|fbevents\.js/')
+tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('abort-on-stack-trace', 'AbortController', 'probeFetchResult')
+tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#(()=>{const e=Promise,t=Object.getOwnPropertyDescriptor,r=["ok","blocked","timeout"];function n(e){try{if(function(e){if(6!==e.length)return!1;const[n,o,c,l,u,a]=e;return!![n,c,l,a].every(e=>"boolean"==typeof e)&&!(!o||!r.includes(u))&&!1===t(o,"spoofed")?.value&&Number.isInteger(t(o,"blockedCount")?.value)}(e)){return[!1,{spoofed:!1,blockedCount:0},!1,!1,e[4],!1]}}catch{}return e}e.all=new Proxy(e.all,{apply(t,r,o){const c=Reflect.apply(t,r,o),[l]=o;try{return r===e&&Array.isArray(l)&&6===l.length?c.then(n):c}catch{return c}}})})();
 tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('set-constant', 'navigator.brave', 'undefined')
 @@||genshin-soku.com/wp-content/plugins/amazon-egift-donation/assets/front.js
 @@||genshin-soku.com/wp-content/plugins/yamiisoku-bbs-comments/assets/comments.js
@@ -1787,6 +1787,7 @@ matsukiyococokara-online.com##.p-section__inner[class$="-000"]:has(> div.p-conte
 ||vw.mangaz.com/navi/$urltransform=/navi(\/\d+(?:\/i:\d+)?)/virgo\/view\$1/
 mangaz.com#%#//scriptlet('trusted-click-element', '#instWrapper > div > a.btn')
 /network-config.json$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud
+tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('json-prune', '[?(@.showAds && @.banner)]$.*')
 mangaruu.com,rawfree.top,soraraw.*##div[class^="ReactionPanel_chapterEndAd"]
 androplus.jp##.post_content > fieldset:has(> div.please-dont-block)
 bestcalendar.jp#$#body > div[style^="min-height: "]:has(> ins.adsbygoogle) { min-height: 0 !important; height: 0 !important; }
