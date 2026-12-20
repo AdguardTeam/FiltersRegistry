@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.24",
-			"timeUpdated": "2026-12-20T04:36:12+0000",
+			"version": "2.2.3.25",
+			"timeUpdated": "2026-12-20T08:35:35+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.24",
-			"timeUpdated": "2026-12-20T04:36:13+0000",
+			"version": "2.2.3.25",
+			"timeUpdated": "2026-12-20T08:35:36+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1360,8 +1360,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.13",
-			"timeUpdated": "2026-12-19T08:36:30+0000",
+			"version": "2.0.26.14",
+			"timeUpdated": "2026-12-20T08:36:25+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.55",
-			"timeUpdated": "2026-12-20T04:37:13+0000",
+			"version": "2.0.96.56",
+			"timeUpdated": "2026-12-20T08:36:30+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.81",
-			"timeUpdated": "2026-12-19T08:36:40+0000",
+			"version": "2.0.9.82",
+			"timeUpdated": "2026-12-20T08:36:34+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
