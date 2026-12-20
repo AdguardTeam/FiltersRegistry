@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.12.85",
-			"timeUpdated": "2026-12-20T07:09:24+0000",
+			"version": "2.5.12.86",
+			"timeUpdated": "2026-12-20T08:10:31+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.68",
-			"timeUpdated": "2026-12-20T05:08:05+0000",
+			"version": "2.1.71.69",
+			"timeUpdated": "2026-12-20T08:10:06+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
