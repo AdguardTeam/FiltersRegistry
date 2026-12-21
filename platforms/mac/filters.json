@@ -430,8 +430,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.80.30",
-			"timeUpdated": "2026-12-20T20:36:45+0000",
+			"version": "2.1.80.31",
+			"timeUpdated": "2026-12-21T00:53:37+0000",
 			"languages": []
 		},
 		{
@@ -448,8 +448,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.10.96",
-			"timeUpdated": "2026-12-20T00:44:57+0000",
+			"version": "2.0.10.97",
+			"timeUpdated": "2026-12-21T00:53:37+0000",
 			"languages": []
 		},
 		{
@@ -481,8 +481,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.71.72",
-			"timeUpdated": "2026-12-20T16:38:56+0000",
+			"version": "2.1.71.73",
+			"timeUpdated": "2026-12-21T00:53:40+0000",
 			"languages": []
 		},
 		{
@@ -515,8 +515,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.26",
-			"timeUpdated": "2026-12-20T20:36:50+0000",
+			"version": "2.2.3.27",
+			"timeUpdated": "2026-12-21T00:53:40+0000",
 			"languages": []
 		},
 		{
@@ -561,8 +561,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
-			"version": "2.2.3.28",
-			"timeUpdated": "2026-12-20T20:36:51+0000",
+			"version": "2.2.3.29",
+			"timeUpdated": "2026-12-21T00:53:41+0000",
 			"languages": []
 		},
 		{
@@ -604,8 +604,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
-			"version": "2.2.3.28",
-			"timeUpdated": "2026-12-20T20:36:51+0000",
+			"version": "2.2.3.29",
+			"timeUpdated": "2026-12-21T00:53:41+0000",
 			"languages": [
 				"ar"
 			]
@@ -624,8 +624,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.27",
-			"timeUpdated": "2026-12-20T20:36:53+0000",
+			"version": "2.2.3.28",
+			"timeUpdated": "2026-12-21T00:53:44+0000",
 			"languages": []
 		},
 		{
@@ -709,8 +709,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.76.99",
-			"timeUpdated": "2026-12-20T20:37:02+0000",
+			"version": "2.1.77.0",
+			"timeUpdated": "2026-12-21T00:53:51+0000",
 			"languages": []
 		},
 		{
@@ -796,8 +796,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.74.33",
-			"timeUpdated": "2026-12-20T20:37:12+0000",
+			"version": "2.1.74.34",
+			"timeUpdated": "2026-12-21T00:54:01+0000",
 			"languages": []
 		},
 		{
@@ -814,8 +814,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.75.2",
-			"timeUpdated": "2026-12-20T20:37:12+0000",
+			"version": "2.0.75.3",
+			"timeUpdated": "2026-12-21T00:54:01+0000",
 			"languages": []
 		},
 		{
@@ -934,8 +934,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.28",
-			"timeUpdated": "2026-12-20T20:37:16+0000",
+			"version": "2.2.3.29",
+			"timeUpdated": "2026-12-21T00:54:04+0000",
 			"languages": []
 		},
 		{
@@ -1014,8 +1014,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.2.54",
-			"timeUpdated": "2026-12-20T20:37:19+0000",
+			"version": "2.2.2.55",
+			"timeUpdated": "2026-12-21T00:54:07+0000",
 			"languages": []
 		},
 		{
@@ -1324,8 +1324,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.28",
-			"timeUpdated": "2026-12-20T20:37:30+0000",
+			"version": "2.2.3.29",
+			"timeUpdated": "2026-12-21T00:54:16+0000",
 			"languages": []
 		},
 		{
@@ -1342,8 +1342,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.90.94",
-			"timeUpdated": "2026-12-20T20:37:31+0000",
+			"version": "2.0.90.95",
+			"timeUpdated": "2026-12-21T00:54:16+0000",
 			"languages": []
 		},
 		{
@@ -1577,8 +1577,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.99.34",
-			"timeUpdated": "2026-12-20T20:37:38+0000",
+			"version": "2.1.99.35",
+			"timeUpdated": "2026-12-21T00:54:23+0000",
 			"languages": []
 		},
 		{
@@ -1683,8 +1683,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
-			"version": "2.0.96.59",
-			"timeUpdated": "2026-12-20T20:37:42+0000",
+			"version": "2.0.96.60",
+			"timeUpdated": "2026-12-21T00:54:26+0000",
 			"languages": [
 				"hi"
 			]
@@ -1713,8 +1713,8 @@
 			"displayNumber": 1,
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
-			"version": "2.0.19.25",
-			"timeUpdated": "2026-12-20T12:37:45+0000",
+			"version": "2.0.19.26",
+			"timeUpdated": "2026-12-21T00:54:28+0000",
 			"languages": []
 		},
 		{
