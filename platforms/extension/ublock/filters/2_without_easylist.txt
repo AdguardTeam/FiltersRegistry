@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: hDEn3uoymZxGwufQLBRMew
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797872940-3600.patch
+! Checksum: wqxmBAmH73AiF6aaZHjsJQ
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797876732-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.13.18
-! TimeUpdated: 2026-12-21T17:08:09+00:00
+! Version: 2.5.13.19
+! TimeUpdated: 2026-12-21T18:10:48+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -23,6 +23,8 @@
 !
 !
 !
+||gajukogyxywahu.com^
+||acquaintjokinglyscoring.com^
 ||zripuzonhtuh.de^
 ||ipfounder.net^$all
 ||blazingcdn.link^
@@ -15920,6 +15922,11 @@ youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250345
+myupload.us##+js(prevent-fetch, adsbygoogle)
+myupload.us#@#.textAd:not(html,body,:empty)
+myupload.us#@#.text-ad:not(html,body,:empty)
+myupload.us#@#.pub_300x250:not(html,body,:empty)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250312
 ||playhdporn.com/payperview/js/ppv-track.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250103
@@ -43408,7 +43415,7 @@ indiansexstories3.com##.below-vid-ad
 ||bxpway.org/player/jw8/vast.js
 dailymail.com##.watermark
 dailymail.com##li:has(> [position^="mpu_puff"])
-primevid.click##+js(disable-newtab-links)
+myupload.us,primevid.click##+js(disable-newtab-links)
 primevid.click##body > a#aaaa[target="_blank"]
 greatandhra.com###taboola-below-home-thumbnails
 greatandhra.com##.advertisement-slot
@@ -44734,7 +44741,6 @@ streamsports99.*##a[href^="https://rocketstreams4k.com"]
 streamsports99.*##div[role="tablist"] > button[id^="radix-"][id$="-trigger-iptv"]
 wootly.ch##+js(remove-attr, href, div.playh > a[href][target="_blank"])
 ||dota2protracker.com/sget/ads/
-neowin.net###news-content > .news-item:has(> .news-item-promo > figure > a[href^="/deals/"])
 seenews.com##body > div.row:has(> div.d-flex > div > iframe[id^="google_ads_iframe_"])
 seenews.com##.d-flex:has(> div > iframe[id^="google_ads_iframe_"])
 startpage.com##div[data-identifier="exoclick-native-impression"]
