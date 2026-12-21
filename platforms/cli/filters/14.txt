@@ -1,9 +1,9 @@
-! Checksum: dsyN0Aj4fdUMqtMsd3s3ZQ
-! Diff-Path: ../patches/14/14-s-1797847854-3600.patch
+! Checksum: cqq2POxrwC7Bz2OlMAtJNg
+! Diff-Path: ../patches/14/14-s-1797851368-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.60
-! TimeUpdated: 2026-12-21T10:09:07+00:00
+! Version: 2.2.90.61
+! TimeUpdated: 2026-12-21T11:08:06+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2688,6 +2688,8 @@ popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppoz.pl,dobreliski
 !
 ! NOTE: Regular rules
 !
+mindshub.ai#%#//scriptlet('set-cookie', 'mh-consent', 'rejected')
+mindshub.ai#%#//scriptlet('set-local-storage-item', 'mh-consent', '$remove$')
 hwzone.co.il###hwcc
 emlakyonetim.com.tr#%#//scriptlet('trusted-set-local-storage-item', 'cookieConsent', 'declined')
 plata.careers##.framer-v-flnhad
@@ -40072,7 +40074,7 @@ patronlardunyasi.com##.subscribe-generalform
 patronlardunyasi.com##footer > div:has(> div.container input[type="email"])
 yorkregion.com##custom-tooltip[tooltip-id^="newsletter-desktop-"]
 pciconcursos.com.br###lateral_compartilhar
-sparhandy.de##div.MuiContainer-root:has(div.card-type-bannerCompact)
+sparhandy.de##main > div.MuiBox-root:has(> div.MuiContainer-root > article > div.card-type-bannerCompact > button + a[href^="https://api.whatsapp.com/send/"])
 bz-berlin.de##section[data-block-id="B.Z. folgen"]
 ssga.com#%#//scriptlet('trusted-click-element', '#ssmp-self-identifier-modal #js-ssmp-clrButtonLabel', '', '1500')
 verbraucherzentrale-hessen.de##article section[data-theme="white"]:has(.block-layout-builder a[href="/newsletter"])
