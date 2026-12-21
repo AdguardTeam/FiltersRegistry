@@ -1,9 +1,9 @@
-! Checksum: OXCf7OagqnfmE9qARsoMdA
-! Diff-Path: ../patches/2/2-s-1797844388-3600.patch
+! Checksum: f3MfoQiX7UF8UPMb+SM2hw
+! Diff-Path: ../patches/2/2-s-1797847903-3600.patch
 ! Title: AdGuard Base filter
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.13.11
-! TimeUpdated: 2026-12-21T09:11:45+00:00
+! Version: 2.5.13.12
+! TimeUpdated: 2026-12-21T10:09:59+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -16543,7 +16543,8 @@ adslink.pw#%#//scriptlet('prevent-fetch', 'adsbygoogle')
 !
 ! AntiAdBlock Core
 fast-down.com,lnbzi.com,linegee.net,aii.sh,srnky.com,clksz.com,fcportables.com#%#(()=>{try{const real=window.navigator,ua=String(real.userAgent),bot=ua+" Lighthouse",h=location.hostname.replace(/^www\./,"");const p=new Proxy(real,{get(t,k){if(k==="userAgent"){try{if(h&&String(new Error().stack||"").indexOf(h)>=0)return bot}catch(e){}return ua}if(k==="webdriver")return false;const v=Reflect.get(t,k);return typeof v==="function"?v.bind(t):v}});Object.defineProperty(window,"navigator",{configurable:!0,get:()=>p,set:()=>{}})}catch(e){}})();
-intercelestial.com#%#(()=>{try{const d=Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype,"text");if(d&&d.set)Object.defineProperty(HTMLScriptElement.prototype,"text",{configurable:!0,get:d.get,set(v){try{if(typeof v==="string"&&v.length>20000&&/__tlm|uaForged|preForged|byp_tamper/.test(v))return}catch(e){}return d.set.call(this,v)}})}catch(e){}})();
+intercelestial.com#%#(()=>{try{const re=/__tlm|uaForged|preForged|byp_tamper/,big=function(v){try{return typeof v==="string"&&v.length>20000&&re.test(v)}catch(e){return false}},p=function(proto,key){try{const d=Object.getOwnPropertyDescriptor(proto,key);if(!d||!d.set)return;Object.defineProperty(proto,key,{configurable:!0,get:d.get,set(v){if(big(v))return;d.set.call(this,v)}})}catch(e){}};p(HTMLScriptElement.prototype,"text");p(Node.prototype,"textContent");p(Element.prototype,"innerHTML");const w=document.write;document.write=function(){try{if(Array.prototype.some.call(arguments,big))return}catch(e){}return w.apply(this,arguments)};const ac=Node.prototype.appendChild;Node.prototype.appendChild=function(n){try{if(n&&n.nodeType===3&&this&&this.nodeName==="SCRIPT"&&big(n.nodeValue))return n;if(n&&n.nodeName==="SCRIPT"&&big(n.textContent))return n}catch(e){}return ac.call(this,n)};const ib=Node.prototype.insertBefore;Node.prototype.insertBefore=function(n,r){try{if(n&&n.nodeType===3&&this&&this.nodeName==="SCRIPT"&&big(n.nodeValue))return n;if(n&&n.nodeName==="SCRIPT"&&big(n.textContent))return n}catch(e){}return ib.call(this,n,r)}}catch(e){}})()
+intercelestial.com,pahe.plus#%#(()=>{try{const p=/^https?:\/\/[^/]+\/[g-z][0-9a-z_-]{11,12}\/[0-9a-f]{10}(\.js)?(\?|$)/,sa=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){try{if(String(n).toLowerCase()==="href"&&p.test(String(v)))return}catch(e){}return sa.call(this,n,v)};const hd=Object.getOwnPropertyDescriptor(HTMLAnchorElement.prototype,"href");if(hd&&hd.set)Object.defineProperty(HTMLAnchorElement.prototype,"href",{configurable:!0,get:hd.get,set(v){try{if(p.test(String(v)))return}catch(e){}return hd.set.call(this,v)}});const pd=Event.prototype.preventDefault;Event.prototype.preventDefault=function(){try{const a=this&&this.isTrusted&&this.target&&this.target.closest&&this.target.closest("a[href]");if(a){const h=(a.getAttribute("href")||"").trim().toLowerCase();if(h&&!/^(javascript:|data:|vbscript:)/.test(h))return}}catch(e){}return pd.call(this)}}catch(e){}})()
 ! Test for FF
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/239240
@@ -32785,7 +32786,7 @@ annapurnapost.com##.sticky-footer
 !
 ! NOTE: Norwegian
 !
-bt.no##div[class^="advertory-"]
+e24.no,bt.no##div[class^="advertory-"]
 prisjakt.no##.pjra\:hidden
 prisjakt.no##.max-w-page-content-incl-ads > div[data-sentry-component="Section"]:empty
 proff.no##.MuiBox-root[style="text-align:center;min-height:320px;margin-top:16px"]
@@ -46202,6 +46203,7 @@ $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com
 !
 ! NOTE: Specific rules
 !
+pahe.plus,intercelestial.com##script + a[target="_blank"]
 thedailystar.net##.block-dfp-block
 ||thedailystar.net/sites/default/files/*_banner/index.html
 playhdporn.com##.container > .footer-margin:has(> div > div.bottom-adv)
@@ -99639,6 +99641,7 @@ browsershots.org#@#.advert_area
 ||anileheman.cyou^
 ||animasoorie.com^
 ||animatedlook.com^
+||animatehersir.click^
 ||animeapp.org^
 ||animeloundry.com^
 ||animenippon.cc^
@@ -100331,6 +100334,7 @@ browsershots.org#@#.advert_area
 ||atriumsomegoid.click^
 ||atrmlvulftzkr.space^
 ||atroblxac.in^
+||atrocegeezers.click^
 ||atrophychumpreentry.com^
 ||atrunjgdjfyku.space^
 ||atsg.me^
@@ -100861,6 +100865,7 @@ browsershots.org#@#.advert_area
 ||badlandlispyippee.com^
 ||badsllcvgillm.space^
 ||badtxqszkyfpd.online^
+||badvzmwbsetpi.site^
 ||badwtokg.com^
 ||baeizhplymdyc.site^
 ||baevzfhd.com^
@@ -102250,6 +102255,7 @@ browsershots.org#@#.advert_area
 ||bonducdetroit.com^
 ||boneenbrasque.com^
 ||bonepa.com^
+||bonesguttles.click^
 ||bongacams11.com^
 ||bongacams7.com^
 ||bongaropianyl.qpon^
@@ -102495,6 +102501,7 @@ browsershots.org#@#.advert_area
 ||brandonalister.com^
 ||brandreachsys.com^
 ||brandsmat.com^
+||brannedhumphs.cfd^
 ||brannyvolens.cyou^
 ||brasencracket.cyou^
 ||brashesdetort.com^
@@ -106371,6 +106378,7 @@ browsershots.org#@#.advert_area
 ||degavxiubxyya.com^
 ||degermmimosa.com^
 ||degeronium.com^
+||deggersconcermoiled.cyou^
 ||degreeenvy.com^
 ||deguambittybarding.cfd^
 ||degummenyboozes.cfd^
@@ -107215,6 +107223,7 @@ browsershots.org#@#.advert_area
 ||dodderytactite.com^
 ||doddingcytasic.click^
 ||dodgyfactoidprecut.com^
+||dodletchafers.cyou^
 ||dodsepaxial.com^
 ||doebirddrowner.com^
 ||dogblowenjoyer.com^
@@ -108387,6 +108396,7 @@ browsershots.org#@#.advert_area
 ||eawlyrypfeats.website^
 ||eaycvhjga.com^
 ||eaymqldxokynf.site^
+||eazfiwbshznio.site^
 ||eazqiicorbzpm.site^
 ||eazyleads.com^
 ||eb5e68dd19.com^
@@ -123134,6 +123144,7 @@ browsershots.org#@#.advert_area
 ||nextmillmedia.com^
 ||nextpsh.top^
 ||nexusbloom.xyz^
+||nez41tcezv8xy6zllk9cnm.cfd^
 ||neztlwbosrksr.online^
 ||nezvjrpirpjis.site^
 ||nf9gb6cfg4f5wy5vo.cfd^
@@ -126974,6 +126985,7 @@ browsershots.org#@#.advert_area
 ||pleasedmad.com^
 ||pleasingcry.pro^
 ||pleasingsnow.pro^
+||pleasingstudio.com^
 ||pleasurewardrobeversatile.com^
 ||pleaterkelehbushing.cyou^
 ||pleatfertilemiss.com^
@@ -128347,6 +128359,7 @@ browsershots.org#@#.advert_area
 ||qaidnasutus.com^
 ||qajkvcdzxcqvn.space^
 ||qakfzutan.in^
+||qaktrrxdgoqik.website^
 ||qaldatrxnjssm.site^
 ||qalizyiehylan.space^
 ||qamdyvygzruekm.com^
@@ -130162,6 +130175,7 @@ browsershots.org#@#.advert_area
 ||rexsrv.com^
 ||rexvxrnpkswce.space^
 ||reyiwapissffq.space^
+||reyokedlactide.cfd^
 ||reyqzwgcxdcdh.website^
 ||reyztsieolbni.online^
 ||rezxiyjjdrvmj.online^
@@ -140716,6 +140730,7 @@ browsershots.org#@#.advert_area
 ||x4217wz44e8w2k.rest^
 ||x4o1ifg2kpyb1zyvf9m9t.cfd^
 ||x537q86k6828fc4mvbltc.cfd^
+||x5wte2fg4b8n29j4jqt4ulntfxuh2f46.rest^
 ||x6y1.com^
 ||x7i0.com^
 ||x7r3mk6ldr.com^
@@ -141002,6 +141017,7 @@ browsershots.org#@#.advert_area
 ||xhupcewu.in^
 ||xhvdwxnqwoht.com^
 ||xhvfteujanefb.website^
+||xhvtwchomcqhm.website^
 ||xhwnzrtcooxzs.online^
 ||xhwsvvhzozndh.website^
 ||xhxqxgxcbdpsx.website^
@@ -141552,6 +141568,7 @@ browsershots.org#@#.advert_area
 ||xwxkorepqjcnt.site^
 ||xwykyqfj.com^
 ||xwzbpkku-i.site^
+||xwzscawifwkeg.online^
 ||xwzyijhjcoijr.space^
 ||xxaqqsdsafmre.online^
 ||xxbifrkzadx.com^
@@ -143107,6 +143124,7 @@ browsershots.org#@#.advert_area
 ||zkekrrntdwayd.space^
 ||zkgbexqaimtdr.space^
 ||zkggtossfobzd.space^
+||zkkbxypebukes.space^
 ||zklnwxfrhhxzg.space^
 ||zkmkzwkqtkriq.space^
 ||zknsaxebduajn.site^
@@ -145668,6 +145686,7 @@ browsershots.org#@#.advert_area
 ||colorfulcandle.info^
 ||colorfulsunset.com^
 ||cometaster.com^
+||cometbamboo.com^
 ||concretehawk.com^
 ||conevastly.com^
 ||coolaspen.me^
@@ -146078,6 +146097,7 @@ browsershots.org#@#.advert_area
 ||shinybead.info^
 ||shinybloom.me^
 ||shinybook.mobi^
+||shinydawn.com^
 ||shinysail.com^
 ||shrillypants.com^
 ||similaroof.com^
