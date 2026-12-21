@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.13.1",
-			"timeUpdated": "2026-12-20T23:09:03+0000",
+			"version": "2.5.13.2",
+			"timeUpdated": "2026-12-21T00:18:52+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/4_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.36.79",
-			"timeUpdated": "2026-12-20T23:09:22+0000",
+			"version": "2.1.36.80",
+			"timeUpdated": "2026-12-21T00:19:16+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.90.53",
-			"timeUpdated": "2026-12-20T23:08:17+0000",
+			"version": "2.2.90.54",
+			"timeUpdated": "2026-12-21T00:18:01+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/18_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.2.47",
-			"timeUpdated": "2026-12-20T20:09:37+0000",
+			"version": "2.1.2.48",
+			"timeUpdated": "2026-12-21T00:18:16+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/19_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.90.19",
-			"timeUpdated": "2026-12-19T21:07:34+0000",
+			"version": "2.0.90.20",
+			"timeUpdated": "2026-12-21T00:18:21+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/224_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.72",
-			"timeUpdated": "2026-12-20T19:07:45+0000",
+			"version": "2.1.71.73",
+			"timeUpdated": "2026-12-21T00:18:31+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
