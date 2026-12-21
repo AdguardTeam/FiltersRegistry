@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: cPzcOrwcyAkDiinvCm5ISA
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797851399-3600.patch
+! Checksum: I70eYkJwWD3xmfVAneRWUw
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797855155-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.13.13
-! TimeUpdated: 2026-12-21T11:08:50+00:00
+! Version: 2.5.13.14
+! TimeUpdated: 2026-12-21T12:11:32+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -16032,7 +16032,6 @@ checktls.com##+js(set-constant, adsbygoogle.loaded, true)
 ! sextb
 ! To reproduce the anti-adblock message, it is necessary to click on a specific element, for example the search button
 f4scdn.com,f4stream.com##+js(remove-attr, data-block-adblock, .player-wrap, asap stay)
-sextb.cc,sextb.date,sextb.net##+js(set-local-storage-item, sxabFree, $remove$)
 !+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246834
 @@||uploadg.com^$generichide
@@ -18612,8 +18611,6 @@ cdkm.com##+js(set-constant, adsbygoogle, {})
 gocmod.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 ! espnv2.online (embedded stream site on sport streaming page)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=live.hitsports.bond
-! https://github.com/AdguardTeam/AdguardFilters/issues/245659
-||sextb.*/js/brs.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/167445
 ! https://github.com/AdguardTeam/AdguardFilters/issues/165730
 mangoai.co##+js(prevent-fetch, www3.doubleclick.net)
@@ -25602,6 +25599,8 @@ vecernji.hr##div[data-client="vecernji_hr_spotlight"]
 ! balkantelevizija.net
 @@||balkantelevizija.net^$generichide
 balkantelevizija.net##+js(prevent-fetch, adsbygoogle)
+! https://github.com/AdguardTeam/AdguardFilters/issues/250182
+@@||24sata.hr/static/modules/ads/consent.min.mjs$domain=24sata.hr
 ! https://github.com/AdguardTeam/AdguardFilters/issues/178958
 hercegovina.info##.banner-placeholder
 hercegovina.info##.banner-space
@@ -43397,6 +43396,10 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+liverpoolway.co.uk###snack-top
+liverpoolway.co.uk##div[data-role="sidebarAd"]
+liverpoolway.co.uk##li[class="ipsDataItem"]:has(> div#videoContainer > div#snack-vod)
+liverpoolway.co.uk##div[data-widgetarea="sidebar"] > ul > li.ipsWidget:not(:has(a[href^="https://www.liverpoolway.co.uk/"]))
 pahe.plus,intercelestial.com##script + a[target="_blank"]
 thedailystar.net##.block-dfp-block
 ||thedailystar.net/sites/default/files/*_banner/index.html
@@ -43931,7 +43934,6 @@ bowfile.com##+js(addEventListener-defuser, click, \u)
 streamable.com###loop-theme-variables-container > div.flex > div.justify-center:has(a[href="https://streamable.com/pricing"])
 softpedia.com##a[href="https://www.aptum.com/"]
 softpedia.com###_progfloat
-||sextb.*/js/popup.js
 goflix.sbs##+js(noeval-if, charCodeAt)
 scamadviser.com##.affiliate-block
 savefiles.com###sf-ad-overlay
