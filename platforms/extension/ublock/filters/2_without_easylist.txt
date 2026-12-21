@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: mDgVayKG3ZqVSM77zHrD9Q
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797862249-3600.patch
+! Checksum: 29I6tOgppwywsnXizjZC5A
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797869501-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.13.16
-! TimeUpdated: 2026-12-21T14:09:41+00:00
+! Version: 2.5.13.17
+! TimeUpdated: 2026-12-21T16:09:56+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -20047,14 +20047,6 @@ beelink.pro##+js(prevent-fetch, pagead2.googlesyndication.com)
 tools.dik.si##+js(set-constant, canRunAds, true)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/129850
 javdock.com#@#.ad-placement
-! https://github.com/AdguardTeam/AdguardFilters/issues/245742
-filecatchers.com,fcportables.com##+js(abort-on-stack-trace, document.createElement, /aabcBoot|eval/)
-fcportables.com##.content-main-wrap ~ div[id][style*="border-block-style"]:not([class]):style(display: none !important;)
-fcportables.com##html:style(overflow: auto !important;)
-fcportables.com##body:style(overflow: auto !important;)
-.fcportables.com/*.bundle.js|$script,domain=fcportables.com
-! https://github.com/AdguardTeam/AdguardFilters/issues/129683
-fcportables.com##div[class^="popup"][class$="wrap"][id]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/152383
 ! https://github.com/AdguardTeam/AdguardFilters/issues/129556
 ! https://github.com/AdguardTeam/AdguardFilters/issues/129658
@@ -43186,6 +43178,8 @@ eztv.unblocked.sh##body > div[id][style*="position: fixed"][style*="z-index"][st
 ||jsc.marketgid.com/*.js?t=$redirect=noop.txt,important,image,media,subdocument,stylesheet,script,xhr,other
 !
 !
+! https://github.com/uBlockOrigin/uAssets/issues/34848
+/\/[0-9a-z]{2,6}\/[a-z]{4}\/[0-9a-z]{6}\.js$/$script,~3p,match-case,domain=infinitybuilds.gg|minecraftskins.com|unkrillion.io
 ! https://github.com/AdguardTeam/AdguardFilters/issues/155144
 !+ NOT_PLATFORM(ios, ext_android_cb, ext_safari)
 /^https:\/\/[a-z]{3,5}\.[a-z]{10,14}\.top\/[a-z]{10,16}\/[a-z]{5,6}$/$script,3p,match-case,domain=moviesjoy.is|rawkuma.com|anichin.top
@@ -48811,7 +48805,7 @@ hentaihaven.xxx##.popecrazy
 hentaihaven.xxx##+js(set-constant, clickPopUpcf, 1)
 zerogpt.net##.AdsenseAd
 hotukdeals.com##div[id*="AdSlotPortal"]
-myreadingmanga.info##+js(abort-on-property-read, exoNoExternalUI38djdkjDDJsio96)
+thehentaiworld.com,myreadingmanga.info##+js(abort-on-property-read, exoNoExternalUI38djdkjDDJsio96)
 ranoz.gg##+js(remove-attr, href, div[class^="page_box_wrapper"] a[aria-label="Download button"]:not([href*="ranoz.gg"]))
 statnews.com##.wp-block-stat-article-recirc-adunit
 isitdownorjustme.net##.aioc_advertise_box
@@ -71569,6 +71563,8 @@ implbits.com#@#.banner_container
 !
 ! NOTE: Specific rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250280
+! aglint-disable-next-line
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250019
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249722
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248092
