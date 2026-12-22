@@ -1,8 +1,8 @@
-! Checksum: E0Gi0YTp5oTRbWIqklaoGQ
+! Checksum: +Sv38JrE3N4sv9qouBQHJw
 ! Title: AdGuard Base filter
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.13.35
-! TimeUpdated: 2026-12-22T10:10:35+00:00
+! Version: 2.5.13.36
+! TimeUpdated: 2026-12-22T11:08:11+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -16054,6 +16054,8 @@ youporn.com#%#//scriptlet('remove-node-text', 'script', '/window\.[\s\S]*?_zone_
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250395
+zee5.com#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250154
 aruble.net#%#//scriptlet('abort-on-stack-trace', 'document.createElement', 'probe')
 aruble.net#@#.sponsored_ad
@@ -20176,9 +20178,6 @@ upfilesgo.com#%#//scriptlet('set-constant', 'window.vhit.detectAdblock', 'noopFu
 upfiles.app,falpus.com,fooak.com#@#.ad-inner
 upfiles.app,falpus.com,fooak.com#@#.ads-container
 upfilesgo.com,upfiles.app,falpus.com,fooak.com#$#.adsbygoogle.ads-container[style] { display: block !important; }
-! upfilesgo.com,upfiles.app,falpus.com,fooak.com#%#(()=>{const e=Object.getOwnPropertyDescriptor(Element.prototype,"innerHTML").set,t=Object.getOwnPropertyDescriptor(Element.prototype,"innerHTML").get;Object.defineProperty(Element.prototype,"innerHTML",{get(){return t.call(this)},set(t){if(t?.includes?.("disable Adblock"))return;e.call(this,t)}})})();
-! upfilesgo.com,upfiles.app,falpus.com,fooak.com#%#(()=>{const t=/free-download-form|'\),_0x|\)\]\(function\(_0x|=>\{return/,e={apply:(t,e,o)=>{const n=o[0];"boolean"==typeof n&&!0===n&&(o[0]=!1),setTimeout((()=>Reflect.apply(t,e,o)),2e3)}},o={apply:(o,n,r)=>{const i=r[0];return"function"==typeof i&&t.test(i.toString())&&(r[0]=new Proxy(r[0],e)),Reflect.apply(o,n,r)}};window.Promise.prototype.then=new Proxy(window.Promise.prototype.then,o);const n=async t=>{t.preventDefault();const e=t.currentTarget;"function"==typeof window.vhit?.report&&await window.vhit.report(),e.form.requestSubmit(e)};window.addEventListener("load",(()=>{const t=document.querySelector("form#go-link button#link-button");if(t){const e=t.cloneNode(!0);t.parentNode.replaceChild(e,t),e.removeAttribute("disabled"),e.addEventListener("click",n)}}))})();
-! upfilesgo.com,upfiles.app,falpus.com,fooak.com#%#(()=>{const t={apply:(t,o,e)=>{try{const t=e[0];t&&"object"==typeof t&&Object.prototype.hasOwnProperty.call(t,"failed_hosts")&&Object.prototype.hasOwnProperty.call(t,"blocked")&&(t.failed_hosts="",t.blocked=!1)}catch(t){}return Reflect.apply(t,o,e)}};window.JSON.stringify=new Proxy(window.JSON.stringify,t)})();
 ! for DNS filtering
 upfilesgo.com,upfiles.app,falpus.com,fooak.com#%#//scriptlet('prevent-fetch', '/scorecardresearch\.com|outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com/', '', 'opaque')
 ! TODO: enable the hint after fixing
@@ -27327,7 +27326,7 @@ telsu.fi#$#.pb_t { display: none !important; }
 ||es.ylilauta.org^
 ylilauta.org##.card.a
 ! ruutu.fi - video ads
-||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi/*.mp4$media,redirect=noopmp4-1s,domain=ruutu.fi
+ruutu.fi#%#//scriptlet('json-prune-fetch-response', 'freewheelAdTags', '', 'mcc.nm-ovp.nelonenmedia.fi')
 ||v.fwmrm.net/ad/g/1?$replace=/(tv\.freewheel\.SDK\._instanceQueue\['Context_[\s\S]*?'\][\s\S]*?\.requestComplete\(\{)[\s\S]*\}\);/\$1\}\);/,domain=ruutu.fi
 ! https://github.com/AdguardTeam/AdguardFilters/issues/78743
 tennisassa.fi#$?#.page-content__main > div.module:first-child > div.module__content div.ad--container:upward(div.module) { remove: true; }
@@ -44418,6 +44417,7 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+||wikily.gg/*/r.js^
 worldcam.eu##.adv-webcam-wrapper
 aruble.net###igpPromo
 anywayanyday.com##.gatePromoBanner
@@ -98600,6 +98600,7 @@ browsershots.org#@#.advert_area
 ||bphgwntdzzyxs.space^
 ||bpifosgceukau.space^
 ||bpigydbzlrszz.online^
+||bpjnolrweplwd.site^
 ||bpkeydnjfxnlr.site^
 ||bpleaaekrdvnj.site^
 ||bpliniclzrdrz.online^
@@ -104723,6 +104724,7 @@ browsershots.org#@#.advert_area
 ||edgerabashed.cyou^
 ||edgeshaplomabanns.cyou^
 ||edgevertise.com^
+||edgiestnammo.com^
 ||edhfgtlkoewjk.com^
 ||edible-bother.com^
 ||edifiedquaffs.com^
@@ -110762,6 +110764,7 @@ browsershots.org#@#.advert_area
 ||holdupwakambamonomer.qpon^
 ||holenhw.com^
 ||holidamjails.cyou^
+||holidamkiekie.com^
 ||holidayscissors.space^
 ||holidayslettucecircumvent.com^
 ||hollaedsprew.com^
@@ -114077,6 +114080,7 @@ browsershots.org#@#.advert_area
 ||jxljlmikdnsfb.store^
 ||jxloluxdvnmet.online^
 ||jxnvvzrqotnqs.site^
+||jxqmumsgygpfs.site^
 ||jxryswulqobyu.space^
 ||jxtzwthmfqppv.website^
 ||jxuwhxgwftoqv.site^
@@ -118625,6 +118629,7 @@ browsershots.org#@#.advert_area
 ||mqscplstcoppi.website^
 ||mqutibglqfjmq.website^
 ||mqvfeluelrzej.space^
+||mqwaoumfgexuq.site^
 ||mqwdgnbntkgen.space^
 ||mqwvygcrfgdtg.site^
 ||mqxjixoljkpih.space^
@@ -121277,6 +121282,7 @@ browsershots.org#@#.advert_area
 ||omrvgnwyvdbom.website^
 ||omsgcjoclacfd.website^
 ||omswwmgtqwekb.space^
+||omurfypbvawhy.site^
 ||omwvapmytccsc.online^
 ||omwvtaafvqa.in^
 ||omzal.com^
@@ -121331,6 +121337,7 @@ browsershots.org#@#.advert_area
 ||onespot.com^
 ||onethestruis.com^
 ||onetouch4.com^
+||onexzbmzkmpam.website^
 ||onfallshitty.com^
 ||ongaromusket.com^
 ||oniqjeyyebgmv.online^
@@ -125586,6 +125593,7 @@ browsershots.org#@#.advert_area
 ||qwxhqxbubtnay.site^
 ||qwxolavxykodb.site^
 ||qwydowsmcccex.site^
+||qwykrrxdaqfuz.site^
 ||qwzievvmpahlc.space^
 ||qwzly.com^
 ||qxahfqzzbrvaa.website^
@@ -126190,6 +126198,7 @@ browsershots.org#@#.advert_area
 ||reedsinterfering.com^
 ||reedsoutpop.com^
 ||reefierblibe.qpon^
+||reefsalmoignpis.cyou^
 ||reefsetupaccidentally.com^
 ||reefspt.com^
 ||reefunderage.com^
@@ -131676,6 +131685,7 @@ browsershots.org#@#.advert_area
 ||tiredmeat.pro^
 ||tiresomesolemnly.com^
 ||tirwitbayish.click^
+||tishiyamallees.com^
 ||tissualbulanda.cyou^
 ||tisvizkxnlxvah.com^
 ||titanads1.com^
@@ -136890,6 +136900,7 @@ browsershots.org#@#.advert_area
 ||wrfqmews.com^
 ||wrgcywwrodesj.site^
 ||wrggtzciozfgc.online^
+||wrhetachbepta.space^
 ||wrhgivbwofdba.space^
 ||wrhuawkplaniu.online^
 ||wriestgarrick.com^
@@ -142567,6 +142578,7 @@ browsershots.org#@#.advert_area
 ||ravenwaterfall.com^
 ||reallywire.com^
 ||referwhen.com^
+||reindeeraspen.com^
 ||reindeermaple.biz^
 ||reindeermaple.mobi^
 ||reindeersea.com^
@@ -145811,6 +145823,7 @@ browsershots.org#@#.advert_area
 ||betclever.com/wp-admin/admin-ajax.php?action=coupons_widget_iframe&id=$third-party
 ||bharatmatrimony.com/matrimoney/matrimoneybanners/
 ||bhphoto.com/ezbanner/
+||bid-openpath.ttdcdn.org^
 ||bidder.criteo.com^
 ||bidder.newspassid.com^
 ||bidorbuy.co.za/jsp/tradesearch/TradeFeedPreview.jsp?
@@ -158746,6 +158759,7 @@ youtube.com##.ytd-two-column-browse-results-renderer > ytd-rich-grid-renderer > 
 youtube.com##.ytd-watch-flexy > .ytd-watch-next-secondary-results-renderer > ytd-ad-slot-renderer.ytd-watch-next-secondary-results-renderer
 youtube.com##.ytd-watch-flexy > ytd-merch-shelf-renderer > #main.ytd-merch-shelf-renderer
 youtube.com##.ytp-suggested-action > .ytp-suggested-action-badge
+youtube.com##.ytp-timely-shelf-overlay
 m.youtube.com##lazy-list > ad-slot-renderer
 youtube.com##yt-overlay-product-sticker
 youtube.com##ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)

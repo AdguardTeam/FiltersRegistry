@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: 66GqeB1yxJZYVB3g5AuKTg
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797934313-3600.patch
+! Checksum: TIeX7ot6PAEKAfgMo+CFzQ
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1797937776-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.13.35
-! TimeUpdated: 2026-12-22T10:10:35+00:00
+! Version: 2.5.13.36
+! TimeUpdated: 2026-12-22T11:08:11+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -15922,6 +15922,8 @@ youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250395
+zee5.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250154
 aruble.net##+js(abort-on-stack-trace, document.createElement, probe)
 aruble.net#@#.sponsored_ad
@@ -27094,7 +27096,7 @@ telsu.fi##+js(prevent-fetch, /googlesyndication\.com|doubleclick\.net|adform\.ne
 ||es.ylilauta.org^
 ylilauta.org##.card.a
 ! ruutu.fi - video ads
-||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi/*.mp4$media,redirect=noop-1s.mp4,domain=ruutu.fi
+ruutu.fi##+js(json-prune-fetch-response, freewheelAdTags, , propsToMatch, mcc.nm-ovp.nelonenmedia.fi)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/78743
 tennisassa.fi##.page-content__main > div.module:first-child > div.module__content div.ad--container:upward(div.module):remove()
 ! https://github.com/AdguardTeam/AdguardFilters/issues/60249
@@ -43405,6 +43407,7 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+||wikily.gg/*/r.js^
 worldcam.eu##.adv-webcam-wrapper
 aruble.net###igpPromo
 anywayanyday.com##.gatePromoBanner
