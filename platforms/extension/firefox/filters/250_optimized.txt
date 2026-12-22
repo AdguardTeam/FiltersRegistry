@@ -1,5 +1,5 @@
-! Checksum: VMyPWJVRJkogp5mhZtU8AQ
-! Diff-Path: ../patches/250_optimized/250_optimized-s-1797885456-14400.patch
+! Checksum: 496rt52i7rRfaatB1dAepw
+! Diff-Path: ../patches/250_optimized/250_optimized-s-1797914251-14400.patch
 ! Title: Dandelion Sprout's Annoyances List (Optimized)
 ! Description: This list is made in the style of AdGuard's and Fanboy's annoyances lists. It combines many of Dandelion Sprout's proudest and most frequently maintained international lists, as a curated compilation for simplicity's sake.
 ! Version: 2.0.21.37
@@ -18,6 +18,7 @@
 ||fileplanet.com^$document,popup
 ||henrypp.org^$document,domain=~stolen_by_casino_spammers.*
 windowsreport.com##.code-block
+appuals.com##.info.box
 ugetfix.com,sauguspc.lt,wyleczpc.pl,sichernpc.de,pcseguro.es##div.attention-button-box-green
 ugetfix.com,sauguspc.lt,wyleczpc.pl,sichernpc.de,pcseguro.es##.primary_download
 ugetfix.com,sauguspc.lt,wyleczpc.pl,sichernpc.de,pcseguro.es##.download_button_info_texts
@@ -170,7 +171,6 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||54.85.113.62^$document
 ||connatedresspint.com^$all
-/^((https?|tcp|iquic)://)?(www\.)?cunt[a-z]{3,8}\.com(/.*)?$/$document,popup
 /^(https?|tcp|iquic)://\d\d?\.[a-z0-9-]{1,}\.(club|me)(/.*)?$/$document
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||134.209.136.174^$document
@@ -818,7 +818,6 @@ softonic.*,softonic-ar.com,softonic-th.com##a[href*="://adblock."]
 ||185.196.9.214^$all
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||185.196.9.222^$all
-||brgdtracking.com^$all
 ||dealshik.com^$all
 ||dealslandz.com^$all
 ||disponivel.net^$all
@@ -1264,6 +1263,7 @@ cdburnerxp.se##[href*="/downloadsetup.exe"]
 !+ NOT_PLATFORM(windows, mac, android, cli)
 ||154.223.16.232^$all
 /adx_iframe_$third-party
+||az-partners.net^
 drvhub.net##.driver-item__install
 |https://undefined/
 /api/rtb-pops/go^$all
@@ -1694,6 +1694,7 @@ google.*#?##rso > div[class]:has(h3:contains(/^.*(H\ow\st\o|fre{2})\s(\instal{2}
 ##.uSocial-Share:not(body,html,:empty)
 ##button[aria-label^="Share article on "]
 ##.share-tw:not(html,body,article)
+~flipboard.com##.share-flipboard:not(html,body,article)
 ~bsky.*,~bluesky.*##a[href^="https://bsky.app/intent/compose?text="]
 ~threads.net##a[href^="https://threads.net/intent/post?text="]
 ##[class*=socialshare i]:not(html,body,article,[class*=body i],[id*=body i])
@@ -2009,6 +2010,7 @@ netflix.com#$#div[class^=watch-video--][class*="-container "] { background-image
 tv.nrk.no#$#:is(.episode-info-gradient,.tv-layout-fill) { background:unset!important }
 *#$#.playkit-bottom-bar { background: none !important }
 *#$#.playkit-top-bar { background: none !important }
+www.youtube.com,35.190.94.206,206.94.190.35.bc.googleusercontent.com##head:has(meta[property$=":video:url"]) + body div[class*="-gradient-bottom "]
 www.youtube.com,35.190.94.206,206.94.190.35.bc.googleusercontent.com##head:has(meta[property$=":video:url"]) + body div[class$=-gradient-bottom]
 ##div[class^=ytp-gradient-]
 www.youtube.com,35.190.94.206,206.94.190.35.bc.googleusercontent.com#$#.ytp-time-display > span { font-weight: 800 !important; text-shadow: black 0 0 3px !important }
@@ -2059,6 +2061,7 @@ www.google.*,ipv6.google.com##div[role=presentation] a[href*="://www.imdb.com/ti
 www.google.*,ipv6.google.com##div[data-sokoban]:has(a[href*=".imdb."]) div[class*=" "][style^="min-width:"]:has(span[role=img])
 justwatch.com##div[class*=__rating i]:has(img[alt*=IMDB i])
 ||comment.youmaker.com^$domain=theepochtimes.com
+||viafoura.co^$domain=nottinghampost.com|liverpoolecho.co.uk
 indiatimes.com##div[class$="cmtwrapper "]
 color-hex.com##.txtgray
 color-hex.com##a[href="#comments"]
@@ -2270,6 +2273,7 @@ $removeparam=_gl
 $removeparam=vfadid
 $document,removeparam=/^outputType=amp$/
 $removeparam=orig_referrer
+$removeparam=AgentCode
 $removeparam=ncid
 $document,removeparam=/^ecid=.*$/i,domain=~account.microsoft.com
 $removeparam=adcid
@@ -2448,7 +2452,6 @@ $removeparam=af_referrer_customer_id
 $removeparam=af_referrer_uid
 $removeparam=af_siteid
 $document,removeparam=/^af_sub\d=.*$/
-$removeparam=af_sub_siteid
 $removeparam=is_retargeting
 $document,removeparam=shortlink
 $document,removeparam=/^pid=.*_int$/
@@ -2937,12 +2940,8 @@ $removeparam=aff_click_id
 ||baidu.com^$removeparam=frs
 ||baidu.com/link?$removeparam=eqid
 ||baidu.com/link?$removeparam=wd
-||map.baidu.com^$removeparam=compat
 ||map.baidu.com^$removeparam=da_src
 ||map.baidu.com^$removeparam=device_ratio
-||map.baidu.com^$removeparam=pcevaname
-||map.baidu.com^$removeparam=ugc_type
-||map.baidu.com^$removeparam=ugc_ver
 ||baidu.com^$removeparam=hl_tag
 ||zhidao.baidu.com^$removeparam=qbl
 ||baike.baidu.com^$removeparam=lemmaFrom
@@ -3121,8 +3120,6 @@ $removeparam=site_id,domain=taskrabbit.com|kochava.com
 ||kochava.com^$removeparam=device_id
 ||skyscanner.$removeparam=redirectedFrom
 ||skyscanner.$removeparam=previousCultureSource
-||fubo.tv^$removeparam=irad
-||fubo.tv^$removeparam=irmp
 ||fiverr.com^$removeparam=pckg_id
 ||fiverr.com^$removeparam=context_alg
 ||fiverr.com^$removeparam=context_type
@@ -3551,6 +3548,10 @@ $document,removeparam=curator_clanid,domain=store.steampowered.com|steamcommunit
 ||americanexpress.com^$document,removeparam=inav
 $document,removeparam=lctg
 ||cnn.com^$document,removeparam=Profile
+||bestbuy.com^$document,removeparam=vehicle
+||bestbuy.com^$document,removeparam=jobid
+||bestbuy.com^$document,removeparam=commcode
+||bestbuy.com^$document,removeparam=eut
 ||daraz.com.bd^$document,removeparam=request_id
 ||daraz.com.bd^$document,removeparam=channelLpJumpArgs
 ||daraz.com.bd^$document,removeparam=fs_ab
@@ -3559,7 +3560,6 @@ $document,removeparam=lctg
 $document,removeparam=_su_rec,domain=joinmastodon.org|oldphoneworks.com
 $document,removeparam=_su_rec_id,domain=joinmastodon.org|oldphoneworks.com
 ||amazon.com^$document,removeparam=btn_ref
-ref=liberalcurrents.com$document,removeparam=ref
 ||thehub.ca^$document,removeparam=hubcta
 ||opentable.ca^$document,removeparam=ot_marketing
 ||opentable.com^$document,removeparam=avt
