@@ -341,8 +341,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/1.txt",
 			"trustLevel": "full",
-			"version": "2.1.10.37",
-			"timeUpdated": "2026-12-21T11:08:27+0000",
+			"version": "2.1.10.38",
+			"timeUpdated": "2026-12-22T07:09:38+0000",
 			"deprecated": false,
 			"languages": [
 				"ru"
@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.13.31",
-			"timeUpdated": "2026-12-22T06:13:49+0000",
+			"version": "2.5.13.32",
+			"timeUpdated": "2026-12-22T07:10:09+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -476,8 +476,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/7.txt",
 			"trustLevel": "full",
-			"version": "2.0.79.50",
-			"timeUpdated": "2026-12-21T17:08:31+0000",
+			"version": "2.0.79.51",
+			"timeUpdated": "2026-12-22T07:10:45+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
@@ -526,8 +526,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/9.txt",
 			"trustLevel": "full",
-			"version": "2.0.36.81",
-			"timeUpdated": "2026-12-21T09:12:11+0000",
+			"version": "2.0.36.82",
+			"timeUpdated": "2026-12-22T07:10:46+0000",
 			"deprecated": false,
 			"languages": [
 				"es",
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.90.69",
-			"timeUpdated": "2026-12-22T06:13:03+0000",
+			"version": "2.2.90.70",
+			"timeUpdated": "2026-12-22T07:09:10+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.46.15",
-			"timeUpdated": "2026-12-22T05:09:23+0000",
+			"version": "2.1.46.16",
+			"timeUpdated": "2026-12-22T07:09:17+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/opera/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.2.60",
-			"timeUpdated": "2026-12-22T06:13:17+0000",
+			"version": "2.1.2.61",
+			"timeUpdated": "2026-12-22T07:09:28+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
