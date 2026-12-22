@@ -1,9 +1,9 @@
-! Checksum: efehVly6e68ewJxGRApG1w
-! Diff-Path: ../patches/27_optimized/27_optimized-s-1797358466-3600.patch
+! Checksum: TJqQl3x1eTgjKfXBgisk9A
+! Diff-Path: ../patches/27_optimized/27_optimized-s-1797952311-3600.patch
 ! Title: AdGuard Polish filter (Optimized)
 ! Description: Official Polish filters for AdBlock, uBlock Origin & AdGuard + AdGuard Polish filter. Filter list that specifically removes ads on websites in the Polish language.
-! Version: 2.0.1.29
-! TimeUpdated: 2026-12-15T18:12:31+00:00
+! Version: 2.0.1.30
+! TimeUpdated: 2026-12-22T15:09:47+00:00
 ! Expires: 12 hours (update frequency)
 ||lekipoludzku.pl^
 ||testowa-strona-dozynkowa.pl^
@@ -19,6 +19,8 @@ anime-odcinki.pl#%#//scriptlet('abort-current-inline-script', 'EventTarget.proto
 phototrans.pl,phototrans.eu#%#//scriptlet('prevent-setTimeout', '.removeChild')
 tygodnikziemiopolskiej.info#%#//scriptlet('google-ima3')
 ##.news-slot-center
+telepolis.pl##.content-array > .video-player:has(> .player--placeholder-optad)
+telepolis.pl##.content-array > div[class^="content-array__"]:has(> div[class^="content-array__"][class*="-header"] + div[class^="content-array__"][class*="-cards"] > a[href^="/go"][target="_blank"])
 nowawarszawa.pl##a[data-td-block-uid]:has(> div > img)
 nowawarszawa.pl##div[class^="baner-"]
 generatorliczb.pl##main > div.my-10.md\:my-12
@@ -3708,6 +3710,7 @@ interia.pl##.adStandardTop
 interia.pl##div[class*="ad ad_"]
 ||exsite.pl/kampania/ads/
 exsite.pl#%#window.ab = false;
+zywiecinfo.pl#@#.col-md-12
 lovekrakow.pl#@#[class$="-ads"]
 akcjademokracja.pl#@#[class^="ad-"]
 kuchenny.com.pl#@#A[target="_blank"] > IMG
