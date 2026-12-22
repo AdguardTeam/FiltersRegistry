@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.37",
-			"timeUpdated": "2026-12-22T08:35:53+0000",
+			"version": "2.2.3.38",
+			"timeUpdated": "2026-12-22T12:37:21+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.37",
-			"timeUpdated": "2026-12-22T08:35:53+0000",
+			"version": "2.2.3.38",
+			"timeUpdated": "2026-12-22T12:37:21+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1360,8 +1360,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.15",
-			"timeUpdated": "2026-12-21T08:39:11+0000",
+			"version": "2.0.26.16",
+			"timeUpdated": "2026-12-22T12:38:00+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.68",
-			"timeUpdated": "2026-12-22T08:36:38+0000",
+			"version": "2.0.96.69",
+			"timeUpdated": "2026-12-22T12:38:04+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1492,8 +1492,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 			"trustLevel": "low",
-			"version": "2.0.19.28",
-			"timeUpdated": "2026-12-22T00:46:40+0000",
+			"version": "2.0.19.29",
+			"timeUpdated": "2026-12-22T12:38:06+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
