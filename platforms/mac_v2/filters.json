@@ -359,8 +359,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.13.45",
-			"timeUpdated": "2026-12-22T20:09:52+0000",
+			"version": "2.5.13.46",
+			"timeUpdated": "2026-12-22T21:07:59+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -382,8 +382,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac_v2/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.18.53",
-			"timeUpdated": "2026-12-22T19:09:41+0000",
+			"version": "2.1.18.54",
+			"timeUpdated": "2026-12-22T21:08:10+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -644,8 +644,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.46.22",
-			"timeUpdated": "2026-12-22T19:08:24+0000",
+			"version": "2.1.46.23",
+			"timeUpdated": "2026-12-22T21:07:19+0000",
 			"languages": [],
 			"tags": [
 				45,
