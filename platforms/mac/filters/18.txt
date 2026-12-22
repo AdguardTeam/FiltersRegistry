@@ -1,8 +1,8 @@
-! Checksum: U+1tnHdnmnR90hb/yXytsw
+! Checksum: 5u+1csybOfdl4xSTC8xd5A
 ! Title: AdGuard Cookie Notices filter
 ! Description: Blocks cookie notices on web pages.
-! Version: 2.1.2.58
-! TimeUpdated: 2026-12-22T04:10:03+00:00
+! Version: 2.1.2.59
+! TimeUpdated: 2026-12-22T05:09:33+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2687,6 +2687,9 @@ popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppoz.pl,dobreliski
 !
 ! NOTE: Regular rules
 !
+auroradsp.com###aurora-cookie-consent
+hisarhospital.com#%#//scriptlet('trusted-set-cookie', 'hh_cookie_consent', '{"v":1,"a":false,"m":false,"t":$now$}')
+tbank-online.com##div[aria-label="Баннер согласия использования cookies"]
 raschet.by###modal:has(> .modal-content > a#changeSettingsLink)
 hh.ru#$#div[data-qa="cookies-policy-informer"] { display: none !important; }
 hh.ru#$#div[data-qa="action-bar"][style^="bottom:"] { bottom: 0 !important; }
@@ -20481,6 +20484,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250352
+@@||hisarhospital.com/build/assets/CookieConsent-*.js$domain=hisarhospital.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249977
 @@||app.usercentrics.eu/browser-ui/*.js^$domain=euroherz.de
 @@||api.usercentrics.eu/*.json$domain=euroherz.de

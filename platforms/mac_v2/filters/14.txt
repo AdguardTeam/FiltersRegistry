@@ -1,9 +1,9 @@
-! Checksum: R9pyJeG2Wxc5BvUIHmSbrw
-! Diff-Path: ../patches/14/14-s-1797912732-3600.patch
+! Checksum: SVYLCt0Z8UeUjP354/QI1A
+! Diff-Path: ../patches/14/14-s-1797916343-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.67
-! TimeUpdated: 2026-12-22T04:09:46+00:00
+! Version: 2.2.90.68
+! TimeUpdated: 2026-12-22T05:09:15+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2688,6 +2688,9 @@ popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppoz.pl,dobreliski
 !
 ! NOTE: Regular rules
 !
+auroradsp.com###aurora-cookie-consent
+hisarhospital.com#%#//scriptlet('trusted-set-cookie', 'hh_cookie_consent', '{"v":1,"a":false,"m":false,"t":$now$}')
+tbank-online.com##div[aria-label="Баннер согласия использования cookies"]
 raschet.by###modal:has(> .modal-content > a#changeSettingsLink)
 hh.ru#$#div[data-qa="cookies-policy-informer"] { display: none !important; }
 hh.ru#$#div[data-qa="action-bar"][style^="bottom:"] { bottom: 0 !important; }
@@ -20489,6 +20492,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250352
+@@||hisarhospital.com/build/assets/CookieConsent-*.js$domain=hisarhospital.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249977
 @@||app.usercentrics.eu/browser-ui/*.js^$domain=euroherz.de
 @@||api.usercentrics.eu/*.json$domain=euroherz.de
