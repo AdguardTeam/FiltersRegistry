@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.39",
-			"timeUpdated": "2026-12-22T16:36:15+0000",
+			"version": "2.2.3.40",
+			"timeUpdated": "2026-12-22T20:35:47+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.39",
-			"timeUpdated": "2026-12-22T16:36:15+0000",
+			"version": "2.2.3.40",
+			"timeUpdated": "2026-12-22T20:35:48+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1073,8 +1073,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/realodix/AdBlockID/main/dist/adblockid.adfl.txt",
 			"trustLevel": "high",
-			"version": "2.0.31.21",
-			"timeUpdated": "2026-12-19T20:35:34+0000",
+			"version": "2.0.31.22",
+			"timeUpdated": "2026-12-22T20:36:00+0000",
 			"deprecated": false,
 			"languages": [
 				"id"
@@ -1308,8 +1308,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
 			"trustLevel": "high",
-			"version": "2.0.13.32",
-			"timeUpdated": "2026-12-22T16:37:06+0000",
+			"version": "2.0.13.33",
+			"timeUpdated": "2026-12-22T20:36:31+0000",
 			"deprecated": false,
 			"languages": [
 				"fi"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.70",
-			"timeUpdated": "2026-12-22T16:37:22+0000",
+			"version": "2.0.96.71",
+			"timeUpdated": "2026-12-22T20:36:43+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.4.13",
-			"timeUpdated": "2026-12-22T16:37:27+0000",
+			"version": "2.0.4.14",
+			"timeUpdated": "2026-12-22T20:36:50+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
