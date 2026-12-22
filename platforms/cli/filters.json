@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/cli/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.13.44",
-			"timeUpdated": "2026-12-22T19:09:25+0000",
+			"version": "2.5.13.45",
+			"timeUpdated": "2026-12-22T20:09:52+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
