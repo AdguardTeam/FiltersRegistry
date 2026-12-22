@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.36",
-			"timeUpdated": "2026-12-22T04:36:12+0000",
+			"version": "2.2.3.37",
+			"timeUpdated": "2026-12-22T08:35:53+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.36",
-			"timeUpdated": "2026-12-22T04:36:13+0000",
+			"version": "2.2.3.37",
+			"timeUpdated": "2026-12-22T08:35:53+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.67",
-			"timeUpdated": "2026-12-22T04:37:02+0000",
+			"version": "2.0.96.68",
+			"timeUpdated": "2026-12-22T08:36:38+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.83",
-			"timeUpdated": "2026-12-21T08:39:21+0000",
+			"version": "2.0.9.84",
+			"timeUpdated": "2026-12-22T08:36:41+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
