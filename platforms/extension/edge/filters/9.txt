@@ -1,9 +1,9 @@
-! Checksum: vqfzom+yKTNeXz9bfWNnxQ
-! Diff-Path: ../patches/9/9-s-1797930673-3600.patch
+! Checksum: XsjvuD8OzJIUs+XH7Ba2Vw
+! Diff-Path: ../patches/9/9-s-1797934301-3600.patch
 ! Title: AdGuard Spanish/Portuguese filter
 ! Description: Filter list that specifically removes ads on websites in Spanish, Portuguese, and Brazilian Portuguese languages.
-! Version: 2.0.36.83
-! TimeUpdated: 2026-12-22T09:10:29+00:00
+! Version: 2.0.36.84
+! TimeUpdated: 2026-12-22T10:11:11+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -201,6 +201,8 @@
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250389
+enlacito.com#%#//scriptlet('prevent-innerHTML', 'body', 'window.fxres()')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250048
 formadeganhardinheiro.net,baixafilmestorrent10.com#%#//scriptlet('prevent-fetch', 'mode:no-cors')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249501
@@ -1609,6 +1611,8 @@ peru21.pe#@#.adstop
 !------- JS rules ---------------------!
 !--------------------------------------!
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250389
+enlacito.com#%#(()=>{document.addEventListener("DOMContentLoaded",()=>{try{let t;if("function"==typeof decode_link&&"string"==typeof link_out){const e=decode_link(atob(link_out));if("string"==typeof e){const o=new URL(e,location.href);"https:"!==o.protocol&&"http:"!==o.protocol||(t=o.href,location.assign(t))}}"string"==typeof api_key&&/^[a-zA-Z0-9_-]+$/.test(api_key)&&(document.cookie=`${api_key}=Wn275; path=/`);const e=document.querySelector("* > .button#contador");e&&t&&setTimeout(()=>{if(!e.parentNode)return;const o=e.cloneNode(!0);e.parentNode.replaceChild(o,e),o.addEventListener("click",()=>{location.assign(t)},!1)},500)}catch{}});})();
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246107
 blizzpaste.com#%#(()=>{document.addEventListener('click',e=>{const b=e.target.closest('#popupCaptchaButton');if(!b)return;setTimeout(()=>{window.dispatchEvent(new Event('blur'));window.dispatchEvent(new Event('focus'));},50);},true);})();
 ! https://github.com/AdguardTeam/AdguardFilters/issues/239913

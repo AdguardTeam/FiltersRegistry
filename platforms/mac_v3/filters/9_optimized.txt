@@ -1,9 +1,9 @@
-! Checksum: cXOitgo1Bg0rV9Ysz9kQbQ
-! Diff-Path: ../patches/9_optimized/9_optimized-s-1797930718-3600.patch
+! Checksum: lwc8/9gMzopxvo8+XcxD6Q
+! Diff-Path: ../patches/9_optimized/9_optimized-s-1797934324-3600.patch
 ! Title: AdGuard Spanish/Portuguese filter (Optimized)
 ! Description: Filter list that specifically removes ads on websites in Spanish, Portuguese, and Brazilian Portuguese languages.
-! Version: 2.0.36.83
-! TimeUpdated: 2026-12-22T09:10:29+00:00
+! Version: 2.0.36.84
+! TimeUpdated: 2026-12-22T10:11:11+00:00
 ! Expires: 12 hours (update frequency)
 ||fond-appointment.com^
 ||latgw.fun^
@@ -158,6 +158,7 @@
 ||xad.dnoticias.pt^
 ||adclient-uol.lp.uol.com.br^
 ||adv.r7.com^
+enlacito.com#%#//scriptlet('prevent-innerHTML', 'body', 'window.fxres()')
 formadeganhardinheiro.net,baixafilmestorrent10.com#%#//scriptlet('prevent-fetch', 'mode:no-cors')
 pornosubtitula2.com#%#//scriptlet('abort-on-stack-trace', 'document.createElement', 'checkAdBlocker')
 pornosubtitula2.com#%#//scriptlet('prevent-addEventListener', '/detect/', '')
@@ -1055,6 +1056,7 @@ peru21.pe#@#.adstop
 ##.publicidadtxt
 ##.standard-ad
 ##.video_ads_overdiv
+enlacito.com#%#(()=>{document.addEventListener("DOMContentLoaded",()=>{try{let t;if("function"==typeof decode_link&&"string"==typeof link_out){const e=decode_link(atob(link_out));if("string"==typeof e){const o=new URL(e,location.href);"https:"!==o.protocol&&"http:"!==o.protocol||(t=o.href,location.assign(t))}}"string"==typeof api_key&&/^[a-zA-Z0-9_-]+$/.test(api_key)&&(document.cookie=`${api_key}=Wn275; path=/`);const e=document.querySelector("* > .button#contador");e&&t&&setTimeout(()=>{if(!e.parentNode)return;const o=e.cloneNode(!0);e.parentNode.replaceChild(o,e),o.addEventListener("click",()=>{location.assign(t)},!1)},500)}catch{}});})();
 blizzpaste.com#%#(()=>{document.addEventListener('click',e=>{const b=e.target.closest('#popupCaptchaButton');if(!b)return;setTimeout(()=>{window.dispatchEvent(new Event('blur'));window.dispatchEvent(new Event('focus'));},50);},true);})();
 !+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
 play.mercadolibre.cl,play.mercadolivre.com.br,play.mercadolibre.com.ar#%#(()=>{const t=t=>{const e=t.match(/^P(?:(\d+(?:\.\d+)?)D)?(?:T(?:(\d+(?:\.\d+)?)H)?(?:(\d+(?:\.\d+)?)M)?(?:(\d+(?:\.\d+)?)S)?)?$/);return e?86400*Number(e[1]||0)+3600*Number(e[2]||0)+60*Number(e[3]||0)+Number(e[4]||0):null},e=t=>`PT${Math.round(1e9*t)/1e9}S`,r={apply:(r,n,o)=>{try{o[0]instanceof Node&&(r=>{const n=r.nodeType===Node.DOCUMENT_NODE?r.documentElement:r;if(!n||"MPD"!==n.localName)return;const o=n.getAttribute("type");if(o&&"static"!==o)return;const i=Array.from(n.children).filter(t=>"Period"===t.localName);if(0===i.length)return;const u=[];for(const e of i){const r=e.getAttribute("duration"),n=null===r?null:t(r);if(null===n)return;u.push(n)}let a=0;for(const[t,r]of i.entries())r.setAttribute("start",e(a)),a+=u[t];n.getAttribute("mediaPresentationDuration");const l=e(a);n.setAttribute("mediaPresentationDuration",l)})(o[0])}catch{}return Reflect.apply(r,n,o)}};window.XMLSerializer.prototype.serializeToString=new Proxy(window.XMLSerializer.prototype.serializeToString,r)})();
