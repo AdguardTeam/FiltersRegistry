@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.13.60",
-			"timeUpdated": "2026-12-23T12:12:33+0000",
+			"version": "2.5.13.61",
+			"timeUpdated": "2026-12-23T13:10:31+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.36.97",
-			"timeUpdated": "2026-12-23T12:12:57+0000",
+			"version": "2.1.36.98",
+			"timeUpdated": "2026-12-23T13:10:59+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.90.87",
-			"timeUpdated": "2026-12-23T12:11:38+0000",
+			"version": "2.2.90.88",
+			"timeUpdated": "2026-12-23T13:09:28+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.46.30",
-			"timeUpdated": "2026-12-23T11:08:03+0000",
+			"version": "2.1.46.31",
+			"timeUpdated": "2026-12-23T13:09:34+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.2.73",
-			"timeUpdated": "2026-12-23T12:11:54+0000",
+			"version": "2.1.2.74",
+			"timeUpdated": "2026-12-23T13:09:45+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.87",
-			"timeUpdated": "2026-12-23T10:08:50+0000",
+			"version": "2.1.71.88",
+			"timeUpdated": "2026-12-23T13:10:02+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
