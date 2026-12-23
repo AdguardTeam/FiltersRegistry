@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.13.62",
-			"timeUpdated": "2026-12-23T14:10:22+0000",
+			"version": "2.5.13.63",
+			"timeUpdated": "2026-12-23T15:10:09+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.18.61",
-			"timeUpdated": "2026-12-23T14:10:39+0000",
+			"version": "2.1.18.62",
+			"timeUpdated": "2026-12-23T15:10:28+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -526,8 +526,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/9.txt",
 			"trustLevel": "full",
-			"version": "2.0.36.90",
-			"timeUpdated": "2026-12-23T12:13:01+0000",
+			"version": "2.0.36.91",
+			"timeUpdated": "2026-12-23T15:10:46+0000",
 			"deprecated": false,
 			"languages": [
 				"es",
@@ -570,8 +570,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/11.txt",
 			"trustLevel": "full",
-			"version": "2.0.74.34",
-			"timeUpdated": "2026-12-23T10:08:13+0000",
+			"version": "2.0.74.35",
+			"timeUpdated": "2026-12-23T15:08:46+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -594,8 +594,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/13.txt",
 			"trustLevel": "full",
-			"version": "2.0.70.89",
-			"timeUpdated": "2026-12-22T15:09:05+0000",
+			"version": "2.0.70.90",
+			"timeUpdated": "2026-12-23T15:08:48+0000",
 			"deprecated": false,
 			"languages": [
 				"tr"
@@ -671,8 +671,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.2.74",
-			"timeUpdated": "2026-12-23T13:09:45+0000",
+			"version": "2.1.2.75",
+			"timeUpdated": "2026-12-23T15:09:23+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -715,8 +715,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/20.txt",
 			"trustLevel": "full",
-			"version": "2.0.35.26",
-			"timeUpdated": "2026-12-23T12:12:04+0000",
+			"version": "2.0.35.27",
+			"timeUpdated": "2026-12-23T15:09:35+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [

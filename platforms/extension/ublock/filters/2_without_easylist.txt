@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: WhIutFQpoQupsj+ulfTpFw
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798035129-3600.patch
+! Checksum: aX7HVlODkLNUyN22k326ow
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798038730-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.13.62
-! TimeUpdated: 2026-12-23T14:10:22+00:00
+! Version: 2.5.13.63
+! TimeUpdated: 2026-12-23T15:10:09+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -15929,6 +15929,7 @@ youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250240
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250243
 ||westernjournal.com/_scrybr/v*/display/modals.json
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250395
@@ -17091,9 +17092,6 @@ jsfiddle.net##+js(set-constant, _carbonads.reload, noopFunc)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218368
 qtws.uuss.uk##+js(no-setTimeout-if, localStorage)
 qtws.uuss.uk##.popup-iframe
-! https://github.com/AdguardTeam/AdguardFilters/issues/218197
-!+ PLATFORM(ios, ext_android_cb, ext_safari, ext_ublock)
-authenticateme.xyz#@#.googleAd
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218115
 freecourse.pro#@#.googleads
 freecourse.pro##+js(abort-current-script, document.querySelector, window.getComputedStyle)
@@ -43434,6 +43432,14 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+boyfriend.tv##+js(remove-node-text, script, openAd)
+boyfriend.tv##+js(set-session-storage-item, bnr_schat, true)
+boyfriend.tv##.news-ticker-strip
+boyfriend.tv##.media-listing-grid > li:not(.js-pop, .main-see-more-amateur-videos)
+boyfriend.tv##.video-meta-panel > div:has(> div[style] > span[title="FapHouse"])
+krem.com##.old-ad__inner
+krem.com##.old-article__adhesion
+krem.com##.old-grid__module-sizer_name_taboola
 radio.at,radio.dk,radio.es,radio.fr,radio.it,radio.pt,radio.se##div[data-testid="ad-leaderboard-holder"]
 radio.at,radio.dk,radio.es,radio.fr,radio.it,radio.pt,radio.se##div[data-ad-reserve]
 cbssports.com##div[data-component="SiteTopAd"]
