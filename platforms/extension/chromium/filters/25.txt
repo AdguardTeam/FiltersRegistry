@@ -1,9 +1,9 @@
-! Checksum: qYYN1nPWhpIX/ThfgOojgA
-! Diff-Path: ../patches/25/25-s-1794503538-3600.patch
+! Checksum: Ytu629Esk+WLQ/2iE60NKQ
+! Diff-Path: ../patches/25/25-s-1798063859-3600.patch
 ! Title: AdGuard Mail Tracking Protection filter
 ! Description: This filter blocks tracking pixels in email clients.
-! Version: 2.0.0.12
-! TimeUpdated: 2026-11-12T17:08:47+00:00
+! Version: 2.0.0.13
+! TimeUpdated: 2026-12-23T22:09:36+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -24,6 +24,8 @@
 !       %2Fpix.gif%3F$image
 ! Bad:  ||newegg.com/mr/ (for instance, should be in specific.txt)
 !
+! bloomreach.com (bloomreach.co is correct)
+cme-cdn.bloomreach.co$image
 ! Unisender
 /go2_read_tracker/*$image
 %2Fgo2_read_tracker%2F$image
@@ -120,6 +122,9 @@ com.snowplowanalytics.iglu
 ! Bad: ||example.org^$script (treated it as regular analytics and block it in the Tracking Protection filter,
 !      if a script in not proxied)
 !
+! Steam
+store.steampowered.com/emi/*.gif?snr=$image
+store.steampowered.com%2Femi%2F*.gif%3Fsnr%3D$image
 ! carrotquest.io
 api.carrotquest.io/utils/emailpixeltrack/$image
 api.carrotquest.io%2Futils%2Femailpixeltrack%2F$image
