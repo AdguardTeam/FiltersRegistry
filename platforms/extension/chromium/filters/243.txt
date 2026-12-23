@@ -1,14 +1,14 @@
-! Checksum: pSPu9S1SJHQIdx1h7frD3w
-! Diff-Path: ../patches/243/243-s-1797943105-14400.patch
+! Checksum: RGPZXdTG+cF7dSW70XHaNA
+! Diff-Path: ../patches/243/243-s-1798058192-14400.patch
 ! Title: Frellwit's Swedish Filter
 ! Description: Filter that aims to remove regional Swedish ads, tracking, social media, annoyances, sponsored articles etc.
-! Version: 2.0.26.16
-! TimeUpdated: 2026-12-22T12:38:00+00:00
+! Version: 2.0.26.17
+! TimeUpdated: 2026-12-23T20:36:09+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Frellwit's Swedish Filter
 ! Expires: 4 days
-! Last modified: 2026-12-22 13:33:10 CET
+! Last modified: 2026-12-23 17:44:19 CET
 ! Homepage: https://github.com/lassekongo83/Frellwits-filter-lists
 ! Description: A filter for uBlock Origin that aims to remove regional Swedish ads, tracking, annoyances, scams + badware, and unnecessary bloat.
 ! License: GPL3 - https://github.com/lassekongo83/Frellwits-filter-lists/blob/master/LICENSE
@@ -560,15 +560,11 @@ fasting.nu#$#body { display:unset!important }
 feber.se,tjock.se#?#article[data-native="true"]:upward(1)
 feber.se,tjock.se#?#div[class$="_adstripeBox"]:upward(article)
 feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider, div[class^="fz-"]
-feber.se,tjock.se#%#//scriptlet('ubo-json-prune', 'event')
-feber.se,tjock.se#%#//scriptlet('ubo-prevent-fetch', 'url:/api\/.*$/')
-feber.se,tjock.se#%#//scriptlet('ubo-prevent-fetch', 'url:/^\/[a-z]+\/[a-z]+\/$/')
 feber.se,tjock.se#%#//scriptlet('ubo-set', 'B.ab', 'false')
 feber.se,tjock.se#%#//scriptlet('ubo-set', 'B.pend', 'noopFunc')
 feber.se,tjock.se#%#//scriptlet('ubo-set', 'dovideostuffAD', 'noopFunc')
 feber.se,tjock.se#%#//scriptlet('ubo-set', 'send', 'noopFunc')
 feber.se,tjock.se#%#//scriptlet('ubo-set', 'stopped', 'falseFunc')
-feber.se,tjock.se#%#//scriptlet('ubo-set-session-storage-item', 'fs', '1')
 feber.se,tjock.se##.column:has(> div > a[target])
 fightermag.se##article:has(a[href*="betting"], a[href*="casino"], a[href*="kasino"], a[href*="/gastskribent/"])
 fightermag.se##a[href*="/sponsra"], #partners
@@ -3007,6 +3003,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /?template=prisjakt$domain=ljudochbild.se
 /@sentry$script,domain=aftonbladet.se|svd.se
 /\.se\/[a-z]+\/[a-z]+\/[a-z]+/$script,domain=feber.se|tjock.se
+/^https?:\/\/(www\.)?(feber|tjock)\.se\/(api\/)?[a-z]{5,12}\/[a-z]{5,12}(\/[a-z]{5,12})?\/$/$xmlhttprequest,ping,~third-party,domain=feber.se|tjock.se
 /^(https?:\/\/)?(?!www\.)[a-zA-Z]+\.svenskhandel\.se\/.*\.js/$script,domain=svenskhandel.se
 /_adsmodern/*$image
 /_astro/AdSlot$domain=samfalligheterna.se|idrottsbranschen.se
