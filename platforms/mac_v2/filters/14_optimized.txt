@@ -1,9 +1,9 @@
-! Checksum: H55D83jEharg8hHmmzqTjg
-! Diff-Path: ../patches/14_optimized/14_optimized-s-1798042303-3600.patch
+! Checksum: WclkQJlioQ466GwPceE1zg
+! Diff-Path: ../patches/14_optimized/14_optimized-s-1798052931-3600.patch
 ! Title: AdGuard Annoyances filter (Optimized)
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.91
-! TimeUpdated: 2026-12-23T16:09:33+00:00
+! Version: 2.2.90.92
+! TimeUpdated: 2026-12-23T19:06:49+00:00
 ! Expires: 12 hours (update frequency)
 !#######################################################
 !######### General element hiding rules ################
@@ -14838,6 +14838,9 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 synthid.com#%#//scriptlet('trusted-click-element', 'div.cdk-overlay-container .mdc-dialog__actions > button.mdc-button.agree-btn')
 alodokter.com##link-button-corona-mobile
 alodokter.com##link-button-corona
+m.alphasquare.co.kr###warp-content-Symbol\(PromotionPopup\)
+alphasquare.co.kr##.warp-modal:has(.promotion-popup-modal)
+alphasquare.co.kr#$#body { overflow: auto !important; }
 g5.com##.takeover
 kamigame.jp###daily_gacha_banner
 ok.ru##.auth_login_banner_auth-login-banner
@@ -18986,6 +18989,7 @@ labs.google.com#@##google-hats-survey
 ||push.newscraft.io^
 ||push.ueep.com^
 ||push.world^$third-party
+||push.yayim.org^$third-party
 ||push4site.com^$third-party
 ||pushalert.co^$third-party
 ||pushassist.com^$third-party
@@ -19041,6 +19045,7 @@ labs.google.com#@##google-hats-survey
 turkiyegazetesi.com.tr,tozlu.com,ekonomika.org.tr,lagacetadesalamanca.es,lovense.com,evvelcevap.com,wal.yalenkino.org,pibig.info,lefigaro.fr,banki.ru,a2zapk.dev,delfi.lt,ganyancanavari.com,turkcell.com.tr,a101.com.tr,news.mail.ru,realitatea.net,winnipegfreepress.com,tenorshare.com,gzt.com,haber.biz,sakshi.com,shiftdelete.net,community.oneplus.com,lnc.nc,superfilmes.ph,meduza.io,yenisafak.com,offidocs.com,onedio.com,hpplus.jp,fullfilmcibaba1.com,joom.com,nbc.com,maximum.ru,ch3plus.com,dropmefiles.com,rg.ru,reddit.com,life.ru#%#//scriptlet('set-constant', 'Notification.requestPermission', 'noopFunc')
 wallstreet-online.de,dni.ru#%#if (window.PushManager) { window.PushManager.prototype.subscribe = function () { return { then: function (func) { } }; }; }
 macwelt.de,pcwelt.de#%#//scriptlet("set-constant", "firebase.messaging", "noopFunc")
+valyuta.az##.altumcode-66pusher-widget
 verbraucherschutz.com###push-subscription-box
 ||nubiapage.com/push-sdk/
 shiftdelete.net##.sd-push
@@ -28837,6 +28842,9 @@ euromaidanpress.com##aside[class^="ep-xgift"]
 euromaidanpress.com##.ep-xmas-note
 duck.ai##main[style^="--dc-layout-reserved-height: 0px;"] > section > div[class]:has(> div[aria-live="polite"]) > div[class][style="--duckai-scrollbar-gutter-width: 0px;"]
 greatandhra.com##div[aria-label="Homepage promo"]
+alphasquare.co.kr##.promotion-banner
+alphasquare.co.kr##.portfolio-unfolded__promotion-wrapper
+alphasquare.co.kr##.soft-banner-layout
 wikily.gg##.wiki-ad-frame
 hirify.me##[class*="plus-banner"]
 higgsfield.ai###header-promotion
@@ -34140,6 +34148,7 @@ full-count.jp#?#section > div.c-heading:has(> p.c-heading__en:contains(RECOMMEND
 /wp-content/plugins/creame-whatsapp-me/public/js/joinchat.
 ||comm100.com^$third-party
 /livechat.ashx?siteId=$script,third-party
+||azureedge.net/livechatwidget/scripts/LiveChatBootstrapper.js
 ||sidetalk.ai^$third-party
 ||loader.paistry.tech^$third-party
 ||cdn.aichat24.ru^$third-party
