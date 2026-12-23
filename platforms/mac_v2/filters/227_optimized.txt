@@ -1,9 +1,9 @@
-! Checksum: wk6krBXS7tDitahO4af0pQ
-! Diff-Path: ../patches/227_optimized/227_optimized-s-1797856827-14400.patch
+! Checksum: ZNa47cnKoEWbR2cCYKhZmQ
+! Diff-Path: ../patches/227_optimized/227_optimized-s-1798015067-14400.patch
 ! Title: filterslist-KO Classic filter list (Optimized)
 ! Description: The filterslist-KO Classic filter list for AdGuard blocks ads and disables anti-adblock scripts on Korean-language websites and apps.
-! Version: 2.0.26.70
-! TimeUpdated: 2026-12-21T12:39:35+00:00
+! Version: 2.0.26.71
+! TimeUpdated: 2026-12-23T08:36:50+00:00
 ! Expires: 12 hours (update frequency)
 ||media.by.camp^$third-party
 ||tblcontent.com^
@@ -3429,6 +3429,8 @@ www.naver.com#$##shortcutArea { padding-left: 64px !important; }
 www.naver.com#$#div[class^="Layout-module_"] #newsstand { margin-top: 0px !important; }
 www.naver.com#$##topSearchWrap { padding-bottom: 50px !important; }
 kin.naver.com#$#.wrap_home .section_spot .best_qna_wrap { width: 100% !important; }
+m.dcinside.com#$#.fld-sch .ipt-sch::placeholder { display: none !important; color: transparent !important; opacity: 0 !important; }
+m.dcinside.com#$#.fld-sch .sp-ad { display: none !important; }
 zum.com#$#.widget_container { min-height: auto !important; }
 joinsmediacanada.com#$##container.highChk { width: 100% !important; }
 quasarzone.com#$#.sponsor-banner-layer-container { width: 0px !important; }
@@ -3867,6 +3869,8 @@ m.humoruniv.com#%#//scriptlet('abort-on-stack-trace', '$.prototype.html', '_boom
 m.humoruniv.com#%#//scriptlet('abort-current-inline-script', '$.prototype.html', '/\/images\/[A-z0-9-_]+\.?(jpg|gif)/')
 m.fmkorea.com#%#//scriptlet('json-prune', 'tpl apply', 'tpl.[].c')
 m.fmkorea.com#%#//scriptlet('json-prune', '$..[?(@.c && @.h && @.d && @.u || @ =~ /aHR0cDovL20uc2VhcmNoYWQubmF2ZXIuY29tLw/)]')
+gall.dcinside.com,www.dcinside.com#%#//scriptlet('remove-attr', 'placeholder|data-ph-keyword', '#searchform input:has(+ .sph_ad_badge)')
+gall.dcinside.com,www.dcinside.com#%#//scriptlet('remove-class', 'sph_ad', '#searchform .sph_ad')
 map.naver.com#%#//scriptlet('json-prune-fetch-response', '[?(@.items[*].campaign)]$.items[?(@.isAd==true)]', '', '/api\/v[0-9]+\/overlayItem/', '', 'jsonpath')
 imbc.com#%#//scriptlet('json-prune-xhr-response', 'AdInfo', 'AdInfo.adtype', '/Player\/PlayerUtil|Player\/MbicPlayerUtil/')
 stdpay.inicis.com#%#//scriptlet('prevent-window-open', 'ds-cdn.inicis.com/ad/')

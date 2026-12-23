@@ -1,9 +1,9 @@
-! Checksum: /B9Uas0llRMYB8I/6WvyhQ
-! Diff-Path: ../patches/260/260-s-1797986923-14400.patch
+! Checksum: tdRlm/gDQohyIBwV0wpNaQ
+! Diff-Path: ../patches/260/260-s-1798015050-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.15
-! TimeUpdated: 2026-12-23T00:48:16+00:00
+! Version: 2.0.4.16
+! TimeUpdated: 2026-12-23T08:37:09+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -2071,15 +2071,15 @@ one.google.com##.aTVMOe.RLyrIe.KGSMie
 ! -- https://www.google.com/ (Homepage)
 ! AI Mode sidebar
 ! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/332
-! - Homepage
+! * Hide sidebar
 www.google.*#$#.O1wTmf { display: none !important; transition: none !important }
 www.google.*#$#html:has(.O1wTmf) .plsC5e { margin-left: 0px !important; transition: none !important }
-! - Search results page
-! * Hide sidebar
 www.google.*##[data-below-delight]
 ! * Free up space used by sidebar
 ! * Unhide Google logo (Source: https://www.reddit.com/r/uBlockOrigin/s/FnCjKthpyi)
 www.google.*#$#body:has(> [data-below-delight]) .logo { display: inline !important; visibility: visible !important }
+! * Reposition logo based on window size
+www.google.*#$#@media (min-width: 515px) and (max-width: 1460px) { body:has(> [data-below-delight]) .A8SBwf { margin-left: 136px !important; width: calc(100% - 136px) !important } }
 ! Header - Top left "AI mode history" button
 ! * Homepage
 www.google.*##.HoXidc
