@@ -1,9 +1,9 @@
-! Checksum: tdRlm/gDQohyIBwV0wpNaQ
-! Diff-Path: ../patches/260/260-s-1798015050-14400.patch
+! Checksum: Dh45fE7uSURplKn2hhFmew
+! Diff-Path: ../patches/260/260-s-1798043789-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.16
-! TimeUpdated: 2026-12-23T08:37:09+00:00
+! Version: 2.0.4.17
+! TimeUpdated: 2026-12-23T16:36:13+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -4834,8 +4834,13 @@ www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
 !   See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
 m.youtube.com,www.youtube.com#$#.you-chat-entrypoint-button { position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important }
 ! * Overflow ... menu if window size is too small
+www.youtube.com##ytd-menu-service-item-renderer:has([d^="M12 2a1 1 0 00-1 1 8 8 0 01-8 8 1 1 0"])
 www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
 ! * Ask in overflow menu (...). Occurs on user-uploaded video
+m.youtube.com##yt-list-item-view-model:has([d^="M12 2c.39 0 .71.303.763.69a10.001 10.001"])
+! ** Catch during initial menu load
+m.youtube.com##yt-list-view-model > yt-list-item-view-model:nth-child(2):has(c3-icon[fill-icon="true"][icon-state-filled=""][style="width: 24px; height: 24px;"]):not(:has(svg))
+! ** (no longer used?)
 m.youtube.com##yt-list-item-view-model:has([d^="M1 12c6.075 0 11 4.925 11 11 0-6.075"])
 ! Floating "Ask about this video" button over video
 www.youtube.com##.ytp-suggested-action-badge[aria-label="Ask about this video"]
@@ -4889,6 +4894,9 @@ www.youtube.com###panels:not(:has([target-id="engagement-panel-macro-markers-des
 ! * Does not work on AdGuard for iOS
 m.youtube.com#%#//scriptlet('ubo-json-edit', '$..carouselTitles[?@.carouselTitleViewModel.teaserType=="WATCH_UI_TEASER_TYPE_CONVERSATIONAL_BOT"]')
 m.youtube.com#%#//scriptlet('ubo-json-edit', '$..carouselItems[?@.carouselItemViewModel.teaserType=="WATCH_UI_TEASER_TYPE_CONVERSATIONAL_BOT"]')
+! -- https://www.youtube.com/shorts/7nUY7lYyJVE (Short)
+! Ask button overlaying short video
+www.youtube.com##.ytdShortsPlayerControlsTrailingButton:has(.ytSpecButtonShapeNextSizeM[aria-label="Ask"])
 ! -- Livestream
 ! Chat summary
 www.youtube.com##yt-live-chat-banner-manager:has(yt-live-chat-banner-chat-summary-renderer)
