@@ -1,9 +1,9 @@
-! Checksum: cEhJl3SL+le1bEwnDO+Vzg
-! Diff-Path: ../patches/3/3-s-1798038707-3600.patch
+! Checksum: CSax0LirHKjW5tMV4842hA
+! Diff-Path: ../patches/3/3-s-1798042282-3600.patch
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.18.62
-! TimeUpdated: 2026-12-23T15:10:28+00:00
+! Version: 2.1.18.63
+! TimeUpdated: 2026-12-23T16:10:34+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -535252,6 +535252,13 @@ mexc.com#%#//scriptlet('set-local-storage-item', '_yjsu_yjad', '$remove$')
 ! ai_adb
 ||google-analytics.com^$object,redirect=noopjs
 ||googletagmanager.com/gtag/$third-party,object,redirect=noopjs
+!
+! Preventing port scanning
+! TODO: remove aglint directives when https://github.com/AdguardTeam/VscodeAdblockSyntax/issues/160 will be resolved
+! aglint-disable no-invalid-modifiers
+$domain=gettr.com|raycast.com,permissions=loopback-network=()
+$domain=gettr.com|raycast.com,permissions=local-network=()
+! aglint-enable no-invalid-modifiers
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234682#issuecomment-4887914109
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.device_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')

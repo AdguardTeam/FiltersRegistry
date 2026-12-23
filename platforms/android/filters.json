@@ -341,8 +341,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/1_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.10.39",
-			"timeUpdated": "2026-12-22T14:09:27+0000",
+			"version": "2.1.10.40",
+			"timeUpdated": "2026-12-23T16:09:54+0000",
 			"deprecated": false,
 			"languages": [
 				"ru"
@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.13.63",
-			"timeUpdated": "2026-12-23T15:10:09+0000",
+			"version": "2.5.13.64",
+			"timeUpdated": "2026-12-23T16:10:22+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/3_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.18.62",
-			"timeUpdated": "2026-12-23T15:10:28+0000",
+			"version": "2.1.18.63",
+			"timeUpdated": "2026-12-23T16:10:34+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -476,8 +476,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/7_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.79.56",
-			"timeUpdated": "2026-12-23T14:10:58+0000",
+			"version": "2.0.79.57",
+			"timeUpdated": "2026-12-23T16:10:45+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.90.90",
-			"timeUpdated": "2026-12-23T15:09:02+0000",
+			"version": "2.2.90.91",
+			"timeUpdated": "2026-12-23T16:09:33+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -799,8 +799,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/21_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.51.59",
-			"timeUpdated": "2026-12-23T12:12:07+0000",
+			"version": "2.0.51.60",
+			"timeUpdated": "2026-12-23T16:09:57+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
