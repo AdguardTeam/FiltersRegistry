@@ -1,4 +1,4 @@
-! Checksum: BiBXR7kSw7BFVZMC0WwDWA
+! Checksum: p0rnhfqUymroBFvyVeJoqw
 ! Title: AdGuard Chinese filter (Optimized)
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
 ! Version: 2.1.71.92
@@ -37,6 +37,9 @@
 ||onemob.mobi^$third-party
 ||tp.suppercacheimages.top^
 ||au.adhacker.online^$third-party
+||xjwhtz5.com^
+||xjwhtz7.com^
+||xjwhtz9.com^
 ||xxsmtz2.com^
 ||xxsmtz8.com^
 ||telecome.cn^
@@ -74,7 +77,6 @@
 ||yinyouapp.com^
 ||adbottw.net^$third-party
 ||adotone.com^$third-party
-||dns.chuzushijian.cn^$third-party
 ||adbot.tw^
 ||tu2.taohuaimg.com^$third-party
 ||ddgjjj.com^$third-party
@@ -263,7 +265,6 @@ linetv.tw#%#//scriptlet('prevent-fetch', '/pagead2\.googlesyndication\.com|\/fbe
 linetv.tw#%#//scriptlet('set-constant', 'google.ima.AdError', 'noopFunc')
 ||connect.facebook.net/en_US/fbevents.js$script,redirect=noopjs,domain=linetv.tw
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,important,domain=linetv.tw
-@@||poedb.tw/js/adsbygoogle.js
 poedb.tw#%#//scriptlet("abort-current-inline-script", "document.getElementById", "/#myModal'\)\.modal/")
 slashlook.com#%#//scriptlet('set-constant', 'canRunAds', 'true')
 slashlook.com#$#body.modal-open { padding-right: 0!important; overflow: visible!important; }
@@ -515,7 +516,6 @@ global.hk01.com#$#div[class^="placeholder-ad-"] { min-height: 0 !important; }
 global.hk01.com##div[class*="_.js-ad-slot]"]
 global.hk01.com##.cmp-article-detail > .flex:has(> .lazyload-wrapper > div:is(.js-ad-slot, [data-id="lazyload-placeholder"]))
 global.hk01.com##.hidden[class*="col-span-4"] > div[class^="min-h-250px w-full"]:has(> .flex > .lazyload-wrapper > .js-ad-slot)
-global.hk01.com##.fixed[aria-labelledby="hot-news-dialog-title"] .items-stretch > .shrink-0:has(> .sticky > .flex > .lazyload-wrapper > .js-ad-slot)
 vikacg.com##.arco-carousel
 vikacg.com#%#//scriptlet('json-prune', 'data.item data.ads')
 lupanda.tw##div[style="min-width: 300px; min-height:400px;"]
@@ -547,6 +547,7 @@ xgcartoon.com#%#//scriptlet('abort-on-stack-trace', 'document.createElement', 'm
 *$script,third-party,domain=25img.com
 ||25img.com/nnn2/188.js
 ||25img.com/nnn2/accd.js
+housefeel.com.tw##.retentionModal .aspect-square
 ||console.images.stockfeelgroup.com/ads/
 ||69shuba.tw/js/gg.js
 tw.news.yahoo.com##blockquote.mb-module-gap
@@ -567,7 +568,6 @@ mrds66.com,51cg1.com#%#//scriptlet('set-constant', 'DPLAYER_PREROLL_AD.attachPre
 51cg1.com##.dplayer-pre-countdown
 noslocker.com#%#//scriptlet('remove-node-text', 'script', '/navigator\.platform|new Function/')
 moegirl.org.cn#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'sponsored')
-moegirl.org.cn##.moeautotrans-side-ad
 sunnylife.tw##div[style="min-width: 300px; min-height:400px;"]
 haokan.baidu.com##div[class^="videoList_videolist__"] > div[class^="videoList_videolist-item__"]:has(> div[class^="videoList_videolist-aditem__"])
 haokan.baidu.com##div[class^="guessLike_guess-like-index__"] ul[class^="guessLike_guess-list__"] > li[class^="guessLike_guess-item__"]:not([vid]):has(> div[class^="guessLike_guess-item-link__q"]:only-child)
@@ -963,7 +963,6 @@ speedtest.cn##.speed-bottom-activity
 marieclaire.com.tw##.adInnerMpu
 yibian.hopto.org##.yb-apng
 5000yan.com###cebianlan > div[style^="background-color:"][style*="border-radius:"]
-boylove1.mobi##.main-banner
 boylove1.mobi##.sponsor-colse
 ||webconf.douyucdn.cn/resource/common/giftPhotos_w.json
 hk01.com###debug-0-ad-outer-container
@@ -1151,7 +1150,6 @@ news.nextapple.com##[id^="lrec"]
 news.nextapple.com##[class^="na-ad-"]
 wuyong.fun##.content-area .adsbygoogle
 hamivideo.hinet.net###overlays-ad
-pythonthree.com##.sidebar-main
 18comic.org,18comic.vip##div[data-height="90"][data-width="728"]
 ||18comic.*/templates/frontend/airav/js/*1_2df4.js
 mini.eastday.com##li[class^="recommend_news recommend_ad_hot_"]
@@ -1182,7 +1180,6 @@ xfastest.com##iframe[src*="//ads.xfastest.com/"]
 news.xfastest.com##.vw-sticky-sidebar-wrapper #custom_html-5
 blog.icook.tw##span[class^="style_adUnit"]
 ||boylove.cc/static/js/yymh.js
-||t2.picb.cc^$image,domain=dmxq1.com
 price.com.hk###ad-inhouse-top
 hkcards.com###ad-slot-01
 hkcards.com##.row > .col-12 > #ad-slot
@@ -1272,6 +1269,7 @@ juksy.com##.js-adCoverPopup
 sohu.com##.hot-article > div.pic-txt[data-spm-content*="_saletype="]
 juksy.com##.ad__wrap
 gamer.com.tw###billboardAd
+forum.gamer.com.tw##.a-mercy-d
 apk.tw##.sitemaji_banner
 goodav17.com##.ads_pc
 league-funny.com##div[class*="h-[250px]"]:has(> div[id^="div-gpt-"]:only-child)
@@ -1504,7 +1502,6 @@ nivod2.com,nivod2.tv,nivod4.com,nivod5.com#%#//scriptlet('set-constant', 'pageDa
 nivod2.com,nivod2.tv,nivod4.com,nivod5.com#%#(function(){window.eval=new Proxy(eval,{apply:(e,c,n)=>{const o=Reflect.apply(e,c,n);if("object"==typeof o&&o.banners)try{o.banners.forEach(((e,c)=>{e.commercial&&(e.commercial={})}))}catch(e){console.debug(e)}return o}})})();
 nivod2.com,nivod2.tv,nivod4.com,nivod5.com#%#//scriptlet('set-constant', 'detailParams.is_ad_play', 'false')
 m.nivod2.com,m.nivod2.tv,m.nivod4.com,m.nivod4.tv,m.nivod5.tv,m.nivod7.tv,m.nivod8.tv,m.nivod9.tv#%#//scriptlet('evaldata-prune', 'entity.commercial')
-yeyemo4.com,yeyemo5.com,yeyemo6.com,yeyemo7.com,yeyemo8.com,yeyemo9.com##center > a[target="_blank"] > img
 liaoningmovie.net##.ad_panelAR
 liaoningmovie.net##.ads-container
 liaoningmovie.net##div[style^="width: 300px; height: 250px"]
@@ -1712,7 +1709,6 @@ bmvc2020-conference.com#@#div[id][style="width: 100%;"] > iframe[scrolling="no"]
 /adinfo?
 /adinfos?*&ane=pic1
 /adintrs/*
-/adposid/*
 /adpuba/*
 /adTopBar.
 /advpic/*
@@ -1805,7 +1801,6 @@ bmvc2020-conference.com#@#div[id][style="width: 100%;"] > iframe[scrolling="no"]
 /live173_*/46860.
 /macplus/ads/*
 /main/s?
-/mmday/91porn_
 /mobile/mads.js
 /mobilegame/getroomapp?
 /module/adsview/*
@@ -1828,7 +1823,6 @@ bmvc2020-conference.com#@#div[id][style="width: 100%;"] > iframe[scrolling="no"]
 /public/imgbed/gg/*
 /QidianAdClient.
 /qpxl.js
-/remix_banner.gif
 /runtime/ad/*
 /Runtime/Js/300_300.js
 /Runtime/Js/90_m.js
@@ -1850,7 +1844,6 @@ bmvc2020-conference.com#@#div[id][style="width: 100%;"] > iframe[scrolling="no"]
 /uc123_no/*/index/js/activity.
 /uniontgm.cmb.
 /uploadfile/ad/*
-/uploads/setting/ad/*
 /view/image/ngps1.gif
 /View/img/b72890.jpg
 /wap88ysw/jk/toubu.js
@@ -1862,7 +1855,6 @@ bmvc2020-conference.com#@#div[id][style="width: 100%;"] > iframe[scrolling="no"]
 /xiazxvbgyjw220923.js
 /xiwang/dfumeiti.js
 /xiwang/fumeiti.js
-/xxgg/goodad.js
 ://*.tv/ad/$domain=~moviedj.tv
 ://*.z*.xyz/$object,third-party
 ://ads-img2026.
@@ -2476,7 +2468,6 @@ newduba.cn###jq_youxi
 ||3twgodwqu.com^
 ||533upqfg6.com^
 ||h1tv22icy.com^
-||wcx3gf.site^
 ||59j22m33n.com^
 ||ambifpskje.com^
 ||93cwt9hr8s.com^
@@ -3031,7 +3022,6 @@ newduba.cn###jq_youxi
 ||rhl8r3dkc.com^
 ||rib0nsgx6.com^
 ||rlr1ubj9u.com^
-||rotovator44.top^
 ||rpgi979tlb.com^
 ||rsrldrnubehntu.com^
 ||rt36a6gqfk.com^
@@ -3127,7 +3117,6 @@ newduba.cn###jq_youxi
 ||0hagal2csg.com^
 ||0hagz9mdc.com^
 ||0hasprzzu.com^
-||0hqq3dnjf.com^
 ||0ihw4ipvm5.com^
 ||0jghm60qg.com^
 ||0kl9n3q2b.com^
@@ -3139,6 +3128,7 @@ newduba.cn###jq_youxi
 ||0qxfxqif0.com^
 ||0s5qb3rfz.com^
 ||0tc1bdbgsm.com^
+||0tkwnl1cw.com^
 ||0u9w05cxo.com^
 ||0v0qj9fnwf.top^
 ||0wk6gdkg8r.com^
@@ -3173,7 +3163,6 @@ newduba.cn###jq_youxi
 ||1hhwyb4vl.com^
 ||1hkhec0jk0.com^
 ||1hmklj60i.com^
-||1hotu9uyll.com^
 ||1iw9r46xh5.com^
 ||1j397opcuw.com^
 ||1jzocofm4.com^
@@ -3311,6 +3300,7 @@ newduba.cn###jq_youxi
 ||4pyszxxaw.com^
 ||4q7unmlg5.com^
 ||4ro76m7k2n.com^
+||4rzph5ytr.com^
 ||4u079hpvl.com^
 ||4w3ol467n.com^
 ||4w54d7rjg.com^
@@ -3341,6 +3331,7 @@ newduba.cn###jq_youxi
 ||5cyqzktkwh.com^
 ||5dfiuae82.com^
 ||5dycay3rr.com^
+||5e2hf0q3a.com^
 ||5e770lhs7b.com^
 ||5edf1d2qv.com^
 ||5enhjla7z.com^
@@ -3409,7 +3400,6 @@ newduba.cn###jq_youxi
 ||72xh073u9.com^
 ||73vzmvg2bi.com^
 ||743w3z7pv.com^
-||75wdm82a69.com^
 ||7649s7szsu.com^
 ||765f76kcx.com^
 ||7791.com.cn^
@@ -3450,6 +3440,7 @@ newduba.cn###jq_youxi
 ||89ga0evbha.com^
 ||8cjk04e7sb.com^
 ||8csgiuclxz.com^
+||8d3jrboxxy.com^
 ||8eo93qj18r.com^
 ||8fdmj67f5e.com^
 ||8gptk28oag.com^
@@ -3536,7 +3527,6 @@ newduba.cn###jq_youxi
 ||ajvznxaox.com^
 ||ak7ko01zs.com^
 ||akcuqkr.com^
-||akuohvb4u.com^
 ||al1n6v56m.com^
 ||amftsawknf.com^
 ||anqv97upx.com^
@@ -3617,6 +3607,7 @@ newduba.cn###jq_youxi
 ||c2y82fkyv.com^
 ||c3mldou51.com^
 ||c3p9jkqd22.com^
+||c3q6l5oeq.com^
 ||c3vzqvifsn.com^
 ||c5mwwyqfvi.com^
 ||c6nxtri65t.com^
@@ -3642,6 +3633,7 @@ newduba.cn###jq_youxi
 ||cidb5rr2t.com^
 ||cjb6nr5csu.com^
 ||cjmrkbbc1i.com^
+||clo41zgrs.com^
 ||cnaiuks.icu^
 ||compress33.top^
 ||concussion33.top^
@@ -3657,7 +3649,7 @@ newduba.cn###jq_youxi
 ||csgkj.com^
 ||ctirhpp.com^
 ||cu9epqwr6.com^
-||curogmc.com^
+||cuk180l9v.com^
 ||curthkivew.com^
 ||cv3qb5813.com^
 ||cv5gezvaj.com^
@@ -3667,6 +3659,7 @@ newduba.cn###jq_youxi
 ||cz16vlh0la.com^
 ||d0i5db8gp.com^
 ||d1129ldr7.com^
+||d2c1htpgj.com^
 ||d3q5v0ai8.com^
 ||d4dlgw9mi.com^
 ||d4rxxm6ig.com^
@@ -3725,6 +3718,7 @@ newduba.cn###jq_youxi
 ||e3j60qqdk.com^
 ||e4iwtfza99.com^
 ||e4qn0um0b.com^
+||e75liqii98.com^
 ||e90m7tos2.com^
 ||ebgock7kz.com^
 ||ebr6v3tdw.com^
@@ -3743,6 +3737,7 @@ newduba.cn###jq_youxi
 ||ek946br7uy.com^
 ||eklzt1bvv.com^
 ||ekpsn3kja.com^
+||el2m3qr7v.com^
 ||embbl8sy3.com^
 ||ems59cq77u.com^
 ||enqrudnf.com^
@@ -3750,6 +3745,7 @@ newduba.cn###jq_youxi
 ||eo2eaqg5no.com^
 ||eqlhb8m42q.com^
 ||eshm72fwql.com^
+||esozdcn.icu^
 ||et3lc8yoe.com^
 ||etqu.cn^
 ||evidence20.com^
@@ -3766,10 +3762,11 @@ newduba.cn###jq_youxi
 ||ezd6n7n4m7.com^
 ||f0cmqjk.com^
 ||f1jonnzc8.com^
+||f20r1b13iw.com^
 ||f25ifd815p.com^
 ||f3a95oy5m.com^
 ||f3wl3q92p.com^
-||f5g8ouidvf.com^
+||f4h123m89w.com^
 ||f5nn75ozf.com^
 ||f693t4frv.com^
 ||f9bnlbgjf.com^
@@ -3799,6 +3796,7 @@ newduba.cn###jq_youxi
 ||fprrpv.icu^
 ||fqk6e78c80.com^
 ||fracture46.com^
+||frhi5v6ez1.com^
 ||frp8r3le9c.com^
 ||fsmnmorgb.com^
 ||ftqn9wedv.com^
@@ -3886,6 +3884,7 @@ newduba.cn###jq_youxi
 ||heky0uxng.com^
 ||hfr8l4ebdt.com^
 ||hi2pv3e9pr.com^
+||hi6uqvisz9.com^
 ||hibiscus76.com^
 ||hjlra23r7r.com^
 ||hnlghkmp.icu^
@@ -3965,6 +3964,7 @@ newduba.cn###jq_youxi
 ||jdpbpd.icu^
 ||jgdzthrmmhnddc.com^
 ||jgo1pcbx9.com^
+||jh2szzt7n.com^
 ||jhhv22erzs.com^
 ||jia183d6v.com^
 ||jjl4eob8mm.com^
@@ -4018,6 +4018,7 @@ newduba.cn###jq_youxi
 ||kgou4s5dz.com^
 ||kheejcqnll.com^
 ||kiwihk.net^$third-party
+||kje9v2ic57.com^
 ||kkh3e6ylwt.com^
 ||kmdjdu5cc.com^
 ||knnfkwf.com^
@@ -4036,6 +4037,7 @@ newduba.cn###jq_youxi
 ||l0npl51iwv.com^
 ||l1bj5pxqzk.com^
 ||l1owmrzjdw.com^
+||l2qdfaq62o.com^
 ||l3j3glzp6g.com^
 ||l8opsdgim.com^
 ||lawfulness85.com^
@@ -4102,6 +4104,7 @@ newduba.cn###jq_youxi
 ||mp1sy1nri8.com^
 ||mp83fkx.cn^
 ||mqunqwsyrw.com^
+||msn5vg8em.com^
 ||mtgvrhc.com^
 ||mtjaiko.com^
 ||mtmkfjbitxzlhijfcenx.top^
@@ -4109,12 +4112,14 @@ newduba.cn###jq_youxi
 ||myiqvn5w3.com^
 ||mzb60mu3z7.com^
 ||n01t94i6g.com^
+||n1yy6blznk.com^
 ||n2bqyqg5u3.com^
 ||n4d3ev3m1.com^
 ||n4qrsf6x88.com^
 ||n8bpikx1mt.com^
 ||nahg4lhbr.com^
 ||nannvshuo.com^
+||nb5a7g5r1.com^
 ||nenlnl.icu^
 ||neurologist19.com^
 ||nextacdn.top^
@@ -4129,15 +4134,19 @@ newduba.cn###jq_youxi
 ||nlkylpo.com^
 ||nllgzvgoudbdnq.com^
 ||nly9u12pi.com^
+||no4k35w6zy.com^
+||notlwkjg8.com^
 ||npzc1yzag7.com^
 ||nv0cl4nnq.com^
 ||nvbrfj.icu^
 ||nvgst8gvjy.com^
 ||nwholf.icu^
+||nws5ay4cr2.com^
 ||nxkyiwh.com^
 ||ny2oqsu7et.com^
 ||nyfmjnegeupjxu.com^
 ||nzvmpjjkpinlbi.com^
+||o03fssif8l.com^
 ||o28wg9kq8i.com^
 ||oa83fs5udz.com^
 ||obstetrician36.com^
@@ -4154,9 +4163,12 @@ newduba.cn###jq_youxi
 ||oqfy4va7a.com^
 ||overflow33.com^
 ||owvqpfbrrk.com^
+||oyz61nhz8.com^
 ||oz6q1drif.com^
 ||ozrnsf3ta.com^
 ||ozsvnlo.com^
+||p6q6qpze3f.com^
+||p74ugyuur.com^
 ||p78vz5tcho.com^
 ||pctzdv.icu^
 ||pdjxoscm7.com^
@@ -4168,6 +4180,7 @@ newduba.cn###jq_youxi
 ||phow238wzh.com^
 ||phulkuhf.com^
 ||pibpjoo0lm.com^
+||piplnlkmoandbq.com^
 ||pjcvnamenr.com^
 ||pjovytymn.com^
 ||pkwnpgsex.com^
@@ -4189,14 +4202,13 @@ newduba.cn###jq_youxi
 ||ptzxed507.com^
 ||pu3xxlqjr.com^
 ||pudppkqcs.icu^
-||pup8b209b2.com^
 ||putmtmkfjbitxzlhijfc.top^
-||pvgcyyh.icu^
 ||pvjuzdikhrbblo.com^
 ||pwzrfznosfblpi.com^
 ||px017w0r62.com^
 ||pxjabbtydothnc.com^
 ||pyramid48.com^
+||q1txsah8s.com^
 ||q1yv4669q6.com^
 ||q5viqnac3i.com^
 ||q6iw41lkk.com^
@@ -4227,6 +4239,7 @@ newduba.cn###jq_youxi
 ||r5g13d8py3.com^
 ||r5gcp9.com^
 ||r5n8ic3on.com^
+||r8ln4v4nef.com^
 ||radexh.icu^
 ||rapndh.icu^
 ||rbmg4agmo.com^
@@ -4238,12 +4251,15 @@ newduba.cn###jq_youxi
 ||rf23ecvf4.com^
 ||rfk2ddbh9.com^
 ||rg338ne0rt.com^
+||rgoxcknehm.com^
 ||rhnipjxcxlhzbc.com^
 ||ridfvncgizfjlq.com^
+||rio9s1zdpd.com^
 ||riptgxsype.com^
 ||riveter29.com^
 ||rl6b3zvtsk.com^
 ||rlhhlp.icu^
+||rn30y7u7h.com^
 ||rofnjd.icu^
 ||rovz7ekw3r.com^
 ||rpjjpm.site^
@@ -4255,6 +4271,7 @@ newduba.cn###jq_youxi
 ||rwtzv9ehv.com^
 ||rx1iwebx2.com^
 ||ry7icaih0p.com^
+||rzbvxn.icu^
 ||rzxhrl.icu^
 ||s00hv1jp8.com^
 ||s0khf11i8.com^
@@ -4263,6 +4280,7 @@ newduba.cn###jq_youxi
 ||s2v36b902.com^
 ||s2ze6h0miy.com^
 ||s9dik0ydj.com^
+||sab5a4zz5.com^
 ||sdnc.top^
 ||seijlfsx.com^
 ||sexy-more.com^$third-party
@@ -4273,6 +4291,7 @@ newduba.cn###jq_youxi
 ||snlyplsoli.com^
 ||solicitor44.com^
 ||spst2.com^
+||sq5f10q3d.com^
 ||sqmn4wncty.com^
 ||sr8jcp5fp.com^
 ||ssc9v54oew.com^
@@ -4288,6 +4307,7 @@ newduba.cn###jq_youxi
 ||ta7tfk0o2h.com^
 ||taiverturena.com^
 ||tcmxmlu.com^
+||terndzbaritzpw.com^
 ||tfgfgtm.com^
 ||theretenoned.com^
 ||thvptb.icu^
@@ -4305,6 +4325,7 @@ newduba.cn###jq_youxi
 ||treatment11.top^
 ||trgp7pddid.com^
 ||trlzqly.com^
+||ts98cm48b.com^
 ||tsaor7o1e9.com^
 ||tshnjvgecwtbzk.com^
 ||ttkxny.com^
@@ -4358,8 +4379,10 @@ newduba.cn###jq_youxi
 ||verboten84.top^
 ||vertigo52.top^
 ||veybl6f3o.com^
-||vhk1icmps.com^
+||vfbwcfej.icu^
 ||vhxahf.icu^
+||vid12060hl.com^
+||vid12081hl.com^
 ||vinanb.icu^
 ||vmn05pnuh.com^
 ||vovvrpueuffrjw.com^
@@ -4369,12 +4392,13 @@ newduba.cn###jq_youxi
 ||vsbdvf.icu^
 ||vtrabj.icu^
 ||vvqc95xhtx.com^
+||vvtpftuiqrbdha.com^
 ||vvzjhzccndbhva.com^
+||vx2tbw9xin.com^
 ||vxydbok.com^
 ||vzrhwmsj.icu^
 ||w0kaf7jjg.com^
 ||w2qyyljk71.com^
-||w4nw434j7n.com^
 ||w505cb.cc^
 ||w537a7.cc^
 ||w537a7.com^
@@ -4389,7 +4413,6 @@ newduba.cn###jq_youxi
 ||w5bacb.com^
 ||w5eep9esa.com^
 ||w7gx7y9wk.com^
-||w97nv5ibv4.com^
 ||wde0a1qrm.com^
 ||wftihvn.xyz^
 ||wfwadedzk.com^
@@ -4406,7 +4429,9 @@ newduba.cn###jq_youxi
 ||wxikfd89f.com^
 ||wxy9b202h.com^
 ||wydk6zdk2.com^
+||wylct1tjdf.com^
 ||x35ehot6mu.com^
+||x3p7c2tvda.com^
 ||x4bxnav4g.com^
 ||x4hu95mh0t.com^
 ||x8wyxfxul.com^
@@ -4428,6 +4453,7 @@ newduba.cn###jq_youxi
 ||xkverkik38.com^
 ||xlekg58lub.com^
 ||xnemz1rc5j.com^
+||xo60kab7yv.com^
 ||xopldz.icu^
 ||xr40kfkxeo.com^
 ||xssncc2tv.com^
@@ -4441,11 +4467,15 @@ newduba.cn###jq_youxi
 ||y2vorexg2u.com^
 ||y6a7ap3io3.com^
 ||y84shrg6ui.com^
+||yah3ph65tc.com^
+||yahzsa6o2o.com^
 ||yatemy.cn^
 ||ybbreqrake.com^
 ||ye3q5kjp8s.com^
 ||yehrrtjop.com^
 ||yemmealngv.com^
+||yeql3hzbd.com^
+||yg0051thk.com^
 ||yhcu.cn^
 ||yhgqxkjz9.com^
 ||yk9t90dlfx.com^
@@ -4460,10 +4490,12 @@ newduba.cn###jq_youxi
 ||yuhn5w31n.com^
 ||yxtmums.com^
 ||yymowvdy0.com^
+||yzhcp6cw1.com^
 ||z0rto0758.com^
 ||z1fl848ft.com^
 ||z2ke56999.com^
 ||z2uyyp069d.com^
+||z60ft9y8lj.com^
 ||z84dbowgc.com^
 ||z93grqmdaq.com^
 ||z9o0rgee8.com^
@@ -4471,6 +4503,7 @@ newduba.cn###jq_youxi
 ||zaxffxesykzvfs.com^
 ||zbyfef74e.com^
 ||zcfhi.cn.com^
+||zdl4o6sp3.com^
 ||zf56jef1dd.com^
 ||zfc2ul88s.top^
 ||zfpn7ef472.com^
@@ -4491,6 +4524,7 @@ newduba.cn###jq_youxi
 ||zmvwfd.icu^
 ||zrgnoey.icu^
 ||zrjr81na94.com^
+||zu9srbxg0t.com^
 ||zulphaqaq.in^
 ||zuqqgwi.icu^
 ||zvhtzl.icu^
@@ -4623,7 +4657,6 @@ newduba.cn###jq_youxi
 ||u0079.com^
 ||u0083.com^
 ||u1011.com^
-||u1099.com^
 ||u22011.com^
 ||u22066.com^
 ||u22088.com^
@@ -4677,6 +4710,7 @@ $popup,third-party,domain=76fengyun.com|avsdown.com|downdv.com|downdvs.com|downh
 ||kuheju.com^$popup
 ||taobao.com^$popup,domain=52movieba.com|btee.net|ck180.net|friok.com|iqiyi.com
 ||tmall.com^$popup,domain=eyusky.net|iqiyi.com
+||todayapp.tv^$popup,third-party
 ||u26u.com^$popup,third-party
 ||vnet.cn^*.html?$popup,third-party
 ||xiyouence.com^$popup,third-party
@@ -4766,7 +4800,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||39.net/creative/
 ||391k.com/pc/gg/
 ||3987.com/skins/*201
-||3dmgame.com/page/hlbt/
 ||3dmgame.com/page/img/shangcheng
 ||3dmgame.com/tools/gamead?
 ||4399.com/baiduad/
@@ -4785,7 +4818,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||52wmb.com/2014js/cn_
 ||53bk.com/Baokan/Comja/changepic.
 ||53shop.com/ime/*.js
-||54new.com*/da/
 ||55kp.app/aini.
 ||58.com/show/ads?
 ||5888.tv/User_Ad/
@@ -4899,6 +4931,8 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||alicdn.com/openad/dsp-front-booth/
 ||alicdn.com^*yksdk/*sdk.js$script,domain=youku.com
 ||alitui.weibo.com^
+||aliyuncs.com/gg/
+||allbeauty.com.tw/GoldPrice/*_CF.php
 ||alypw.com/zb_users/plugin/ZF_tanchuang/
 ||am.szhome.com^
 ||amradmin.5173.com^
@@ -4939,7 +4973,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||baidu.com/article/ajax/getmarticlestepdata?
 ||baidu.com/buy/ad/home
 ||baidu.com/ecom$image,script
-||baidu.com/fanyiapp/image/wise_banner_
 ||baidu.com/ndwkasp/
 ||baidu.com/newspage/api/getadsdata?
 ||baidu.com/newspage/api/getmobads?
@@ -4979,8 +5012,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||bmp.ali213.net/js/
 ||boardx.huanqiu.com^
 ||botcm.com/zhanqun/
-||bpimg.com/4851/19f7543667f26682.jpg
-||bqiapp.com/api/config/ad?
 ||bt-tt.com/ad
 ||bt.cn/bbs/newsimg/
 ||btmulu.com/assets/*/ad02.gif
@@ -4988,7 +5019,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||btn.pchome.net^
 ||btwuji.com/jsj1/
 ||bytravel.cn/images/cus/
-||bytravel.cn/images/t/usa_250_120.gif
 ||bytravel.cn/js/b_
 ||c-5uwzmx78pmca09x24aiux2euavx2ekwu.g00.msn.com^
 ||c.nuhcpf.com^
@@ -5005,7 +5035,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||cctv.com/Library/a2.js
 ||cdeledu.com/ADVC/$domain=~chinaacc.com|~ruidaedu.com
 ||cdgfa.ifeng.com^
-||cdn.shdsp.net/ad
 ||cdn.wuyou.ca^
 ||cdn77.org^*.mp4|
 ||cdncg.com^*/Aepku
@@ -5026,7 +5055,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||chinaz.com/statics/images/tuan
 ||chinaz.com^*_g/
 ||chinesetoday.cn/2017/ad/*.gif
-||chuapp.com/wp-content/Picture/2017-08-14/59917b959139f.png
 ||chusan.com/js/m*_
 ||cidianwang.com/css/tj.
 ||cidianwang.com/js/left
@@ -5128,12 +5156,10 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||discuss.com.hk^*_prod.html
 ||discuz.gtimg.cn/cloud/scripts/discuz_tips.js
 ||divcss5.com*/liping/
-||dj97.com/api.php?mod=ad&
 ||djs.baomihua.com^
 ||dms.fx678.com^
 ||dmzj.com/js/ad/
 ||dmzj1.com/js/ad/
-||dnwx.com/pic_ad/
 ||docin.com/jsp_cn/ad/
 ||doczj.com/js/common.js
 ||dongchedi.com/motor/ad/
@@ -5166,14 +5192,12 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||dy8c.com/JieShaoBu-secret/uploads/hongbao
 ||dydab.com^
 ||dytt.com/pc.js
-||dytt8.net/js3/
 ||dz19.net/addimg/
 ||dzwww.com/data/js/asp_$script
 ||e.so.com/search/pcnew?
 ||e0514.com/gglist/
 ||eap.big5.enorth.com.cn^
 ||eap.enorth.com.cn^
-||eastday.com/assets/js/resources/detail/
 ||eastday.com/jscss/v4/js/lib/DSPload.js
 ||eastday.com/k.js
 ||eastday.com/static/js/kancookie.js
@@ -5200,7 +5224,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||eduuu.com/website/public_js/pc_aso.js
 ||eefcdn.com/promotion/module/module.
 ||eepw.com.cn/event/action/rightbd/microchip*.js
-||elecfans.com/skin-*/images/banner_ad
 ||elecfans.com/static/home_ad/
 ||elecfans.com/webapi/advertisement/
 ||emdcadvertise.eastmoney.com^
@@ -5231,7 +5254,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||fh21.com.cn/partners/
 ||fhcmeiju.com/template/DYXS2/html/1.
 ||files.jb51.net/image/
-||firefoxchina.cn/chome_*.html
 ||fjisu.*/js/huimi.js
 ||fjlqqc.com/common/api/v1.0/slot-code/
 ||flighty.cn/images/
@@ -5239,9 +5261,7 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||fm086.com/Plugins/search
 ||fobshanghai.com/bbsad/
 ||foodmate.net/file/script/A
-||fpdisplay.com/templates/default/js/palyflash_
 ||free-cdn.oss-cn-shanghai.aliyuncs.com^
-||ft.com/a.html
 ||ftimg.net/s?z=
 ||fun8.us^$domain=cartoonmad.com
 ||fwwang.cn/templets/fw/js/art
@@ -5324,7 +5344,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||hackhome.com/js/dright.js
 ||hackhome.com/js/zt.js
 ||hades.qyer.com^
-||haiyuer.com/didi
 ||hao123.com/erjiapi/adv?
 ||hao5.net/images/*0-
 ||haobax.com/ad
@@ -5332,7 +5351,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||haokan5.com/js/haokanjs/playa
 ||haokan5.com/js/haokanjs/youxiajiao.js
 ||happyhongkong.com/images/client/
-||hc360.com/images/14826/289x90.jpg
 ||hc360.com/js/build/source/widgets/flowbao/flowbao.js
 ||hc360.com/list/iframe_end_textadv.shtml
 ||hcbbsoss.oss-cn-hangzhou.aliyuncs.com^*-banner
@@ -5357,8 +5375,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||hoopchina.com.cn/web/ad/
 ||hoopchina.com.cn/web/widget/partner/*/promote.js
 ||hoopchina.com.cn^*/ad-pc-sdk.
-||hotavxxx.com/images/*96
-||hqcx.net/images/baidu.jpg
 ||hqol.cn/up/ad/
 ||hsbianma.com/Ad/
 ||hsbianma.com/content/images/*-ad-
@@ -5372,7 +5388,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||hupu.com^*/interfaceAd/
 ||hupu.com^*/stream.js
 ||huya.com*/cache1min.
-||huya.com/leaf/*=vodadv&$redirect=noopmp3-0.1s,domain=huya.com
 ||hz.shouyoutv.com^
 ||hzhyhm.com^
 ||i-gamer.net/promo_
@@ -5384,7 +5399,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||ibaotu.com/revision/js/ad/
 ||iciba.com/www/img/activity/common/active-11-11.js
 ||icnkr.com/cnkradv/
-||icnkr.com/data/attachment/portal/
 ||idcot.com^
 ||idv.st/dns/bar.htm
 ||ifeng.com/relateshare?
@@ -5404,7 +5418,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||ifengimg.com^*/fullscreen
 ||ifengimg.com^*/yingguang-
 ||ifengimg.com^*couplet$script
-||ikafan.com/upload/image/iqiyi_
 ||images.sohu.com/bill/
 ||images.sohu.com/cs/
 ||img.3sjt.com^
@@ -5414,7 +5427,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||img2.titan007.com^
 ||img3.126.net^
 ||imgtuku.com/images/20*.gif
-||imgur.com/zNQ0lXP.gif
 ||imgur.com^$domain=histock.tw|wgun.net
 ||impservice*.youdao.com^
 ||inte.sogou.com^
@@ -5430,7 +5442,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||it610.com/views/front/js/special/
 ||itbulu.com/banner/
 ||itc.cn/base/core/gg_
-||itheat.com/?show=
 ||ithome.com.tw/media/serve?
 ||ithome.com/api/lapin/
 ||ithome.com/file/js/win*china.js
@@ -5459,7 +5470,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||jitashe.org/template/jitashe/image/bc/3
 ||jjwxc.net/jjPopup.php
 ||jrjimg.cn/ad/
-||jrjimg.cn/common/foot/wxXcxTg.js
 ||jrmianban.com/img/images/g-g/
 ||js.bju888.com^
 ||js.duotegame.com^
@@ -5468,7 +5478,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||jxcn.cn/js/hotpic_
 ||jxnews.com.cn/first/js/home/index_ad
 ||jxnews.com.cn^*_ad_
-||k99.cc^$third-party
 ||kanjiantu.com/images/*.gif
 ||kb-render.alicdn.com/html/*.html
 ||kekenet.com/images/*980
@@ -5548,9 +5557,7 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||mysteelcdn.com/common/*/js/img_ad.
 ||mysteelcdn.com/gg/
 ||mzhhdn.com/hongbao.jpg
-||natgeomedia.com/js/ads-parallax.
 ||nbegame.com/nbeos/*.jpg
-||nen.com.cn/eap/
 ||netflavns1.com/assets/jquery/app0.
 ||news.cn/2021detail/js/booklist.js
 ||news.cn/imgad/
@@ -5558,7 +5565,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||news.sina.com.cn/pfpnews/js/libweb.js$domain=~www.sina.com.cn
 ||news.ssp.qq.com/ad
 ||news.ssp.qq.com/app
-||newyx.net^*/down_yd.js
 ||nex.163.com/q?
 ||nfmovies.com/static/*.jpg
 ||nfuwow.com/static/nfuwow/source/front/new/images/
@@ -5567,14 +5573,12 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||nulltm.com/adv.js
 ||nyaa.*/static/js/ccheck.js
 ||nychinaren.com/houbei/
-||oa.hinews.cn/work/img/
 ||oeya.com^$domain=myptt.cc
 ||okooo.com/I/?method=system.data.ad&
 ||olelive.com/v1/pub/index/anchor/check/pc/e?
 ||onegreen.net/MyFile/
 ||onetvb.com/assets/javascripts/
 ||onx8.com/theme/tange/add/
-||orzx.im/Document/recommend/flashpoint.html
 ||oschina.net/uploads/cooperation/
 ||outbrain.com^$domain=wenxuecity.com
 ||p.7060.la^
@@ -5608,7 +5612,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||pic.fengniao.com^
 ||pic.gongkong.com/UploadPic/gongkong/
 ||pics.xgo-img.com.cn^
-||pingmeibang.com/zt/zx.jpg
 ||pingwest.com/api/news_ad
 ||pites.cc/js/top.php
 ||pixfs.net/js/mib_falcon
@@ -5657,7 +5660,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||right.com.cn/logo/*.gif
 ||rjsos.com/channel/laomo_dibu.png
 ||rjzxw.com/include/
-||rkanr.com/data/cpcache/cp*.js
 ||rou.video/_next/static/chunks/pages/fuli-
 ||ruiwen.com/js/p.js
 ||ruten.com.tw/js/gads_
@@ -5682,7 +5684,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||sexyno1.com/mk-banner/
 ||sgg.southcn.com^
 ||shandian.biz/wp-content/themes/inove/js/comment.js
-||shaoxing.com.cn^*gg.
 ||share.dmhy.org^*.*?$image
 ||share.gzdsw.com^
 ||shimo.im^*/ads?
@@ -5769,7 +5770,6 @@ hxsame.hexun.com$domain=~quote.hexun.com
 ||tvyan.com/images/jscss/tv-
 ||tw.partner.buy.yahoo.com^$domain=cool3c.com
 ||twkan.com/js/otherad
-||txzqw.me/tupian/
 ||ty121.cn/IAA/
 ||tzfdc.com/fdcSell/
 ||uc129.com/images/top_hjsj.jpg
@@ -5905,7 +5905,6 @@ i-part.com.tw###AdBanner785
 elecfans.com###AdHtmlRight
 bbs-tw.com###AdImg
 gamer.com.tw###BH-bigbanner
-hupu.com###HCFull
 azofreeware.com,pttjoke.com###HTML3
 azofreeware.com###HTML7
 pconline.com.cn###JBestRecomm
@@ -5967,7 +5966,6 @@ hao123.com###append
 jdbbs.com###archy5
 blog.csdn.net###article_content > link + a
 360doc.com###arttopbdad
-baidu.com###asideRight
 androiddevtools.cn###auto-scroll-ad-box
 likr.tw###avivid_waterfall_wp_product_area
 v2rayssr.com###b2-widget-html-12
@@ -6073,7 +6071,6 @@ eprice.com.tw###goldlink
 js0573.com###gotopr
 18183.com###gsBtn
 yxbao.com###gs_down
-cncrk.com###gsxza
 cnr.cn###gtop00
 hao123.com###guesslikesite
 hao123.com###guesslikesite-block
@@ -6119,7 +6116,6 @@ cwyuni.tw###links-row-1 > div[id^="box"]:not(#box32499):not(#box1026387):not(#bo
 51cto.com###list4
 autohome.com.cn###live_rec
 chinaz.com###loc.Mnav-right02
-eepw.com.cn###logoSearchNews + .marb10
 rising.cn###lowerrightAd
 mcbbs.net###lsform + .y
 playno1.com###m12
@@ -6132,7 +6128,6 @@ secretmine.net###main-content > center
 mail.pchome.com.tw###main_top_frame
 wenxuecity.com###marquee
 k7d.com,kxdao.net,xiaolz.cn###masonry
-hinet.net###media_ad_popup_overlay
 loldk.com###meizi_ad
 xiuren.org###menur
 tv.sohu.com###miaozhenad
@@ -6150,7 +6145,6 @@ maxthon.cn###mx3-popularization-float
 pianyuan.org###myModal
 fwwang.cn###n_s_300250
 fwwang.cn###n_s_300250ad
-tgbus.com###neck_970
 elecfans.com###new-adsm-berry
 hc360.com###newAppBox1
 pigai.org###newnotice
@@ -6181,7 +6175,6 @@ jdyou.com###popWrap
 qq.com###pop_apps_sponsors
 ebiotrade.com###pop_banner1
 xclient.info###pop_business
-hinet.net###pop_media_ad
 tom.com###popupDivgame
 fanqiangzhe.com###popupModal
 5173.com###popupRight
@@ -6218,7 +6211,6 @@ m.autohome.com.cn###s2205
 autohome.com.cn###s5473
 w3school.com.cn###sbtg
 qlwb.com.cn###scroll_box
-kocpc.com.tw###scroll_div
 baidu.com###search_bottomad
 eccn.com###sem_online
 gdmm.com###separatorline + script + tbody:not([id])
@@ -6293,10 +6285,8 @@ my0511.com###toplmad
 qidian.com###tr-banner
 90pan.com###tt_xker
 sohu.com###turn-ad
-ziqiangxuetang.com###tutorial_btm
 ali213.net###tv
 jb51.net,makaidong.com###txtlink
-hexun.com###videoLeftAd
 hexun.com###videoRightAd
 douyin.com###videoSideBar iframe
 yzz.cn###video_ff
@@ -6334,7 +6324,6 @@ china.com.cn##.Banner_left
 zhihu.com##.Card.Banner
 cnfol.com##.EtGA
 cnfol.com##.FixedRight
-jinhua.com.cn##.FocusAD
 aiyuke.com##.GGad
 3dmgame.com##.Gmaeinfobtn_tab > .patchshow
 zhihu.com##.GoodsRecommendCard
@@ -6344,7 +6333,6 @@ chaicp.com##.Icp-Ad
 anjian.com##.ImgTop
 3dmgame.com##.Indexadd-100
 baiten.cn##.JS_advertisement
-smzdm.com##.J_index_wall
 dianping.com##.J_midas-3
 dianping.com##.J_mkt-group-1
 dianping.com##.J_mkt-group-2
@@ -6468,7 +6456,6 @@ itboth.com,itkeyword.com##.ad_pop_left
 ettoday.net##.ad_readmore
 sogou.com##.ad_result
 9upk.com,ouyaoxiazai.com##.ad_show
-tgfcer.com##.ad_text
 cs.com.cn,pjtime.com##.ad_txt
 ltn.com.tw,stheadline.com##.ad_w300
 baike.com##.ad_xuanban
@@ -6672,7 +6659,6 @@ mobile01.com##.dable-side_theme
 xydai.cn##.deanad4s
 8ziyuan.com##.deanadsside
 jin10.com##.desktop-tip
-dytt5.net##.detail-body > .fly-panel
 ali213.net##.detailAlertBox > a[style]
 360kuai.com##.detail__top__title__under
 100ec.cn##.detail_top_ad
@@ -6693,7 +6679,6 @@ zol.com.cn##.down-append-mol__pic
 gamersky.com##.downLoadGame-2
 gamersky.com##.downLoadGame-2 + .dl_url
 188soft.com##.down_gaosu
-xiazaizhijia.com##.down_list
 dayanzai.me##.down_show_intro_first_box
 wmzhe.com##.downloader
 9ht.com,pc0359.cn,pc6.com##.downnow
@@ -6780,7 +6765,6 @@ toolfk.com##.geekgay
 baidu.com##.gg-content
 bilibili.com##.gg-floor-module
 5068.com,ifeng.com##.gg01
-163disk.com##.gg_990_90
 itdog.cn##.gg_link
 yicai.com##.gg_loadpage
 yicai.com##.gg_pop
@@ -6841,7 +6825,6 @@ easylife.tw,ettoday.net##.idleAd
 163.com##.idx_top_ad
 gamer.com.tw##.iframe:last-child
 douyu.com##.imageItem-wrap[style="width: 1200px; height: 120px;"]
-douyu.com##.imageItem-wrap[style="width: 287px; height: 559px;"]
 shangyexinzhi.com##.img2text-adv_wrapper
 fx678.com##.img_tips
 alexa.cn##.importantList
@@ -6852,7 +6835,6 @@ py.cn##.index-advert
 jianshen8.com##.index-banner
 pinggu.org##.index-somelinks
 ydss.cn##.indexAd
-ithome.com##.indexV2 > div > a
 pxedt.net##.index_nav_juzhong
 163.com,jishujd.com##.index_top_ad
 daohangtx.com,jojf.cn##.indexgg
@@ -6965,7 +6947,6 @@ playno1.com##.mn > div[style="margin-bottom:10px;"]
 1905.com##.mobile_ad_promote
 141jj.com##.moboad + .webad
 www.sina.com.cn##.mod-01
-qq.com##.mod-ad-full
 17173.com##.mod-tg1
 163.com##.mod_ad_r
 163.com##.mod_ad_toutu
@@ -7111,7 +7092,6 @@ speedtest.cn##.shade
 pcsoft.com.cn##.shang11-top
 wenxuecity.com##.sharewechat + .otherposts
 json.cn##.show-hide-adv
-uwants.com##.showpx1
 uc123.com##.side-hot
 smzdm.com##.side-stuff
 cjn.cn##.sidebar
@@ -7128,7 +7108,6 @@ v2ex.com##.sidebar_units
 docin.com##.sider_gg
 sina.com.cn##.sinaads
 kocpc.com.tw##.single_ads
-i.maxthon.cn##.site-ad-container
 ahhhhfs.com##.site-addswarp
 iqiyi.com##.site-title_right
 stockstar.com##.siteAd_r
@@ -7136,7 +7115,6 @@ hao123.com##.siye
 iask.sina.com.cn##.sj_300x250
 iask.sina.com.cn##.sj_680x250
 ksbbs.com,kshot.com##.slideAdvert
-duba.com##.slidebar
 cangku.moe##.slider
 v2rayssr.com##.slider-4-box1
 huya.com##.small-handle-tip
@@ -7221,7 +7199,6 @@ kocpc.com.tw##.topbarad
 bilibili.com##.topic-preview > li > a[href^="http"]:not([href*=".bilibili."])
 jb51.net,makaidong.com##.topimg
 163.com##.topnews_ad
-wapwenku.baidu.com,wk.baidu.com##.tout
 track718.com##.track-adsense-ad
 dcfever.com##.trading_top_banner
 jin10.com##.tradinghero
@@ -7359,7 +7336,6 @@ sina.cn##a[href*=".maozhuar.com"]
 douyu.com##a[href*=".miaozhen.com"]
 52movieba.com,acglala.cc,awaker.cn,bimiacg4.net,bimiacg5.net,cgown.com,cn163.net,comicat.org,cosersuki.org,epinv.com,eroacg.com,galacg.me,gmgard.com,haochi123.com,happymh.com,hggard.com,ifenpaidy.com,jitapu.com,jitashe.org,kelatv.com,kisssub.org,languang.co,mtrend.cn,mzh.ren,nxing.cn,oyksoft.com,souxue8.com,speedtest.cn,tingroom.com,whsir.com##a[href*=".taobao.com"]
 acgdoge.net,acglala.cc,chinalawedu.com,douyu.com,gmgard.com,hggard.com,iqiyi.com,jinti.com##a[href*=".tmall.com"]
-xianzhenyuan.cn##a[href*=".tmall.com"]:not(#xztba)
 sojson.com##a[href*=".upyun."]
 imydl.com##a[href*=".wuluoyun.com/aff/"]
 downkr.com##a[href*=".xitongzhijia."]
@@ -7417,6 +7393,7 @@ cjjjs.com,cnblogs.com,fastadmin.net,ziqiangxuetang.com##a[href^="https://promoti
 weebly.com##a[href^="https://www.ebay.com"]
 howbuy.com##a[href^="https://www.howbuy.com/advertisement/"]
 kelatv.com##a[href^="https://www.kelatv.com/api/go."]
+69tang.org##a[id^="imgs_link"]
 moxing.net##a[marked][href*=".taobao.com"]
 frdic.com,godic.net##a[onclick*="/ads/"]
 caibaojian.com##a[onclick*="aliyun"]
@@ -7439,9 +7416,7 @@ iplark.com##body > div:not([class]):not([style])
 wendu.cn##body > div[style^="width:1000px;"]
 cnyes.com#?#.content-main > div:has(> div[id^="div-gpt-ad"])
 cnyes.com#?#article > div:has(> div[id^="div-gpt-ad"])
-msn.cn##cs-native-ad-card
 czzy.top,czzy77.com#?#.swiper-slide:has(a[href^="http"]:not([href*="czzy"]))
-bitauto.com##div > ins[data-type="ad_play"]
 duonaolive.com##div.nav-mobile
 baidu.com,bdimg.com,tieba.com##div.thread_item_box[style="position: relative;"]
 anjuke.com,sunofbeach.net##div[class$="-ad"]
@@ -7476,6 +7451,7 @@ ifeng.com##div[class^="adList"]
 weather.com.cn##div[class^="adpos"]
 xcar.com.cn##div[class^="adset"]
 8684.cn,8684.com,iyxdm.top,kugou.com,solarzoom.com,yesky.com##div[class^="adv"]
+ifeng.com##div[class^="adv0"]
 ifeng.com##div[class^="adv1"]
 fx678.com##div[class^="dl_"]
 cbg.cn##div[class^="erweima"]
@@ -7494,6 +7470,7 @@ speedtest.cn##div[class^="speed-twoads"]
 iqiyi.com##div[class^="video-slide_normal"] > a[href^="http"]:not([href*="iqiyi.com"]) > div > img
 iqiyi.com##div[class^="video-slide_normal"] > a[href^="http"]:not([href*="iqiyi.com"]) div[class^="video-slide_row"]
 iqiyi.com##div[class^="video-slide_threeImagePages"] > a[href^="http"]:not([href*="iqiyi.com"]) > div
+uc.cn##div[data-ad_url^="http"]
 cqmmgo.com##div[data-id*="_adv_"]
 baidu.com##div[data-key^="ad__"]
 tvbs.com.tw##div[data-testid="ad-container"]
@@ -7573,8 +7550,6 @@ html-js.com##div[style="margin:10px auto;width:1000px;"]
 x3cn.com##div[style="margin:3px auto"] + table
 1ting.com##div[style="position:fixed;bottom:0;z-index:999"]
 up01.cc##div[style="position:fixed;width:468px;left: 50%;transform:translate(-50%,0);height:60px;background:#fff;bottom:0px;text-align:center;z-index:9"]
-rfidworld.com.cn##div[style="width: 100%;position: fixed;top: 0;margin:0;"]
-hz66.com##div[style="width: 300px; height: 250px; float: left; position: relative;"]
 zol.com.cn##div[style="width: 300px; height: 250px; position: fixed; right: 0px; bottom: 0px; z-index: 9999; display: block;"]
 tuwan.com##div[style="width: 360px;margin-top:10px;"]
 1point3acres.com##div[style="width: 450px; min-height: 210px;"]
@@ -7597,7 +7572,6 @@ pcsoft.com.cn##div[style^="width:100px;height:300px;position:fixed;"]
 3dmgame.com##div[style^="width:274px;height:368px"]
 backchina.com##div[style^="width:300px; min-height: 250px;"]
 wantgoo.com##div[type="adv"]
-zuoye.baidu.com##dl[class="card related"]
 douyin.com#?#.discover-video-card-item:has(> div > div > span:contains(广告))
 douyin.com#?#.xgplayer > div[class]:has(svg[height="16"][width="30"])
 douyu.com#?#div[class^="body__"] > div[class^="card__"] > span > span[class^="card__"]:has(span[class^="cardTypeLabel"]:contains(广告))
@@ -7628,7 +7602,6 @@ yahoo.com##li[id^="taboola-twhk-"]
 libaclub.com#?#.ui-list-item:has(> .ui-list-item-title > a[onclick^="SendAd"])
 lihkg.com#?#div[class^="_"]:has(> div > div > .adsbygoogle)
 linkedin.com#?#.core-rail > div > div[id^="ember"]:has(.feed-shared-actor__description span:contains(/促銷內容|广告/))
-news.baidu.com#?#.index-list-item:has(.tip-time:contains(广告))
 news.sohu.com,www.sohu.com#?#.list16 > ul > li:contains(广告)
 sina.com.cn##p + .article-video
 muchong.com##p[onclick="view_ok();"]
@@ -7867,7 +7840,6 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||52zy.com/gg/
 @@||58.com/adJump?adType=
 @@||58b.tv^$generichide
-@@||58cdn.com.cn/tuiguang/center/
 @@||58huanbao.com/skin/defaultcs2660/images/ad
 @@||5qidgde.com^$generichide
 @@||5w8.fun/myads/img/*.gif
@@ -7927,7 +7899,6 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||baixing.net/combine/*,/css/ad-
 @@||battlecats-db.com^$generichide
 @@||bbs.tgfcer.com^$generichide
-@@||bcebos.com/static/translation/widget/translate/output/AdBanner/AdBanner.js
 @@||bdimg.com/static/wkcore/widget/adControl/adControl_
 @@||bdstatic.com/??*,*,*,
 @@||bdstatic.com/static/common/widget/ui/admanager/
@@ -7955,7 +7926,6 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||changyou.com^$generichide
 @@||cheshi-img.com/ad/csad_2019.js
 @@||china.com/dianbo/adv1.xml
-@@||chinacourt.gov.cn/share/jquery/plugins/adbox/
 @@||chinamobile.com^$generichide
 @@||chinamobile.com^*/ad$~third-party
 @@||chinatimes.com/css-main/ad.css
@@ -8018,14 +7988,12 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||feilusw.com/search.html$genericblock,generichide
 @@||fharr.com^$generichide
 @@||firefox.com.cn/media/img/mozcn/spread/468-60-
-@@||fltaradio.com/js/ads.js
 @@.com/88/*$domain=wxredian.com
 @@||freedidi.com^$generichide
 @@||fscinda.com/ad/$~third-party
 @@||g.alicdn.com/??*/criteo
 @@||g.alicdn.com^*/banner_ad_
 @@||game735.com^$generichide
-@@||gameflier.com/ad/
 @@||gamersky.com^*/dhgame_
 @@||ganji.com/findjob/send_resume.*&ad_type=
 @@||gboku.com^$generichide
@@ -8054,13 +8022,11 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||googletagservices.com/tag/js/gpt.js$domain=tvb.com|tvbs.com.tw|www.gamer.com.tw
 @@||googletagservices.com^$script,domain=creaders.net
 @@||gooogle.how^$generichide
-@@||gov.cn/scripts/Comm/AdRotator.js
 @@||gtimg.cn/images/nz/cp/*/adimg.png$domain=qq.com
 @@||haichaobiao.com^$generichide
 @@||haiwai.com^$generichide
 @@||hanjubaike.com^$script,~third-party
 @@||hanjuwang.com^$script,~third-party
-@@||haokoubei.top/sz/tos_v_f.js
 @@||hbu.cn^*/ad.css?$stylesheet
 @@||histock.tw/JScript/AD/
 @@||hk.on.cc/js/v4/oncc-adbanner.js
@@ -8075,7 +8041,6 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||ibf.tw/user/plugins/webtech-topbar/fuckadblock.js
 @@||ibf.tw^$generichide
 @@||ibon.com.tw/imageserver/images/ad_file/
-@@||icantw.com/platform/cover_ad/cover_ad.js
 @@||icbc.com.cn/icbc/include/AD_
 @@||icbc.com.cn/ICBC_ADJS/
 @@||icbc.com.cn/Portal_Resources/Common/AdCss/
@@ -8089,7 +8054,6 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||imydl.com^$generichide
 @@||inoreader.com^$genericblock,generichide
 @@||inpad.com.tw/data/adv/
-@@||inskinmedia.com^*/js/base/api/$domain=appledaily.com|nextmedia.com
 @@||ixueshu.com/ad-server/
 @@||jandan.net^$generichide
 @@||javedit.com/d/js/acmsd/thea0.
@@ -8146,7 +8110,6 @@ android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.t
 @@||niotv.com^$generichide
 @@||noahedu.com/ad/$~third-party
 @@||noahedu.com/advertising/
-@@||nodkey.xyz^$generichide
 @@||nowscore.com/script/common/adHelper.js
 @@||nthu.edu.tw^*ad
 @@||ntou.edu.tw/bin/showads.
@@ -8344,7 +8307,6 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [i
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div[class][style]:not([id])
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div[id*="00"]:not(.result):not(.result-op) + div[class]:not(.result):not(.result-op)
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > style[id^="s-"] + div[id]:nth-child(2)
-ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > style[id^="s-"] + style + div[id]:nth-child(3)
 baidu.com###content_right > div > div[id^="m"]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_right > div[id][data-click^="\7b \"fm"]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_right > table > tbody > tr > td > div:not(#con-ar):not([class])
@@ -8353,7 +8315,6 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###lm
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##.ecl-health-pagelist-wrapper
 baidu.com##.opr-zhaopin-ad-ctn
 baidu.com##.result-op[tpl="pc-soft-accurate"] > div > .c-row
-ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##.result-op[tpl="right_timeliness2"]
 baidu.com##.wa-zp-exact-new-border
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##.ylbx_game_desc
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div:not([id]) > style[id^="s-"] + div[id]
@@ -8535,6 +8496,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##style[id^="s-"] + 
 ||a1.sumiaowang.com^
 ||a1.syfj.net^
 ||a1.tbuz.com.cn^
+||a1.tuke8.com^
 ||a1.twtym.com^
 ||a1.zhanzhang.net^
 ||a3.jandan.net^
@@ -9262,7 +9224,6 @@ yydstxt*.com/js/html
 ||biqiuge5.org/mo.
 ||biqugie.com/js/wap.
 ||boluomao1.com/public/
-||bqg5678.com/static/jquery.
 ||bqqg.cc/w.
 ||bz*.com/js/cdn.
 ||d1bz.xyz/static/book/static.
@@ -9317,7 +9278,6 @@ qq.com#@#.side_ad
 !#Rouman5.com
 ##a[href^="/api/hop/"] > img[src*=".xyz/m/"]
 ##a[href^="/api/jump/"] > img[src*=".xyz/m/"]
-||rn221.xyz^*.gif
 !#Sejie.com
 !#Sex8.cc
 ###asx_text
@@ -9422,6 +9382,7 @@ fqsousou.com,kengso.com#@#.user-share
 @@||189.cn^*/shareBox.
 @@||aliyundrive.com^*/share_link/$xmlhttprequest
 @@||anyknew.com^$generichide
+@@||baidu.com/share/count?
 @@||bdimg.com/static/wapwenku/static/common/widget/share/share_
 @@||chuangkit.com^$generichide
 @@||citytalk.tw/js/ct/common/v3/ui/fblike/FBLike.html
