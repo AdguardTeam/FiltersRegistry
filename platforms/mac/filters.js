@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.13.75",
-			"timeUpdated": "2026-12-24T03:10:44+0000",
+			"version": "2.5.13.76",
+			"timeUpdated": "2026-12-24T04:10:20+0000",
 			"languages": []
 		},
 		{
@@ -74,8 +74,8 @@
 			"displayNumber": 1,
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/3.txt",
-			"version": "2.1.18.67",
-			"timeUpdated": "2026-12-24T02:11:37+0000",
+			"version": "2.1.18.68",
+			"timeUpdated": "2026-12-24T04:10:34+0000",
 			"languages": []
 		},
 		{
@@ -87,8 +87,8 @@
 			"displayNumber": 1,
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/4.txt",
-			"version": "2.1.36.99",
-			"timeUpdated": "2026-12-23T19:07:48+0000",
+			"version": "2.1.37.0",
+			"timeUpdated": "2026-12-24T04:10:44+0000",
 			"languages": []
 		},
 		{
@@ -128,8 +128,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/7.txt",
-			"version": "2.0.79.57",
-			"timeUpdated": "2026-12-23T16:10:45+0000",
+			"version": "2.0.79.58",
+			"timeUpdated": "2026-12-24T04:10:47+0000",
 			"languages": [
 				"ja"
 			]
@@ -218,8 +218,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/13.txt",
-			"version": "2.0.70.91",
-			"timeUpdated": "2026-12-23T21:07:50+0000",
+			"version": "2.0.70.92",
+			"timeUpdated": "2026-12-24T04:09:16+0000",
 			"languages": [
 				"tr"
 			]
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.90.93",
-			"timeUpdated": "2026-12-23T20:08:55+0000",
+			"version": "2.2.90.94",
+			"timeUpdated": "2026-12-24T04:09:28+0000",
 			"languages": []
 		},
 		{
@@ -328,8 +328,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/20.txt",
-			"version": "2.0.35.29",
-			"timeUpdated": "2026-12-23T20:09:19+0000",
+			"version": "2.0.35.30",
+			"timeUpdated": "2026-12-24T04:09:52+0000",
 			"languages": []
 		},
 		{
