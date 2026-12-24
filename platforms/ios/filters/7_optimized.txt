@@ -1,9 +1,9 @@
-! Checksum: 3ULeISqAUcyGNU9Y7mQ8zA
-! Diff-Path: ../patches/7_optimized/7_optimized-s-1798085517-3600.patch
+! Checksum: +e1ytU3LeXeHsouIV89gWQ
+! Diff-Path: ../patches/7_optimized/7_optimized-s-1798099952-3600.patch
 ! Title: AdGuard Japanese filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.58
-! TimeUpdated: 2026-12-24T04:10:47+00:00
+! Version: 2.0.79.59
+! TimeUpdated: 2026-12-24T08:11:35+00:00
 ! Expires: 5 days (update frequency)
 ||ias.rakuten.co.jp^$third-party,domain=~rakuten-co.jp|~rakuten.ne.jp
 ||stralia.link^$third-party
@@ -411,6 +411,10 @@
 ||advert.punyu.com^
 hitorikoubou.com,erotaredogaonly.xyz,hirotron.com,jyankuotakarakanteidan.blogspot.com,lyrics-jpop.net,marvelousact.hatenablog.jp,masa-web.jp,monte-carlo-lab.pages.dev,presscarry.com,travel-bookmark.net,momoiroadult.com#%#//scriptlet('set-constant', '__ninjaAdMaxAbdLoaded', 'true')
 @@||adm.shinobi.jp/abd.js$domain=momoiroadult.com|travel-bookmark.net|presscarry.com|monte-carlo-lab.pages.dev|masa-web.jp|marvelousact.hatenablog.jp|lyrics-jpop.net|jyankuotakarakanteidan.blogspot.com|hirotron.com|erotaredogaonly.xyz|hitorikoubou.com
+!+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
+plicy.net#%#(function(){var a=Node.prototype.appendChild;Node.prototype.appendChild=function(b){try{if(b&&b.nodeType===1&&b.getAttribute('aria-hidden')==='true'&&b.style&&b.style.position==='absolute'&&b.style.left==='-9999px')return b}catch(e){}return a.apply(this,arguments)};var c=Document.prototype.querySelectorAll;Document.prototype.querySelectorAll=function(d){try{if(typeof d==='string'&&d.indexOf('adsbygoogle')>-1&&d.indexOf('data-ad-status')>-1)return this.createDocumentFragment().querySelectorAll('*')}catch(e){}return c.apply(this,arguments)}})()
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=plicy.net
+@@||plicy.net^$generichide
 knshow.com#%#//scriptlet('set-local-storage-item', 'abw', '0')
 !+ PLATFORM(ios, ext_safari, ext_android_cb)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=knshow.com
@@ -424,7 +428,6 @@ slorepo.com#%#//scriptlet('prevent-setTimeout', 'bait')
 slorepo.com#%#//scriptlet('prevent-fetch', 'doubleclick.net')
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=slorepo.com
 @@||googleads.g.doubleclick.net/pagead/id$xmlhttprequest,domain=slorepo.com
-||plicy.net/Js/pw-guard.js
 onepiecelabs.tonuriaz.info#%#//scriptlet('prevent-setTimeout', '/resolve|native/', '300')
 !+ PLATFORM(ios, ext_safari, ext_android_cb)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=onepiecelabs.tonuriaz.info
