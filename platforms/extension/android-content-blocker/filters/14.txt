@@ -1,9 +1,9 @@
-! Checksum: U+JTg+UBy9gslZmXoVbnbg
-! Diff-Path: ../patches/14/14-s-1798117888-3600.patch
+! Checksum: oUv/su0mepbUI7HV3Idsqw
+! Diff-Path: ../patches/14/14-s-1798124998-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.91.2
-! TimeUpdated: 2026-12-24T13:09:21+00:00
+! Version: 2.2.91.3
+! TimeUpdated: 2026-12-24T15:08:18+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2546,6 +2546,7 @@ military24.pl,softimi.pl,yarnpower.pl,baumgart-kaffee.pl,decorlabs.pl,werbus.pl,
 !
 ! NOTE: Regular rules
 !
+linkedin.com##section ~ div.hasBreakWordsNoHyphen > div > div[aria-label] ~ div:has(a[href*="/settings/member-cookies"])
 withmartian.com##.ui-cookie-consent-overlay
 ||cmp.radio.net/unified/wrapperMessagingWithoutDetection.js
 ondarock.com##div[id^="or-consent"]
@@ -3312,7 +3313,6 @@ bicispasaje.es##.hi-cookie-modal-overlay
 coi.gov.pl##div[class^="CookiesBanner-module-scss-module"]
 archeton.pl,adelid.pl,gddkia.eb2b.com.pl##.modal-backdrop
 ||podatki.gov.pl/scripts/zawbi_banner.js
-linkedin.com##.legacyNotifLineHeight > div[class] > div[class]:has(div[class^="_"] > p > a[href="https://www.linkedin.com/legal/cookie-policy/"])
 airbnb.com##div[data-testid="main-cookies-banner-container"]
 globes.co.il###cookiesConfirmDiv
 /ajax/popupcookies.html$domain=bildeleekspert.dk|autoteileprofi.de|piecesauto-pro.fr
@@ -4867,7 +4867,6 @@ krakow.travel###accept-cookies-question
 buki.com.ua##div[class^="styles_bannerWrapper__"]:has(> div[class^="styles_bannerContent__"] > div > button[class^="styles_declineButton__"])
 etsy.com##.wt-alert--success-02.wt-alert--fixed-bottom
 theprotocol.it###__next > div > div > div:has(> aside[data-test="section-cookieModal"])
-linkedin.com##.google-one-tap__module > div.relative:has(> p > a[href="/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy"])
 bookings.hermesairports.com##.cookie-settings-float
 astrahovanie.ru,lockobank.ru,drm.cloud,cercojobs.it##div[class^="Cookies"]
 mobility.ch##.c-modal--cookie
@@ -4994,7 +4993,6 @@ bookitnow.lt,geradovana.lt,lieliskadavana.lv,superprezenty.pl##.cookies-policy-m
 admindays.pl##footer div[class*="bg-\[var(--color-overlay)\]"]
 pgdczesci.pl##.nxt-cookie-modal
 onclinic.ua##div[x-data="CookieBadge"]
-linkedin.com###root > div[class^="_"]:has(> div[class^="_"]:only-child > div[class^="_"] > div[class*=" "] > div[class*=" "] > div[class*=" "] > div[data-testid="global-alerts-message"] > p > a[href*="/legal/cookie-policy"])
 gamemaker.io##body > .left-0:has(> form > #manage-cookies)
 applytojob.com###tracking-consent-banner
 t-online.de###spec-cookies
@@ -5623,7 +5621,6 @@ p2pb2b.com##div[class^="CookieNotification_wrapper"]
 zen.com##body.disable-background::before
 gazprom.ru##.js-cookie-agreement
 gw2mists.com##.gm-cookie-consent
-linkedin.com###global-alert-queue
 ||app.enzuzo.com/*/static/js/*enzuzo-cookiebar.js
 dzieciecyszpital.pl###cookies-glass
 mapadotacji.gov.pl###cookie-text
@@ -5733,10 +5730,8 @@ lactoflorene.eu##.pup-container-cookie
 unsplash.com##body > dialog:has(> a[href="/cookies#manage-consent"])
 ||consent.cookiebot.com/Framework/IAB/consent-sdk-*.js$important,domain=tfl.gov.uk
 ||consent.cookiebot.com/*/cc.js$important,domain=continente.pt|tfl.gov.uk
-linkedin.com##section > div[class^="_wrapper"]:has(> div > div[class^="_messageWrapper_"] > div[class^="_message_"] > p a[href*="/settings/member-cookies"])
 ask4.com##.cookie-notice__background
 etfbook.com,iverify.com,stirling.com,znd.co,superhuman.com,netcraft.com,site.trasti.pl,avaloniaui.net,dify.ai,bunq.com,framer.com##.--framer-cookie-banner-container
-linkedin.com##.global-alert--notice
 podborkino.com,lemonadd.ru##.welcome-pt-modal
 lemonadd.ru##.top-message
 penpot.app##div[class^="CookieConsent_wrapper"]
@@ -7150,7 +7145,7 @@ bithub.pl,fanipogody.pl###cmpButton
 recordmakers.com,ringover.com##.bg-cookie
 1cloudfile.com,koramaup.com,doodrive.com##.uk-position-bottom-right
 ||cmpv2.techadvisor.fr^
-pdfdrive.to,linkedin.com##.accept-cookie-container
+pdfdrive.to##.accept-cookie-container
 gametracker.com###cookieconsent_dialog
 hootsuite.com###__next > div[class^="sc-"]:last-child > div[class^="sc-"]:only-child
 x.ai,udacity.com##section[class^="cookie-banner_"]
@@ -9650,7 +9645,7 @@ educative.io###__next > div > div.fixed.text-center
 fincaraiz.com.co###PoliticaCookies
 themeselection.com,televideoteca.net##.gdpr-consent-bar
 odamax.com###kvkk-cookie-notification
-jpegxl.com,anthropic.com,negi-lab.com,gloria24.pl,gaius-lex.*,finlandiabusiness.fi,sohosystems.co.za,tesco.com,tempgmail.net,gwmanz.com,order.maxburgers.com,gamereplays.org,haafedkgsm.com,ipleaks.io,haafedk2.com,terraform.io,talkai.info,support.github.com,shop.retoura.de,audibkk.de,customsearch.ai,thesimsresource.com###consent-banner
+snakeword.org,jpegxl.com,anthropic.com,negi-lab.com,gloria24.pl,gaius-lex.*,finlandiabusiness.fi,sohosystems.co.za,tesco.com,tempgmail.net,gwmanz.com,order.maxburgers.com,gamereplays.org,haafedkgsm.com,ipleaks.io,haafedk2.com,terraform.io,talkai.info,support.github.com,shop.retoura.de,audibkk.de,customsearch.ai,thesimsresource.com###consent-banner
 auroralabs3d.com##.gdpr_notice_popup
 nytimes.com###pz-gdpr
 autoscout24.ch##.global-banner
@@ -11342,7 +11337,6 @@ lastampa.it,open.online###amp-user-notification-privacy
 homebanking-hilfe.de###annoyingeucookiemsg
 anydesk.com###any-cookieBar
 metv.com,arkadium.com,games.latimes.com###arkCookiesPrivacyPolicy
-linkedin.com###artdeco-global-alert-container
 audiarena.hu###awe_cookie
 serverdomain.net,janowicewielkie.eu,reparatur-initiativen.de,redlineagrinio.gr,visaplace.com,novakid.com.tr,wulfenerhals.de,netsiparis.com,d16.pl,akilliphone.com,wochenanzeiger-muenchen.de###band-cookies
 nationalfm.ro###bar-cookies
@@ -13888,6 +13882,10 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_ext
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250533
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=assetstore.unity.com
+@@||cdn.cookielaw.org/consent/*.json$domain=assetstore.unity.com
+assetstore.unity.com#@##onetrust-consent-sdk
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250187
 gminadabrowa.pl#@##cookieAccept
 gminadabrowa.pl#@##cookiePolicy
@@ -29413,6 +29411,7 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+ouest-france.fr##.su-newsletter-subscription
 lalibre.be##.ap-GoogleLinks
 lalibre.be##.ap-GoogleLinks-button
 whats-on-netflix.com##.won-email-signup-inline
@@ -55365,6 +55364,7 @@ subbota.ua##aside.sidebar > div[id^="custom_html-"]
 !   NOTE: Donation widgets
 !   Really annoying only
 !
+sigame.vladimirkhil.com##.donateLink
 news.denfaminicogamer.jp###articleBody > blockquote:has(> div.contentbtn-box > a[href^="https://paypal.me/"])
 git.gtahub.st###gt-announce:has(a[href="https://gtahub.st/donate"])
 dailykos.com##.dk-join-donate-cta
