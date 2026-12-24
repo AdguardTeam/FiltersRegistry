@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.13.82",
-			"timeUpdated": "2026-12-24T10:09:54+0000",
+			"version": "2.5.13.83",
+			"timeUpdated": "2026-12-24T11:08:34+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.18.73",
-			"timeUpdated": "2026-12-24T10:10:06+0000",
+			"version": "2.1.18.74",
+			"timeUpdated": "2026-12-24T11:08:45+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -476,8 +476,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/7.txt",
 			"trustLevel": "full",
-			"version": "2.0.79.60",
-			"timeUpdated": "2026-12-24T10:10:20+0000",
+			"version": "2.0.79.61",
+			"timeUpdated": "2026-12-24T11:08:57+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.90.99",
-			"timeUpdated": "2026-12-24T10:09:07+0000",
+			"version": "2.2.91.0",
+			"timeUpdated": "2026-12-24T11:07:45+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.46.41",
-			"timeUpdated": "2026-12-24T09:09:10+0000",
+			"version": "2.1.46.42",
+			"timeUpdated": "2026-12-24T11:07:49+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -733,8 +733,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.2.78",
-			"timeUpdated": "2026-12-24T08:10:41+0000",
+			"version": "2.1.2.79",
+			"timeUpdated": "2026-12-24T11:07:58+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -755,8 +755,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/19.txt",
 			"trustLevel": "full",
-			"version": "2.0.90.41",
-			"timeUpdated": "2026-12-24T10:09:25+0000",
+			"version": "2.0.90.42",
+			"timeUpdated": "2026-12-24T11:08:02+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -777,8 +777,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/20.txt",
 			"trustLevel": "full",
-			"version": "2.0.35.30",
-			"timeUpdated": "2026-12-24T04:09:52+0000",
+			"version": "2.0.35.31",
+			"timeUpdated": "2026-12-24T11:08:07+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -799,8 +799,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.51.62",
-			"timeUpdated": "2026-12-24T09:09:33+0000",
+			"version": "2.0.51.63",
+			"timeUpdated": "2026-12-24T11:08:09+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -821,8 +821,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/22.txt",
 			"trustLevel": "full",
-			"version": "2.0.15.99",
-			"timeUpdated": "2026-12-23T19:07:14+0000",
+			"version": "2.0.16.0",
+			"timeUpdated": "2026-12-24T11:08:13+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -914,8 +914,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/27.txt",
 			"trustLevel": "full",
-			"version": "2.0.1.33",
-			"timeUpdated": "2026-12-23T19:07:15+0000",
+			"version": "2.0.1.34",
+			"timeUpdated": "2026-12-24T11:08:14+0000",
 			"deprecated": false,
 			"languages": [
 				"pl"
@@ -1818,8 +1818,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.71.93",
-			"timeUpdated": "2026-12-24T10:09:36+0000",
+			"version": "2.1.71.94",
+			"timeUpdated": "2026-12-24T11:08:12+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
