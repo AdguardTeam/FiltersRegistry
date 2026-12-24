@@ -1,9 +1,9 @@
-! Checksum: cR4SR9n+lAkE65PgNVx2wQ
-! Diff-Path: ../patches/260_optimized/260_optimized-s-1798043801-14400.patch
+! Checksum: +jc922f6J07wgqwmUGmODA
+! Diff-Path: ../patches/260_optimized/260_optimized-s-1798130259-14400.patch
 ! Title: Stevo's AI Blocklist (Optimized)
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.17
-! TimeUpdated: 2026-12-23T16:36:13+00:00
+! Version: 2.0.4.18
+! TimeUpdated: 2026-12-24T16:36:59+00:00
 ! Expires: 5 days (update frequency)
 ##.js--show.gen-ai
 ||widget.kapa.ai/kapa-widget.bundle.js$script,third-party
@@ -36,6 +36,10 @@ www.alibaba.com###icbu-buyer-pc-top-banner
 www.alibaba.com##.accio-wrapper
 www.aliexpress.us##div:has(> [class^="seo-sellpoints--title--"])
 www.aliexpress.us##div:has(> [class^="seo-sellpoints--title--"]) + [class^="split-line--wrap--"]
+www.alldatasheet.*##.ai-tab:not(.selected-li)
+www.alldatasheet.*#$#.ai-tab:first-child:not(.selected-li) + li { margin-left: 3% !important }
+www.alldatasheet.*#$#@media (max-width: 1023px) { .ai-tab:first-child:not(.selected-li) + li { margin-left: 0 !important } }
+www.alldatasheet.*###nav-chat:not([style*="border-bottom"])
 alphacoders.com##.item:has(.thumb-tag-masonry:is([href="https://alphacoders.com/ai-art-wallpapers"], [href="https://alphacoders.com/midjourney-wallpapers"]))
 ||www.amazon.*/rufus/$xmlhttprequest,domain=www.amazon.*
 www.amazon.*#%#//scriptlet('json-prune-xhr-response', 'suggestions.[-].widgetId', '', '/suggestions')
@@ -833,12 +837,12 @@ www.google.com##.yVTUN:has(svg.fdpJhe)
 www.google.com##.kfgtbc:has([class="lHmueb"])
 www.google.com##[role="dialog"][aria-label="Ask anything about anywhere"]
 www.google.com##.KNfEk.Rqu0ae.aUjao:has(.F5iire)
-www.google.com##.YxsSjf.F5lvuc.QWdptd:has(.F5iire)
+www.google.*##.YxsSjf.F5lvuc.QWdptd:has(.F5iire)
 www.google.com##.m6QErb.iS1Ot.XiKgde.caxkfb:has([jsaction^="pane.promocard.askmapstravelcta"])
-www.google.com##li:has(> [jsaction="settings.askGemini"])
-www.google.com##[jsaction="navigationrail.askMaps"]
-www.google.com##.elaCHf[data-report-this-summary-url]
-www.google.com##.AyRUI:has(+ .elaCHf[data-report-this-summary-url])
+www.google.*##li:has(> [jsaction="settings.askGemini"])
+www.google.*##[jsaction="navigationrail.askMaps"]
+www.google.*##.elaCHf[data-report-this-summary-url]
+www.google.*##.AyRUI:has(+ .elaCHf[data-report-this-summary-url])
 meet.google.com#?#div[jsshadow][jscontroller="dGzwdb"]:contains(Express yourself with an AI-generated background)
 one.google.com##.aTVMOe.RLyrIe.KGSMie
 www.google.*#$#.O1wTmf { display: none !important; transition: none !important }
