@@ -1,9 +1,9 @@
-! Checksum: 9H7vP7gqIVMjRIz6dGKzpQ
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1798073292-14400.patch
+! Checksum: kLfQbbbUq1tljxjnrJKtYw
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1798087035-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.74.52
-! TimeUpdated: 2026-12-24T00:46:54+00:00
+! Version: 2.1.74.53
+! TimeUpdated: 2026-12-24T04:36:08+00:00
 ! Expires: 10 days (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -60,7 +60,6 @@
 /plugins/easy-facebook-likebox/*
 /plugins/facebook-button-plugin/js/script.js
 /plugins/facebook-page-promoter-$~stylesheet
-/plugins/like-box-pro/includes/javascript/front_end_js.js
 /plugins/mashsharer/assets/js/mashsb.min.js
 /plugins/pinterest-pin-it-button-on-image-hover-and-post/js/pinit.js
 /plugins/sociable-re/images/*
@@ -183,7 +182,6 @@ _social-bar/
 ###facebook-box
 ###facebook-like
 ###facebook-link
-###facebook-popup
 ###facebook-share
 ###facebook-widget
 ###facebookFan
@@ -526,6 +524,7 @@ _social-bar/
 ###social-yt
 ###social2
 ###socialBar
+###socialBookmarks
 ###socialButtonOnPage
 ###socialButtons
 ###socialConnect
@@ -690,7 +689,6 @@ _social-bar/
 ##.ShareRail
 ##.ShareThis
 ##.ShareTools
-##.Sharebar
 ##.Shariff
 ##.SiteFooter__follow
 ##.Social-Media
@@ -848,7 +846,6 @@ _social-bar/
 ##.article_share
 ##.article_social
 ##.articlesharebox
-##.aside-social
 ##.aside-socials
 ##.aspexifblikebox
 ##.aspexifbsidebox
@@ -899,6 +896,7 @@ _social-bar/
 ##.bgShare.twiiter
 ##.bgShare.youtube
 ##.bi-share
+##.big-share
 ##.bimber-microshare-item-share
 ##.bio-social
 ##.bloc-social
@@ -1018,7 +1016,6 @@ _social-bar/
 ##.comment__share
 ##.comment_share
 ##.comments__likes
-##.common-social
 ##.common-social-link
 ##.component-social
 ##.connect-with-us
@@ -1098,7 +1095,6 @@ _social-bar/
 ##.entry-meta-social
 ##.entry-share
 ##.entry-shares
-##.entry-sharing
 ##.entry-sharing-buttons
 ##.entry-social
 ##.entry-socials
@@ -1170,6 +1166,7 @@ _social-bar/
 ##.facebook_logo
 ##.facebook_net
 ##.facebook_share
+##.facebook_sm
 ##.facebooklike
 ##.facebookshare
 ##.facewrapper
@@ -1196,6 +1193,7 @@ _social-bar/
 ##.fbBtn
 ##.fbLike
 ##.fbShare
+##.fbShareButton
 ##.fbShareTrigger
 ##.fb_bar
 ##.fb_like_and_share
@@ -1495,7 +1493,6 @@ _social-bar/
 ##.icon-circle-youtube
 ##.icon-condividi
 ##.icon-connect
-##.icon-dailymotion
 ##.icon-delicious
 ##.icon-digg
 ##.icon-facebook-alt
@@ -1571,7 +1568,6 @@ _social-bar/
 ##.image-social
 ##.img-social
 ##.imgShare
-##.img__sharer
 ##.in-social
 ##.in_icon
 ##.in_social
@@ -1890,6 +1886,7 @@ _social-bar/
 ##.par-footer-social
 ##.parent-shareBox
 ##.pathSocialIcons
+##.pdb-share
 ##.pen_social_networks
 ##.penci-social-share-footer
 ##.penci-social__content
@@ -2178,13 +2175,13 @@ _social-bar/
 ##.share-network-whatsapp
 ##.share-pannel
 ##.share-pictures-overlay
-##.share-pin
 ##.share-pinterest
 ##.share-pinterest-icon
 ##.share-platform
 ##.share-popup
 ##.share-post
 ##.share-post-box
+##.share-rail
 ##.share-reddit
 ##.share-row
 ##.share-save
@@ -3104,6 +3101,7 @@ _social-bar/
 ##.twitter_icn
 ##.twitter_icon
 ##.twitter_link
+##.twitter_sm
 ##.twitter_widget
 ##.twitterbtn
 ##.twitterbutton
@@ -3489,7 +3487,6 @@ ynet.co.il,ynetnews.com##.AccordionShareWrapper
 abebooks.com,americanbanker.com,koaa.com,kosu.org,nbcsports.com,newatlas.com,nhpr.org,pitchbook.com,refractor.io,scrippsnews.com##.ActionBar
 newscientist.com##.ArticleHeader__SocialWrapper
 nordvpn.com##.BlogPost__social-block
-abcnews.com##.Byline__GooglePreferredSource
 cnbc.com##.CNBCFooter-social
 abc.net.au##.FixedHeader_shareBtn__yNush
 ndtv.com##.FtrScl
@@ -3662,12 +3659,11 @@ sammobile.com##.google-preferred-news-source-cta
 decider.com,nypost.com,pagesix.com##.google-preferred-sources
 arynews.tv##.google-share-wrapper
 goal.com##.google-trusted-source
-wionews.com##.googleCTAContainer
 hindustantimes.com##.googleFollow
-wionews.com##.googleTrustedContainer-mid
 gadgets360.com##.gsocialbar
 atlanticcouncil.org##.gta-hover-share-container
 united24media.com##.gtm-bottom-popup-article
+gmanetwork.com##.hdr-social-links
 ndtv.com##.hdr-ss
 israelnationalnews.com##.header-nav-addons-link
 simpleflying.com##.header-preferred-source
@@ -3833,7 +3829,6 @@ knewz.com,politico.eu,revolvermag.com##.social-items
 psychologytoday.com##.social-links-bottom
 reuters.com##.social-links-module__wrap-links__Zxr2b
 knowablemagazine.org,leouve.com.br,newskarnataka.com,ric.com.br,securityaffairs.com,ucl.ac.uk##.social-media-links
-adrenaline.com.br,bonsfluidos.com.br,bossip.com,brasil.perfil.com,glamurama.com.br,insidehpc.com,maisnovela.com.br,manequim.com.br,marciapiovesan.com.br,mundoconectado.com.br,sportsbusinessjournal.com,vivasaudedigital.com.br##.social-networks
 iflscience.com##.social-share-elements
 nashvillescene.com,stltoday.com##.social-share-links
 cio.com##.social-share-sticky-menu
@@ -3843,7 +3838,6 @@ politico.com##.social-tools__list
 mmorpg.com##.social-web
 macrumors.com##.socialMedia--3i9tSnAb
 forbes.com##.socialShareContainer
-wionews.com##.socialShare_shareFixed__xNEGI
 jetphotos.com##.social__link--share
 newscientist.com##.social__links
 eurovisionworld.com##.social_a
@@ -3852,6 +3846,7 @@ ringsidenews.com##.social_holder
 moneycontrol.com##.social_icons_wrapper
 ringsidenews.com##.social_label
 ciudad.com.ar,eltrecetv.com.ar,lithub.com,tn.com.ar##.social_links
+dailysabah.com,gmanetwork.com,pnn.ps##.social_media
 abplive.com,almayadeen.net,businesstoday.in,catracalivre.com.br,gamesindustry.biz,ilmeteo.it,news18.com##.social_share
 notebookcheck.net##.socialarea
 videocardz.com##.socialbar-sidebar
@@ -4146,7 +4141,6 @@ nu.nl##.app-follow-us
 bright.nl,gpblog.com,voetbalnieuws.nl,voetbalprimeur.nl##div[class^="ShareBlock_"]
 forssanlehti.fi##.herald-single-sticky:has(.herald-share)
 apotti.fi##.post-footer:has(> .share)
-enternity.gr###enternity_social_dialog
 capital.gr##.controls
 poiein.gr##.widget_custom_html:has(.facebook-like-box)
 poiein.gr##.widget_custom_html:has(.widget-social-follow)
@@ -4220,6 +4214,7 @@ gazetawroclawska.pl##.atomsArticleFoot__socialMedia
 terrabrasilnoticias.com###block-18
 superesportes.com.br###shareitens
 tecnoblog.net###tb-banner-whatsapp
+iclnoticias.com.br##.alerts-call
 revistaforum.com.br##.btn-seguinos-gnews
 estadao.com.br##.button-share-icon
 folha.uol.com.br##.c-follow-social-media
