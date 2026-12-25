@@ -1,9 +1,9 @@
-! Checksum: BNuUhh6dYbkhjtYFIoHz3Q
-! Diff-Path: ../patches/14/14-s-1798207904-3600.patch
+! Checksum: WPXnvYdnBDpV4u9dZKuccg
+! Diff-Path: ../patches/14/14-s-1798215102-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.91.14
-! TimeUpdated: 2026-12-25T14:09:09+00:00
+! Version: 2.2.91.15
+! TimeUpdated: 2026-12-25T16:08:48+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -29395,6 +29395,7 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+ifcmarkets.com##.nt-banner-popup
 cyclingflash.com,wielerflits.be,wielerflits.nl##div[aria-label="Speel mee en claim gratis Wielerflits Magazine!"]
 classicrank.com##aside.djnote
 shifter.io###shifter-bench-root
@@ -39171,6 +39172,8 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+sammobile.com##div[class^="google-favorites-pill"]
+[$path=/checkout]buy.tinypass.com#%#//scriptlet('trusted-click-element', '#piano-overlay-wk-sub-offer > div.cnn-overlay__content > button.cnn-overlay__no-thanks')
 selectcarleasing.co.uk##.g-sign-up-bar
 film4k.net##aside[aria-label="Tham gia cộng đồng Film4k"]
 lenouveleconomiste.fr##div[aria-label="Offre d'abonnement"]
@@ -58923,6 +58926,7 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+techbook.de#%#//scriptlet('trusted-suppress-native-method', 'localStorage.setItem', '"web_app_settings"|/pnao/', 'abort')
 avito.ru##div[data-marker^="sx-banners/"]
 vk.com,vk.ru###spa_layout_content div[aria-roledescription="Карусель"]:has(a[href^="https://vk.ru/vk_music#utm_campaign=musbanner"])
 atomicmail.io##div[class^="_messages_"] > ul > li[class^="_root_"]:has(> div > a + button)
@@ -69064,6 +69068,7 @@ full-count.jp#?#section > div.c-heading:has(> p.c-heading__en:contains(RECOMMEND
 ||comm100.com^$third-party
 /livechat.ashx?siteId=$script,third-party
 !
+||webchat.conv.rs^$third-party
 ||azureedge.net/livechatwidget/scripts/LiveChatBootstrapper.js
 ||sidetalk.ai^$third-party
 ||loader.paistry.tech^$third-party

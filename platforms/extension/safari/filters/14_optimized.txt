@@ -1,9 +1,9 @@
-! Checksum: cDVrzFYSuzm3qE5QDJzETg
-! Diff-Path: ../patches/14_optimized/14_optimized-s-1798207889-3600.patch
+! Checksum: PxWMwcI7pbabE7Q4oLsJuw
+! Diff-Path: ../patches/14_optimized/14_optimized-s-1798215076-3600.patch
 ! Title: AdGuard Annoyances filter (Optimized)
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.91.14
-! TimeUpdated: 2026-12-25T14:09:09+00:00
+! Version: 2.2.91.15
+! TimeUpdated: 2026-12-25T16:08:48+00:00
 ! Expires: 5 days (update frequency)
 !#######################################################
 !######### General element hiding rules ################
@@ -15177,6 +15177,7 @@ claude.ai,inews.co.uk,pinterest.com#%#//scriptlet('set-constant', 'google.accoun
 klerk.ru#?#iframe[src^="https://autofill.yandex.ru/suggest?"][src*="widget"]
 sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 ||edge-auth.microsoft.com/js/ms_auth_client.min.js
+ifcmarkets.com##.nt-banner-popup
 cyclingflash.com,wielerflits.be,wielerflits.nl##div[aria-label="Speel mee en claim gratis Wielerflits Magazine!"]
 classicrank.com##aside.djnote
 shifter.io###shifter-bench-root
@@ -19907,6 +19908,8 @@ gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,n
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il#$#div[class="tp-modal"][style^="z-index: 3000"] { display: none !important; }
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il#$#div[class="tp-modal"][style^="z-index: 3000"] ~ div.tp-backdrop { display: none !important; }
 gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences/source?q="]
+sammobile.com##div[class^="google-favorites-pill"]
+[$path=/checkout]buy.tinypass.com#%#//scriptlet('trusted-click-element', '#piano-overlay-wk-sub-offer > div.cnn-overlay__content > button.cnn-overlay__no-thanks')
 selectcarleasing.co.uk##.g-sign-up-bar
 film4k.net##aside[aria-label="Tham gia cộng đồng Film4k"]
 lenouveleconomiste.fr##div[aria-label="Offre d'abonnement"]
@@ -29137,6 +29140,7 @@ hd.kinopoisk.ru#%#//scriptlet('trusted-click-element', 'body.body div.ReactModal
 www.kinopoisk.ru#$#header[class][style*="--header-height:150px"] > div > img { display: none !important; }
 www.kinopoisk.ru#$#header[class][style*="--header-height:150px"] > div.header-navigation { margin-top: 0 !important; }
 www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-footer-promotion.subscription-title"])
+techbook.de#%#//scriptlet('trusted-suppress-native-method', 'localStorage.setItem', '"web_app_settings"|/pnao/', 'abort')
 avito.ru##div[data-marker^="sx-banners/"]
 vk.com,vk.ru###spa_layout_content div[aria-roledescription="Карусель"]:has(a[href^="https://vk.ru/vk_music#utm_campaign=musbanner"])
 atomicmail.io##div[class^="_messages_"] > ul > li[class^="_root_"]:has(> div > a + button)
@@ -34424,6 +34428,7 @@ full-count.jp#?#section > div.c-heading:has(> p.c-heading__en:contains(RECOMMEND
 /wp-content/plugins/creame-whatsapp-me/public/js/joinchat.
 ||comm100.com^$third-party
 /livechat.ashx?siteId=$script,third-party
+||webchat.conv.rs^$third-party
 ||azureedge.net/livechatwidget/scripts/LiveChatBootstrapper.js
 ||sidetalk.ai^$third-party
 ||loader.paistry.tech^$third-party
