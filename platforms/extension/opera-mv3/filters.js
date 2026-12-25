@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.54",
-			"timeUpdated": "2026-12-25T04:37:06+0000",
+			"version": "2.2.3.55",
+			"timeUpdated": "2026-12-25T08:35:42+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.54",
-			"timeUpdated": "2026-12-25T04:37:06+0000",
+			"version": "2.2.3.55",
+			"timeUpdated": "2026-12-25T08:35:42+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1168,8 +1168,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 			"trustLevel": "high",
-			"version": "2.0.47.55",
-			"timeUpdated": "2026-12-24T12:38:52+0000",
+			"version": "2.0.47.56",
+			"timeUpdated": "2026-12-25T08:36:17+0000",
 			"deprecated": false,
 			"languages": [
 				"vi"
@@ -1360,8 +1360,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.18",
-			"timeUpdated": "2026-12-24T08:37:07+0000",
+			"version": "2.0.26.19",
+			"timeUpdated": "2026-12-25T08:36:35+0000",
 			"deprecated": false,
 			"languages": [
 				"sv"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.85",
-			"timeUpdated": "2026-12-25T04:38:11+0000",
+			"version": "2.0.96.86",
+			"timeUpdated": "2026-12-25T08:36:40+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1512,8 +1512,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
 			"trustLevel": "low",
-			"version": "2.0.9.87",
-			"timeUpdated": "2026-12-24T08:37:15+0000",
+			"version": "2.0.9.88",
+			"timeUpdated": "2026-12-25T08:36:45+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1532,8 +1532,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
 			"trustLevel": "low",
-			"version": "2.0.13.44",
-			"timeUpdated": "2026-12-24T20:36:15+0000",
+			"version": "2.0.13.45",
+			"timeUpdated": "2026-12-25T08:36:45+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
