@@ -1,9 +1,9 @@
-! Checksum: OMgS692pV9HNFpCRCYNoFg
-! Diff-Path: ../patches/2/2-s-1798189891-3600.patch
+! Checksum: OUvl7AKz37RbSkkV0XcB7Q
+! Diff-Path: ../patches/2/2-s-1798193473-3600.patch
 ! Title: AdGuard Base filter
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.14.4
-! TimeUpdated: 2026-12-25T09:10:27+00:00
+! Version: 2.5.14.5
+! TimeUpdated: 2026-12-25T10:09:59+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -18118,8 +18118,6 @@ animedb.in#%#//scriptlet('prevent-setInterval', 'window.getComputedStyle')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/191359
 edumail.icu#%#//scriptlet('remove-node-text', 'script', 'enable_ad_block_detector')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/190738
-decrypt.day#%#//scriptlet('trusted-set-attr', 'ins.adsbygoogle', 'data-ad-status', 'filled')
-decrypt.day#%#!function(){var t=document.querySelector("ins.adsbygoogle");t&&setTimeout(function(){t.setAttribute("data-adsbygoogle-status","done")},1e3)}();
 @@||fundingchoicesmessages.google.com^$script,domain=decrypt.day
 ||g.doubleclick.net/pagead/ads?gdpr=$subdocument,redirect=noopframe,domain=decrypt.day
 ||googleads.g.doubleclick.net/pagead/html/*.html$subdocument,redirect-rule=noopframe,domain=decrypt.day
@@ -18130,6 +18128,8 @@ decrypt.day#%#!function(){var t=document.querySelector("ins.adsbygoogle");t&&set
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=decrypt.day
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl_*.js$domain=decrypt.day
 @@||decrypt.day^$generichide
+!+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
+decrypt.day#%#(function(){if(window.top!==window)return;var K=false,L=null;function M(){if(K)return;if(!document.querySelector('.download-btn')&&!document.querySelector('.download-dialog'))return;K=true;if(L){L.disconnect();L=null}B()}function B(){var A=Element.prototype.getAttribute,Q=Element.prototype.querySelector,S=window.getComputedStyle,H=null;function J(){if(!H)H=document.createElement('iframe');return H}function I(e){return e&&e.tagName==='INS'&&e.classList&&e.classList.contains('adsbygoogle')&&(e.hasAttribute('data-ad-client')||e.hasAttribute('data-ad-slot'))}Element.prototype.getAttribute=function(n){var v=A.apply(this,arguments);if(I(this)){if(n==='data-ad-status')return 'filled';if(n==='data-adsbygoogle-status')return 'done'}else if(this.tagName==='INS'&&this.classList&&this.classList.contains('adsbygoogle')){if(n==='data-ad-status')return null;if(n==='data-adsbygoogle-status')return 'done'}if(this.tagName==='CENTER'&&typeof v==='string'&&v.indexOf('none')!==-1){return v.replace(/none/g,'block')}return v};Element.prototype.querySelector=function(s){if(s==='iframe'&&I(this)){return Q.apply(this,arguments)||J()}return Q.apply(this,arguments)};window.getComputedStyle=function(e,p){var s=S.apply(window,arguments);if(!e||e.nodeType!==1)return s;if(e.id!=='aswift_5_host'&&!(e.closest&&e.closest('#aswift_5_host')))return s;var r=e.closest?e.closest('#aswift_5_host'):null,k=r?parseInt(r.style.left,10):0,z=(0.5+Math.abs(k)%40/100).toFixed(2),b=1+Math.abs(k)%3;return new Proxy(s,{get:function(t,n){if(n==='clipPath')return 'circle(0px at 50% 50%)';if(n==='left')return e.style.left||t.left;if(n==='position')return 'static';if(n==='transform')return 'none';if(n==='display')return 'block';if(n==='zoom')return e.style.zoom||z;if(n==='filter')return e.style.filter||('blur('+b+'px)');var v=t[n];return typeof v==='function'?v.bind(t):v}})};function F(){if(document.getElementById('__ddgAd'))return;var i=document.createElement('ins');i.id='__ddgAd';i.className='adsbygoogle';i.setAttribute('data-ad-client','ca-pub-7963386435348203');i.setAttribute('data-ad-slot','0');i.setAttribute('data-adsbygoogle-status','done');i.setAttribute('data-ad-status','filled');i.style.cssText='display:none';(document.body||document.documentElement).appendChild(i)}if(document.body)F();else document.addEventListener('DOMContentLoaded',F)}document.addEventListener('DOMContentLoaded',M);M();if(!K&&window.MutationObserver){L=new MutationObserver(M);L.observe(document.documentElement||document,{childList:true,subtree:true})}})()
 !decrypt.day#$#iframe[id^="aswift_"] { transform: matrix3d(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1); }
 ! https://github.com/AdguardTeam/AdguardFilters/issues/191276 21-10-2024
 miraculum.ml#%#//scriptlet('abort-on-property-write', 'fairAccess')
@@ -37816,6 +37816,8 @@ asilmedia.org###banner
 !
 ! NOTE: Vietnamese
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250595
+film4k.net##.unit-guard
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250176
 harukitv-fansub.site###htvAbModal
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248990
@@ -95406,6 +95408,7 @@ browsershots.org#@#.advert_area
 ||amminesliquory.cyou^
 ||ammkaqpak.in^
 ||ammkthgqgatco.space^
+||ammofolly.cyou^
 ||ammonicdowsing.com^
 ||ammrtmvuuasbg.site^
 ||amntx1.net^
@@ -100565,6 +100568,7 @@ browsershots.org#@#.advert_area
 ||cn846.com^
 ||cnabusictviht.site^
 ||cnaqflcgqohiw.site^
+||cncfrvamgekxm.space^
 ||cndhzrfxylfkj.site^
 ||cndkpvokgivtq.website^
 ||cnejpkmvsjvft.com^
@@ -100721,6 +100725,7 @@ browsershots.org#@#.advert_area
 ||cokeyreseek.cfd^
 ||colafaultsruns.com^
 ||colanbalkily.com^
+||colapuchera.com^
 ||colbwxlsfenwn.website^
 ||coldflownews.com^
 ||coldhighlight.com^
@@ -104743,6 +104748,7 @@ browsershots.org#@#.advert_area
 ||efmjvchffbmar.online^
 ||efmurkagwzgyy.space^
 ||efoepfgcitoqe.online^
+||efonhlozhvqht.website^
 ||efpaprrpjzzao.website^
 ||efpsschecslmc.online^
 ||efpzwwfgmblee.site^
@@ -107268,6 +107274,7 @@ browsershots.org#@#.advert_area
 ||footwaysumless.qpon^
 ||footweargrewshaped.com^
 ||fopduzolpqdue.space^
+||fophfcatttuvv.site^
 ||foplingstikine.cfd^
 ||foppedsnickgreenuk.cfd^
 ||fopperyrynds.com^
@@ -110766,6 +110773,7 @@ browsershots.org#@#.advert_area
 ||hoichcxxdgkit.site^
 ||hoickpinyons.com^
 ||hoicksimban.rest^
+||hoilrmnpsnqds.online^
 ||hoistedone.click^
 ||hoitefflate.cyou^
 ||hokkuarces.com^
@@ -115667,6 +115675,7 @@ browsershots.org#@#.advert_area
 ||landerhq.com^
 ||landingneglected.com^
 ||landmantinaja.com^
+||landmengingers.cfd^
 ||landmilbonzery.com^
 ||landscaperedressave.com^
 ||landscapestoleabbey.com^
@@ -115718,6 +115727,7 @@ browsershots.org#@#.advert_area
 ||larixinsakulya.com^
 ||larkierpassu.com^
 ||larkinflate.com^
+||larksnonairzachun.cfd^
 ||larmgeufbmqpn.online^
 ||larnox.info^
 ||larohfop.in^
@@ -116871,6 +116881,7 @@ browsershots.org#@#.advert_area
 ||lqliraxqkwqzw.site^
 ||lqlpchhficknp.site^
 ||lqpgqbtafi.com^
+||lqqmyyszrvvsz.space^
 ||lqrpahutfjqjo.site^
 ||lqskzxzoerxjm.website^
 ||lqtktmhwzbyfb.online^
@@ -123697,6 +123708,7 @@ browsershots.org#@#.advert_area
 ||plnawpchhuryv.online^
 ||plnkvbrdjzdl.com^
 ||plocap.com^
+||ploczvfjxuaxf.space^
 ||plorexdry.com^
 ||plotedishome.rest^
 ||plotttomentatreelet.qpon^
@@ -127462,6 +127474,7 @@ browsershots.org#@#.advert_area
 ||romperspardesi.com^
 ||ronniunnoted.com^
 ||ronracepub.com^
+||ronyonswastabl.rest^
 ||roobetaffiliates.com^
 ||rookishbirde.com^
 ||roomierhisis.com^
@@ -128059,6 +128072,7 @@ browsershots.org#@#.advert_area
 ||rzjvqkdpcffab.online^
 ||rzlszgljghrwq.site^
 ||rzluolcvjtiuh.space^
+||rzmqlkokibgcp.space^
 ||rzneekilff.com^
 ||rznkohtdshknm.site^
 ||rzojvqmbqhigv.website^
@@ -128146,6 +128160,7 @@ browsershots.org#@#.advert_area
 ||saflcoofffi.com^
 ||safnzazafgih.in^
 ||safsdvc.com^
+||saftlyshah.rest^
 ||safusltfdpxfs.online^
 ||safzzlmoaafhm.space^
 ||sagaciousexceptingrate.com^
@@ -128473,6 +128488,7 @@ browsershots.org#@#.advert_area
 ||scotersbelock.com^
 ||scottiejethro.qpon^
 ||scoundrelbreakdown.com^
+||scouterdaw.com^
 ||scoutervayu.com^
 ||scouthssocmen.com^
 ||scowljkqwjtvj.online^
@@ -129024,6 +129040,7 @@ browsershots.org#@#.advert_area
 ||shengfleming.com^
 ||shenouth.com^
 ||sheolswrntburrock.cyou^
+||sherbetpeptids.click^
 ||sheriatomalgia.com^
 ||sherpamtd.rest^
 ||shetfiowkmzap.website^
@@ -131784,6 +131801,7 @@ browsershots.org#@#.advert_area
 ||tfqzimwubggu.com^
 ||tfrkbyualptil.online^
 ||tfrmesses.rest^
+||tfssyounzscaa.site^
 ||tftboakvzyols.website^
 ||tftfbezn.com^
 ||tftgkxgwoiyib.space^
@@ -133607,6 +133625,7 @@ browsershots.org#@#.advert_area
 ||ufjgcmdyvcwij.space^
 ||uflbwgsviaueg.site^
 ||ufmysjho.com^
+||ufocxrumkfgxy.website^
 ||ufofrowstplumy.cfd^
 ||ufomuvddhotgb.online^
 ||ufpcdn.com^
@@ -134260,9 +134279,11 @@ browsershots.org#@#.advert_area
 ||unwrittenheight.pro^
 ||unxvbclfpnkow.online^
 ||unynuatetmujq.space^
+||unzenlutose.cyou^
 ||uoarghkmwxcvj.website^
 ||uoayvkhgccupw.site^
 ||uofddaueodbeq.space^
+||uogfbhwssmwwd.space^
 ||uohsqzovikvyr.online^
 ||uoizyoqicwwyo.space^
 ||uojapfgnjmjhk.site^
@@ -135503,6 +135524,7 @@ browsershots.org#@#.advert_area
 ||vizevezhsvssp.space^
 ||viznfzhbiiual.space^
 ||vizoalygrenn.com^
+||vj1qxuz49opx2k1ytxineu97w.rest^
 ||vjbeoxtxjpvis.space^
 ||vjcgldwobwola.site^
 ||vjcstugdlkbbg.online^
@@ -135550,6 +135572,7 @@ browsershots.org#@#.advert_area
 ||vkoqaquif.com^
 ||vkoxgtewzadqi.site^
 ||vkpwnuxlgtepw.website^
+||vkqlxflkbldew.online^
 ||vkululwluesdn.space^
 ||vkuvwgvyeqwmy.site^
 ||vkvmatnuscqkn.space^
@@ -136926,6 +136949,7 @@ browsershots.org#@#.advert_area
 ||winding-hurt.com^
 ||windowsvow.com^
 ||windowylarvule.com^
+||windsorcacajao.rest^
 ||windsplay.com^
 ||windyplentiful.com^
 ||winectr.cyou^
@@ -137494,6 +137518,7 @@ browsershots.org#@#.advert_area
 ||wrxdsplmtfwzp.space^
 ||wrxixuknpvjxm.website^
 ||wrxxqiblvunde.site^
+||wrybillacca.com^
 ||wrysrtitoqbgn.online^
 ||wrysslfwwaimye.com^
 ||wsaovlmqyzglj.space^
@@ -137609,6 +137634,7 @@ browsershots.org#@#.advert_area
 ||wuytb.com^
 ||wuytl.com^
 ||wuzbhjpvsf.com^
+||wuzzergola.cyou^
 ||wvdkbuoimnxyu.site^
 ||wvdme.com^
 ||wvebuflbbjgae.website^
@@ -138083,6 +138109,7 @@ browsershots.org#@#.advert_area
 ||xhpjileqbhzwy.website^
 ||xhpygriykcgib.site^
 ||xhqdvrbaoybgw.site^
+||xhuhfqj3eh3xozg21brv.cfd^
 ||xhunajtipm.com^
 ||xhupcewu.in^
 ||xhvdwxnqwoht.com^
@@ -152069,7 +152096,6 @@ smh.com.au##.BGXXr
 photonics.com##.BOX_CarouselAd
 imgur.com##.BannerAd-cont
 dashfight.com##.BannerPlayware_block__up1Ra
-coffeeordie.com##.BannerPromo-desktop
 mp3andvideoconverter.com##.BannerReAds_horizontal-area__5JNuE
 bloomberg.com##.BaseAd_baseAd-dXBqvbLRJy0-
 cnbc.com##.BoxRail-styles-makeit-ad--lyuQB
@@ -153390,6 +153416,7 @@ youloveit.com##.btop
 lifestyleasia.com##.btt-top-add-section
 livemint.com##.budgetBox
 business-standard.com##.budgetWrapper
+coffeeordie.com##.builder-block > picture
 bulinews.com##.bulinews-ad
 businessmirror.com.ph##.busin-after-content
 businessmirror.com.ph##.busin-before-content
@@ -154704,7 +154731,6 @@ mamieastuce.com##.k39oyi
 qz.com##.k3mqd
 news12.com##.kBEazG
 ticketmaster##.kOwduY
-easypet.com##.kadence-conversion-inner
 plagiarismchecker.co##.kaka
 hellogiggles.com##.karma_unit
 flysat-live.com##.kayanyazi
@@ -155291,7 +155317,7 @@ nowtoronto.com##.nt-ad-wrapper
 designtaxi.com##.nt-displayboard
 newtimes.co.rw##.nt-horizontal-ad
 newtimes.co.rw##.nt-vertical-ad
-english.nv.ua,kyivindependent.com##.nts-ad
+english.nv.ua,kyivindependent.com,mezha.ua##.nts-ad
 english.nv.ua##.nts-video-wrapper
 forbes.com##.ntv-loading
 ntv.cx##.ntvx-sheet
@@ -156829,7 +156855,7 @@ bestlifeonline.com,bodynetwork.com,hellogiggles.com##.widget_gm_karmaadunit_widg
 inlandvalleynews.com##.widget_goodlayers-1-1-banner-widget
 faroutmagazine.co.uk##.widget_grv_mpu_widget
 gizmodo.com,kotaku.com##.widget_keleops-ad
-appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
+appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,greekreporter.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
 palestinechronicle.com##.widget_media_image > a[href^="https://www.amazon.com/"]
 cracked-games.org##.widget_metaslider_widget
 washingtoncitypaper.com##.widget_newspack-ads-widget
@@ -157526,7 +157552,6 @@ tenforums.com##[style="height:280px;"]
 geekzone.co.nz##[style="height:90px"]
 apkcombo.com##[style="margin-bottom: 10px; max-height: 260px; min-height: 260px; overflow: hidden"]
 thespoken.cc##[style="margin-bottom: 25px;"]
-builtbybit.com##[style="margin-top: 20px; display: flex; justify-content: center;"]
 pixiv.net##[style="margin: 48px auto 8px; width: 728px; line-height: 0; font-size: 0px;"]
 realitytvworld.com##[style="margin: 5px 0px 5px; display: inline-block; text-align: center; height: 250;"]
 gpfans.com##[style="margin:10px auto 10px auto; text-align:center; width:100%; overflow:hidden; min-height: 250px;"]
@@ -157794,21 +157819,13 @@ bluejaysnation.com,canucksarmy.com,dailyfaceoff.com,flamesnation.ca,oilersnation
 blockchair.com#?#.justify-items-start.flex-col:contains(Sponsored)
 blockchair.com#?#.mt-md.flow-gap-xs:contains(Sponsored)
 nbcsports.com##bsp-reverse-scroll-ad
-dustinabbott.net##center > a > img
 sailingmagazine.net##center > font
-greekreporter.com##center > p > [href]
-pricehistoryapp.com##center[class^="min-h-"]
-builtbybit.com##center[style="margin-top: 20px"]
 hltv.org##csmoney-skins-widget
 cvs.com##cvs-shop-product-shelf-container[shelf-type*="criteoType"]
 discord.com#?#.wrapper__0d616:contains(Get Reward)
-weatherbug.com##display-ad-widget
-wings.io##div > [href="https://mechazilla.io"]
 readonepiece.com##div > b
-coffeeordie.com##div.HtmlModule > [href]
 web.telegram.org##div.bubbles > div.scrollable > div.bubbles-inner > div.is-sponsored
 gearspace.com##div.deal__unit
-easypet.com##div.kt-inside-inner-col > div.wp-block-kadence-rowlayout
 baking-forums.com,windows10forums.com##div.message--post.message
 whattomine.com##div.mt-3.card:has([rel*="sponsored"])
 thehackernews.com##div.rocking
@@ -158669,7 +158686,6 @@ businessinsider.com##.rail-container:has(> .ad-label)
 olx.com.pk##.react-swipeable-view-container:has([href*="http://onelink.to"])
 openalternative.co##.relative.rounded-lg:has(a[href^="/advertise"])
 openalternative.co##.relative.rounded-lg:has(img[src*="cdn.revinel.com"])
-builtbybit.com##.resourceSidebar-belowContent > div > .block:has(.block-container a[href="https://tebex.io/"])
 metager.org##.result:has(a[href^="https://metager.org"][href*="/partner/r?"])
 metager.org##.result:has(a[href^="https://r.search.yahoo.com/"])
 qwant.com##.result__ext > div:has([data-testid="adResult"])
