@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: UsfrlcJ0yRH3gGiYAXPoLA
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1798159687-14400.patch
+! Checksum: lCYtB4q02TyEalgCK/XvlQ
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1798173530-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.74.58
-! TimeUpdated: 2026-12-25T00:46:53+00:00
+! Version: 2.1.74.59
+! TimeUpdated: 2026-12-25T04:37:32+00:00
 ! Expires: 5 days (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -111,6 +111,7 @@
 /socialbar.js
 /socialite.js
 /socialite.min.js
+/SocialSprite.
 /socialsprites.
 /socialstat?
 /synved-social/image/*
@@ -217,7 +218,6 @@ _social-bar/
 ###fb_link
 ###fb_share
 ###fb_share_btn
-###fb_share_button
 ###fb_video_link
 ###fbbox
 ###fbbox1
@@ -288,7 +288,6 @@ _social-bar/
 ###js-SocialWidget-Container
 ###js-Stay-Connected-Container-0
 ###js-Stay-Connected-Container-2
-###js-dialog-social-overlay
 ###js-share
 ###js-share-links
 ###large_share_wrapper
@@ -449,6 +448,7 @@ _social-bar/
 ###sharer
 ###sharethis
 ###sharing-bar
+###sharing-box
 ###sharing-button
 ###sharing-sidebar
 ###sharing_buttons
@@ -489,8 +489,6 @@ _social-bar/
 ###social-link
 ###social-links
 ###social-links-container
-###social-links-facebook
-###social-links-twitter
 ###social-media-footer
 ###social-media-header
 ###social-media-wrapper
@@ -586,6 +584,7 @@ _social-bar/
 ###socialbar
 ###socialbookmarks
 ###socialbox
+###socialbtns
 ###socialbuttons
 ###socialbuttonsbox
 ###socialfooter
@@ -817,7 +816,6 @@ _social-bar/
 ##.article-social-button
 ##.article-social-container
 ##.article-social-icons
-##.article-social-links
 ##.article-social-media
 ##.article-social-share
 ##.article-social-sharing
@@ -836,7 +834,6 @@ _social-bar/
 ##.article__share-links
 ##.article__share-title
 ##.article__sharebar
-##.article__shares
 ##.article__sharing
 ##.article__social
 ##.article__social-links
@@ -851,7 +848,6 @@ _social-bar/
 ##.aspexifblikebox
 ##.aspexifbsidebox
 ##.asset-inline-share-tools
-##.at-share
 ##.at-share-btn
 ##.author-bio__social
 ##.author-card__social
@@ -968,7 +964,6 @@ _social-bar/
 ##.c-footer__social-list
 ##.c-footer__social-list-item
 ##.c-footer__social-media
-##.c-footer__socials-list
 ##.c-global-header__social
 ##.c-header__social
 ##.c-header_social
@@ -1047,7 +1042,6 @@ _social-bar/
 ##.d3-o-share-bar
 ##.dashicons-facebook
 ##.dashicons-twitter
-##.dc-social-float
 ##.ddc-social-share
 ##.desktop-social
 ##.detail-share
@@ -1232,7 +1226,6 @@ _social-bar/
 ##.floating-header-share
 ##.floating-share
 ##.floating-share-bar
-##.floating-share-buttons
 ##.floating-social
 ##.fluid_share_container
 ##.fluid_share_wrapper
@@ -1592,7 +1585,6 @@ _social-bar/
 ##.instagram_icon
 ##.instagram_share
 ##.instagramicon
-##.instalink
 ##.ion-social-facebook
 ##.ion-social-linkedin
 ##.ion-social-twitter
@@ -1786,6 +1778,7 @@ _social-bar/
 ##.mh-share-buttons
 ##.mh-social-icons
 ##.mh-social-nav
+##.mini-share-post
 ##.mk-header-social
 ##.mkdf-social-icon-widget
 ##.mks_social_widget
@@ -1803,6 +1796,7 @@ _social-bar/
 ##.mom-social-icons
 ##.mom-social-share
 ##.ms-share-container
+##.msg-share
 ##.mvp-alp-soc-list
 ##.mvp-foot-soc-list
 ##.mvp-nav-soc-but
@@ -1914,6 +1908,7 @@ _social-bar/
 ##.pinterest-share-button
 ##.pinterest-sharetool
 ##.pinterest.share
+##.pinterest1
 ##.pinterestShare
 ##.pinterest_btn
 ##.pinteresticon
@@ -2071,6 +2066,7 @@ _social-bar/
 ##.share-bar
 ##.share-bar--side
 ##.share-bar-container
+##.share-bar-highlight
 ##.share-bar-item-desktop
 ##.share-bar__item
 ##.share-bar__link
@@ -2486,7 +2482,6 @@ _social-bar/
 ##.sidebar-facebook
 ##.sidebar-share:not(#tab-sharing > .sidebar-share)
 ##.sidebar-social
-##.sidebar-social-btn
 ##.sidebar-socials
 ##.sidebar_social
 ##.simple-share
@@ -2946,6 +2941,7 @@ _social-bar/
 ##.socshare
 ##.sosyalAglar
 ##.sow-social-media-button
+##.square-social
 ##.ss-facebook
 ##.ss-inline-share-content
 ##.ss-instagram
@@ -3485,7 +3481,6 @@ videocardz.com###welcome-modal
 tennis.com##.-sharebar
 askubuntu.com,mathoverflow.net,nhl.com,petri.com,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.-social
 ynet.co.il,ynetnews.com##.AccordionShareWrapper
-abebooks.com,americanbanker.com,koaa.com,kosu.org,nbcsports.com,newatlas.com,nhpr.org,pitchbook.com,refractor.io,scrippsnews.com##.ActionBar
 newscientist.com##.ArticleHeader__SocialWrapper
 nordvpn.com##.BlogPost__social-block
 cnbc.com##.CNBCFooter-social
@@ -3542,7 +3537,7 @@ insider-gaming.com##.aspect-1660-250
 insider-gaming.com##.aspect-400-600
 secretchicago.com,secretldn.com##.author-share-buttons
 adweek.com##.aw-social-share-container
-carnewschina.com##.b-preferred-source
+bnnbloomberg.ca,cp24.com,ctvnews.ca,irishnews.com,tsn.ca##.b-share-bar
 beebom.com##.beebom-social-share
 gobankingrates.com##.between-share-and-author
 military.com##.block--addtoanyadv
@@ -4455,7 +4450,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||nhk.or.jp/common/sns/nol_share.js$script,~3p
 @@||radio24.ilsole24ore.com/plugins/cordova-plugin-x-socialsharing/www/SocialSharing.js$script,~3p
 @@||sharethis.com/button/buttons.js$domain=bristan.com
-@@||srf.ch/socialview-in/$~3p
 @@||svgrepo.com/show/$image,~3p
 @@||wettercomassets.com/wcomv5/images/footer/$domain=wetter.com
 @@||yap.ru/html/static/share/$image,~3p

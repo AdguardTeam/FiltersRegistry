@@ -1,9 +1,9 @@
-! Checksum: wvfnQpGVz3Gqegik0zmqQg
-! Diff-Path: ../patches/260_optimized/260_optimized-s-1798159683-14400.patch
+! Checksum: dUBfBfI/RkI+dzAtZam2oA
+! Diff-Path: ../patches/260_optimized/260_optimized-s-1798173526-14400.patch
 ! Title: Stevo's AI Blocklist (Optimized)
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.20
-! TimeUpdated: 2026-12-25T00:47:31+00:00
+! Version: 2.0.4.21
+! TimeUpdated: 2026-12-25T04:38:17+00:00
 ! Expires: 10 days (update frequency)
 ##.js--show.gen-ai
 ||widget.kapa.ai/kapa-widget.bundle.js$script,third-party
@@ -26,8 +26,6 @@ www.adobe.com#?#.promobar:contains(Adobe Firefly)
 www.adobe.com##[data-key="category-genai"]
 www.adobe.com##.section-card.double:has([aria-label="Experiment, imagine, and create images with Firefly"])
 www.adobe.com##.tab-default-button-group[aria-label="Generative AI"]
-new.express.adobe.com##x-assistant-toggle
-new.express.adobe.com##x-get-started-dialog-quickstart-card[type="create-with-ai"]
 new.express.adobe.com##.nav-tile[aria-label="Generative AI"]
 photoshop.adobe.com##.promptbar-quick-edit-button[label="Generate an image"]
 community.adobe.com##.Sidebarmodule > [data-css-anchor="widget-html_widget"]:has(.ffcg-card)
@@ -44,13 +42,8 @@ alphacoders.com##.item:has(.thumb-tag-masonry:is([href="https://alphacoders.com/
 ||www.amazon.*/rufus/$xmlhttprequest,domain=www.amazon.*
 www.amazon.*#%#//scriptlet('json-prune-xhr-response', 'suggestions.[-].widgetId', '', '/suggestions')
 www.amazon.*##[id^="sac-suggestion-row-"]:has(.s-suggestion-rufus-autocomplete-bh-desktop-icon-container)
-www.amazon.com#%#//scriptlet('ubo-json-edit', '$.suggestions[?@.text=="Ask Alexa a question"]')
-www.amazon.com#%#//scriptlet('ubo-json-edit', '$.suggestions[?@.text=="Compare products with Alexa"]')
+www.amazon.*#%#//scriptlet('ubo-json-edit-xhr-response', '$.suggestions[?@.text*="Alexa"]', 'propsToMatch', '/hokuto/suggestions')
 www.amazon.*###nav-rufus-disco
-www.amazon.*##.nav-li:has([data-csa-c-content-id$="_cs_health_ai"])
-www.amazon.*##.health-ai-header
-www.amazon.*##.ask-health-ai-section
-www.amazon.*##.ahi-health-ai-content > .banner-pills-container
 www.amazon.*#%#//scriptlet('ubo-set-session-storage-item', 'rufus:panel:dockedState', 'null')
 www.amazon.*#%#//scriptlet('ubo-set-session-storage-item', 'rufus:panel', 'null')
 www.amazon.*##.nav-search-rufus-container > #nav-flyout-rufus
@@ -61,8 +54,6 @@ www.amazon.*###nile-inline-btf_feature_div
 www.amazon.*##[data-testid="overall-summary"]
 www.amazon.*##[data-testid="ai-disclaimer"]
 www.amazon.*##[data-testid="dp-reviews-btf-ai-pills-placement"]
-www.amazon.*##[data-csa-c-painter="review-highlights-experience"]
-www.amazon.*##.cr-reviews-ai-pills-t2
 www.amazon.*###rufus-dpx-atf-mission-pills-container
 www.amazon.*###nile-inline-insights_feature_div
 www.amazon.*###nile-inline-mobile-hoc-below-top-highlights_feature_div
@@ -182,7 +173,6 @@ www.bing.com##.b_ans:has(> .utilAns)
 www.bing.com##.b_ans.b_top:has(> .cht_container)
 ||www.bing.com/qna/fetchCodexQnA$xmlhttprequest,domain=www.bing.com
 www.bing.com##.b_ans:has(> #b_wpt_container_ml)
-www.bing.com###ccpg-container:has(#b_cp_upsell_box_parent)
 www.bing.com###uaanswer:has(> #b_cp_upsell_parent)
 www.bing.com###imgcrtr_key
 www.bing.com##.ihps [data-wptds-carousel-item]:has([href^="/images/create/ai-image-generator"])
@@ -343,8 +333,6 @@ www.dell.com##.mh-top-menu:has(> [href="//www.dell.com/en-us/shop/dell-ai-soluti
 www.dell.com##dell-ai-assistant
 www.dell.com##un-chat-va
 ||www.dell.com/csbapi/unifiedai-chat/$xmlhttprequest,domain=www.dell.com
-||www.dell.com/csbapi/searchux/productAI/getpanelcontent/$xmlhttprequest,domain=www.dell.com
-www.dell.com##.sux-virtual-assistant
 ||www.dell.com/cdn/assets/csb/unified-comm/bundles/*/js/dell-uai-chat.min.js$script,domain=www.dell.com
 ||www.dell.com/cdn/assets/csb/unified-comm/bundles/*/css/dell-ai-chat.min.css$stylesheet,domain=www.dell.com
 www.dell.com##.ai-prompt-icon
@@ -634,11 +622,9 @@ github.com##[data-component="ActionList.Divider"] + [data-component="ActionList.
 github.com##[data-test-id="copilot-actions-chat-button"]
 github.com##[data-testid="nav-item-ai_resources"]
 github.com##[class^="Intro__content__"] [class^="Primer_Brand__Button-module__Button___"][href="/features/copilot"]
-github.com##.CtaForm-secondaryAction[href="/github-copilot/pro"]
 github.com##nav li:has(> div[class^="group__"]):has([href="https://github.com/features/copilot"]):has([href="https://github.com/features/ai/github-app"]):has([href="https://github.com/mcp"])
 github.com##nav li:has(> [href="https://github.com/resources/articles?topic=ai"][class^="Primer_Brand__Link-module__Link___"])
 github.com##nav li:has(> [href="https://github.com/features/copilot/copilot-business"][class^="Primer_Brand__Link-module__Link___"])
-github.com##.Primer_Brand__Button-module__Button___lDruK[href="/github-copilot/pro"]
 github.com##[aria-labelledby="footer-title-platform"] li:has([href="/features/copilot"])
 github.com##[aria-labelledby="footer-title-platform"] li:has(> [href="/features/ai"])
 github.com##[aria-labelledby="footer-title-ecosystem"] li:has(> [href="/mcp"])
@@ -675,7 +661,6 @@ about.gitlab.com##[data-ga-name="ai-assisted development"], [data-ga-name="ai fo
 gitlab.com##.ai-navigation-rail
 gitlab.com##[data-testid="nav-item"]:has(> [data-track-label="orbit_menu"])
 gitlab.com#?#[data-testid="whats-new-article-toggle"]:contains(GitLab Duo):upward(1)
-gitlab.com##.btn:has(> svg[data-testid="tanuki-ai-icon"])
 docs.gitlab.com##.copy-for-llm > div > button.gl-grow
 docs.gitlab.com#$#.copy-for-llm [data-testid="base-dropdown-toggle"] { border-radius: 8px !important; padding: 0px !important }
 docs.gitlab.com##[data-testid="disclosure-content"] > .gl-border-t-dropdown-divider:has([href^="https://claude.ai/new?q="])
@@ -742,11 +727,7 @@ developers.google.com##.devsite-banner-announcement:has([href="/analytics/devgui
 developers.google.com##devsite-key-takeaways-panel
 developers.google.com##.devsite-explain-code
 developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.workspace.google.com,web.dev##devsite-search-summary
-docs.google.com###docs-sidekick-gen-ai-promo-button-container
 docs.google.com###docs-sidekick-button-container
-docs.google.com##.superfab-aitextgeneratormenu-button
-docs.google.com##.apps-menuitem:has([aria-label="Audio buttons f5"],[aria-label="Audio buttons New f5"])
-docs.google.com##.apps-menuitem:has([aria-label="Audio f6"], [aria-label="Audio New f6"])
 docs.google.com##.apps-menuitem:has(.goog-menuitem-label[aria-label="Gemini 2"])
 docs.google.com##.apps-menuitem:has(.docsChromeConvertToEditorFileMenuIcon)
 docs.google.com###textToSpeechToolbarButton
@@ -823,7 +804,6 @@ drive.google.com##[data-target="aioButton"]
 ||appsgenaiserver-pa.clients6.google.com/v1/genai/$xmlhttprequest,domain=drive.google.com
 drive.google.com##.De8rPe
 drive.google.com##.TLiyPe
-drive.google.com###viewer-sidekick-button
 drive.google.com##[data-list-type="MENU"] > [role="presentation"]:has(path[d^="M480-480ZM370-80L354-208q-13-5-24.5-12T307"]):has(path[d^="M280-520v-80H600v80H280Zm0,160v-80H840v80H280Zm0"])
 drive.google.com#$?#[data-list-type="MENU"] > [role="presentation"]:has(path[d^="M480-480ZM370-80L354-208q-13-5-24.5-12T307"]):has(path[d^="M280-520v-80H600v80H280Zm0,160v-80H840v80H280Zm0"]) { remove: true; }
 drive.google.com##[data-list-type="MENU"] > [role="presentation"]:has(path[d^="M480-480ZM370-80L354-208q-13-5-24.5-12T307"]):has(path[d^="M280-520v-80H600v80H280Zm0,160v-80H840v80H280Zm0"]) + [role="separator"]
@@ -837,7 +817,6 @@ www.google.com##.yVTUN:has(svg.fdpJhe)
 www.google.com##.kfgtbc:has([class="lHmueb"])
 www.google.com##[role="dialog"][aria-label="Ask anything about anywhere"]
 www.google.*##.F5lvuc.QWdptd:has(.F5iire)
-www.google.com##.KNfEk.Rqu0ae.aUjao:has(.F5iire)
 www.google.com##.m6QErb.iS1Ot.XiKgde.caxkfb:has([jsaction^="pane.promocard.askmapstravelcta"])
 www.google.*##li:has(> [jsaction="settings.askGemini"])
 www.google.*##[jsaction="navigationrail.askMaps"]
@@ -1015,8 +994,6 @@ ttlc.intuit.com###aic-entry-inline
 ttlc.intuit.com###chip-wrapper
 www.investing.com##.quick-links_item__N8CIb:has(> [href="https://www.investing.com/warrenai"])
 www.investing.com##.quick-links_item__N8CIb:has(> [href="https://www.investing.com/pro/propicks"])
-www.investing.com###promo-strip:has([href^="https://www.investing.com/pro/propicks"])
-www.investing.com#$##main-header:has(promo-strip [href^="https://www.investing.com/pro/propicks"]) { margin-bottom: 66px !important }
 www.investing.com##a[href="/pro/propicks"]
 www.investing.com##a[href="/warrenai"]
 www.investing.com##[data-test="ws-warren-btn"]
@@ -1174,7 +1151,6 @@ blogs.windows.com,developercommunity.visualstudio.com,microsoft.com##li:has(> [h
 blogs.windows.com,developercommunity.visualstudio.com,microsoft.com##li:has(> [href$="/ai?icid=DSM_Footer_AI"])
 blogs.windows.com,developercommunity.visualstudio.com,microsoft.com##li:has(> [href="https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98"])
 blogs.windows.com,developercommunity.visualstudio.com,microsoft.com##li:has(> [href$="/education/ai-in-education"])
-microsoft.com##li:has(> [href$="/windows/ai-features?icid=DSM_Footer_WhatsNew_AIinWindows"])
 www.microsoft.com,www.xbox.com##.copilot-container
 www.microsoft.com,cloud.microsoft###headerUniversalHeader > #epb:has(> .c-uhfh-alert > div > .c-paragraph > img[alt="Copilot logo"])
 www.microsoft.com##store-heading-block[data-en-paragraph*="AI-powered suggestions"]
@@ -1208,14 +1184,11 @@ word.cloud.microsoft##[aria-label="Explore Copilot section."]
 word.cloud.microsoft##.___qeeaaj0:has(> [aria-label="Explore Copilot section."]:only-child)
 word.cloud.microsoft##[role="region"][aria-label="Try Copilot"]
 word.cloud.microsoft##.___h6kil70[aria-label="copilot"]
-word.cloud.microsoft##[role="tabpanel"]:has(img[alt="Quickstart guide to Copilot in Word null modern simple"])
-word.cloud.microsoft##.f10pi13n.fly5x3f.f1gl81tg.f22iagw.f1vx9l62.fnkimw8.f70vs8p.f1jh79k8.tile:has(> [aria-label~="Copilot"])
 usc-onenote.officeapps.live.com,usc-word-edit.officeapps.live.com#?##CopilotChat-group:upward(2)
 excel.cloud.microsoft##.___142hl50:has([alt="Work smarter with Copilot"])
 excel.cloud.microsoft#$#.f187e7yg:has(.___142hl50 [alt="Work smarter with Copilot"]) { min-height: calc(92.857rem - 317.297px) !important }
 excel.cloud.microsoft##[role="region"][aria-label="Explore Copilot section."]
 excel.cloud.microsoft##.___qeeaaj0:has([role="region"][aria-label="Explore Copilot section."]:only-child)
-excel.cloud.microsoft##[role="tabpanel"]:has(img[alt="Quickstart guide to Copilot in Excel null modern"])
 ||/officeonline/x/s/*__layouts/App_Scripts/rslc0/EwaTS.copilot*.js$script,domain=usc-excel.officeapps.live.com
 usc-excel.officeapps.live.com#?##Copilot-group:upward(2)
 powerpoint.cloud.microsoft##.___142hl50:has([alt="Edit brilliantly with Copilot"])
@@ -1236,12 +1209,11 @@ make.powerautomate.com##.wrapper-178[href="https://copilotstudio.microsoft.com"]
 admin.powerplatform.microsoft.com##button[value="/copilot/overview"]
 purview.microsoft.com###scc_oneShell-purview-copilot-button_container
 sharepoint.com#?#[data-automation-id="designIdeas"]:upward(1)
-support.microsoft.com#%#//scriptlet('ubo-json-prune', '$.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"]')
+support.microsoft.com#%#//scriptlet('ubo-json-edit', '$.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"]')
 support.microsoft.com###buyInstallButton[href^="https://m365.cloud.microsoft/chat"]
 support.microsoft.com###start-your-copilot-journey-here
 support.microsoft.com###start-your-copilot-journey-here + .homePage-featureGrid
 support.microsoft.com###copilotBanner
-support.microsoft.com###copilotRailBanner
 teams.cloud.microsoft,teams.microsoft.com###b5abf2ae-c16b-4310-8f8a-d3bcdb52f162
 teams.cloud.microsoft,teams.microsoft.com##[data-testid="list-item-metaos-copilot"]
 teams.cloud.microsoft,teams.microsoft.com##[data-tid="store-provider-app:co:copilotplugins"], [data-tid="store-provider-app:co:abc1"], [data-tid="store-provider-app:co:aiapps"]
@@ -1868,7 +1840,7 @@ x.com##button[aria-label="Grok"]
 yacy.net##.navbar-right > li:has(> [href="https://chatgpt.com/g/g-h7fLnaDuI-yacy-support"])
 www.yahoo.com##[data-uh-scout-ga4-opener]
 www.yahoo.com##div.shrink-0:has(> div > div > [data-uh-scout-ga4-opener])
-www.yahoo.com#%#//scriptlet('json-prune-fetch-response', '$.r[?@.m==89]')
+www.yahoo.com#%#//scriptlet('ubo-json-edit-fetch-response', '$.r[?@.m==89]', 'propsToMatch', '/sugg/gossip/gossip-us-fastbreak')
 www.yahoo.com##.ymp-uh-scout-widget-root
 www.yahoo.com##.group:has([data-uh-scout-trigger="conbar"])
 www.yahoo.com##.relative.flex.flex-col.gap-1\.5.rounded-xl.bg-secondary.p-3.leading-5.mb-8:has(> [data-ylk*="ai-summary;"])
@@ -1891,8 +1863,6 @@ tech.yahoo.com###chip-bar
 finance.yahoo.com##.dock-tablist-capsule:has(#tab-dock-modules[aria-selected="true"])
 finance.yahoo.com##.scout-fab-split-half--scout
 finance.yahoo.com##.ai-analyst-hybrid-banner
-finance.yahoo.com##.dig-deeper-wrapper
-finance.yahoo.com##[data-testid="lazym-digDeeper"] + .skeleton-container
 www.yahoo.co.jp##.yMWCYupQNdgppL-NV6sMi._3sAlKGsIBCxTUbNi86oSjt[href^="https://search.yahoo.co.jp/aichat?"]
 www.yahoo.co.jp###agenti
 www.yahoo.co.jp##li:has(> [href^="https://search.yahoo.co.jp/aichat?"])
@@ -1900,7 +1870,6 @@ search.yahoo.co.jp##.AiAssistant
 search.yahoo.co.jp##.VerticalTab__aiAssistButton
 search.yahoo.co.jp##.AnswerAiNavigation__content
 yandex.com##.search3__placeholder-label
-ya.ru##.alice-ai-button__wrapper
 ya.ru,yandex.com,yandex.ru##.HeaderNav-Tab[href$="&promo=force_neuro"]
 ya.ru##.HeaderNav-Tab[href^="//ya.ru/alice?"]
 yandex.ru##.HeaderNav-Tab[href^="//yandex.ru/alice?"]
@@ -1982,9 +1951,6 @@ studio.youtube.com#?#ytcp-menu-service-item-renderer:contains(Brainstorm video i
 studio.youtube.com###comment-smart-replies
 studio.youtube.com##[test-id="VIDEO_BRAINSTORM_IDEA"]
 studio.youtube.com##.ytcpVideoThumbnailEditorActionButtons:has(> #ask-studio-button:only-child)
-studio.youtube.com###ask-studio-button
-studio.youtube.com##.ytcpVideoThumbnailEditorAskStudioContainer
-studio.youtube.com##.ask-studio-container
 studio.youtube.com###entrypoint-audiovision-shorts-row
 www.zennioptical.com##[data-testid="ai-search-shortcut"]
 www.zennioptical.com##.tw-group\/aitoggle:has([role="switch"][aria-checked="false"])

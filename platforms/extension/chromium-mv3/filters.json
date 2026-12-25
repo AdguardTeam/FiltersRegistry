@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.53",
-			"timeUpdated": "2026-12-25T00:46:34+0000",
+			"version": "2.2.3.54",
+			"timeUpdated": "2026-12-25T04:37:06+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.53",
-			"timeUpdated": "2026-12-25T00:46:34+0000",
+			"version": "2.2.3.54",
+			"timeUpdated": "2026-12-25T04:37:06+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.84",
-			"timeUpdated": "2026-12-25T00:47:26+0000",
+			"version": "2.0.96.85",
+			"timeUpdated": "2026-12-25T04:38:11+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.4.20",
-			"timeUpdated": "2026-12-25T00:47:31+0000",
+			"version": "2.0.4.21",
+			"timeUpdated": "2026-12-25T04:38:17+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [

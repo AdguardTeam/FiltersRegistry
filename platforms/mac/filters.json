@@ -430,8 +430,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.80.55",
-			"timeUpdated": "2026-12-25T00:46:29+0000",
+			"version": "2.1.80.56",
+			"timeUpdated": "2026-12-25T04:37:00+0000",
 			"languages": []
 		},
 		{
@@ -481,8 +481,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.71.87",
-			"timeUpdated": "2026-12-24T16:35:56+0000",
+			"version": "2.1.71.88",
+			"timeUpdated": "2026-12-25T04:37:05+0000",
 			"languages": []
 		},
 		{
@@ -515,8 +515,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.51",
-			"timeUpdated": "2026-12-25T00:46:33+0000",
+			"version": "2.2.3.52",
+			"timeUpdated": "2026-12-25T04:37:05+0000",
 			"languages": []
 		},
 		{
@@ -561,8 +561,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
-			"version": "2.2.3.53",
-			"timeUpdated": "2026-12-25T00:46:34+0000",
+			"version": "2.2.3.54",
+			"timeUpdated": "2026-12-25T04:37:06+0000",
 			"languages": []
 		},
 		{
@@ -604,8 +604,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
-			"version": "2.2.3.53",
-			"timeUpdated": "2026-12-25T00:46:34+0000",
+			"version": "2.2.3.54",
+			"timeUpdated": "2026-12-25T04:37:06+0000",
 			"languages": [
 				"ar"
 			]
@@ -624,8 +624,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.52",
-			"timeUpdated": "2026-12-25T00:46:36+0000",
+			"version": "2.2.3.53",
+			"timeUpdated": "2026-12-25T04:37:09+0000",
 			"languages": []
 		},
 		{
@@ -709,8 +709,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.77.24",
-			"timeUpdated": "2026-12-25T00:46:44+0000",
+			"version": "2.1.77.25",
+			"timeUpdated": "2026-12-25T04:37:18+0000",
 			"languages": []
 		},
 		{
@@ -796,8 +796,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.74.58",
-			"timeUpdated": "2026-12-25T00:46:53+0000",
+			"version": "2.1.74.59",
+			"timeUpdated": "2026-12-25T04:37:32+0000",
 			"languages": []
 		},
 		{
@@ -814,8 +814,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.75.27",
-			"timeUpdated": "2026-12-25T00:46:54+0000",
+			"version": "2.0.75.28",
+			"timeUpdated": "2026-12-25T04:37:32+0000",
 			"languages": []
 		},
 		{
@@ -934,8 +934,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.53",
-			"timeUpdated": "2026-12-25T00:46:57+0000",
+			"version": "2.2.3.54",
+			"timeUpdated": "2026-12-25T04:37:37+0000",
 			"languages": []
 		},
 		{
@@ -1014,8 +1014,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.2.79",
-			"timeUpdated": "2026-12-25T00:47:00+0000",
+			"version": "2.2.2.80",
+			"timeUpdated": "2026-12-25T04:37:41+0000",
 			"languages": []
 		},
 		{
@@ -1324,8 +1324,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.53",
-			"timeUpdated": "2026-12-25T00:47:10+0000",
+			"version": "2.2.3.54",
+			"timeUpdated": "2026-12-25T04:37:52+0000",
 			"languages": []
 		},
 		{
@@ -1577,8 +1577,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.99.59",
-			"timeUpdated": "2026-12-25T00:47:21+0000",
+			"version": "2.1.99.60",
+			"timeUpdated": "2026-12-25T04:38:06+0000",
 			"languages": []
 		},
 		{
@@ -1683,8 +1683,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
-			"version": "2.0.96.84",
-			"timeUpdated": "2026-12-25T00:47:26+0000",
+			"version": "2.0.96.85",
+			"timeUpdated": "2026-12-25T04:38:11+0000",
 			"languages": [
 				"hi"
 			]
@@ -1765,8 +1765,8 @@
 			"displayNumber": 100,
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
-			"version": "2.0.4.20",
-			"timeUpdated": "2026-12-25T00:47:31+0000",
+			"version": "2.0.4.21",
+			"timeUpdated": "2026-12-25T04:38:17+0000",
 			"languages": []
 		}
 	]
