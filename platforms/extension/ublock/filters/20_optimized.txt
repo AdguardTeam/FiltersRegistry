@@ -1,6 +1,6 @@
 ![Adblock Plus 2.0]
-! Checksum: cEgpOCQfiHwGZXtunpvpow
-! Diff-Path: ../patches/20_optimized/20_optimized-s-1798128714-3600.patch
+! Checksum: bke3dLGEXOI6GxORDbDRjA
+! Diff-Path: ../patches/20_optimized/20_optimized-s-1798164833-3600.patch
 ! Title: AdGuard Mobile App Banners filter (Optimized)
 ! Description: Blocks irritating banners that promote mobile apps of websites.
 ! Version: 2.0.35.32
@@ -215,6 +215,7 @@ banki.ru###download-app-banner
 banki.ru##div[class^="layout-footer_AdsMobileApp"]
 vkusnoitochka.ru##+js(set-cookie, smart_banner_closed_17307, true)
 ahaber.com.tr,aspor.com.tr##.tmd-articleDownloadApps
+poro.gg##div.container > div.overflow-hidden:has(> div[class] > div.bg-color-ow-banner)
 gidadedektifi.com##div[class^="XAppDownload_type_footer"]
 minfin.com.ua##.aside-mobile-app
 minfin.com.ua##.footer__apps
@@ -370,6 +371,7 @@ elpais.com.co##.prose > div:not([class]):has(> div.not-prose > div.flex > div.fl
 lazada.sg###J_CampaignBanner
 movieboxhd.net,movie-box.tv,moviebox.ac,themoviebox.org,movieboxapp.in,123movienow.cc##.pc-download-cot
 world.kbs.co.kr##.comp_right_application
+realty.yandex.ru##footer > div[class^="container-"]:has(> div[class^="container-"] > div[class^="mainContainer-"] > a[href^="/app-download/"])
 word.tips##body[data-sveltekit-preload-data="hover"] .py-3.pl-3.pr-5.text-cp-black-700.lg\:hidden
 diyanet.gov.tr##.modal-backdrop
 expero.ru##.profile-footer__common-banner-wrapp
@@ -478,7 +480,6 @@ nbg.gr##app-slider-fancy-tabs
 bushikaku.net##+js(set-cookie, hide_fixed_bottom_app_banner, true)
 m.yelp.com##div[class^="overlay-wrapper__"]:has(> a[aria-label="Download the Yelp app"] ~ div[data-testid="review-feed-pitch"])
 bootbarn.com##div[content-asset-id^="mobile-app-banner-"]
-grainger.com##.gcom__header-mobile
 shopcider.com##+js(remove-class, show-branch, .header > .header-container)
 hh.ru##div[class^="footer-app-banner-"]
 callie.com##+js(remove-class, app-tips, .wrapper > div[class])
@@ -1219,6 +1220,7 @@ m.yicai.com##.linkapp
 m.yicai.com###appdownload
 ranker.com##div[class^="container_innerContainer__"] > a[href^="https://go.watchworthy.app/"]
 point.md##.bottom-bar > div:has(> a.bottombar-download)
+klook.com##.pos-app-download:style(display: none !important;)
 klook.com##.default-header:style(top: 0px !important;)
 m.v.qq.com##.at-app-banner
 m.11st.co.kr##.c-footer__app-download
@@ -1471,7 +1473,6 @@ ps.hket.com##.article-floating-button
 arabiaweather.com##.content-side-app-card
 readly.com##.discover-ribbon
 spooncast.net##.view-container.on-top:style(padding-top: 0px !important;)
-wq.jd.com###id-pcprompt-mask
 gibiru.com##.icon-mobile-app
 gibiru.com##.lead > div[class^="visible"]
 s-pulse.co.jp##.contents a[href="/fan/app/spulseapp_lp"]
@@ -1483,7 +1484,6 @@ tutu.ru##+js(set-cookie, ptt_ad_banner_hidden, true)
 pro.m.jd.com##.download-pannel
 news.nifty.com##.widget_official_full_app
 vk.sportsbull.jp##.banner-area
-sports.smt.docomo.ne.jp###app_ad_bnr:style(display: none !important;)
 service.smt.docomo.ne.jp###app_ad_bnr
 service.smt.docomo.ne.jp###wrapper_low:style(padding-top: 0px !important;)
 search.yahoo.co.jp##div[class^="AppPromo"]
@@ -1740,7 +1740,6 @@ glasswire.com##.glasswire-android
 glasswire.com##.try-glasswire
 realmtracker.com,tracker.network,fortnitetracker.com##.trn-site-appbar
 foxnews.com##.article-wrap a[href*="foxnews."][href$="apps-products"]
-punchng.com##.app-download-box
 kompas.com##+js(remove-class, bapps-show, body.bapps-show)
 report.netcraft.com##.notification-sidebar
 ||groups.tapatalk-cdn.com/static/js/smartbanner_
@@ -1789,7 +1788,6 @@ mirtesen.ru##html:style(overflow: auto !important;)
 m.kenh14.vn##a[href="https://kenh14.vn/download-app.htm"] > img
 medium.com##a[href^="https://rsci.app.link"]
 behance.net##body:style(position: static!important;)
-bankbazaar.com###mobileAppStickyFooter
 translate.ru##.download-mobile
 wikihow.*###gatFollowAndroid
 wikihow.*###gatFollowApp
@@ -1940,7 +1938,6 @@ wanchan.jp,roomclip.jp,gamme.com.tw##.app_link
 zhihu.com##.MobileAppHeader-downloadLink
 zhihu.com##.ViewAllInappCard
 zhihu.com##.OpenInAppButton
-handelsblatt.com##.vhb-registerlayer
 computerbild.de##section[data-on-scroll-element-top*="PartnerBoxCtrl"]
 avito.ru##.common-banner
 sina.cn##.fl_qr
@@ -1959,13 +1956,11 @@ sporx.com##a[href="http://www.sporx.com/mobil/"]
 opodo.de###new_app_layer
 suumo.jp,service.smt.docomo.ne.jp,plus.nhk.jp,shufoo.net,gran-turismo.com,m.tv.naver.com,m.comic.naver.com,m.bombaytimes.com##.app_banner
 chrono24.cn,chrono24.co.uk,chrono24.com,chrono24.de,chrono24.es,chrono24.fr,chrono24.it,chrono24.jp,chrono24.nl,pampers.*,trendyol.com,tripadvisor.ru,prog-8.com,spice.eplus.jp,catalog.onliner.by,hket.com,fashion-headline.com,momoshop.com.tw,ticketjam.jp,kompas.com,sevenbank.co.jp,booth.pm,reverso.net,bangumi.org,msn.com,m.investing.com,m.spiegel.de,mavcsoport.hu,m.trendyol.com,autobild.de,infranken.de,m.douglas.de,focus.de###smartbanner
-ipaddressguide.com##img[alt="iptools android app"]
 oceans-nadia.com,epicentrk.ua,oncoforum.ru##.footer-app
 supreme2.ru###s2newsad
 soundcloud.com##article.mobileApps
 wattpad.com###bottom-banner-container
 wattpad.com###announcements-container
-sputnik.ru##.b-cover__box > div.b-panel.js-panel[style="height: 60px;"]
 marca.com##.js-mobile-banner:style(display: none !important;)
 olx.ua###appsBottomBar
 twitter.com###layers div[class="css-1dbjc4n r-l5o3uw r-97e31f"]

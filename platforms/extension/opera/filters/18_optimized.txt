@@ -1,5 +1,5 @@
-! Checksum: hGp3nQ0LMThzUhzHmwOo+g
-! Diff-Path: ../patches/18_optimized/18_optimized-s-1798139432-3600.patch
+! Checksum: 1YBADG2cgFP8Y2V0W+lUbg
+! Diff-Path: ../patches/18_optimized/18_optimized-s-1798164820-3600.patch
 ! Title: AdGuard Cookie Notices filter (Optimized)
 ! Description: Blocks cookie notices on web pages.
 ! Version: 2.1.2.84
@@ -18,6 +18,7 @@
 ###surecookie-public-root
 ##.gdpr_wrapper
 ##.cookieFlyer
+##.cookieMonster
 ##.cookie-consent-holder
 ##.uk-notification-bottom-center
 ###masterDivCookie
@@ -114,7 +115,6 @@
 ###pjAcceptCookieBar
 ###saycookie
 ##.notice--cookieAdvanced
-##.adn-window.adn-message
 ##.cookie-consent-banner-opt-out
 ##.cookiefooter
 ##.tm-cookie-banner
@@ -347,7 +347,6 @@
 ###cookie-law-bar
 ###cookie-law-container
 ###cookie-layer
-###cookie-lightbox
 ###cookie-message
 ###cookie-message-container
 ###cookie-msg
@@ -1660,13 +1659,8 @@ fixlabcenter.pl##.t-rec.r:has(.cookie-toggle)
 nationalgeographic.nl###piano-dynamic-content:has(> div > img[alt="Loading"])
 kochboxcheck.de###gdc-root
 bankplaci.pl###bpCookie
-xn--e1azk.xn--d1aqf.xn--p1ai###cookies-dialog
 xn--h1aieheg.xn--d1aqf.xn--p1ai##.js-cookie-accept
 sport1.maariv.co.il###sport1-cookie-banner
-or24.de##.or24cb-box
-cmp.krakow.pl##.contents
-tv10.co.il##section[aria-label="הסכמה לשימוש בעוגיות"]
-||i24news.co.il/_astro/CookieConsentBanner.*.js
 hamal.co.il##div[aria-label="הודעה על שימוש בעוגיות"]
 smallpdf.com##section div[class*="-0"]:not([class^="sc-"]):has(g[id="24/facebook-bw-24"])
 statuser.cloud,solana.com,boot.dev,aitryon.art,seevido.com##.fixed.bottom-5
@@ -1853,6 +1847,7 @@ bangbrosnetwork.com,brazzersnetwork.com#%#//scriptlet('trusted-set-cookie', 'coo
 almalaurea.it#%#//scriptlet('trusted-set-cookie', 'alma-cookie-agreed', '-1')
 almalaurea.it#%#//scriptlet('trusted-set-cookie', 'alma-cookie-agreed-categories', '["necessari"]')
 quotidianomolise.com#%#//scriptlet('trusted-create-element', 'body', 'script', '', '"use strict";setTimeout(()=>{const CookieNode=document.querySelector(\'#cookies-policy form[data-cookie-action="accept.essentials"]\');if(CookieNode instanceof HTMLFormElement&&typeof CookieNode.submit===\'function\'){CookieNode.submit()}},5000);')
+valorfinal.com.br##.vf-cookie-tarja
 rebrandly.com###rb-consent-shell
 unicamp.br##.lgpd-dialog
 unesp.br###pu-analytics-consent-bar
@@ -1869,6 +1864,7 @@ metalmagazine.eu#%#//scriptlet('set-cookie', 'analytics_consent', 'false')
 metalmagazine.eu#%#//scriptlet('set-cookie', 'cookies_requested', 'true')
 wpolu.pl#%#//scriptlet('trusted-set-cookie', 'cookieList', 't0:accept|t1:statistic|t2:marketing')
 sendasmile.de##.consentmodal
+reserve.kyosyu.pct.brexa.com##.cookieAcceptanceView
 animed23.com##.d23-cookies
 bidfood.pl#%#//scriptlet('trusted-click-element', '#dialog-kookies button[onclick="kookieReject();"]', '!cookie:kookie')
 itsnicethat.com#%#//scriptlet('trusted-click-element', 'div#CybotCookiebotDialogBodyButtonsWrapper > button#CybotCookiebotDialogBodyLevelButtonCustomize, input#CybotCookiebotDialogBodyLevelButtonStatisticsInline, div#CybotCookiebotDialogBodyButtonsWrapper > button#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowallSelection')
@@ -2080,6 +2076,7 @@ technopark.ru##.cookie-allow
 mompilot.love,movieposterdb.com##[aria-label="Cookie preferences"]
 westk.hk##.cookie-bar__container
 bestimage.fr#%#//scriptlet('abort-on-stack-trace', 'jQuery', 'showRgpdMessage')
+lksfy.com###cookie-pop
 penny-publish.blaetterkatalog.de#%#//scriptlet('trusted-click-element', '#cbutton1')
 pistacja.tv##.pie-cookies
 fone.tips##.ft-cookie-notice
@@ -2278,6 +2275,7 @@ sammyguru.com,steelgear.pl###sg-consent
 lazienkarium.pl#%#//scriptlet('set-cookie', 'cookieConsents', '1')
 tabor.ru#%#//scriptlet('set-cookie-reload', 'cookie_accepted', '1')
 developer.android.com#%#//scriptlet('trusted-click-element', 'button.glue-cookie-notification-bar__accept')
+tabor.ru##.site-policy-wrap
 4toys.pl#%#//scriptlet('trusted-click-element', '#RodoCookiesInfoFirst a[data-type="disable-cookies-button"]', '!cookie:AtomStore[COOKIES_ACCEPTED]', '1500')
 autoteile-preiswert.de#%#//scriptlet('trusted-set-cookie', '4S_CookiePrivacy', '9435002725741796045:001')
 termika.eu#%#//scriptlet('trusted-set-cookie', 'fscb_cookieSettings', '%7B%22required-cookies%22%3A%221%22%2C%22analytical-cookies%22%3A%220%22%2C%22targeted-advertising-cookies%22%3A%220%22%7D')
@@ -2450,7 +2448,6 @@ mollo.pl,mosoblgaz.ru##.cookie-modal-wrapper
 mini.com.tr#%#//scriptlet('trusted-click-element', 'epaas-fallback-page-shell >>> div.buttonContainer > button.accept-button')
 bezmialem.com.tr#%#//scriptlet('set-cookie', 'bezmialemCookieConsent_tr', 'rejected')
 uskudar.edu.tr#%#//scriptlet('trusted-set-local-storage-item', 'consentMode', '{"functionality_storage":"denied","security_storage":"denied","ad_storage":"denied","ad_user_data":"denied","ad_personalization":"denied","analytics_storage":"denied","personalization":"denied"}')
-univerlist.com##.cookie-fix
 studyleo.com#%#//scriptlet('trusted-click-element', '.sm\:px-4.sm\:pb-4 button[data-slot="button"]', 'containsText:Tümünü Reddet')
 home-appliances.philips#%#//scriptlet('trusted-set-local-storage-item', 'analytics-consent', 'NOT_GIVEN')
 home-appliances.philips#%#//scriptlet('trusted-set-local-storage-item', 'marketing-cookies', 'NOT_GIVEN')
@@ -2674,6 +2671,7 @@ nordnet.de,nordnet.no,nordnet.fi,nordnet.se,nordnet.dk#%#//scriptlet('set-cookie
 reddit.com,reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion#%#//scriptlet('remove-class', 'rpl-scroll-lock', 'body')
 reddit.com,reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion#$##data-protection-consent-dialog { display: none !important; }
 app.coderabbit.ai##p[class]:has(> a[href="https://coderabbit.ai/privacy-policy"])
+au.ru##div[id^="cookie-question_"]
 ||pwr.edu.pl/assets/js/privacy.js
 tabelaofert.pl##div[class*="cookiesBanerWrapper"]
 my.club#%#//scriptlet('trusted-set-cookie', 'cookiesReminder', '$currentISODate$')
@@ -2773,6 +2771,7 @@ my.cdek.ru#%#//scriptlet('set-cookie', 'consent-to-use-of-cookies', 'true')
 ad.nl,dpgmedia.nl,vtmgo.be#%#//scriptlet('trusted-click-element', '[id^="pg-"][id*="shadow"] >>> button#pg-accept-btn')
 fitline.com#%#//scriptlet('trusted-click-element', 'div.md\:max-w-105 > button.border-gray-600, input[type="checkbox"], button.max-md\:w-full.bg-brand-red')
 fitline.com#%#//scriptlet('set-local-storage-item', 'pm:telemetry', 'no')
+ferragamo.com##.cc-customdialog
 lynkco.com#%#//scriptlet('trusted-set-cookie', 'OptanonConsent', 'Functional%26')
 round.ru,portnews.ru##.cookies_block
 cse.ru##.cookie-disclaimer-container
@@ -2910,6 +2909,7 @@ sexfeast.ru##.sf-cookie-warning
 thesun.co.uk#%#//scriptlet('trusted-click-element', '.message-component > button[title="Accept all cookies"]')
 flash-agt.com##.b__pp
 stremio-addons.net#%#//scriptlet('trusted-set-cookie-reload', 'cookie-preferences', 'eyJmdW5jdGlvbmFsIjp0cnVlfQ%3D%3D')
+rt-dc.ru,fsi.co.jp##.js-modal-cookie
 ib.eplus.jp#%#//scriptlet('trusted-set-cookie', 'ib.eplus.jp', '{"allow":"I_ACCEPT"}')
 miastokolobrzeg.pl#%#//scriptlet('trusted-click-element', 'div[aria-label="cookieconsent"] .cc-deny', '', '1500')
 autech.co.jp,nissan-nmc.co.jp##.cookie-approval
@@ -3000,6 +3000,7 @@ matelasshop.com#%#//scriptlet('trusted-set-cookie', 'cookie_policy_accepted', '%
 bwkrankenhaus.de#%#//scriptlet('trusted-set-local-storage-item', 'privacyProtection', '{"tracking":{"enabled":false},"maps":{"enabled":false},"facebook":{"enabled":false},"youtube":{"enabled":false},"X":{"enabled":false},"instagram":{"enabled":false},"flickr":{"enabled":false},"kaltura":{"enabled":false},"mastodon":{"enabled":false},"bluesky":{"enabled":false}}')
 a101.ru##div[class^="_TheCookiesPanel_"]
 creativefabrica.com##footer  ~div.bg-primary-500
+sponsr.ru##div[class^="Cookie_container"]
 rodinakino.ru,peterburg-kino.spb.ru##.notification-container
 bahnbilder.de###cookieaccepter
 cdek.ru##.right-4.fixed
@@ -3025,6 +3026,7 @@ posthog.com#%#//scriptlet('trusted-set-local-storage-item', 'cookie_consent', 'a
 buyandship.com.sg##.bs-cookie-consent
 sparkasse-gelsenkirchen.de,sparkasse-rhein-nahe.de,foerde-sparkasse.de,erzgebirgssparkasse.de#%#//scriptlet('trusted-click-element', '.if6_eprivacy a[title="Ablehnen"]', '', '1000')
 blogway.pro#%#//scriptlet('set-local-storage-item', 'cookies_accept', 'true')
+sexyrealsexdolls.com##.gdpr__holder
 regard.ru##div[class^="CookieBannerPopover"]
 seeklogo.com##.cookieConsentBarWp
 allzero.jp#%#//scriptlet('set-local-storage-item', '/.__consent', 'emptyArr')
@@ -3316,6 +3318,7 @@ streamelements.com#%#//scriptlet('trusted-set-cookie', 'streamelements-consent',
 ideas.lego.com###coookies
 netmarble.com###NMCookieBanner
 biggby.com,kontur.ru##.policy-notification
+||ccm.merudata.app/assets/*/ccm$domain=lesschwab.com
 emea.mizuno.com#%#//scriptlet('trusted-set-cookie', 'cookies-accepted', '{"functionalCookie":true,"marketingCookie":false,"socialCookie":false}')
 alipay.com#%#//scriptlet('set-cookie', 'cookie_config', 'emptyObj', '/', 'alipay.com')
 verbatim.com,verbatim-europe.com#%#//scriptlet('trusted-set-cookie-reload', 'VERBATIM-COOKIE-CONSENT', '{"essential":true,"functional":false,"performance":false,"targeting":false}')
@@ -4201,6 +4204,7 @@ abetterrouteplanner.com##.r-13awgt0 > div[style].r-18u37iz.r-1awozwy.r-1dzdj1l
 1ps.ru#%#//scriptlet('set-cookie', 'discl', '1')
 wifi.inflightinternet.com##[class^="CookiesRequiredNotification"]
 tensorpix.ai#%#//scriptlet('trusted-set-local-storage-item', 'cookieconsent', '{"targetingCookies":false,"performanceCookies":false}')
+plk-sa.pl,vestel.com.tr,biletbayisi.com##.cookie-modal-container
 ubaldi.com#%#//scriptlet('trusted-click-element', '.cb-btn-line .cb-btn-confirm')
 12punto.com.tr##.content > div.popup:has(> div.popup-content a[href^="https://12punto.com.tr/cerez-politikasi"])
 moebel.de#$#[data-testid^="modal-"] { display: none !important }
@@ -4427,7 +4431,6 @@ kvelektro.cz###__next > div[class^="css-"]:has(a[href="/stranka/pouzivani-cookie
 sconto.cz##.js-eu-co0k1es
 firstmedia.com#%#//scriptlet('set-local-storage-item', 'cookiesPolicyConsent', 'true')
 moebelix.cz#$#body { overflow: auto !important; padding-right: 0 !important; }
-5ka.ru##div[class^="src-patterns-Cookies-Cookies-module__container"]
 5ka.ru#%#//scriptlet('trusted-set-local-storage-item', 'COOKIE_POLICY_ACCEPTED_KEY', 'true')
 ejot.*#%#//scriptlet('trusted-set-cookie', 'EJOT_COOKIE_CONSENT', 'all')
 ejot.*#%#//scriptlet('trusted-set-cookie', 'EJOT_ANALYTICS_CONSENT', 'none')
@@ -4477,7 +4480,6 @@ volnamobile.ru##section.mantine-Modal-content
 eb2b.com.pl##.x-mask
 easyeda.com##.priv-tips
 bladeandsoul.com##div[id^="gCookieConfirm"]
-ieq-systems.de##.cookieManagerQ-sm-overlay
 slovaknet.sk#%#//scriptlet('trusted-set-cookie', 'zoner-cookies-consent-v1', '{%22necessary%22:true%2C%22functional%22:false%2C%22analytical%22:false%2C%22marketing%22:false}')
 mcdonalds.cz###cookie-bar-dialog
 ||cd.cz/js/c22.js
@@ -5152,6 +5154,7 @@ propertyguru.com.my,ddproperty.com##.cookie-banner-section-root
 softube.com##.sui-cookie-warning
 patek.com##.cookies.modal_mask
 iqoption.com#%#//scriptlet('set-local-storage-item', 'cookie_usage_accepted', '1')
+radiosudety24.pl,gospodarka.lubelskie.pl##.cookie-alert-2
 metro.de,metro-cc.ru##.consent-disclaimer
 metro.at,metro.bg,metro-cc.hr,metro.fr,metro.it,metro-kz.com,metro.md,metro.pk,metro.ro,metro.rs,metro.sk,makro.es,metro-tr.com,metro.ua,makro.pt#$#.consent-disclaimer { display: none !important; }
 metro.at,metro.bg,metro-cc.hr,metro.fr,metro.it,metro-kz.com,metro.md,metro.pk,metro.ro,metro.rs,metro.sk,makro.es,metro-tr.com,metro.ua,makro.pt#$#body { overflow: auto !important; }
@@ -5188,7 +5191,6 @@ turk.net#%#//scriptlet('trusted-set-cookie', 'cookie-consent', 'dismissed')
 temu.com#%#//scriptlet('trusted-set-cookie', 'privacy_setting', '100')
 yourweather.co.uk,theweather.net,meteored.*#$#.cmp_gdpr { display: none !important; }
 yourweather.co.uk,theweather.net,meteored.*#$#body { overflow: auto !important; }
-dzieciecyszpital.pl###cookies-glass
 novaposhta.md#%#//scriptlet('set-cookie', 'legal_consent', 'true')
 otsintood.ee,visidarbi.lv,dirbam.lt#%#//scriptlet('set-cookie-reload', 'E_Privacy_Directive_EU', 'true')
 mapadotacji.gov.pl###cookie-text
@@ -5732,7 +5734,6 @@ alibaba.com###GDPR-cookies-notice
 crispedge.com##.load-accept-cookies
 nta.co.jp##.ImCmpApp
 adeplus.gls-poland.com,pansionaty.com.ua,jedwabiscie.pl,dobiuraidomu.pl,smarthome.spb.ru,arora.com.tr,carbonfootprintfoundation.com,puesc.gov.pl,img.ge,imgbly.com,imagehostx.com,health.mvs.gov.ua,socioswisla.pl,cebupacificair.com,marktplatz.pl,neonica.pl,dpsbudowlani.pl,dpschemik.pl,animephrases.com,artbynumbers.com.ua,spensen.com,ptkardio.pl,expert.ru,courier.unesco.org,energetycznykompas.pl,koleso-russia.ru,izhlife.ru,mi-shop.com,mcbankrus.ru,bankofkazan.ru,rolf.ru,creotech.pl,eurozine.com,e1-card.ru,interhurt.net,klient.gdansk.uw.gov.pl,scantour.ru,skpari.ru,dobry.ru,ugursaat.com.tr,klient.interrisk.pl,mysky-shop.pl,classen.pl,snackit.eu,lajkonik.pl,blsslovakiavisa.com,imgtray.com,dybank.com.tr,imghost.online,perlahelsa.ua,sport5.by,cuprum.media,alpindustria.ru,authgear.com,action.group,rediafile.com,ronesans.com,freshmart.com.ua,promax.media.pl,girlsnotbrides.org,novakid.*,geis-group.cz,vertabelo.com,toshl.com,profikoreni.cz,imghash.com,imghost.net,club4paws.ua,tripster.ru,segodnya.ua,blog.nubank.com.br,novapay.ua,vpn-free.download,btabank.by,home.barclays,zagorodna.com,athexgroup.gr,heyzine.com,gramota.ru,brokenranks.com,poisondrop.ru,wartune.wan.com,portalnovosti.com,infoprice.by,rtl.hr,24ur.com,dozapteka.pl,u24.gov.ua,calltouch.ru,vlab.cz,wybory.gov.pl##.cookies
-journal.lemonde.fr##.gdpr-lmd-standard
 ||cmp.lemonde.fr/js/lemonde.min.js$domain=journal.lemonde.fr
 plus500.com#%#//scriptlet('remove-attr', 'style', 'body[class]')
 librus.pl###js-cookie-bar
@@ -6769,6 +6770,7 @@ aulagear.com,bmz.de##.m-cookie-banner
 elle.fr###poool-widget-content
 gewandhausorchester.de#$#.cs-cookie__wrapper { display: none !important; }
 gewandhausorchester.de#$#body.cs-cookie__open { overflow: auto !important; }
+spar.hu,alpenclassics.de,ruhrnachrichten.de#$##cmpwrapper { display: none !important; }
 spar.hu,alpenclassics.de,ruhrnachrichten.de#$#body { overflow: auto !important; }
 readly.com#$#div[id^="CookieConsentDialog"] { display: none !important; }
 readly.com#$#body { overflow: auto !important; }
@@ -7018,7 +7020,6 @@ rome2rio.com###alert-banner
 fernsehserien.de#$#body { overflow: visible !important; }
 ticketservices.gr###cookieprefs
 ameblo.jp###acmp-opt-in
-calzedoniagroup.com,altamiraweb.com###divprivacycookies
 meinebank.de,muenchner-bank.de#$#.lightbox--cookie-consent { display: none !important; }
 pdf24.org#$##consentManagerOverlay { display: none !important; }
 pdf24.org#$#html.hasConsentManagerOverlay { overflow: auto !important; }
@@ -7429,7 +7430,6 @@ vikatan.com##div[class^="styles-m__cookieConsent"]
 justdancenow.com,wedevs.com,duf0ubews66c8.cloudfront.net,ddxfitness.ru,novyny.live,thequestion.ru##.cookie__wrapper
 stickerapp.*#$#body { overflow: auto !important; padding-right: 0 !important; }
 jbl.de##.uim
-lust-auf-strand.de##.cc_overlay
 ggsel.net,nhm.ac.uk,codingame.com,schwarzwaldradio.com,meincharivari.de,radioplayer.hitradion1.de,classicrock-radio.de,alpin.fm,radio-charivari.de,radioplayer.986charivari.de,salue.de,radioplayer.de,radiogong.com##div[class^="CookieBanner-"]
 taschen.com#$#body { overflow: visible!important; padding-right: 0!important; }
 ||components2.gazzettaobjects.it/rcs_cpmt$domain=~video.gazzetta.it
@@ -7624,7 +7624,6 @@ camscanner.com##.privacy_dialog
 ||cdn.cookielaw.org/consent/*/otSDKStub.js$important,domain=kraken.com|reisetopia.de
 ||cdn.cookielaw.org/consent/*/OtAutoBlock.js$important,domain=shop.elsevier.de|otomoto.pl|olx.ro|crkt.com
 ekd.de###huk_cookie_prefernce_panel
-foxsports.com###legal-message-tou-pp
 airvpn.org###air_cookielaw_container
 haushalts.guru,mockupworld.co,annabelle.ch##.cookieNotice--isVisible
 komoot.de###gdpr_banner_portal
@@ -8434,7 +8433,6 @@ kt-spb.ru###cookie_close
 kosherberlin.com,fahrradbook.de,einrichtungsradar.de,heimkinoheld.de,foodlux.de###kb-cookie-banner
 flingster.com##.cookie-use-notice
 cnet.com##.onetrust-pc-dark-filter
-neckermann.de##div[class^="cookieBanner__banner"]
 croxyproxy.rocks,purevpn.com##.gdprContainer
 ||static-artifact.heg-cp.com/upm/*privacy-manager*.js
 business.amazon.de,blogs.bing.com,formula1.com,amp.n-tv.de###cookie-banner
@@ -8469,7 +8467,6 @@ marathijagran.com,jagranjosh.com,jagran.com,herzindagi.com,newsnation.in###gdprb
 uhrzeit.org#%#//scriptlet('set-constant', 'getCookieConsent', 'false')
 tunnelbear.com##.banner-wrap
 razer.com##.component-sticky-dialog
-wetnwildbeauty.com##.enhanced-privacy-cookie-policy
 win2day.at#$#.disable-scroll body { overflow: visible !important; }
 odbierzauto.pl,allwyn.cz,sazka.cz,ultimaker.com##.consent-bar
 escapefromtarkov.com###legalLightBlock
@@ -8747,7 +8744,6 @@ diffnow.com###root > div[style^="width: 100%; display: flex; position: fixed; bo
 le-livre.fr###showcookie
 grupanya.com###site-notification
 thehungryjpeg.com###stickyWarningCookiePolicy
-sevil.com.tr###stnc-cookiecontract
 myspace.com###termsOfService
 ufg.pl###ufg-cookies
 oekom.de,tvz-verlag.ch,dtv.de###wh_cookie_advice
@@ -8820,7 +8816,6 @@ zamek-lancut.pl,imgw.pl,kanokajaki.pl,archiconnect.pl,mas-sport.pl,polskieradio.
 rx.edu.pl,aptekaszpitalna.pl,mgr.farm,polskieradio24.pl,dziennikwschodni.pl,polskieradio.pl##.rodo-modal
 skul.pl,top.pl,opracowania.pl,bryk.pl,cdaction.pl,deccoria.pl,direct.money.pl,fishki.pl,interia.pl,maxmodels.pl,money2money.com.pl,okazjum.pl,pcformat.pl,pomponik.pl,rmf.fm,rmf24.pl,rmfclassic.pl,rmfon.pl,smaker.pl,styl.pl,totalmoney.pl##.rodo-popup
 ||prywatnosc.interia.pl/rodo-iframe$subdocument,important
-tekzen.com.tr##.sp-fancybox-wrap.fancybox-type-iframe
 amplitude-studios.com##.system-notification-container > div[id*="-policy-"]
 acrylicwifi.com##.tar_cookiesBar
 x.com,mopub.com,twitter.com##.u12-data-protection-notice
@@ -10650,6 +10645,7 @@ pornoxo.com#@##cookieModal
 @@||api.service.cmp.usercentrics.eu/latest/$domain=deepsilver.com
 @@||consent-api.service.consent.usercentrics.eu/consent/uw/$domain=deepsilver.com
 screenbook.ru#@#.cookies-accepted:not(body):not(.page)
+@@||privacyportal-eu.onetrust.com/webform/$domain=unieuro.it
 skatteetaten.no#@##cookie-banner
 4ig.hu#@##cookie_layer
 @@||cmp.usercentrics.eu^$domain=ab-in-den-urlaub.de
@@ -11430,7 +11426,6 @@ avplanet.hu#@#.cookie-alert
 alsen.pl#@#.cookie-message:not(html):not(body)
 centralthe1card.com#@##cookieModal
 centralthe1card.com#@#.cookie-footer
-@@||gw2mists.com/assets/CookieConsent-*.
 bandwerk.com#@#.pd-cookie-banner-window
 bandwerk.com#@#.cc-floating
 @@||sdk.privacy-center.org^$domain=blablacar.pl
@@ -12245,7 +12240,6 @@ tannheimertal.com#@#.cc-banner
 tannheimertal.com#@#.cc-window[aria-label="cookieconsent"]
 what3words.com#@#.CookieNotice:not(body):not(html)
 west-games.com#@##cookie-law-info-bar
-@@||rtd-tm.everesttech.net/user/privacy$domain=youronlinechoices.com
 landkreis-pfaffenhofen.de,landkreis-eichstaett.de#@##CookieConsent
 bmbf.de#@##cookiebanner
 bmbf.de#@#.cookiebanner:not(body)
