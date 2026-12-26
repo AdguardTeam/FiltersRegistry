@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.14.26",
-			"timeUpdated": "2026-12-26T09:08:40+0000",
+			"version": "2.5.14.27",
+			"timeUpdated": "2026-12-26T10:08:55+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
