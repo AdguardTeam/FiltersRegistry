@@ -937,8 +937,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.80.65",
-			"timeUpdated": "2026-12-26T16:35:32+0000",
+			"version": "2.1.80.66",
+			"timeUpdated": "2026-12-26T20:35:38+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1068,8 +1068,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.3.61",
-			"timeUpdated": "2026-12-26T16:35:38+0000",
+			"version": "2.2.3.62",
+			"timeUpdated": "2026-12-26T20:35:43+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1142,8 +1142,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.63",
-			"timeUpdated": "2026-12-26T16:35:38+0000",
+			"version": "2.2.3.64",
+			"timeUpdated": "2026-12-26T20:35:44+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1214,8 +1214,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.63",
-			"timeUpdated": "2026-12-26T16:35:39+0000",
+			"version": "2.2.3.64",
+			"timeUpdated": "2026-12-26T20:35:44+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1244,8 +1244,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.3.62",
-			"timeUpdated": "2026-12-26T16:35:42+0000",
+			"version": "2.2.3.63",
+			"timeUpdated": "2026-12-26T20:35:47+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1293,8 +1293,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "high",
-			"version": "2.1.77.34",
-			"timeUpdated": "2026-12-26T16:35:53+0000",
+			"version": "2.1.77.35",
+			"timeUpdated": "2026-12-26T20:35:56+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1340,8 +1340,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/realodix/AdBlockID/main/dist/adblockid.adfl.txt",
 			"trustLevel": "high",
-			"version": "2.0.31.24",
-			"timeUpdated": "2026-12-26T12:35:59+0000",
+			"version": "2.0.31.25",
+			"timeUpdated": "2026-12-26T20:35:57+0000",
 			"deprecated": false,
 			"languages": [
 				"id"
@@ -1422,8 +1422,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.74.68",
-			"timeUpdated": "2026-12-26T16:36:06+0000",
+			"version": "2.1.74.69",
+			"timeUpdated": "2026-12-26T20:36:07+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1448,8 +1448,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.0.75.37",
-			"timeUpdated": "2026-12-26T16:36:06+0000",
+			"version": "2.0.75.38",
+			"timeUpdated": "2026-12-26T20:36:07+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1602,8 +1602,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.3.63",
-			"timeUpdated": "2026-12-26T16:36:11+0000",
+			"version": "2.2.3.64",
+			"timeUpdated": "2026-12-26T20:36:12+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1648,8 +1648,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.2.89",
-			"timeUpdated": "2026-12-26T16:36:14+0000",
+			"version": "2.2.2.90",
+			"timeUpdated": "2026-12-26T20:36:15+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1919,8 +1919,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.2.3.63",
-			"timeUpdated": "2026-12-26T16:36:26+0000",
+			"version": "2.2.3.64",
+			"timeUpdated": "2026-12-26T20:36:26+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1946,8 +1946,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.0.91.7",
-			"timeUpdated": "2026-12-26T16:36:27+0000",
+			"version": "2.0.91.8",
+			"timeUpdated": "2026-12-26T20:36:27+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -2208,8 +2208,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "low",
-			"version": "2.1.99.69",
-			"timeUpdated": "2026-12-26T16:36:37+0000",
+			"version": "2.1.99.70",
+			"timeUpdated": "2026-12-26T20:36:35+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -2370,8 +2370,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.96.94",
-			"timeUpdated": "2026-12-26T16:36:42+0000",
+			"version": "2.0.96.95",
+			"timeUpdated": "2026-12-26T20:36:40+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -2458,8 +2458,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
 			"trustLevel": "low",
-			"version": "2.0.13.47",
-			"timeUpdated": "2026-12-26T12:36:47+0000",
+			"version": "2.0.13.48",
+			"timeUpdated": "2026-12-26T20:36:44+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
