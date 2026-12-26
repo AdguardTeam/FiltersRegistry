@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: ruvJj5QQ5i0U8+f2C9RX6A
-! Diff-Path: ../patches/7_optimized/7_optimized-s-1798287166-3600.patch
+! Checksum: oHXwOuNyZz+NE4VQNj1bzA
+! Diff-Path: ../patches/7_optimized/7_optimized-s-1798290537-3600.patch
 ! Title: AdGuard Japanese filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.67
-! TimeUpdated: 2026-12-26T12:11:39+00:00
+! Version: 2.0.79.68
+! TimeUpdated: 2026-12-26T13:08:20+00:00
 ! Expires: 5 days (update frequency)
 ||ias.rakuten.co.jp^$3p,domain=~rakuten-co.jp|~rakuten.ne.jp
 ||stralia.link^$3p
@@ -675,7 +675,7 @@ snrec.jp##.tp-backdrop:style(display: none !important;)
 snrec.jp##.tp-modal:style(display: none !important;)
 snrec.jp##body.tp-modal-open:style(overflow: visible !important; height: auto !important; touch-action: auto !important;)
 snrec.jp##html.tp-scroll-prevented:style(overflow: visible !important; height: auto !important; touch-action: auto !important;)
-rocketnews24.com,youpouch.com##+js(prevent-fetch, tpc.googlesyndication.com)
+rocketnews24.com,youpouch.com##+js(prevent-fetch, /tpc\.googlesyndication\.com|g\.doubleclick\.net/, length:500)
 rocketnews24.com,youpouch.com##+js(remove-attr, id, #div-gpt-ad-sidebottom)
 rocketnews24.com,youpouch.com##+js(remove-attr, id, #div-gpt-ad-footer)
 rocketnews24.com,youpouch.com##+js(remove-attr, id, #div-gpt-ad-pagebottom)
@@ -693,6 +693,9 @@ rocketnews24.com,youpouch.com##+js(remove-attr, id, #div-gpt-ad-relatedbottom-1)
 @@||rocketnews24.com^$generichide
 ||googlesyndication.com/safeframe/$subdocument,redirect=noop.html,domain=rocketnews24.com|youpouch.com
 ||fundingchoicesmessages.google.com^$script,redirect-rule=noop.js,domain=rocketnews24.com|youpouch.com
+rocketnews24.com,youpouch.com##+js(remove-class, lazy, img.lazy, complete)
+rocketnews24.com,youpouch.com##+js(remove-class, hidden_share, div[id^="post-"])
+youpouch.com,rocketnews24.com##+js(set-attr, img[data-sco-src], src, [data-sco-src])
 !#safari_cb_affinity(privacy)
 @@||tpc.googlesyndication.com/simgad/$image,domain=rocketnews24.com
 !#safari_cb_affinity
@@ -1554,6 +1557,8 @@ city.aomori.aomori.jp,lg.jp,city.numata.gunma.jp,city.tokai.aichi.jp,city.noda.c
 city.iwakura.aichi.jp,city.gose.nara.jp,city.inazawa.aichi.jp,city.kawasaki.jp,city.nagoya.jp,city.yao.osaka.jp,city.ikoma.lg.jp,city.higashiosaka.lg.jp,city.higashiomi.shiga.jp,city.ogaki.lg.jp,city.tama.lg.jp,city.inzai.lg.jp,city.kyotanabe.lg.jp,city.himeji.lg.jp,city.hirakata.osaka.jp,city.osaka.lg.jp,city.kyoto.lg.jp,city.maizuru.kyoto.jp,city.iga.lg.jp##.bana
 city.shiroishi.miyagi.jp,city.motomiya.lg.jp,city.sanyo-onoda.lg.jp,pref.hiroshima.lg.jp,city.fukuyama.hiroshima.jp,city.niiza.lg.jp,city.kure.lg.jp,city.hatsukaichi.hiroshima.jp,city.ebetsu.hokkaido.jp,city.shunan.lg.jp,city.tondabayashi.lg.jp,city.miki.lg.jp,city.ozu.ehime.jp,city.toda.saitama.jp,city.ageo.lg.jp,pref.fukushima.lg.jp,pref.okayama.jp,city.oyama.tochigi.jp,city.kimitsu.lg.jp,city.ishikari.hokkaido.jp,city.minamiawaji.hyogo.jp,city.yamaguchi.lg.jp###banner_footer1
 gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
+||liveidol.blog/ads/
+liveidol.blog##.tp-between-ad
 ||nasubi-no-oniwa.com/daitai/ads.js
 ||nasubi-no-oniwa.com/daitai/ad-config.js
 hapitas.jp##.sidebar_app_pr
@@ -2652,7 +2657,7 @@ fireembs.blog.jp##div[class^="article-body"] > div > span[style="color: rgb(153,
 fireembs.blog.jp##div[class^="article-body"] > div.t_b:last-child:has(> br:first-child ~ div.AMvertical)
 karapaia.com##.ad-sticky-top
 karapaia.com##aside.front-section:has(> header.section-title__header + div.sldr > div > div[id^="logly-"])
-solispia.com,mtgwiki.com,karapaia.com##aside[aria-label="広告"]
+liveidol.blog,solispia.com,mtgwiki.com,karapaia.com##aside[aria-label="広告"]
 karapaia.com##div[style="height: 90px; margin-top: 10px;"]
 med.myclimatejapan.com##.freespace
 torechart.com##a[id^="ads__"]
@@ -11830,6 +11835,8 @@ enfant.media##._popIn_infinite_page:has(> li > a[class*="_popIn_recommend_articl
 gentosha-go.com##._popIn_infinite_page > li:has(> a[class*="_popIn_recommend_article_ad"]):remove()
 jocr.jp##.articleList__item:has(> div[id^="_popIn_infeed"])
 forbesjapan.com,kuruma-news.jp,veryweb.jp,kahoku.news,tsurinews.jp,moment.nikkan-gendai.com,nishi2.jp,basketball-zine.com,encount.press,otonano-shumatsu.com,otv.co.jp,tss-tv.co.jp,knb.ne.jp,dime.jp,qjweb.jp,jocr.jp,projectdesign.jp,fishingjapan.jp,bepal.net,mbs.jp,oricon.co.jp,hira2.jp,ameblo.jp,sitakke.jp,numero.jp,am-our.com,animageplus.jp,animeanime.jp,asahi.com,autocar.jp,books.j-cast.com,cafend.net,careerconnection.jp,cinemacafe.net,dailyportalz.jp,gamespark.jp,getnavi.jp,hinata.me,inside-games.jp,intojapanwaraku.com,japanese.joins.com,kanaloco.jp,matome.response.jp,mensnonno.jp,moneyforward.com,mynavi.jp,news.nifty.com,news.tv-asahi.co.jp,ryukyushimpo.jp,saitama-np.co.jp,smt.docomo.ne.jp,taishu.jp,uhb.jp,uta-net.com,yamahack.com,yukawanet.com,zigsow.jp##._popIn_infinite_page > li:has(> a[class*="_popIn_recommend_article_ad"])
+rocketnews24.com##.affibox
+rocketnews24.com,youpouch.com##.ad-sticky
 rocketnews24.com,youpouch.com###div-gpt-ad-pagebottom
 rocketnews24.com,youpouch.com###div-gpt-ad-footer
 rocketnews24.com,youpouch.com###custom_html-2 div.ad300x250
