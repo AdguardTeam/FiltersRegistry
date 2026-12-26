@@ -1,8 +1,8 @@
-! Checksum: SIwdi+nmT+dSErrgaRRl8g
+! Checksum: bQeifbrd1xS28NEyWqXWuw
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.22
-! TimeUpdated: 2026-12-26T04:36:02+00:00
+! Version: 2.0.4.23
+! TimeUpdated: 2026-12-26T08:36:12+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -170,11 +170,12 @@ www.amazon.*##.signpostWidget:has(> [data-csa-c-painter="agentsTextSignpost.invi
 ! -- https://www.amazon.com/gp/css/order-history
 ! "Ask Alexa about this order" button on order history page
 www.amazon.*##.yo-ask-order-pill
+! -- https://www.amazon.com/gp/buyagain
+! Alexa pill suggestions when product is selected
+www.amazon.*###bap-rufus-pills
 ! -- https://health.amazon.com/
 ! "Health AI" button in navbar
 health.amazon.com###nav-health-ai
-! "Health AI" promo section
-health.amazon.com##.bg-no-repeat[style*="background-image:url('https://m.media-amazon.com/images/G/01/ahs/health_ai/opt-in/HealthAI_Background_CDF0E9.jpg');"]
 ! -- https://health.amazon.com/onemedical
 ! "Health AI" in navbar
 health.amazon.com##.pui-sub-nav-health-ai-button
@@ -4802,8 +4803,12 @@ m.youtube.com##.engagement-panel-section-list-footer-wrapper
 !   only one non-AI audio option exists. Does not work when loading videos directly from a URL.
 ! * Targets response from 'https://www.youtube.com/youtubei/v1/get_watch'
 ! * Filter by paintboth1234 (https://www.reddit.com/r/uBlockOrigin/comments/1npyxsc/comment/ng4kmje/)
-! * Alternate filter for AdGuard support
-www.youtube.com#%#//scriptlet('json-prune', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]')
+www.youtube.com#%#//scriptlet('ubo-json-edit', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]')
+www.youtube.com#%#//scriptlet('ubo-json-edit-xhr-response', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]', 'propsToMatch', '/youtubei')
+www.youtube.com#%#//scriptlet('ubo-json-edit-fetch-response', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]', 'propsToMatch', '/youtubei')
+! * Would fix auto-dub filtering on initial URL load, but conflicts with json-edit
+!   (See https://github.com/uBlockOrigin/uBlock-issues/issues/4187)
+! www.youtube.com##+js(edit-object-on-setter, ytInitialPlayerResponse, $..adaptiveFormats[?@.audioTrack.isAutoDubbed])
 ! * Backup to remove auto-dub menu options when video loaded directly via URL or trusted filters are disabled in AdGuard.
 !   This will not prevent the auto-dubbed audio from playing as the default selection.
 www.youtube.com##.ytp-menuitem-section-header

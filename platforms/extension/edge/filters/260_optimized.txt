@@ -1,9 +1,9 @@
-! Checksum: qmfhsbRQfnUowsejtfo7fg
-! Diff-Path: ../patches/260_optimized/260_optimized-s-1798259781-14400.patch
+! Checksum: udbOoGLfBrUyM58uIi8C9w
+! Diff-Path: ../patches/260_optimized/260_optimized-s-1798274195-14400.patch
 ! Title: Stevo's AI Blocklist (Optimized)
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.22
-! TimeUpdated: 2026-12-26T04:36:02+00:00
+! Version: 2.0.4.23
+! TimeUpdated: 2026-12-26T08:36:12+00:00
 ! Expires: 10 days (update frequency)
 ##.js--show.gen-ai
 ||widget.kapa.ai/kapa-widget.bundle.js$script,third-party
@@ -66,8 +66,8 @@ www.amazon.*##.hero-top-highlights
 www.amazon.*##.scans-hero-pills-row
 www.amazon.*##.signpostWidget:has(> [data-csa-c-painter="agentsTextSignpost.invited.low-intent"])
 www.amazon.*##.yo-ask-order-pill
+www.amazon.*###bap-rufus-pills
 health.amazon.com###nav-health-ai
-health.amazon.com##.bg-no-repeat[style*="background-image:url('https://m.media-amazon.com/images/G/01/ahs/health_ai/opt-in/HealthAI_Background_CDF0E9.jpg');"]
 health.amazon.com##.pui-sub-nav-health-ai-button
 health.amazon.com##.link-container[href^="https://health.amazon.com/prime/onemedical/membership/health-ai/"]
 health.amazon.com##.flex-container.margin-bottom-small > .flex-justify-content-flex-start.ap-container-nowrap:has(#health-ai-ask-widget)
@@ -1914,7 +1914,9 @@ m.youtube.com##yt-list-view-model > yt-list-item-view-model:nth-child(2):has(c3-
 m.youtube.com##yt-list-item-view-model:has([d^="M1 12c6.075 0 11 4.925 11 11 0-6.075"])
 www.youtube.com##.ytp-suggested-action-badge[aria-label="Ask about this video"]
 m.youtube.com##.engagement-panel-section-list-footer-wrapper
-www.youtube.com#%#//scriptlet('json-prune', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]')
+www.youtube.com#%#//scriptlet('ubo-json-edit', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]')
+www.youtube.com#%#//scriptlet('ubo-json-edit-xhr-response', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]', 'propsToMatch', '/youtubei')
+www.youtube.com#%#//scriptlet('ubo-json-edit-fetch-response', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]', 'propsToMatch', '/youtubei')
 www.youtube.com##.ytp-menuitem-section-header
 www.youtube.com##.ytp-menuitem-section-header ~ .ytp-menuitem
 www.youtube.com#%#//scriptlet('ubo-json-prune', '$[?..paygatedQualitiesMetadata.qualityDetails[?.key=="1080p"]]..adaptiveFormats[?.qualityLabel=="1080p"]')
