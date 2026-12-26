@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.14.25",
-			"timeUpdated": "2026-12-26T08:10:51+0000",
+			"version": "2.5.14.26",
+			"timeUpdated": "2026-12-26T09:08:40+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.18.87",
-			"timeUpdated": "2026-12-26T02:11:38+0000",
+			"version": "2.1.18.88",
+			"timeUpdated": "2026-12-26T09:08:52+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -476,8 +476,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/7.txt",
 			"trustLevel": "full",
-			"version": "2.0.79.65",
-			"timeUpdated": "2026-12-26T08:11:24+0000",
+			"version": "2.0.79.66",
+			"timeUpdated": "2026-12-26T09:09:02+0000",
 			"deprecated": false,
 			"languages": [
 				"ja"
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.46.62",
-			"timeUpdated": "2026-12-26T07:08:40+0000",
+			"version": "2.1.46.63",
+			"timeUpdated": "2026-12-26T09:08:01+0000",
 			"languages": [],
 			"tags": [
 				45,
