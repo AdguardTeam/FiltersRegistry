@@ -1,0 +1,30 @@
+d2 2
+a3 2
+! Checksum: YxYWVZpMugtYsNNlCkeHfg
+! Diff-Path: ../patches/260/260-s-1798332570-14400.patch
+d6 2
+a7 2
+! Version: 2.0.4.24
+! TimeUpdated: 2026-12-27T00:49:01+00:00
+d4793 1
+a4793 6
+! "Ask" button on video.
+! * Base filter. Has a few matches, including full-screen overlay.
+!   Includes `.ytd-app` to avoid like/share buttons below video getting hidden on mobile.
+!   (No, I don't know why a filter for desktop YT can affect mobile. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335#issuecomment-7914387783)
+www.youtube.com##.ytd-app .you-chat-entrypoint-button
+! * Ask button below video (clears extra space)
+d4795 1
+a4795 1
+! * Mobile ask button below video. Hide with CSS styles to avoid like/share buttons being hidden
+d4797 1
+a4797 1
+m.youtube.com##.you-chat-entrypoint-button:style(position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important)
+d4801 1
+a4801 2
+! * Ask in overflow menu (...). Occurs on user-uploaded video.
+!   Second filter covers initial menu open before icons load
+d4803 1
+d4807 1
+a4807 1
+! Floating "Ask about this video" button over video (no longer used?)
