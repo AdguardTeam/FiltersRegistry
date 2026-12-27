@@ -1,5 +1,5 @@
-! Checksum: 2HGhtckfNcqZWRg74DuW0g
-! Diff-Path: ../patches/16_optimized/16_optimized-s-1798251192-3600.patch
+! Checksum: /tRQc6Flq8wSTP5Tqr2G6A
+! Diff-Path: ../patches/16_optimized/16_optimized-s-1798337559-3600.patch
 ! Title: AdGuard French filter (Optimized)
 ! Description: Liste FR + AdGuard French filter. Filter list that specifically removes ads on websites in French language.
 ! Version: 2.0.58.64
@@ -586,6 +586,7 @@ diverto.tv##div[data-atoms="Ad"]
 challenges.fr##.domain-ui-ad-placeholder
 la-croix.com##.gam
 nationalgeographic.fr##div[id^="gpt--header--"]
+campingcarlesite.com##div[id^="fancybox-"]
 observalgerie.com#%#//scriptlet('abort-current-inline-script', 'fetch', 'Uint8Array')
 fsmirror93.lol###ad-banner
 leboncoin.fr##li[style^="grid-area\:advertising"]
@@ -878,7 +879,6 @@ nouvelobs.com##.slice--ad
 forums.automobile-propre.com##.ipsDataItem a[href*="advertisement&ad="] > img
 linternaute.com,commentcamarche.net##.ads--insertor-casper
 anime-sama.to###blocBottom
-anime-sama.to,letemps.ch##.ad-container
 jeuxvideo.com##.sideWootbox
 orange.fr##.autopromo-prospect
 caminteresse.fr,linternaute.com,voici.fr,gala.fr,journaldesfemmes.fr##.OUTBRAIN
@@ -1420,6 +1420,7 @@ alfresco-holidays.com,alfresco-holidays.nl,alfresco-camping.de,eurocamp.co.uk#@#
 -970x250.
 -ad-content-
 -adbanner.html
+-ban-300x150.
 -banner-728.
 -banners/ads/
 -content-ads-
@@ -1793,7 +1794,6 @@ _personalized_ads
 _popads.
 _pub.gif
 _pub_iframe.
-_publ1c1te.
 _publicite.
 _publicite_
 _regie/aff.
@@ -1878,7 +1878,6 @@ _werbebanner_
 ||shop^*?scontext_r=$popup
 ||shop^*cuid/?
 ||xyz^*&zoneid=$popup
-||213.206.98.70^$third-party
 ||301ads.com^$third-party
 ||380tl.com^$third-party
 ||3xdl.com^$third-party
@@ -2109,6 +2108,7 @@ _werbebanner_
 ||vyking.io^$third-party
 ||wedoo.com^$third-party
 ||widespace.com^$third-party
+||widgetbooster.com^$third-party
 ||xcamz.xyz^$third-party
 ||xn--ae-tja.ch^$third-party
 ||xpicw.top^$third-party
@@ -2712,7 +2712,6 @@ _werbebanner_
 ||opsktp.com^
 ||oremantolsey.com^
 ||orxbkni8u3fkx46g.cyou^
-||oursty.com^
 ||outringalodiumsaperda.qpon^
 ||outsda.com^
 ||ozwvd.com^
@@ -3221,6 +3220,7 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||jumia.*/banners/
 ||kaltura.com^*/a.mp4|$media
 ||laredoute.com/marketing/$third-party,domain=~laredoute.be|~laredoute.ch|~laredoute.co.uk|~laredoute.com|~laredoute.es|~laredoute.fr|~laredoute.gr|~laredoute.hr|~laredoute.it|~laredoute.kr|~laredoute.lu|~laredoute.ma|~laredoute.nl|~laredoute.pl|~laredoute.pt|~laredoute.ru|~laredouteliban.com
+||lautosurf.com/promo/
 ||les-meilleurs-plans.com^$script,subdocument,third-party
 ||linkbucks.com^$subdocument,third-party
 ||linkshrink.net/content/img/$third-party
@@ -3690,6 +3690,7 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ###block-gc-ad-bloc-droite-1
 ###block-gc-ad-dhtml
 ###block-gc-ad-megaban-haut
+###block_pub
 ###bottom-adv
 ###bottom_ad_space
 ###bottom_pub
@@ -3825,7 +3826,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ###pub-sky
 ###pub-text
 ###pub-top
-###pub-widget2
 ###pub160
 ###pub160x600
 ###pub300
@@ -3973,6 +3973,7 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ###videoadv
 ###werbeblock
 ###widget_box_pub
+###zatvorit-reklamu-popup1
 ###zone_pub
 ##.Ad--970x90
 ##.HalfpageAd_1
@@ -4344,7 +4345,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ##.single-top-ads
 ##.site-inner-ads
 ##.site-pub-interstitiel
-##.site-pub-top
 ##.skin_outer_ad
 ##.smiliar_ads
 ##.soar-media-global
@@ -4573,6 +4573,7 @@ sibnet.ru###vjs-overlayclip-container-box
 rtl.be###w-leaderboard
 wix.com###wixFooter
 wix.com###wixfooter
+frequence-radio.com###wrap_pub_listing
 cnews.fr###wrapper-banner
 casatv.ca###wrapperbanner
 yahoo.com###yad-billboard
@@ -4597,7 +4598,6 @@ actustar.com,antoineguilbert.fr,closermag.fr,clubic.com,cnews.fr,cvya.dz,enverte
 ennaharonline.com##.adus
 fusac.fr,laposte.fr,lebonfap.com,lefigaro.fr,letagparfait.com,rajacasablanca.com##.adv
 fipradio.fr,francemusique.fr,girlsgogames.fr,jeu.fr,lesoir.be,lestrepublicain.com,midilibre.fr,monpetitforfait.com##.advert
-decitre.fr##.advertise
 ccm.net,commentcamarche.com,commentcamarche.net,latribune.fr,nouvelobs.com,traildesforts.com##.advertising
 permaculteurs.com##.aff
 leparking-moto.fr##.alter
@@ -4637,7 +4637,6 @@ lepoint.fr##.branding
 gamergen.com,generation-nt.com##.bup
 lecho.be##.c-adh-connecthpwrapper
 cheriefm.fr##.c-block-display--covering
-metronews.fr##.campaign-push-wrapper
 orange.fr##.carousel-hp-pub2
 psychologies.com##.carrousel_partenaires
 emu-france.com##.cas_version_mobile_cache_grande_pub
