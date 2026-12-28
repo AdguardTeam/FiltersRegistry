@@ -1,5 +1,5 @@
-! Checksum: in6uBCzLS2BYhcy3ZyX1RQ
-! Diff-Path: ../patches/16_optimized/16_optimized-s-1798337547-3600.patch
+! Checksum: QlvCh0YUYoSYYUWER3PNoQ
+! Diff-Path: ../patches/16_optimized/16_optimized-s-1798423988-3600.patch
 ! Title: AdGuard French filter (Optimized)
 ! Description: Liste FR + AdGuard French filter. Filter list that specifically removes ads on websites in French language.
 ! Version: 2.0.58.64
@@ -423,6 +423,7 @@ femmeactuelle.fr##div[class]:has(>[data-placeholdertext] + div:last-child)
 femmeactuelle.fr##div[class*=" "]:has(>[data-introtext])
 opex360.com##.sidebar-content > div.widget_custom_html:has(div.ad-container)
 clubic.com##aside div[id^="sidebarPos"]:has(a.un-styled-linked[target="_blank"] img)
+latribune.ca##article > div:has(> div.arcad-feature)
 latribune.ca##.arcad-feature
 jeuxvideo.com##a[rel="sponsored"]
 jeuxvideo.com##.anchorMiddleOne--banner
@@ -1106,7 +1107,6 @@ mobimart.it#@##ad_global_below_navbar
 @@||content.uplynk.com/preplay/*/multiple.json*&ad.preroll$domain=fifa.com
 @@||google.com/recaptcha/api.js
 $popup,domain=mcloud.to,badfilter
-@@$csp=worker-src 'none',domain=uptostream.com
 nova.rs#@#div[data-ad]
 $script,third-party,domain=onepiece-streaming.co,badfilter
 kodiefiles.nl#@#div[data-ad]
@@ -1281,7 +1281,6 @@ forospyware.com#@#.ad_content_wrapper
 @@||pagead2.googlesyndication.com/pagead/show_ads.js$domain=aeroport-de-tunis-carthage.com
 alfresco-holidays.com,alfresco-holidays.nl,alfresco-camping.de,eurocamp.co.uk#@#.header-promo
 @@||template-help.com^$domain=templatemonster.com
-@@||ultimedia.com/deliver/video$domain=ultimedia.com,xmlhttprequest,other
 &ad_count=
 &ad_unit_
 &adMode=
@@ -1676,7 +1675,6 @@ _pub.gif
 _pub_iframe.
 _publicite.
 _publicite_
-_regie/aff.
 _regiepub/
 _square_ads.
 _werbebanner_
@@ -2019,7 +2017,6 @@ _werbebanner_
 ||25lq2mqfzukik8tm37g7tip7.cyou^
 ||2e8dgn8n0e0l.com^
 ||2go7v1nes8.com^
-||2hpemrlhxb5muukztn.cfd^
 ||2zxg8qlei23bc8h.cfd^
 ||3692022.com^
 ||3q83i4kz3txqgo9gu7wi.cyou^
@@ -4385,9 +4382,7 @@ banques-en-ligne.fr,bd-sanctuary.com,bioalaune.com,c8.fr,cine-sanctuary.com,comi
 buzzdefou.com,gerardmerinfo.fr###habillage_site
 dogzer.com###header_tr_banniere
 leboncoin.fr###home-top-banner
-videopornoinceste.xxx###horizontal-banner
 avis-express.com###icegram_messages_container
-madstef.com###idkey2ban
 ladepeche.fr,midilibre.fr###immobilier
 walfoot.be###imu
 agriaffaires.com,bloggif.com,lesoir.be,play3-live.com,topquizz.fr###leaderboard
@@ -4467,7 +4462,6 @@ application-remuneratrice.com##.HB-Modal
 outlook.live.com##.Ogt7j[id*="-"]
 radiofrance.fr##.PopSlot
 marmiton.org##.RCP__sc-i1pqes-4
-leboncoin.fr##.USmUZW_advertisingSlotAdSearchLink
 amazon.fr##.a-link-normal[href*="&adId="]
 cotemaison.fr##.actu_pub
 aerobuzz.fr,allodocteurs.fr,auchan.fr,courrierinternational.com,directvelo.com,dna.fr,e-sante.fr,fabriquer-des-meubles.fr,freepik.com,gamer-network.fr,gqmagazine.fr,journalmetro.com,lachainemeteo.com,ladepeche.fr,lematin.ch,lequotidiendumedecin.fr,lopinion.fr,marques.expert,msn.com,p-nintendo.com,photo.fr,rue89lyon.fr,smail.fr,soundlightup.com,tetu.com,truecaller.com,ubergizmo.com,voici.fr,webtor.io,zapiks.fr##.ad
@@ -4534,7 +4528,6 @@ allkeyshop.com,goclecd.fr##.clb-right
 bienpublic.com,dna.fr,estrepublicain.fr,lalsace.fr,ledauphine.com,lejsl.com,leprogres.fr,republicain-lorrain.fr,vosgesmatin.fr##.colStickyWrapperP2
 winds-up.com##.colpub
 seasons.fr##.colsEditoMainMS
-pagesjaunes.fr##.containerPdsSitesPartenaires
 largus.fr##.conteneur-sas
 cotemaison.fr,lexpress.fr##.content_inside_partner
 geo.fr##.coreads-skin-wrapper
@@ -4579,7 +4572,6 @@ hitek.fr##.incontent
 quebeccoupongratuit.com##.inner-pub
 tchatche.com##.inside-banner
 maison-travaux.fr##.intersticiel_block
-numerama.com##.is-terrible-chinchilla
 numerama.com##.is-wrong-porcupine
 viamichelin.be,viamichelin.ch,viamichelin.com,viamichelin.fr##.itinerary-index-advertising
 trovit.fr##.js-loadPremium
@@ -4749,7 +4741,6 @@ basket-infos.com##a > img[alt^="Pub"]
 maligue2.fr##a > img[alt^="Sponsor"]
 medialot.fr##a > img[height="250"]
 cowcotland.com##a#habiclic
-zdnet.fr##a[data-track-category="powercenter"]
 audiofanzine.com##a[href*="&ref="]
 free-reseau.fr##a[href*="&tag=freereseaufr-"]
 3dnatives.com,audiofanzine.com,lesimprimantes3d.fr##a[href*="&utm_"]
@@ -4897,6 +4888,7 @@ latribune.fr#?#.article-wrapper:has(.subheading:contains(Partenaire))
 latribune.fr#?#.homepage-section.supplement-section:has(span:contains(Partenaires))
 futura-sciences.com##li[class*="article-"]:has(.tag-sponsorise)
 farmaline.be,redcare-apotheke.ch,redcare-pharmacie.fr##li[data-qa-id="result-list-entry"]:has(a[href^="https://api.sae.systems/"])
+libhunt.com#?#.boxed:has(.tag:contains(Sponsored))
 mediamarkt.be#?#[data-index-number]:contains(Sponsorisé)
 nextinpact.com#?#.us-bas-ctr:has(a[href^="https://www.cybertek.fr/"])
 numerama.com#?#.post-card:has(span:contains(sponso))
@@ -4921,7 +4913,6 @@ ouedkniss.com#$#.pg-top.d-print-none { height: 0px; }
 @@||partners.doctolib.fr^$subdocument,third-party
 @@||publicwww.com/images/labels.$image,~third-party
 @@||quefaire.be/annonces/imgads/$image
-@@||static.meilleur-mobile.com/images-product/logos-marchands/sprite_logosMarchands_120x60.png|$image
 @@||ab.9xbud.com/extract|$xmlhttprequest,domain=9xbuddy.online
 @@||ab.9xbud.com/token|$xmlhttprequest,domain=9xbuddy.online
 @@||ajax.googleapis.com/ajax/libs/$script,domain=123chill.uk|4anime.to|9xbuddy.online|adf.ly|akumachi.com|android-zone.ws|anime-loads.org|atomcurve.com|atominik.com|ay.gy|babblecase.com|casualient.com|coginator.com|cogismith.com|cracksurl.com|crichd.com|crichd.live|dailyuploads.net|databasegdriveplayer.co|davioad.com|dlpsgame.com|ezie.cc|filmpornofrancais.fr|foumovies.net|gamecopyworld.eu|gdriveplayer.me|gdriveplayer.to|gnulahd.nu|gsurl.in|gum-gum-streaming.com|hglink.to|ithepiratebay.com|j.gs|kaitect.com|kializer.com|kibuilder.com|kickassanime.mx|kimechanic.com|kinovibe.co|koora.vip|larati.net|lelscanfr.com|listeamed.net|mavanimes.co|microify.com|mmoity.com|nortorrent.org|offmp3.com|onion.ly|ouo.io|ouo.press|picocurl.com|picons.eu|pintient.com|q.gs|quainator.com|quamiller.com|replaymod.com|riffhold.com|saison-streaming.com|segavid.com|shahidlive.co|shink.me|simizer.com|simkl.com|skamaker.com|skamason.com|speedtorrent.com|streamlive.to|syrialive.cc|syrialive.tv|taylorplayer.com|tinyium.com|toonanime.co|torrentdownload.info|twineer.com|ukpass.co|uppit.com|viahold.com|vializer.com|vidnest.fun|vidsrc.fyi|vidsrc.me|vidsrc.mov|vidsrc.net|vidsrc.to|vidsrc.xyz|viwright.com|voirfilms.live|vsembed.ru|xfilesharing.com|yabuilder.com|yamechanic.com|yoalizer.com|yobuilder.com|yoineer.com|yoitect.com|zipansion.com
