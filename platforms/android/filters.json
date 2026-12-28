@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/android/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.14.68",
-			"timeUpdated": "2026-12-28T04:11:41+0000",
+			"version": "2.5.14.69",
+			"timeUpdated": "2026-12-28T05:10:17+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.46.83",
-			"timeUpdated": "2026-12-28T03:10:58+0000",
+			"version": "2.1.46.84",
+			"timeUpdated": "2026-12-28T05:09:33+0000",
 			"languages": [],
 			"tags": [
 				45,
