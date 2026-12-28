@@ -877,8 +877,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://stanev.org/abp/adblock_bg.txt",
 			"trustLevel": "high",
-			"version": "2.0.0.44",
-			"timeUpdated": "2026-01-14T16:43:39+0000",
+			"version": "2.0.0.45",
+			"timeUpdated": "2026-12-28T12:40:03+0000",
 			"deprecated": false,
 			"languages": [
 				"bg"
@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.73",
-			"timeUpdated": "2026-12-28T08:38:07+0000",
+			"version": "2.2.3.74",
+			"timeUpdated": "2026-12-28T12:40:09+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.73",
-			"timeUpdated": "2026-12-28T08:38:07+0000",
+			"version": "2.2.3.74",
+			"timeUpdated": "2026-12-28T12:40:09+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1283,8 +1283,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.74",
-			"timeUpdated": "2026-12-24T00:47:14+0000",
+			"version": "2.0.26.75",
+			"timeUpdated": "2026-12-28T12:40:55+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.97.4",
-			"timeUpdated": "2026-12-28T08:38:56+0000",
+			"version": "2.0.97.5",
+			"timeUpdated": "2026-12-28T12:41:12+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1492,8 +1492,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 			"trustLevel": "low",
-			"version": "2.0.19.40",
-			"timeUpdated": "2026-12-28T00:51:20+0000",
+			"version": "2.0.19.41",
+			"timeUpdated": "2026-12-28T12:41:15+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1572,8 +1572,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
 			"trustLevel": "high",
-			"version": "2.0.4.26",
-			"timeUpdated": "2026-12-28T08:39:02+0000",
+			"version": "2.0.4.27",
+			"timeUpdated": "2026-12-28T12:41:18+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
