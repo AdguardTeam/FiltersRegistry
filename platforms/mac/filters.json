@@ -46,8 +46,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/1.txt",
-			"version": "2.1.10.49",
-			"timeUpdated": "2026-12-28T15:09:18+0000",
+			"version": "2.1.10.50",
+			"timeUpdated": "2026-12-28T16:09:17+0000",
 			"languages": [
 				"ru"
 			]
@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.14.78",
-			"timeUpdated": "2026-12-28T15:09:55+0000",
+			"version": "2.5.14.79",
+			"timeUpdated": "2026-12-28T16:09:48+0000",
 			"languages": []
 		},
 		{
@@ -74,8 +74,8 @@
 			"displayNumber": 1,
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/3.txt",
-			"version": "2.1.19.14",
-			"timeUpdated": "2026-12-28T15:10:04+0000",
+			"version": "2.1.19.15",
+			"timeUpdated": "2026-12-28T16:09:54+0000",
 			"languages": []
 		},
 		{
@@ -113,8 +113,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/6.txt",
-			"version": "2.0.55.52",
-			"timeUpdated": "2026-12-28T11:10:19+0000",
+			"version": "2.0.55.53",
+			"timeUpdated": "2026-12-28T16:10:01+0000",
 			"languages": [
 				"de"
 			]
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.91.37",
-			"timeUpdated": "2026-12-28T15:08:54+0000",
+			"version": "2.2.91.38",
+			"timeUpdated": "2026-12-28T16:08:54+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.3.5",
-			"timeUpdated": "2026-12-28T15:09:11+0000",
+			"version": "2.1.3.6",
+			"timeUpdated": "2026-12-28T16:09:09+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.90.59",
-			"timeUpdated": "2026-12-28T13:11:20+0000",
+			"version": "2.0.90.60",
+			"timeUpdated": "2026-12-28T16:09:13+0000",
 			"languages": []
 		},
 		{
@@ -341,8 +341,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/21.txt",
-			"version": "2.0.51.73",
-			"timeUpdated": "2026-12-28T13:11:29+0000",
+			"version": "2.0.51.74",
+			"timeUpdated": "2026-12-28T16:09:21+0000",
 			"languages": []
 		},
 		{
