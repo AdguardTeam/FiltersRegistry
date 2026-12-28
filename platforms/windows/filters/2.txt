@@ -1,9 +1,9 @@
-! Checksum: rgi/RTxnjHMn8fzMWGtp8w
-! Diff-Path: ../patches/2/2-s-1798445622-3600.patch
+! Checksum: 5Z/1AWG4NSOF0RTluBMjpg
+! Diff-Path: ../patches/2/2-s-1798449137-3600.patch
 ! Title: AdGuard Base filter
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.14.72
-! TimeUpdated: 2026-12-28T08:12:23+00:00
+! Version: 2.5.14.73
+! TimeUpdated: 2026-12-28T09:11:13+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -17835,6 +17835,7 @@ idlixku.com#%#//scriptlet('abort-current-inline-script', 'document.createElement
 ! https://github.com/AdguardTeam/AdguardFilters/issues/224492
 ||trueachievements.com/true-api/livehtml/ScriptProbeModal
 ! bigbuttshub.com anti-adb
+||sfe.ad/assets/compat.js
 ||go.fakta.id/assets/compat.js
 ||crm.urlwebsite.com/assets/compat.js
 ||invest.datapendidikan.com/assets/compat.js
@@ -19406,9 +19407,9 @@ urlcut.ninja#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
 ||urlcut.ninja/static/nab.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/227521
 ! exe.io
-exeygo.com#%#//scriptlet('prevent-fetch', 'mode:no-cors')
 @@||exeygo.com^$generichide
-exeygo.com#%#(()=>{try{const f={detectAdblock:()=>Promise.resolve(false)},a=x=>{if(x&&(typeof x==="object"||typeof x==="function")){try{x.detectAdblock=f.detectAdblock;return x}catch(e){}}return f},k=x=>typeof x?.detectAdblock==="function";let v=k(window.vhit)?a(window.vhit):null;Object.defineProperty(window,"vhit",{configurable:true,get(){return v||f},set(x){v=k(x)?a(x):f}})}catch(e){}})();
+!+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
+exeygo.com#%#(function(){var P=['adservice.google.com','casalemedia.com','adform.net','rubiconproject.com','criteo.net','taboola.com','outbrain.com','scorecardresearch.com','adsboosters.xyz','cleverwebserver.com','orbsdiacle.com','vaudona.com','centratag.com'],E=['adservice.google.com','casalemedia.com','adform.net','rubiconproject.com','criteo.net','taboola.com','outbrain.com','scorecardresearch.com','adsboosters.xyz','cleverwebserver.com','orbsdiacle.com','vaudona.com','wingsmob.com','grop.net','dampedvisored.com'],C='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js',h=function(u,l){try{var n=new URL(u,location.href).hostname;for(var i=0;i<l.length;i++){var d=l[i];if(n===d||n.slice(-d.length-1)==='.'+d)return true}}catch(e){}return false};try{window.addEventListener('error',function(e){var t=e.target;if(!t||(t.tagName!=='SCRIPT'&&t.tagName!=='IMG'))return;var s=t.src||t.currentSrc||'';if(s&&h(s,E))e.stopImmediatePropagation()},true)}catch(e){}try{var o=window.fetch;if(typeof o==='function'){var w=new Proxy(o,{apply:function(t,th,a){var u=a[0],i=a[1],s=typeof u==='string'?u:(u&&u.url)?u.url:'';if(i&&i.mode==='no-cors'){var n=Object.assign({},i);n.mode=new String('no-cors');a=[s&&h(s,P)?C:u,n]}return Reflect.apply(t,th,a)}});try{Object.defineProperty(window,'fetch',{configurable:true,enumerable:true,get:function(){return w},set:function(){}})}catch(e){try{window.fetch=w}catch(e2){}}}}catch(e){}var f={detectAdblock:function(){return Promise.resolve(false)},visitorId:function(){return ''},sid:function(){return ''}},a=function(x){if(x&&(typeof x==='object'||typeof x==='function')){try{x.detectAdblock=f.detectAdblock;if(typeof x.visitorId!=='function')x.visitorId=f.visitorId;if(typeof x.sid!=='function')x.sid=f.sid;return x}catch(e){}}return f},k=function(x){return!!x&&typeof x.detectAdblock==='function'},v=k(window.vhit)?a(window.vhit):null;try{Object.defineProperty(window,'vhit',{configurable:true,get:function(){return v||f},set:function(x){v=a(x)}})}catch(e){}})();
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/236095
 ! https://github.com/AdguardTeam/AdguardFilters/issues/172589
@@ -46262,7 +46263,7 @@ bossip.com##.ione-incontent-sticky-ad-wrapper
 ozbargain.com.au###sticky
 cincinnati.com##.page-main-content-container > .secondary
 cincinnati.com#$#.page-main-content-container > .primary { width: 100% !important; max-width: 100% !important; }
-townandcountrymag.com,menshealth.com,harpersbazaar.com,elle.com,delish.com,womenshealthmag.com,womansday.com,cosmopolitan.com,esquire.com,goodhousekeeping.com,housebeautiful.com,prevention.com,redbookmag.com,seventeen.com,autoweek.com,bestproducts.com,bicycling.com,caranddriver.com,countryliving.com,oprahdaily.com,popularmechanics.com,roadandtrack.com,runnersworld.com###main-content > div[class^="css-"]:has(div#gpt-leaderboard-ad)
+townandcountrymag.com,menshealth.com,harpersbazaar.com,elle.com,delish.com,womenshealthmag.com,womansday.com,cosmopolitan.com,esquire.com,goodhousekeeping.com,housebeautiful.com,prevention.com,redbookmag.com,seventeen.com,autoweek.com,bestproducts.com,bicycling.com,caranddriver.com,countryliving.com,oprahdaily.com,popularmechanics.com,roadandtrack.com,runnersworld.com###main-content > div[class^="css-"]:has(> div#gpt-leaderboard-ad)
 popularmechanics.com,bestproducts.com,runnersworld.com,cosmopolitan.com,delish.com,goodhousekeeping.com,elle.com,esquire.com,harpersbazaar.com,housebeautiful.com,menshealth.com,prevention.com,redbookmag.com,seventeen.com,townandcountrymag.com,womansday.com,womenshealthmag.com###__next > div[class^="css-"]:has(div#gpt-leaderboard-ad)
 downloaderto.com##.affiliate-offers
 downloaderto.com#%#//scriptlet('prevent-window-open', '_blank')
@@ -58379,7 +58380,7 @@ coincodex.com##app-root > div[class*="d-none d-xl-flex ng-star-inserted"][style=
 coincodex.com##a[class*="binance_affiliate"]
 coincodex.com##.side-col > div[style="text-align: center; position: relative;"]
 boobieblog.com##div[align="center"] > p > a[target="_blank"] > img
-lewdzone.com,definebabe.com,blackporn.tube,mrgay.com,gettranny.com,aniporn.com,joporn.*,meteoprog.*,walbrzych24.com,cumlouder.com,themuslimvibe.com,bigboobsalert.com##.promo
+sfe.ad,lewdzone.com,definebabe.com,blackporn.tube,mrgay.com,gettranny.com,aniporn.com,joporn.*,meteoprog.*,walbrzych24.com,cumlouder.com,themuslimvibe.com,bigboobsalert.com##.promo
 ||filtercams.com/static/images/banners/
 pornlist.tv##iframe[src*="/rek/"]
 ||pornlist.tv/assets/b_in_p.css
@@ -97487,6 +97488,7 @@ browsershots.org#@#.advert_area
 ||awsurveys.com^
 ||awtjudztob.in^
 ||awtnzaqkevi.in^
+||awuaqmtkvmoiu.website^
 ||awumnf.com^
 ||awvcakpzio.in^
 ||awvfulbgygjup.site^
@@ -106218,6 +106220,7 @@ browsershots.org#@#.advert_area
 ||embroiderynaturalistsfighter.com^
 ||embrowdmarasca.com^
 ||embruegeobios.qpon^
+||embryotachistsubset.cyou^
 ||embusqugaumish.com^
 ||embwmpt.com^
 ||emcv4fcvxbefc7ve9wgfq.cfd^
@@ -109450,6 +109453,7 @@ browsershots.org#@#.advert_area
 ||gdsavcfiitlxs.online^
 ||gdsfkwghjspep.site^
 ||gdsxgsjimlvpb.website^
+||gdszooroqydnx.website^
 ||gdvedaeoaavzx.website^
 ||gdxledmzqcpyz.online^
 ||gdxxfncujmrjm.site^
@@ -112757,6 +112761,7 @@ browsershots.org#@#.advert_area
 ||ibceebobwbhdu.space^
 ||ibcflijbwbhbx.space^
 ||ibcidnytbltcz.space^
+||ibdbxdkdfecrw.site^
 ||ibdqetdryzpxh.site^
 ||ibeeckaidse.net^
 ||iberismnuntius.com^
@@ -113184,6 +113189,7 @@ browsershots.org#@#.advert_area
 ||illusionpool.com^
 ||illustrious-consideration.com^
 ||illuviavv.cfd^
+||ilmrcfodqiojq.site^
 ||ilmwkysdrigqa.online^
 ||ilndjlsjkyjmc.website^
 ||ilnsuyxbzrcqs.space^
@@ -120710,6 +120716,7 @@ browsershots.org#@#.advert_area
 ||mzhvlsjtzjff.com^
 ||mzjemtcbuuken.space^
 ||mzjojzwbrqdqv.site^
+||mzjzbkhoydizq.space^
 ||mzlaaqztldbif.site^
 ||mzlpulqpmqcao.site^
 ||mzngincolmscd.site^
@@ -124375,6 +124382,7 @@ browsershots.org#@#.advert_area
 ||pcmdfgxtozaoq.site^
 ||pcmpcszarkerr.space^
 ||pcnerliukctck.online^
+||pcnkyicitesrb.site^
 ||pcnuhzoxhjhvd.website^
 ||pcpcg47ycvwxzyuq8fkwu.cfd^
 ||pcpeubtsedyev.site^
@@ -127865,6 +127873,7 @@ browsershots.org#@#.advert_area
 ||rbmmrhhwcqunq.site^
 ||rbnfyqwhkwffg.website^
 ||rboiexddajdaq.website^
+||rbolvvkqwvpet.website^
 ||rbp-gen1.site^
 ||rbpksavddouil.store^
 ||rbqcg6g.de^
