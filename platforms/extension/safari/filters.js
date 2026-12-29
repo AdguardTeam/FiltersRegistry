@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.14.87",
-			"timeUpdated": "2026-12-29T00:19:05+0000",
+			"version": "2.5.14.88",
+			"timeUpdated": "2026-12-29T01:13:57+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.46.93",
-			"timeUpdated": "2026-12-28T23:08:20+0000",
+			"version": "2.1.46.94",
+			"timeUpdated": "2026-12-29T01:13:08+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -1792,8 +1792,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/224_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.72.18",
-			"timeUpdated": "2026-12-29T00:18:47+0000",
+			"version": "2.1.72.19",
+			"timeUpdated": "2026-12-29T01:13:33+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
