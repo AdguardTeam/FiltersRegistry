@@ -1,9 +1,9 @@
-! Checksum: h90VbuNPQtKv/Tt0w6kWPQ
-! Diff-Path: ../patches/13/13-s-1798517969-3600.patch
+! Checksum: U2rpxTye/9aOF6Qeds4jCA
+! Diff-Path: ../patches/13/13-s-1798542623-3600.patch
 ! Title: AdGuard Turkish filter
 ! Description: Filter list that specifically removes ads on websites in Turkish language.
-! Version: 2.0.71.3
-! TimeUpdated: 2026-12-29T04:17:23+00:00
+! Version: 2.0.71.4
+! TimeUpdated: 2026-12-29T11:07:55+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -20,6 +20,7 @@
 ! Bad: ||adssubdomain.legitwebsite.com^ (should be in adservers_firstparty.txt)
 !
 !
+||js.theads.io^
 ||stads.cfd^
 ||nawobsophta.cyou^
 ||algarotfixated.com^
@@ -1932,8 +1933,6 @@ webtekno.com##a[href^="https://s.mdznconnect.com/"]
 corumtime.com###siteSag > div[style^="width:"]:not([class])
 ||betewintv*.com/view/theme/safir/img/betetwinpageskin.jpg
 betewintv13.com,utanmazkizlar.com,azginkizlar.com##a[href^="https://cutt.ly/"]
-betnistvizle.com##div[style="text-align: center; margin: 0 auto;"] > a[target="_blank"] > img
-betnistvizle.com###score-board
 denizlihaber.com##a[target="_blank"] > img[class="w-full h-auto"]
 tureng.com##.tureng-searchresults-col-left > div[style]:not([class]):not([id]):has(> .TNG_VIDEO)
 platinonline.com##div.ad-container
@@ -5775,7 +5774,7 @@ dizilab9.*,dizilab8.*###sticky
 kibrissondakika.com##.rek1
 kibrissondakika.com##img[style="width:460px; height:90px"]
 kibrissondakika.com##img[width="460"][height="80"]
-betnistvizle.com,technopat.net,izle7.com,gamer.com.tr,haber7.com##.pageskin
+technopat.net,izle7.com,gamer.com.tr,haber7.com##.pageskin
 kibrissondakika.com##.dikreklamsag
 kibrissondakika.com##div[class^="ortrek"]
 ||kibrissondakika.com/wp-content/uploads/*banner
@@ -6195,6 +6194,13 @@ lovefilmizle.net,elzemfilm.org,dizicaps.*,erotikfilmtube.com,sexfilmleriizle.com
 ! Don't mix frequently changed domains with other rules, to make it easier to maintain,
 ! except some sites that use non-template domain names of mirror sites
 !
+!
+! Frequently changed domains: betnistvizle*.com
+! Source: betnistvizle14.com
+[$domain=/betnistvizle\d+\.com$/]##div[style="text-align: center; margin: 0 auto;"] > a[target="_blank"] > img
+[$domain=/betnistvizle\d+\.com$/]###score-board
+[$domain=/betnistvizle\d+\.com$/]##.popup-overlay
+[$domain=/betnistvizle\d+\.com$/]##.pageskin
 !
 ! Frequently changed domains: *macvartv.live
 ! Source: 39macvartv.live
