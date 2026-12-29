@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: xPN6GxER6g3629CgaiybcQ
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798514066-3600.patch
+! Checksum: 16Zik52EfNf3eL18UjEnxw
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798517977-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.14.90
-! TimeUpdated: 2026-12-29T03:13:14+00:00
+! Version: 2.5.14.91
+! TimeUpdated: 2026-12-29T04:18:37+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -37789,10 +37789,6 @@ cap3.sbs,cap3.monster##+js(addEventListener-defuser, click, ()}, elements, .art-
 cap3.sbs,cap3.monster##+js(no-setTimeout-if, adsbygoogle)
 cap3.sbs,cap3.monster##+js(no-window-open-if)
 cap3.sbs,cap3.monster##+js(no-setTimeout-if, (""\,!1), 100)
-! https://github.com/AdguardTeam/AdguardFilters/issues/208478
-rophim.me##.sspp-area
-rophim.me##.sspp-modal
-rophim.me##.modal-backdrop
 ! https://github.com/AdguardTeam/AdguardFilters/issues/205622
 nhutgg.com##+js(set-constant, CheckAdsBlocked, noopFunc)
 nhutgg.com##+js(set-constant, checkDomain, noopFunc)
@@ -37813,6 +37809,12 @@ animevietsub.*##.video-ad-layer
 animevietsub.*##center > a[target="_blank"] > img
 animevietsub.*##+js(set-cookie, popupOpened, true)
 !
+rophim10.tv##.adserver
+rophim10.tv##.sspp-area
+rophim10.tv###ad-poster
+||rophim*.tv/c-asyncjs.php^$script
+||streamxx.net/api/v*/public/normal-ads?
+||cloudfront.net/*.webp^$domain=rophim10.tv
 bluphim.cam,bluphim.*##.wpm-ads
 ||bluphim.*/wp-content/themes/movie-theme/assets/js/my-catfish-script.js
 ||bluphim.*/wp-content/uploads/*.gif^$image,~3p
@@ -44072,6 +44074,9 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+||fapadise.com/public/assets/banners/
+fapadise.com##a[href="/r/sex-cams/"]
+fapadise.com##.fd-ad
 pixhost.cc##aside[class$="-ad"]
 viper.to##+js(abort-current-script, Document.prototype.createElement, var pick = banners)
 viper.to###ad_global_below_navbar
@@ -57558,7 +57563,7 @@ news18.com##.pani-wid
 ||images.news18.com/static_news18/pix/ibnhome/news18/images/*_banner.jpg
 ||images.news18.com/static_news18/pix/ibnhome/news18/images/*-300X100.jpg
 ||camcam.cc/wp-content/plugins/dh-anti-adblocker/
-thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
+fapadise.com,thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
 ||mycartoonsexgames.com/thumbs/*/$image
 healthcare-digital.com,telcomagazine.com,technologymagazine.com,fintechmagazine.com,zerohedge.com##div[class^="Advert_"]
 dfiles.eu##iframe[width="240px"][height="800px"]
