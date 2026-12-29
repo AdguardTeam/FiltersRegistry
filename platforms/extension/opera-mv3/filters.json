@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.81",
-			"timeUpdated": "2026-12-29T16:35:47+0000",
+			"version": "2.2.3.82",
+			"timeUpdated": "2026-12-29T20:35:41+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.81",
-			"timeUpdated": "2026-12-29T16:35:47+0000",
+			"version": "2.2.3.82",
+			"timeUpdated": "2026-12-29T20:35:41+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1073,8 +1073,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/realodix/AdBlockID/main/dist/adblockid.adfl.txt",
 			"trustLevel": "high",
-			"version": "2.0.31.26",
-			"timeUpdated": "2026-12-28T20:36:06+0000",
+			"version": "2.0.31.27",
+			"timeUpdated": "2026-12-29T20:35:50+0000",
 			"deprecated": false,
 			"languages": [
 				"id"
@@ -1192,8 +1192,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt",
 			"trustLevel": "high",
-			"version": "2.0.16.92",
-			"timeUpdated": "2026-12-29T12:38:21+0000",
+			"version": "2.0.16.93",
+			"timeUpdated": "2026-12-29T20:36:07+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.97.12",
-			"timeUpdated": "2026-12-29T16:36:40+0000",
+			"version": "2.0.97.13",
+			"timeUpdated": "2026-12-29T20:36:22+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
