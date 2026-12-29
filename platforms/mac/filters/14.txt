@@ -1,8 +1,8 @@
-! Checksum: FeHNvELFx583al4qY5utzg
+! Checksum: jlaAyoGhINpBfO7r3M7mQg
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.91.51
-! TimeUpdated: 2026-12-29T11:08:10+00:00
+! Version: 2.2.91.52
+! TimeUpdated: 2026-12-29T12:10:56+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2697,6 +2697,8 @@ sklep.fipro.pl,popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppo
 !
 ! NOTE: Regular rules
 !
+||bad-saarow.de/modules/contrib/loom_cookie/
+reyoho.ru##.wf-cookie-bar
 baden-wuerttemberg.de##.default-modal__overlay
 doordash.com##div[data-testid="lohp-consent-banner"]
 gamer.ru#%#//scriptlet('inject-css-in-shadow-dom', '.cookie-banner { display: none !important; }')
@@ -25990,7 +25992,7 @@ mail.yandex.*#%#//scriptlet('abort-on-property-read', 'Ya.adfoxCode')
 !
 ! Yandex.Search
 ! Main page under the search bar
-ya.ru##.search3__wrapper ~ div[class^="body__"]:has(> div > div > div > a[target="_blank"])
+ya.ru,yandex.*##.search3__wrapper ~ div[class^="body__"]:has(> div > div > div > a[target="_blank"])
 ya.ru##.search3__wrapper ~ div[class^="body__"]:has(> div > div > div > a[aria-labelledby="ad-mark__mark"])
 ya.ru##main[class="body__wrapper"] form ~ div[style^="--height-ratio:"]
 yandex.*##main[class="body__wrapper"] form ~ div > div[style^="--height-ratio:"]
@@ -26478,6 +26480,7 @@ armidaleexpress.com.au,bendigoadvertiser.com.au,canberratimes.com.au,centralwest
 ! The rules for content blockers only:
 ! LINK: AnnoyancesFilter/Popups/sections/antiadblock.txt#content_blockers
 !
+112meldkamer.nl##div[aria-labelledby="adblocker-modal-title"]
 inkonthemap.org##section[aria-labelledby="rd-retry-title"]
 rutube.ru#?#div[id="wdp-system-notifications-toaster"] > div > div[class*="__wdp_notification_"]:has(> div[role="alert"] > div > strong:contains(Блокировщик рекламы))
 livacha.com##div[data-chat] > div.start-0:has(> div.border > div[id^="adv-"])
@@ -39175,6 +39178,7 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+dartsnieuws.com##div.fixed.inset-0:has(button[data-modal-toggle="authentication-modal"][aria-label="Sluiten"])
 game8.co##a[href^="https://www.youtube.com/@game8reviews"]
 baden-wuerttemberg.de##.newsletter-breaker
 digitalcameraworld.com###membership-signup-popup-2
@@ -69409,6 +69413,8 @@ zebratechnologies.force.com##.zbrbot-container
 !
 !   SECTION: Uncategorized
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250626
+gazzetta.it###questo-quello
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246155
 lifestyle.yahoo.com,news.yahoo.com##.relative:has(> iframe[src*="compass.pressekompass.net/compasses"])
 !  visible on mobile
