@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.14.95",
-			"timeUpdated": "2026-12-29T08:11:56+0000",
+			"version": "2.5.14.96",
+			"timeUpdated": "2026-12-29T09:09:46+0000",
 			"languages": []
 		},
 		{
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.91.48",
-			"timeUpdated": "2026-12-29T08:11:00+0000",
+			"version": "2.2.91.49",
+			"timeUpdated": "2026-12-29T09:09:04+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.46.97",
-			"timeUpdated": "2026-12-29T07:08:54+0000",
+			"version": "2.1.46.98",
+			"timeUpdated": "2026-12-29T09:09:09+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.3.14",
-			"timeUpdated": "2026-12-29T08:11:17+0000",
+			"version": "2.1.3.15",
+			"timeUpdated": "2026-12-29T09:09:17+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.90.65",
-			"timeUpdated": "2026-12-29T08:11:22+0000",
+			"version": "2.0.90.66",
+			"timeUpdated": "2026-12-29T09:09:21+0000",
 			"languages": []
 		},
 		{
@@ -341,8 +341,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/21.txt",
-			"version": "2.0.51.75",
-			"timeUpdated": "2026-12-28T20:08:19+0000",
+			"version": "2.0.51.76",
+			"timeUpdated": "2026-12-29T09:09:26+0000",
 			"languages": []
 		},
 		{
@@ -1204,8 +1204,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/224.txt",
-			"version": "2.1.72.22",
-			"timeUpdated": "2026-12-29T06:12:47+0000",
+			"version": "2.1.72.23",
+			"timeUpdated": "2026-12-29T09:09:28+0000",
 			"languages": [
 				"zh"
 			]
