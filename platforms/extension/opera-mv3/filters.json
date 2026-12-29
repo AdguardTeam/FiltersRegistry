@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.79",
-			"timeUpdated": "2026-12-29T08:36:10+0000",
+			"version": "2.2.3.80",
+			"timeUpdated": "2026-12-29T12:37:54+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.79",
-			"timeUpdated": "2026-12-29T08:36:11+0000",
+			"version": "2.2.3.80",
+			"timeUpdated": "2026-12-29T12:37:54+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1168,8 +1168,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
 			"trustLevel": "high",
-			"version": "2.0.47.60",
-			"timeUpdated": "2026-12-28T04:41:52+0000",
+			"version": "2.0.47.61",
+			"timeUpdated": "2026-12-29T12:38:21+0000",
 			"deprecated": false,
 			"languages": [
 				"vi"
@@ -1192,8 +1192,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt",
 			"trustLevel": "high",
-			"version": "2.0.16.91",
-			"timeUpdated": "2026-12-25T12:37:31+0000",
+			"version": "2.0.16.92",
+			"timeUpdated": "2026-12-29T12:38:21+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1283,8 +1283,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.79",
-			"timeUpdated": "2026-12-29T04:47:14+0000",
+			"version": "2.0.26.80",
+			"timeUpdated": "2026-12-29T12:38:25+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.97.10",
-			"timeUpdated": "2026-12-29T08:37:06+0000",
+			"version": "2.0.97.11",
+			"timeUpdated": "2026-12-29T12:38:38+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1492,8 +1492,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 			"trustLevel": "low",
-			"version": "2.0.19.42",
-			"timeUpdated": "2026-12-29T00:58:23+0000",
+			"version": "2.0.19.43",
+			"timeUpdated": "2026-12-29T12:38:40+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
