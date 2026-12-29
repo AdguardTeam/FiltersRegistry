@@ -1,9 +1,9 @@
-! Checksum: mar2hAXMheGK7Mg2QSrcTQ
-! Diff-Path: ../patches/25/25-s-1798409342-3600.patch
+! Checksum: IQ58UQrlAaWxuzFI1EmdEw
+! Diff-Path: ../patches/25/25-s-1798560706-3600.patch
 ! Title: AdGuard Mail Tracking Protection filter
 ! Description: This filter blocks tracking pixels in email clients.
-! Version: 2.0.0.14
-! TimeUpdated: 2026-12-27T22:07:42+00:00
+! Version: 2.0.0.15
+! TimeUpdated: 2026-12-29T16:09:44+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -24,6 +24,10 @@
 !       %2Fpix.gif%3F$image
 ! Bad:  ||newegg.com/mr/ (for instance, should be in specific.txt)
 !
+! peatix.com
+trk2.peatix.com$image
+! ashbymail.com
+click.ashbymail.com$image
 ! MailGun
 /o/eJ*_*-$image
 %2Fo%2FeJ*_*-$image
@@ -125,6 +129,12 @@ com.snowplowanalytics.iglu
 ! Bad: ||example.org^$script (treated it as regular analytics and block it in the Tracking Protection filter,
 !      if a script in not proxied)
 !
+! softbank.jp
+gif.mb.softbank.jp$image
+! webcas.net
+kuronekoyamato.webcas.net$image
+! baitoru.com
+ml7.baitoru.com$image
 ! Steam
 store.steampowered.com/emi/*.gif?snr=$image
 store.steampowered.com%2Femi%2F*.gif%3Fsnr%3D$image
