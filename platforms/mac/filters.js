@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.15.5",
-			"timeUpdated": "2026-12-29T18:09:57+0000",
+			"version": "2.5.15.6",
+			"timeUpdated": "2026-12-29T19:07:24+0000",
 			"languages": []
 		},
 		{
@@ -74,8 +74,8 @@
 			"displayNumber": 1,
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/3.txt",
-			"version": "2.1.19.28",
-			"timeUpdated": "2026-12-29T17:08:23+0000",
+			"version": "2.1.19.29",
+			"timeUpdated": "2026-12-29T19:07:30+0000",
 			"languages": []
 		},
 		{
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.91.57",
-			"timeUpdated": "2026-12-29T18:09:12+0000",
+			"version": "2.2.91.58",
+			"timeUpdated": "2026-12-29T19:06:40+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.47.2",
-			"timeUpdated": "2026-12-29T17:07:30+0000",
+			"version": "2.1.47.3",
+			"timeUpdated": "2026-12-29T19:06:44+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.3.18",
-			"timeUpdated": "2026-12-29T16:09:24+0000",
+			"version": "2.1.3.19",
+			"timeUpdated": "2026-12-29T19:06:53+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.90.73",
-			"timeUpdated": "2026-12-29T18:09:30+0000",
+			"version": "2.0.90.74",
+			"timeUpdated": "2026-12-29T19:06:57+0000",
 			"languages": []
 		},
 		{
@@ -328,8 +328,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/20.txt",
-			"version": "2.0.35.44",
-			"timeUpdated": "2026-12-29T15:09:22+0000",
+			"version": "2.0.35.45",
+			"timeUpdated": "2026-12-29T19:07:01+0000",
 			"languages": []
 		},
 		{
