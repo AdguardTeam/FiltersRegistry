@@ -1,9 +1,9 @@
-! Checksum: qDU14MoEPxjX+y/ew80VUw
-! Diff-Path: ../patches/243_optimized/243_optimized-s-1798447162-14400.patch
+! Checksum: gNQv3lmOa5sS8NbvYximjA
+! Diff-Path: ../patches/243_optimized/243_optimized-s-1798533450-14400.patch
 ! Title: Frellwit's Swedish Filter (Optimized)
 ! Description: Filter that aims to remove regional Swedish ads, tracking, social media, annoyances, sponsored articles etc.
-! Version: 2.0.26.22
-! TimeUpdated: 2026-12-28T08:38:52+00:00
+! Version: 2.0.26.23
+! TimeUpdated: 2026-12-29T08:37:00+00:00
 ! Expires: 10 days (update frequency)
 .ads-gdprlock
 .ax/ad/
@@ -1511,7 +1511,7 @@ swedroid.se#?#.puff:contains(/Aktuellt på Prisjakt/i)
 swehockey.se##[class*="-reklam"], .sif-sponsorer, .teaserblock, .commonblock a:not([href^="/"], [href*="/swehockey.se"])
 sxk.se###start-sponsors
 sydnarkenytt.se##.toppbanner-outer, .reklamplats_hspalt, .egenbanner, .hspalt
-synonyma.se##.iy
+synonyma.se##.iy, div[class^="ad-"]
 synonymer.se#%#//scriptlet('ubo-cookie-remover', '/^ev_did|ev_sid/')
 synonymer.se#%#//scriptlet('ubo-set-local-storage-item', '/^ev_did|ev_sid/', '$remove$')
 synonymer.se##.create-account-banner, .buy-premium-banner, div[class*="pb-"] > div.text-center, div[data-ad-container], .bg-ad-bg
@@ -1682,7 +1682,7 @@ vibilagare.se##a[href^="/partnermaterial/"]
 vietnamportalen.se##br ~ a[target="_blank"]
 vilarare.se,tidningenridsport.se,sulkysport.se##.adcontainer
 vilaser.se##.Internal-ad
-vildmarken.se##.ad-background-container-desktop, .ad-background-container-mobile
+vildmarken.se##.ad-background-container-desktop, .ad-background-container-mobile, .vm-logo-track
 villalivet.se##.mtsnb, .villalivet-target, a[href*="/sponsrat-innehall/"], div[data-td-block-uid="tdi_85"], a[href*="utm_campaign"][target="_blank"], div[data-td-block-uid="tdi_87"], #hb-consent-banner, .vlan, #vlto-topscroll
 villalivet.se#?#.td-block-title span:contains(/sponsr/i):upward(3)
 villatidningen.se##div[data-villa-trackbid]
@@ -2682,6 +2682,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /plugins/the-moneytizer/*$script
 /plugins/thirstyaffiliates-pro
 /plugins/thrive-leads
+/plugins/topicwire$script
 /plugins/trackable-social-share-icons
 /plugins/triggerbee/*
 /plugins/uk-cookie-consent$script,domain=cykla.se
@@ -3004,6 +3005,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /_papers_media/banners
 /_sites_media/*/uploads/Banners
 /_vercel/insights
+/__report/csp$domain=nouw.com
 ?action=advanced-ads-tracking-track
 ?action=get_banners$domain=djungeltrumman.se
 ?autoPlay$subdocument,removeparam=autoPlay,domain=expressen.se
