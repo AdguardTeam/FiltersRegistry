@@ -1,5 +1,5 @@
-! Checksum: qYNGwI3bUf5yYP9br2HYqw
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1798538995-3600.patch
+! Checksum: fqfSYkHVvRvw9dY75V6iIg
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1798596730-3600.patch
 ! Title: AdGuard Social Media filter (Optimized)
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
 ! Version: 2.1.37.16
@@ -121,7 +121,6 @@
 ||xing-share.com^$third-party
 ||yandex.st/share/share.js$third-party
 ||yastatic.net/*/share.js$third-party
-||youtube.com/subscribe_widget$third-party
 ||ssl.pstatic.net/share/js/naver_sharebutton.js$domain=~naver.com
 ||developers.band.us/js/share/band-button.js^$third-party
 ||media.line.me/js/line-button.js^$third-party
@@ -903,6 +902,7 @@ oricon.co.jp##.sns-share-area2
 newarab.com##.social-google-wrapper
 watchott.org#%#//scriptlet('set-local-storage-item', 'watchott-share-dismissed', 'true')
 movieboxonline.net###detail-page > .justify-start.inline-flex div.flex.justify-start.items-center:has(> div[title="share to Facebook"])
+siliconrepublic.com##.social-horizontal-container
 accuradio.com##a[class^="PlayerChannelSection__ShareSongWrapper-"]
 cricinfo.com##button.ds-cursor-pointer:has(> i.icon-share-outlined)
 bcnretail.com##.shareBox_tit
@@ -912,7 +912,6 @@ bcnretail.com##.share_line
 dailymail.com##div[class^="container-"] > button:has(> span[class^="meta-"])
 dailymail.com##div[class^="container-"] > button:has(> span[class^="xTwitter-"])
 dailymail.com##div[class^="container-"] > button:has(> span[class^="whatsapp-"])
-0115765.com##article > div.has-text-centered:has(> button[onclick="share()"])
 wpastra.com##div[class^="astra-advanced-hook-"] > div.wp-block-uagb-container:has(> div.uagb-container-inner-blocks-wrap > div.wp-block-uagb-social-share)
 doniaweb.com##button[id^="elShareItem_"]
 templatemonster.com##.product-share-buttons
@@ -965,7 +964,6 @@ gadgets360.com##._sshr
 teluguone.com##.HomeMobileAnchor
 bianet.org##.gps-banner
 oceanofpdf.com##.share-posts
-sport-express.ru##[class^="sharing_matchcenter"]
 uol.com.br##.solar-social-media
 gamingbible.com##div[class^="article-header-meta_shareLink"]
 womo.ua##.li-email
@@ -1046,7 +1044,6 @@ efsyn.gr##.nav-list--icons:has(> li.nav-item > a[href^="https://www.facebook.com
 lectortmoo.com#$#html { overflow: auto !important; }
 racingnews365.com##.js-share-page
 konhaber.com##div.flex:has(> a#share-twitter)
-the-scientist.com##div[id^="content-"] .flex-col-reverse > .flex-col > span:has(+ .share-buttons)
 promokodus.com##.coupon-share-but
 mequrimequru.jp##.c-shareParts
 mequrimequru.jp##.c-followShareBox
@@ -1084,7 +1081,6 @@ gramota.ru##.bookmark-block__share
 osf.io##osf-socials-share-button
 rclone.org##.col-sidebar > div.card:has(> div.card-body > div.menu > a[href^="https://facebook.com/sharer/sharer.php?"])
 substack.com#?#button:has(> .label:contains(Share))
-foerde.news###socialTeaser
 alternathistory.ru##.share-link-image.fb
 alternathistory.ru##.share-link-image.tw
 alternathistory.ru##.share-link-image.pn
@@ -1587,6 +1583,8 @@ hyperts.net###profile
 ggscore.com##.news-soc
 ggscore.com##.n_share
 aljazeera.com##.rich-share__wrapper
+bloomberg.com##ul[aria-label="Social Media Share Buttons"]
+bloomberg.com##.ds-my-8 > p[style="font-size:14px"]
 star-tex.ru##.article-business__share-container
 star-tex.ru##.article-business__startex-small:has(> .article-business__startex-logo)
 tri247.com##.gb-container > .gb-container:has(> .ns-buttons.ns-no-print)
@@ -1645,7 +1643,6 @@ amarujala.com##.auw_event_share
 onlinewebfonts.com##.aaa
 font.download##button[data-bs-target="#shareModal"]
 kadikama.com##.col-mov-left > div[style="text-align:center;"]
-reforma.com##div > img[alt*="share"]
 reforma.com##.wa-icons
 baseus.com##.product-meta__share
 e-himart.co.kr###share_sns_layer
@@ -1739,7 +1736,6 @@ research.google##.quicklinks__item--share
 funda.nl##button[title="Delen"]
 shh-town-board.com##.vcex-social-share
 darksidebooks.com.br##div[class*="productShareWrapper"]
-rugby.com.au##figcaption > div:has(> div > ul > li > a[title^="Share on"])
 appleinsider.com###article-share-widget-btn
 research.google##.quicklinks-wrapper--sticky
 com-frogmind-badland-humble.en.aptoide.com##div[class^="appview-header_"] > div[class*="ActionContainer"]:has(path[d*="0-1.012.21-1.377.54L4.154 7.52a2.3 2.3 0 00.063"])
@@ -2467,6 +2463,7 @@ englishdom.com##.wrapper-social-activity
 minne.com##div[class^="MySocialMediaShareButton_"]
 wapa.pe##.comp_btns_rdss
 kahoku.news##.vr2_sns-list
+1voice.gr##.footer-social-icons
 gazetasp.com.br##.bloco-social
 verdragonball.online##.general-content:has(> div[class="share"])
 heritage.org##.justify-content-end.col-auto
@@ -2979,7 +2976,6 @@ grapee.jp##.mod-sns-area > li:not([class])
 magazine.cainz.com###sideShareArea
 magazine.cainz.com##.page_sns
 baby.mikihouse.co.jp###singlePost + section:has(.c-unit--sns)
-indiatimes.com##.share-strip
 comingsoon.net##div[data-spot-im-class="vote-links"] + span[class$="__dot"]
 kanobu.ru,igromania.ru##div[class^="ShareLinks_share"]
 streetinsider.com##.sharesection
@@ -3051,6 +3047,7 @@ moneiro.jp##div[class^="css-"] > .chakra-wrap:has(button[aria-label="twitter"])
 pagesix.com##div[data-component="floatingShare"]
 4kporn.xxx##.lists > li:has(> a[href="#tab_share"])
 wsj.com#?#.article-body-tools div[data-headlessui-state] > button[type="button"]:has(> span:contains(Share))
+kincir.com##.share__float
 sorrisi.com##.tvsc-social-share
 profil.at,kurier.at##.shareComponent
 pogovorim.by##.post-read-social-media
@@ -3089,7 +3086,6 @@ studocu.com##button[data-test-selector="modal-test-selector-close-button"] ~ div
 mobills.com.br#?#div.headline:has(> h2:contains(Compartilhe este conteúdo))
 iproxy.online#?#div[class^="sc-"] > div[class^="sc-"]:has(> span:contains(Поделитесь))
 techuk.org##.widget-addthis-share
-popnroll.tv#?#a[href^="/articles/"] > div > span:contains(ツイート):upward(1)
 chitai-gorod.ru##.app-share
 patreon.com##main div[data-pendo-guide] button:has(> div[class^="sc-"] > div > svg[data-tag="IconShare"])
 t-online.de##section > a[aria-label*="teilen"]
@@ -4017,6 +4013,7 @@ karar.com##figcaption .s
 duhuliye.com##.social-buttons > a:not(.fw-bold)
 3dnchu.com##.single_sns_button
 p-chan.jp##.Blog-post__sns
+blubrry.com##a[href^="https://blubrry.com/critmouse/share/"]
 fumufumunews.jp##.js-lazy-widget
 tanp.jp##.productMainSocial
 pokemongolive.com##.blogPost__post__socialLinks
@@ -4076,6 +4073,7 @@ rtlnieuws.nl##.article-content__social
 idnes.cz,m.ekn.kr##.ico-share
 ekn.kr##.view-share
 m.joseilbo.com##.mobile_top_icon
+mnews.sbs.co.kr##.ec_ifshare_list
 refikaninmutfagi.com##.share-post-wrapper
 asahi.com##.l-article-share
 yna.co.kr##button[data-stat-code^="header_share_"]
@@ -4183,6 +4181,7 @@ ccma.cat##.wrapper_M-compartir
 newsdig.tbs.co.jp##.js-share-area
 akorda.kz##.mt-5 > span[style="float: right;"] > a
 phunuonline.com.vn##.pubshare
+sp.live.nicovideo.jp##button[class^="___share-button___"]
 stories.starbucks.co.jp###article-header-tools
 stories.starbucks.co.jp###sb-social-share
 eltiempo.com##.compartir-redes
@@ -4234,7 +4233,6 @@ utaten.com##.newShareLink
 nftnow.com##.sidebar__share
 md.mapion.co.jp##.btn-cont_share
 fakings.com###sharetoggle
-cloudcasting.jp##ul[class^="sideProfile_pubprof-share__list"]
 ecnomikata.com##.sidebar-facebook
 realestate.yahoo.co.jp##.DetailBtnSns
 gadget.phileweb.com##.p--singleMeta-author__share
@@ -5139,7 +5137,6 @@ gameappch.com,osusume.mynavi.jp##[class^="social"]
 makfa.ru##.is-social-list2
 telegramgruplinkleri.com##.header-container
 discours.io##div[class^="social-selection"]
-kkbox.com##.js-share-lightbox
 eadaily.com##.socials-wrapper
 codegym.cc##.share-and-rating
 inpoland.net.pl##.l-shared-header
@@ -5698,13 +5695,11 @@ village-v.co.jp##.inner__column__heading--fourth
 nikkei.com##button[data-rn-track^="share_"]
 nikkei.com##img[alt="この記事を共有する"]
 yarukiouendan.or.jp,lovelive-anime.jp,sova-center.ru,weathermap.co.jp,japanhousela.com,tabigo-media.net,cinra.net##.p-article__share
-hypnosismic-anime.com##.c-side__share
 hoiku-is.jp,shonenjump.com##.sns_icon
 kamuy-anime.com##.twitterSection
 kamuy-anime.com##.sociallist
 fugoukeiji-bul.com##.l-footer_twitter
 fugoukeiji-bul.com##.l-footer_info__share
-tbs.co.jp##.top_twitter_block
 tbs.co.jp##.twitter-block
 tbs.co.jp##ul[class^="top-shareblock"]
 info-maimai.sega.jp,monogatari-series.com##.SNS
@@ -8098,7 +8093,6 @@ forum.xda-developers.com###thread-header-social
 disqus.com###thread-share-menu
 hourei.net,ktgis.net,typepad.com,ntv.co.jp,phantom-world.com,skymetweather.com,amazon.com,tellows-au.com,tellows-tr.com,tellows.at,tellows.be,tellows.ch,tellows.co,tellows.co.nz,tellows.co.uk,tellows.co.za,tellows.com,tellows.com.br,tellows.cz,tellows.de,tellows.es,tellows.fr,tellows.hu,tellows.in,tellows.it,tellows.jp,tellows.mx,tellows.nl,tellows.pl,tellows.pt,tellows.se,tellows.tw###twitter
 lyrsense.com###vk_groups_ls
-mafia-daily.net,mydivision.net###wbounce-modal
 telerik.com##.Blogs-Share
 web.hh-online.jp##.bt-sns
 web.hh-online.jp###d_item-share
@@ -8560,7 +8554,6 @@ twitter.com#?#article > div[class] > div[role="button"]:has(> div[dir="auto"] > 
 agroxxi.ru#?#aside > div.justify-content-center > div:contains(/^Посоветовать коллегам$/)
 readonepiece.com#?#.container > div[class]:has(> div.flex > a[href^="https://www.facebook.com/sharer/"])
 ntv.co.jp##.ntv-aside > div.ntv-box:has(.ntv-box-share)
-letidor.ru#?#.wrapper ~ div[style^="margin-bottom:"]:has(> div > a[href] > div[class^="jsx-"] p ~ span[href]:contains(Подписаться))
 thewikihow.com#?##share > div.row > div[class^="col-"]:has(> div.yandex-share-block)
 valetudo.ru#?#.v_left > div.moduletable:has(#vk_groups)
 opencritic.com#?#app-page-container-right-nav .flex-grow-1 > .text-center:has(> .social-buttons)
@@ -9146,7 +9139,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_ext
 ##.share-tools-v2
 ##div[data-testid="prism-share"]
 ##.article-share-link
-##.m-amp-social
 ##.social-share
 ##.cs-entry__after-share-buttons
 ###share_reddit
@@ -9547,6 +9539,7 @@ href^="https://facebook.com/sharer?u=
 ###smthemes_share
 ###social-actions
 ###social-bar-fixed
+###social-bottom-article
 ~swappa.com###social-buttons
 ~mlh.com,~drwindows.de###social-media
 ###social-plugins
@@ -10315,7 +10308,6 @@ carolinacountry.com###ampz_flyin
 aajtak.in##.rhs-fixwhtsapp
 fiba.basketball###social-promo-flyin
 fridaynightfunkin.fandom.com##.mw-notification-area
-bootcamp.analyticsvidhya.com,blackbelt.analyticsvidhya.com##.whatsapp-floating
 sks-auto.ru##.jllikeproSharesContayner
 ||unpkg.com/micromodal*/dist/micromodal.min.js$domain=versii.if.ua
 besanttechnologies.com##.bt_whatsapp
@@ -10361,6 +10353,7 @@ turkascihaberleri.com##.nofocus
 internet-technologies.ru###popup-subscribe
 iosninja.io###social-modal
 profile.ru###shareModal
+versii.if.ua###lightb_fb_page_like_baner
 versii.if.ua##.overlay_fon
 allmusic.com,solecollector.com###ctoolbar
 kisscartoon.love###spu-98
@@ -10370,7 +10363,6 @@ rusvesna.su#$#.arcticmodal-overlay { display: none!important; }
 rusvesna.su#$#body { overflow: visible!important; }
 tp-link.com##.bottom-popup
 utofiles.com##.hd_pops
-psicolinea.it##.sfsi_outr_div
 khersondaily.com###socialGroups
 outsidethebox.ms##.fixtop
 outsidethebox.ms##.dwpb-action
@@ -10390,7 +10382,6 @@ nationalfm.ro###box-fb-like
 atlasobscura.com##.yt-fly-in
 fishki.pl###facebookLikePopUp
 partnerkin.com##.twidget
-yasamloji.net###faebegald
 bolgegazetesi.com,ozyurtgazetesi.com###kodac
 filmes-torrent-baixar.blogspot.com###fundopop
 places2visit.pl##.ArevicoModal-bg
@@ -10468,7 +10459,6 @@ takehost.biz,7days-ua.com##.fblbCenterOuter
 ilenta.com##body > div#slidebox
 lifeistravel.com.ua,inettools.net###ouibounce-modal
 cabconmodding.com##.FloatingContainer
-video.az###js-dialog-social-overlay
 minval.az###facebook_subscribe
 moderator.az##body > #popupContact
 moderator.az##body > #backgroundPopup
@@ -10502,7 +10492,6 @@ eleman.net###facebox
 eleman.net###facebox_overlay
 ulyanovskcity.ru###fade
 skipol.pl,gifyagusi.pl,boardgamesonline.net,bestel.az,majorgeeks.com,for-ua.com,asn.in.ua,mocasoft.ro,cydiaplus.com,tarihkomplo.com,uptostream.com###fanback
-ensonxeber.com,radyopop.com,31tv.ru,doramy.moy.su###fancybox-overlay
 ensonxeber.com,radyopop.com,31tv.ru###fancybox-wrap
 ukr-today.com,yts.ac###fb-back
 coco01.net###fbCover
@@ -10563,8 +10552,6 @@ pravda.if.ua#$#body { overflow: visible!important; }
 pravda.if.ua#$#.modal-backdrop { display: none!important; }
 bim.com.tr#$#div[class^="modal"] { display: none!important; }
 bim.com.tr#$#body.modal-open { overflow: visible!important; }
-ringside24.com#$#.fader-social { display: none!important; }
-forum.autoua.net#$#.fader-social { display: none!important; }
 forum.autoua.net#$#body { overflow: visible!important; }
 newkaliningrad.ru#$#.modal-backdrop { display: none!important; }
 newkaliningrad.ru#$#body { overflow: visible!important; }
