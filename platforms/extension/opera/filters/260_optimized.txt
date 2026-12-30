@@ -1,9 +1,9 @@
-! Checksum: LQeXO84yA9UCKdVn/TLpxw
-! Diff-Path: ../patches/260_optimized/260_optimized-s-1798519688-14400.patch
+! Checksum: k0DwBCEt+fHM2+m0I6yIiQ
+! Diff-Path: ../patches/260_optimized/260_optimized-s-1798605470-14400.patch
 ! Title: Stevo's AI Blocklist (Optimized)
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.30
-! TimeUpdated: 2026-12-29T04:47:35+00:00
+! Version: 2.0.4.31
+! TimeUpdated: 2026-12-30T04:37:19+00:00
 ! Expires: 10 days (update frequency)
 ##.js--show.gen-ai
 ||widget.kapa.ai/kapa-widget.bundle.js$script,third-party
@@ -48,6 +48,7 @@ www.amazon.*#%#//scriptlet('ubo-set-session-storage-item', 'rufus:panel:dockedSt
 www.amazon.*#%#//scriptlet('ubo-set-session-storage-item', 'rufus:panel', 'null')
 www.amazon.*##.nav-search-rufus-container > #nav-flyout-rufus
 www.amazon.*###rufus-ask-rufus-tooltip
+www.amazon.*##[id^="rufus-price-ingress-"]
 www.amazon.*###nile-inline_feature_div
 www.amazon.*###shopTalk_feature_div
 www.amazon.*###nile-inline-btf_feature_div
@@ -312,6 +313,8 @@ coolors.co##.homepage_tool[href="/color-bot"]
 coolors.co###footer_menu [href="/color-bot"]
 coolors.co###generator_ai-btn
 coolors.co###popover-hint:has(.icon-ai-sparkles-18px)
+||apps.bazaarvoice.com/apps/review_summaries/$script,domain=www.costco.com
+www.costco.com###bv_review_maincontainer .goTcGM > div:has(> .eYyiQm)
 www.crateandbarrel.com##.swat-review-summary-container-border
 docs.cribl.io##[data-action="chatgpt"]
 docs.cribl.io##[data-action="claude"]
@@ -964,6 +967,7 @@ www.imb.com###ucx-symphony-webchat-host
 www.ibm.com##.chat-launcher-container
 www.ibm.com###IBV-Insights-AI-Launch-Button
 www.ibm.com##[class^="WatsonChatBotLauncher-styled__BetaLauncherContainer-sc-"]
+www.ikea.com##.pipf-highlight-reviews__summary-card
 www.ilsole24ore.com##.s-btn--gpt24-outline
 www.ilsole24ore.com##.s-gpt24-form-wrapper
 www.ilsole24ore.com##.s-gpt24-cta
@@ -1348,6 +1352,7 @@ www.pcworld.com##.miso-summary-box
 medicalxpress.com,phys.org,techxplore.com##[data-target="#summary-modal"]
 pictory.ai###livex-chatbot-app
 www.pinterest.com#%#//scriptlet('ubo-json-prune', 'resource_response.data.results.[-].gen_ai_topics')
+www.pinterest.com##.FlexItem_w:has(> .ai-comparison-entrypoint)
 www.pixiv.net#%#//scriptlet('json-prune-fetch-response', '$..[\'body\',\'data\',\'illusts\',\'popular\',\'userIllusts\',\'works\'].*[?.aiType==2]', 'propsToMatch')
 www.pixiv.net#%#//scriptlet('json-prune-fetch-response', '$..body.thumbnails.*.[?.aiType==2]', 'propsToMatch')
 www.pixiv.net#%#//scriptlet('json-prune-fetch-response', '$..illust[?.aiType==2]', 'propsToMatch')

@@ -1,9 +1,9 @@
-! Checksum: gRDO2e2Ph76FcS62RBSphg
-! Diff-Path: ../patches/260/260-s-1798519699-14400.patch
+! Checksum: n3Lxf6Lph21eJfEbD+4dow
+! Diff-Path: ../patches/260/260-s-1798605481-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.30
-! TimeUpdated: 2026-12-29T04:47:35+00:00
+! Version: 2.0.4.31
+! TimeUpdated: 2026-12-30T04:37:19+00:00
 ! Expires: 12 hours (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -135,6 +135,9 @@ www.amazon.*##.nav-search-rufus-container > #nav-flyout-rufus
 ! Rufus button that appears when highlighting text
 ! * Also blocked by rufus network filter
 www.amazon.*###rufus-ask-rufus-tooltip
+! Price history button
+! * Annoyingly, price history seems to be an AI-only feature. Try https://camelcamelcamel.com/ instead.
+www.amazon.*##[id^="rufus-price-ingress-"]
 ! "Ask Alexa" question suggestions below product image carousel
 www.amazon.*###nile-inline_feature_div
 ! "Hear the highlights" AI summary
@@ -798,6 +801,12 @@ coolors.co###footer_menu [href="/color-bot"]
 ! Toolbar - AI tools button
 coolors.co###generator_ai-btn
 coolors.co###popover-hint:has(.icon-ai-sparkles-18px)
+! === Costco ===
+! -- https://www.costco.com/p/-/100471425
+! Member review summary
+||apps.bazaarvoice.com/apps/review_summaries/$script,domain=www.costco.com
+! * Loading placeholder
+www.costco.com###bv_review_maincontainer .goTcGM > div:has(> .eYyiQm)
 ! === Crate & Barrel ===
 ! -- https://www.crateandbarrel.com/facette-white-vase-8.5-by-athena-calderone/s677502
 ! Review summary
@@ -2388,6 +2397,10 @@ www.ibm.com##.chat-launcher-container
 ! -- https://www.ibm.com/thought-leadership/institute-business-value/report/cdo-2023
 www.ibm.com###IBV-Insights-AI-Launch-Button
 www.ibm.com##[class^="WatsonChatBotLauncher-styled__BetaLauncherContainer-sc-"]
+! === Ikea ===
+! -- https://www.ikea.com/us/en/p/kallax-shelf-unit-black-brown-40415601/
+! Customer review summary [review-summary]
+www.ikea.com##.pipf-highlight-reviews__summary-card
 ! === Il Sole 24 Ore ===
 ! -- https://www.ilsole24ore.com/
 ! Header button
@@ -3381,6 +3394,9 @@ pictory.ai###livex-chatbot-app
 !   /pin/969681363537571333/ and /pin/608126755979471436/ have an "AI modified" label when viewing
 !   the image pages, but only the former has the `gen_ai_topics` property in search results.
 www.pinterest.com#%#//scriptlet('ubo-json-prune', 'resource_response.data.results.[-].gen_ai_topics')
+! -- https://www.pinterest.com/pin/469359592423411424/
+! Compare button (requires login)
+www.pinterest.com##.FlexItem_w:has(> .ai-comparison-entrypoint)
 ! === Pixiv ===
 ! Hide images with "AI-generated" label
 ! * Filtered images should match Pixiv's own AI filter (https://www.pixiv.help/hc/en-us/articles/11866167926809-What-are-display-settings-for-AI-generated-work)

@@ -1,9 +1,9 @@
-! Checksum: zFW7br6gCi2kN6ndALqEkg
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1798591737-14400.patch
+! Checksum: P9/okBBn0eZrEcvGtn0MCA
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1798605483-14400.patch
 ! Title: Fanboy's Social Blocking List (Optimized)
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.74.88
-! TimeUpdated: 2026-12-30T00:47:47+00:00
+! Version: 2.1.74.89
+! TimeUpdated: 2026-12-30T04:36:46+00:00
 ! Expires: 12 hours (update frequency)
 -facebook-widget.
 -follow-icon-
@@ -152,7 +152,6 @@ _social-bar/
 ###articleShare
 ###article_share
 ###article_tools_share
-###articlesocial
 ###aside-social-links-container
 ###bdshare
 ###block-menu-menu-social-links
@@ -189,7 +188,6 @@ _social-bar/
 ###facebookFan
 ###facebookIcon
 ###facebookLike
-###facebookLikeBox
 ###facebookLikeButton
 ###facebookShareButton
 ###facebookWidget
@@ -527,7 +525,6 @@ _social-bar/
 ###socialButtons
 ###socialConnect
 ###socialContainer
-###socialFB
 ###socialFacebook
 ###socialFollow
 ###socialFooter
@@ -575,6 +572,7 @@ _social-bar/
 ###social_sharing
 ###social_side_links
 ###social_sidebar
+###social_snapchat
 ###social_top
 ###social_tw
 ###social_twitter
@@ -599,7 +597,6 @@ _social-bar/
 ###sticky-social
 ###stickySocial
 ###sticky_sharing
-###storyShareContainer
 ###subFooterSocial
 ###subscription-box
 ###surveyshare-buttons
@@ -794,6 +791,7 @@ _social-bar/
 ##.article--share
 ##.article--social
 ##.article-bottom-share
+##.article-card__share
 ##.article-content__share-group
 ##.article-footer-share
 ##.article-footer-social
@@ -844,6 +842,7 @@ _social-bar/
 ##.article_header_share
 ##.article_share
 ##.article_social
+##.article_socials
 ##.articlesharebox
 ##.aside-socials
 ##.aspexifblikebox
@@ -969,7 +968,6 @@ _social-bar/
 ##.c-footer__social-media
 ##.c-global-header__social
 ##.c-header__social
-##.c-header_social
 ##.c-list--social
 ##.c-nav-social
 ##.c-navbar-primary__social
@@ -1243,6 +1241,7 @@ _social-bar/
 ##.follow-social
 ##.follow-tw
 ##.follow-twitter
+##.follow-twt
 ##.follow-us-block
 ##.follow-us-box
 ##.follow-us-button
@@ -1254,7 +1253,6 @@ _social-bar/
 ##.followSocial
 ##.followTwitter
 ##.followUsLinks
-##.follow__list
 ##.followus_net
 ##.followuson
 ##.foo-facebook
@@ -1926,6 +1924,7 @@ _social-bar/
 ##.popover-share
 ##.post-content-share
 ##.post-footer-share
+##.post-footer-social
 ##.post-like-share
 ##.post-meta-share
 ##.post-on-social-media
@@ -1941,6 +1940,7 @@ _social-bar/
 ##.post-share-item
 ##.post-share-links
 ##.post-share-menu-item
+##.post-share-panel
 ##.post-share-pinterest
 ##.post-share-widget
 ##.post-sharing
@@ -2021,6 +2021,7 @@ _social-bar/
 ##.scShareText
 ##.scSocialIconsWidget
 ##.scriptlesssocialsharing
+##.sd-share-icon
 ##.sd-sharing
 ##.sd-social
 ##.sd-social-icon-text
@@ -2420,6 +2421,7 @@ _social-bar/
 ##.sharewidget
 ##.sharewrapper
 ##.sharewykop
+##.sharico2
 ##.shariff-button
 ##.sharify-btn-facebook
 ##.sharify-btn-linkedin
@@ -2579,7 +2581,6 @@ _social-bar/
 ##.social-bookmark
 ##.social-bookmarks
 ##.social-box-footer
-##.social-box-widget
 ##.social-btn-container
 ##.social-btn-facebook
 ##.social-btn-list
@@ -2665,7 +2666,6 @@ _social-bar/
 ##.social-list-footer
 ##.social-list-icon
 ##.social-media-bar
-##.social-media-fixed
 ##.social-media-footer
 ##.social-media-header
 ##.social-media-li
@@ -2695,7 +2695,6 @@ _social-bar/
 ##.social-newsletter-container
 ##.social-pages
 ##.social-panel
-##.social-pin
 ##.social-plugins
 ##.social-pod
 ##.social-popover
@@ -2939,7 +2938,6 @@ _social-bar/
 ##.socialwrap
 ##.sociaux
 ##.socshare
-##.sosyalAglar
 ##.sow-social-media-button
 ##.square-social
 ##.ss-facebook
@@ -3415,7 +3413,6 @@ _social-bar/
 ||xing-share.com^$third-party
 ||yandex.st/share/
 ||youtube.com/subscribe_embed?$third-party
-||youtube.com/subscribe_widget$third-party
 ||people.com.cn/img/2020fenxiang/
 iflscience.com###FollowOnGoogleNewsBtn
 amazon.ae,amazon.ca,amazon.cn,amazon.co.jp,amazon.co.uk,amazon.com,amazon.com.au,amazon.com.be,amazon.com.br,amazon.com.mx,amazon.com.tr,amazon.de,amazon.eg,amazon.es,amazon.fr,amazon.in,amazon.it,amazon.nl,amazon.pl,amazon.sa,amazon.se,amazon.sg###Share
@@ -3595,7 +3592,6 @@ spectator.co.uk##.entry-meta__item--social
 arabnews.com##.entry-views
 watchhentai.net##.ep-share-toggle
 thegatewaypundit.com,wersm.com##.essb_links
-michaelwest.com.au##.et_social_icons_container
 trueachievements.com##.fa-comments
 flightatlas.org##.fa-welcome-card
 techradar.com##.facebook-icon
@@ -3713,6 +3709,7 @@ washingtonexaminer.com##.meta-row
 synthanatomy.com##.mh_magazine_facebook_page
 businessinsider.com##.mi-logo-social-container
 news18.com##.midgprfd
+lifewire.com##.mm-nav-footer__social
 autonocion.com##.mn-share
 boxofficemojo.com##.mojo-fb-logo
 boxofficemojo.com##.mojo-tw-logo
@@ -3745,7 +3742,6 @@ omgubuntu.co.uk##.omg-socials
 otakumode.com##.p-product-detail__social-buttons
 latimes.com##.page-actions
 operawire.com##.page-social-share
-pcguide.com##.pcg-follow
 news18.com##.phtshare
 theroar.com.au##.pm-share-horizontal
 getcomics.org##.post-footer-shr
@@ -3821,6 +3817,7 @@ rte.ie##.social-btn-container
 gfinityesports.com,stealthoptional.com##.social-follow-unit
 vinepair.com##.social-footer-row
 digitimes.com##.social-frame
+siliconrepublic.com##.social-horizontal-container
 firstpost.com##.social-ic-wrap
 tmz.com##.social-item
 knewz.com,politico.eu,revolvermag.com##.social-items
@@ -3908,6 +3905,7 @@ indiatoday.in##.whtspp_share
 androidheadlines.com##.widget-ahcount
 fandom.com##.wikia-bar-anon
 windowslatest.com##.wl-floatbar
+californiawaterblog.com,cheknews.ca,comicbook.com,hyperallergic.com,reneweconomy.com.au,vice.com##.wp-block-jetpack-sharing-buttons
 vice.com##.wp-block-jetpack-sharing-buttons-wrapper
 techcrunch.com##.wp-block-tc23-author-card-social
 techcrunch.com##.wp-block-techcrunch-social-share
@@ -4158,6 +4156,7 @@ open.online##.container-meta-social
 iodonna.it##.eltdf-woo-social-share-holder
 alfredopedulla.com##.fb-banner
 spaziogames.it##.flex.gap-x-2.mx-auto.my-4
+focus.it##.foc-footer-social
 ilfattoquotidiano.it##.ifq-news-meta__share
 ilfattoquotidiano.it##.ifq-post__share
 alfredopedulla.com##.ig-banner
@@ -4282,6 +4281,7 @@ eldebate.com,eleconomista.com.mx,listindiario.com##.c-footer__share
 adslzone.net##.comments-social-share
 wapa.pe##.container_shared--internal
 elcolombiano.com##.contenedor-google-noticias
+eldiario.es,eldiarioar.com##.edi-social-buttons
 elperiodico.com,sport.es##.ft-mol-rrss-column
 milenio.com##.google-news-follow
 dolarhoy.com##.header__redes
