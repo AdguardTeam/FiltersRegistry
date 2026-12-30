@@ -1,8 +1,8 @@
-! Checksum: bXWvfF38mnmB1Pz2MAX06Q
+! Checksum: VhOk+hKb8fa6Ssx6G30T7w
 ! Title: AdGuard Base filter
 ! Description: EasyList + AdGuard English filter. This filter is necessary for quality ad blocking.
-! Version: 2.5.15.23
-! TimeUpdated: 2026-12-30T12:11:38+00:00
+! Version: 2.5.15.24
+! TimeUpdated: 2026-12-30T13:08:36+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -40791,8 +40791,9 @@ netflix.com#%#(()=>{const replaceMap={adBreaks:[],adState:null,currentAdBreak:"u
 !netflix.com#%#//scriptlet('set-constant', 'netflix.appContext.state.model.models.truths.data.isAdsPlan', 'false')
 !netflix.com#%#//scriptlet('set-constant', 'netflix.appContext.state.model.models.playerModel.data.config.core.initParams.enableAdPlaygraphs', 'false')
 ! Ads when pausing
-netflix.com#%#//scriptlet('json-prune-fetch-response', 'data.pinotPlaymodePausePageV2', '', '/graphql')
 netflix.com##div[data-uia="pause-ad"]
+!+ NOT_PLATFORM(ext_ublock)
+netflix.com#%#//scriptlet('json-prune-fetch-response', 'data.pinotPlaymodePausePageV2', '', '/graphql')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/135340
 eroti.ga#%#//scriptlet("abort-current-inline-script", "eval", "popunder")
 ! https://github.com/AdguardTeam/AdguardFilters/issues/135347
@@ -45097,15 +45098,17 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+tvline.com#?##content > div.under-art > h2.section-header:contains(Recommended)
+autoevolution.com###lazyaside
 ||api.jerkmotion.com/*/z?z=*&sub=
 ||api.jerkmotion.com/*https%3A%2F%2Fs.magsrv.com%2F
 edmontonjournal.com##.pmd-ad-content-placeholder
 filecrypt.click#%#//scriptlet('trusted-set-session-storage-item', 'fp', '$now$')
 filecrypt.click#%#//scriptlet('hide-in-shadow-dom', '.layer.is-open')
 outlook.live.com##article[data-testid="Advertisement"]
+gadgetsnow.indiatimes.com##div[data-articlemsid] > div:not([class]) > div[class]:has(> div[id^="div-gpt-ad"])
 gadgetsnow.indiatimes.com##.mb20:has(> .dfp)
 gadgetsnow.indiatimes.com##.mb40:has(> .dfp)
-gadgetsnow.indiatimes.com###app > div > div:has(> .dfp)
 gadgetsnow.indiatimes.com##div[style="min-height: 250px;"]:has(> .dfp)
 wweek.com#$#body { margin-top: 0 !important; }
 skyscrapercity.com##.primis-sponsored-post
@@ -69245,6 +69248,11 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_apps
 ! ATTENTION: The rules in this section must be accompanied by a link of an issue, where the problem will be fixed
 ! or with clear description what to do next
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250919
+! Fixed by Scriptlets v3.0.1
+! TODO: remove when Scriptlets lib will be updated to v3 in CoreLibs apps
+!+ PLATFORM(windows, mac, android, cli)
+support.paramountplus.com#@%#//scriptlet('trusted-click-element', '#onetrust-reject-all-handler')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249863
 @@||ct.captcha-delivery.com^$domain=researchgate.net
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249739
@@ -93983,6 +93991,7 @@ browsershots.org#@#.advert_area
 ||31o0jl63.de^
 ||3258994ce4.com^
 ||32711d677a.com^
+||327k4uhgk1wzc33.rest^
 ||32i45wr1r4v6qhrhyuxvkm7uz5xfu.cfd^
 ||333pzfiqk2tm5k7pvr.cfd^
 ||3399beca29.com^
@@ -97041,6 +97050,7 @@ browsershots.org#@#.advert_area
 ||arcticsdargue.rest^
 ||arctiidunction.rest^
 ||arctiumplunger.com^
+||arctoidvolumed.com^
 ||arctwjodckpyz.site^
 ||arcualjujuistbiped.cfd^
 ||ardacxtirzki.in^
@@ -101755,6 +101765,7 @@ browsershots.org#@#.advert_area
 ||cloabobra.cyou^
 ||clobberprocurertightwad.com^
 ||clockangrilypotter.com^
+||clocksleucic.com^
 ||clocksuch.com^
 ||clockwiseleaderfilament.com^
 ||clockwisequillwilfrid.com^
@@ -102517,6 +102528,7 @@ browsershots.org#@#.advert_area
 ||cpiutdrcihvim.space^
 ||cpkkovvuacrwx.site^
 ||cplayer.pw^
+||cpldcjazlmmcn.com^
 ||cpm.biz^
 ||cpm20.com^
 ||cpmadvisors.com^
@@ -104717,6 +104729,7 @@ browsershots.org#@#.advert_area
 ||dodsepaxial.com^
 ||doebirddrowner.com^
 ||doesknysnafunnels.cyou^
+||dofyydekgdusx.online^
 ||dogblowenjoyer.com^
 ||dogcbhkupqzor.website^
 ||dogearsalypine.cyou^
@@ -106120,6 +106133,7 @@ browsershots.org#@#.advert_area
 ||eelamendshire.com^
 ||eelgxkthsysct.online^
 ||eelpoutseptime.cfd^
+||eelpoutsparked.com^
 ||eemdoqxupekus.online^
 ||eemehsezfbdjj.online^
 ||eemeresuovsbe.online^
@@ -107146,6 +107160,7 @@ browsershots.org#@#.advert_area
 ||estuousmoo.com^
 ||esuijzvtgbuhm.site^
 ||esumsibhngetz.space^
+||esunwiboxzhkk.online^
 ||esvjbyb.com^
 ||eswnaoudswvln.site^
 ||eswpfkuwyovtm.space^
@@ -113029,6 +113044,7 @@ browsershots.org#@#.advert_area
 ||hwujawduwda.in^
 ||hwuwbmjetohwl.online^
 ||hwvzysmzxzpmf.online^
+||hwywiwgupan.in^
 ||hx9t83vx.xyz^
 ||hxdaevqueqpnv.site^
 ||hxdswx.com^
@@ -113132,6 +113148,7 @@ browsershots.org#@#.advert_area
 ||hyzurcmizqwvx.website^
 ||hyzuxjpmgqhca.space^
 ||hz5pbhctkjgnvhm.cfd^
+||hzbbkuznowhfb.online^
 ||hzcexkvwglffa.space^
 ||hzcjelplyiidts.com^
 ||hzeartjirlhdv.site^
@@ -121127,6 +121144,7 @@ browsershots.org#@#.advert_area
 ||mwbfchluxoovy.online^
 ||mwbhwpawseqch.website^
 ||mwbowrybfgbcx.space^
+||mwchowvrenofi.site^
 ||mwdlngmxidwms.site^
 ||mwfyxvgvmijdv.site^
 ||mwhjmncborxmg.website^
@@ -130094,6 +130112,7 @@ browsershots.org#@#.advert_area
 ||rtlvdigmeoxdx.website^
 ||rtmark.net^
 ||rtmkoajpevprj.space^
+||rtmsupasugevw.site^
 ||rtmtuclivckwu.site^
 ||rtmwaiihmnwfz.space^
 ||rtmyrhdfbzsmk.com^
@@ -130992,6 +131011,7 @@ browsershots.org#@#.advert_area
 ||sdythwmcscudi.website^
 ||sdzeumuicypzz.space^
 ||seabedswitney.cyou^
+||seacockonymousvermian.cyou^
 ||seafoambaft.cfd^
 ||seafoodclickwaited.com^
 ||sealedeng.cyou^
@@ -136303,6 +136323,7 @@ browsershots.org#@#.advert_area
 ||ujkemwsgdlsmy.space^
 ||ujkewxkcnkyqg.online^
 ||ujkjhxeltkshw.online^
+||ujkqoaqkqdrmn.site^
 ||ujlolbxhbczbh.online^
 ||ujlqgbvetzjmf.space^
 ||ujmlxnnzybfvh.online^
@@ -138567,6 +138588,7 @@ browsershots.org#@#.advert_area
 ||vudbctybnxdon.space^
 ||vudequyangktk.site^
 ||vudnpysryo.in^
+||vudofwadca.in^
 ||vueffikzsjewx.online^
 ||vuevgiavjbplr.space^
 ||vufexkwyffyvs.space^
@@ -139795,6 +139817,7 @@ browsershots.org#@#.advert_area
 ||wlgpiowclziox.space^
 ||wlgzbrextwmfm.website^
 ||wljmjoptxcish.online^
+||wlk6voqrp6pct3jgom66.cfd^
 ||wlkepqncdnsfo.space^
 ||wlkokwriavlw.com^
 ||wlmleoeykzsmm.space^
@@ -143666,6 +143689,7 @@ browsershots.org#@#.advert_area
 ||zyjlsoofkpxrm.space^
 ||zyjxpxtwuxwcb.online^
 ||zykzopmllsteg.online^
+||zymehete.rest^
 ||zymicweanie.com^
 ||zymominachierastrose.cfd^
 ||zynazcswjjssp.website^

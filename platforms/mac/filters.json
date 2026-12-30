@@ -46,8 +46,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/1.txt",
-			"version": "2.1.10.56",
-			"timeUpdated": "2026-12-30T05:09:06+0000",
+			"version": "2.1.10.57",
+			"timeUpdated": "2026-12-30T13:08:11+0000",
 			"languages": [
 				"ru"
 			]
@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.15.23",
-			"timeUpdated": "2026-12-30T12:11:38+0000",
+			"version": "2.5.15.24",
+			"timeUpdated": "2026-12-30T13:08:36+0000",
 			"languages": []
 		},
 		{
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.91.66",
-			"timeUpdated": "2026-12-30T12:10:43+0000",
+			"version": "2.2.91.67",
+			"timeUpdated": "2026-12-30T13:07:51+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.47.11",
-			"timeUpdated": "2026-12-30T11:07:44+0000",
+			"version": "2.1.47.12",
+			"timeUpdated": "2026-12-30T13:07:56+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.3.27",
-			"timeUpdated": "2026-12-30T12:10:59+0000",
+			"version": "2.1.3.28",
+			"timeUpdated": "2026-12-30T13:08:05+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.90.76",
-			"timeUpdated": "2026-12-30T05:09:02+0000",
+			"version": "2.0.90.77",
+			"timeUpdated": "2026-12-30T13:08:08+0000",
 			"languages": []
 		},
 		{
@@ -341,8 +341,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/21.txt",
-			"version": "2.0.51.80",
-			"timeUpdated": "2026-12-30T12:11:11+0000",
+			"version": "2.0.51.81",
+			"timeUpdated": "2026-12-30T13:08:14+0000",
 			"languages": []
 		},
 		{
