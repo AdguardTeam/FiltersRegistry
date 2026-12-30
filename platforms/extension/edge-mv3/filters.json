@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.15.22",
-			"timeUpdated": "2026-12-30T11:08:41+0000",
+			"version": "2.5.15.23",
+			"timeUpdated": "2026-12-30T12:11:38+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/4.txt",
 			"trustLevel": "full",
-			"version": "2.1.37.18",
-			"timeUpdated": "2026-12-30T05:09:41+0000",
+			"version": "2.1.37.19",
+			"timeUpdated": "2026-12-30T12:11:52+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -650,8 +650,8 @@
 				"ext_android_cb"
 			],
 			"trustLevel": "full",
-			"version": "2.0.14.94",
-			"timeUpdated": "2026-12-29T07:08:59+0000",
+			"version": "2.0.14.95",
+			"timeUpdated": "2026-12-30T12:10:55+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -671,8 +671,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/18.txt",
 			"trustLevel": "full",
-			"version": "2.1.3.26",
-			"timeUpdated": "2026-12-30T11:07:57+0000",
+			"version": "2.1.3.27",
+			"timeUpdated": "2026-12-30T12:10:59+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -737,8 +737,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/edge-mv3/filters/21.txt",
 			"trustLevel": "full",
-			"version": "2.0.51.79",
-			"timeUpdated": "2026-12-30T05:09:09+0000",
+			"version": "2.0.51.80",
+			"timeUpdated": "2026-12-30T12:11:11+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [

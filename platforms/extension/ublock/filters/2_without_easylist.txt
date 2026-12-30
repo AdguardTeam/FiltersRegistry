@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: fZU26bTtfegzQmF/jjrtgw
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798628999-3600.patch
+! Checksum: pRhAL4lDwJkRXJ+CuUuR2g
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798632761-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.15.22
-! TimeUpdated: 2026-12-30T11:08:41+00:00
+! Version: 2.5.15.23
+! TimeUpdated: 2026-12-30T12:11:38+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -40180,7 +40180,7 @@ netflix.com##+js(json-prune, result.adverts)
 !+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
 ! Disabled due to https://github.com/AdguardTeam/AdguardFilters/issues/137980#issuecomment-1372856216
 ! Ads when pausing
-netflix.com##+js(json-prune, data.pinotPausedPlaybackPage)
+netflix.com##+js(json-prune-fetch-response, data.pinotPlaymodePausePageV2, , propsToMatch, /graphql)
 netflix.com##div[data-uia="pause-ad"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/135340
 eroti.ga##+js(abort-current-script, eval, popunder)
