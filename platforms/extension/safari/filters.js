@@ -341,8 +341,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/1_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.10.55",
-			"timeUpdated": "2026-12-29T16:09:34+0000",
+			"version": "2.1.10.56",
+			"timeUpdated": "2026-12-30T05:09:06+0000",
 			"deprecated": false,
 			"languages": [
 				"ru"
@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/2_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.5.15.15",
-			"timeUpdated": "2026-12-30T04:10:02+0000",
+			"version": "2.5.15.16",
+			"timeUpdated": "2026-12-30T05:09:32+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/3_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.19.33",
-			"timeUpdated": "2026-12-30T04:10:08+0000",
+			"version": "2.1.19.34",
+			"timeUpdated": "2026-12-30T05:09:37+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -410,8 +410,8 @@
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/4_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.37.17",
-			"timeUpdated": "2026-12-30T04:10:13+0000",
+			"version": "2.1.37.18",
+			"timeUpdated": "2026-12-30T05:09:41+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -526,8 +526,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/9_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.36.98",
-			"timeUpdated": "2026-12-30T04:10:17+0000",
+			"version": "2.0.36.99",
+			"timeUpdated": "2026-12-30T05:09:45+0000",
 			"deprecated": false,
 			"languages": [
 				"es",
@@ -570,8 +570,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/11_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.74.45",
-			"timeUpdated": "2026-12-30T04:09:04+0000",
+			"version": "2.0.74.46",
+			"timeUpdated": "2026-12-30T05:08:33+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -625,8 +625,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.2.91.61",
-			"timeUpdated": "2026-12-30T04:09:17+0000",
+			"version": "2.2.91.62",
+			"timeUpdated": "2026-12-30T05:08:45+0000",
 			"languages": [],
 			"tags": [
 				5,
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.47.7",
-			"timeUpdated": "2026-12-30T03:09:07+0000",
+			"version": "2.1.47.8",
+			"timeUpdated": "2026-12-30T05:08:49+0000",
 			"languages": [],
 			"tags": [
 				45,
@@ -707,8 +707,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/18_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.3.22",
-			"timeUpdated": "2026-12-30T04:09:30+0000",
+			"version": "2.1.3.23",
+			"timeUpdated": "2026-12-30T05:08:58+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -729,8 +729,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/19_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.90.75",
-			"timeUpdated": "2026-12-30T04:09:33+0000",
+			"version": "2.0.90.76",
+			"timeUpdated": "2026-12-30T05:09:02+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -773,8 +773,8 @@
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/21_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.0.51.78",
-			"timeUpdated": "2026-12-29T14:09:09+0000",
+			"version": "2.0.51.79",
+			"timeUpdated": "2026-12-30T05:09:09+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1792,8 +1792,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/safari/filters/224_optimized.txt",
 			"trustLevel": "full",
-			"version": "2.1.72.27",
-			"timeUpdated": "2026-12-30T02:11:02+0000",
+			"version": "2.1.72.28",
+			"timeUpdated": "2026-12-30T05:09:12+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
