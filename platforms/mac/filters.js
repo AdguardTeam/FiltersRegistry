@@ -430,8 +430,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.80.89",
-			"timeUpdated": "2026-12-30T16:36:01+0000",
+			"version": "2.1.80.90",
+			"timeUpdated": "2026-12-30T20:35:18+0000",
 			"languages": []
 		},
 		{
@@ -515,8 +515,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.85",
-			"timeUpdated": "2026-12-30T16:36:05+0000",
+			"version": "2.2.3.86",
+			"timeUpdated": "2026-12-30T20:35:22+0000",
 			"languages": []
 		},
 		{
@@ -533,8 +533,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.18.49",
-			"timeUpdated": "2026-12-30T12:38:58+0000",
+			"version": "2.0.18.50",
+			"timeUpdated": "2026-12-30T20:35:22+0000",
 			"languages": []
 		},
 		{
@@ -561,8 +561,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
-			"version": "2.2.3.87",
-			"timeUpdated": "2026-12-30T16:36:06+0000",
+			"version": "2.2.3.88",
+			"timeUpdated": "2026-12-30T20:35:23+0000",
 			"languages": []
 		},
 		{
@@ -604,8 +604,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
-			"version": "2.2.3.87",
-			"timeUpdated": "2026-12-30T16:36:07+0000",
+			"version": "2.2.3.88",
+			"timeUpdated": "2026-12-30T20:35:23+0000",
 			"languages": [
 				"ar"
 			]
@@ -624,8 +624,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.86",
-			"timeUpdated": "2026-12-30T16:36:09+0000",
+			"version": "2.2.3.87",
+			"timeUpdated": "2026-12-30T20:35:25+0000",
 			"languages": []
 		},
 		{
@@ -709,8 +709,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.77.58",
-			"timeUpdated": "2026-12-30T16:36:17+0000",
+			"version": "2.1.77.59",
+			"timeUpdated": "2026-12-30T20:35:33+0000",
 			"languages": []
 		},
 		{
@@ -740,8 +740,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/realodix/AdBlockID/main/dist/adblockid.adfl.txt",
-			"version": "2.0.31.27",
-			"timeUpdated": "2026-12-29T20:35:50+0000",
+			"version": "2.0.31.28",
+			"timeUpdated": "2026-12-30T20:35:33+0000",
 			"languages": [
 				"id"
 			]
@@ -778,8 +778,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.69.75",
-			"timeUpdated": "2026-12-30T08:36:19+0000",
+			"version": "2.1.69.76",
+			"timeUpdated": "2026-12-30T20:35:39+0000",
 			"languages": []
 		},
 		{
@@ -796,8 +796,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.74.92",
-			"timeUpdated": "2026-12-30T16:36:28+0000",
+			"version": "2.1.74.93",
+			"timeUpdated": "2026-12-30T20:35:42+0000",
 			"languages": []
 		},
 		{
@@ -814,8 +814,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.75.61",
-			"timeUpdated": "2026-12-30T16:36:29+0000",
+			"version": "2.0.75.62",
+			"timeUpdated": "2026-12-30T20:35:42+0000",
 			"languages": []
 		},
 		{
@@ -934,8 +934,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.87",
-			"timeUpdated": "2026-12-30T16:36:33+0000",
+			"version": "2.2.3.88",
+			"timeUpdated": "2026-12-30T20:35:45+0000",
 			"languages": []
 		},
 		{
@@ -1014,8 +1014,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.13",
-			"timeUpdated": "2026-12-30T16:36:36+0000",
+			"version": "2.2.3.14",
+			"timeUpdated": "2026-12-30T20:35:47+0000",
 			"languages": []
 		},
 		{
@@ -1255,8 +1255,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
-			"version": "2.0.26.83",
-			"timeUpdated": "2026-12-30T16:36:46+0000",
+			"version": "2.0.26.84",
+			"timeUpdated": "2026-12-30T20:35:56+0000",
 			"languages": [
 				"ko"
 			]
@@ -1324,8 +1324,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.87",
-			"timeUpdated": "2026-12-30T16:36:47+0000",
+			"version": "2.2.3.88",
+			"timeUpdated": "2026-12-30T20:35:57+0000",
 			"languages": []
 		},
 		{
@@ -1495,8 +1495,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.72.93",
-			"timeUpdated": "2026-12-30T08:36:44+0000",
+			"version": "2.1.72.94",
+			"timeUpdated": "2026-12-30T20:36:03+0000",
 			"languages": []
 		},
 		{
@@ -1577,8 +1577,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.99.93",
-			"timeUpdated": "2026-12-30T16:36:59+0000",
+			"version": "2.1.99.94",
+			"timeUpdated": "2026-12-30T20:36:04+0000",
 			"languages": []
 		},
 		{
@@ -1633,8 +1633,8 @@
 				"ios",
 				"android"
 			],
-			"version": "2.0.21.41",
-			"timeUpdated": "2026-12-25T16:36:43+0000",
+			"version": "2.0.21.42",
+			"timeUpdated": "2026-12-30T20:36:06+0000",
 			"languages": []
 		},
 		{
@@ -1654,8 +1654,8 @@
 				"ext_safari",
 				"ext_android_cb"
 			],
-			"version": "2.0.10.79",
-			"timeUpdated": "2026-12-25T16:36:43+0000",
+			"version": "2.0.10.80",
+			"timeUpdated": "2026-12-30T20:36:07+0000",
 			"languages": []
 		},
 		{
@@ -1683,8 +1683,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
-			"version": "2.0.97.18",
-			"timeUpdated": "2026-12-30T16:37:04+0000",
+			"version": "2.0.97.19",
+			"timeUpdated": "2026-12-30T20:36:07+0000",
 			"languages": [
 				"hi"
 			]
@@ -1765,8 +1765,8 @@
 			"displayNumber": 100,
 			"groupId": 4,
 			"subscriptionUrl": "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt",
-			"version": "2.0.4.31",
-			"timeUpdated": "2026-12-30T04:37:19+0000",
+			"version": "2.0.4.32",
+			"timeUpdated": "2026-12-30T20:36:11+0000",
 			"languages": []
 		}
 	]
