@@ -1,9 +1,9 @@
-! Checksum: rbGyUxm6bCVsVMIgnq1YlQ
-! Diff-Path: ../patches/7_optimized/7_optimized-s-1798643371-3600.patch
+! Checksum: fGmwvunC1ZPzVIM7VPgsOg
+! Diff-Path: ../patches/7_optimized/7_optimized-s-1798647055-3600.patch
 ! Title: AdGuard Japanese filter (Optimized)
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.76
-! TimeUpdated: 2026-12-30T15:09:10+00:00
+! Version: 2.0.79.77
+! TimeUpdated: 2026-12-30T16:10:29+00:00
 ! Expires: 5 days (update frequency)
 ||ias.rakuten.co.jp^$third-party,domain=~rakuten-co.jp|~rakuten.ne.jp
 ||stralia.link^$third-party
@@ -385,6 +385,34 @@
 ||kok.eroterest.net^
 ||ad-hatena.com^
 ||advert.punyu.com^
+$third-party,domain=matomeantena.com|nullpoantenna.com
+||matomeantena.com^$image,media,xmlhttprequest
+||nullpoantenna.com^$image,media,xmlhttprequest
+@@||matomeantena.com/apple-touch-icon.png|$image,~third-party
+@@||matomeantena.com/assets/matomeantena/img/parts/*.png|$image,~third-party
+@@||matomeantena.com/caches/img/capture/*.jpg?v=$image,~third-party
+@@||matomeantena.com/caches/img/favicon/*.png|$image,~third-party
+@@||matomeantena.com/caches/img/p/matomeantena/*/*.gif|$image,~third-party
+@@||matomeantena.com/favicon.png|$image,~third-party
+@@||matomeantena.com/favicon.ico|$image,~third-party
+@@||nullpoantenna.com/apple-touch-icon.png|$image,~third-party
+@@||nullpoantenna.com/assets/nullpoantenna/img/parts/*.png|$image,~third-party
+@@||nullpoantenna.com/caches/img/capture/*.jpg?v=$image,~third-party
+@@||nullpoantenna.com/caches/img/favicon/*.png|$image,~third-party
+@@||nullpoantenna.com/caches/img/p/nullpoantenna/*/*.gif|$image,~third-party
+@@||nullpoantenna.com/favicon.ico|$image,~third-party
+@@||nullpoantenna.com/favicon.png|$image,~third-party
+@@||go.septaent.com/favicon.ico?$xmlhttprequest,domain=matomeantena.com|nullpoantenna.com
+||nullpoantenna.com/w/$script
+||nullpoantenna.com/*.json|$xmlhttprequest
+||matomeantena.com/w/$script
+||matomeantena.com/*.json|$xmlhttprequest
+matomeantena.com,nullpoantenna.com##.bnr-box
+matomeantena.com,nullpoantenna.com##a[rel*="sponsored"]
+matomeantena.com,nullpoantenna.com##a[referrerpolicy]
+matomeantena.com,nullpoantenna.com##li[data-text-view]
+matomeantena.com,nullpoantenna.com##video
+matomeantena.com,nullpoantenna.com##[data-view-url]
 @@||adm.shinobi.jp/abd.js$domain=momoiroadult.com|travel-bookmark.net|presscarry.com|monte-carlo-lab.pages.dev|masa-web.jp|marvelousact.hatenablog.jp|lyrics-jpop.net|jyankuotakarakanteidan.blogspot.com|hirotron.com|erotaredogaonly.xyz|hitorikoubou.com
 @@||plicy.net^$generichide
 !+ PLATFORM(ios, ext_safari, ext_android_cb)
@@ -1266,6 +1294,7 @@ city.aomori.aomori.jp,lg.jp,city.numata.gunma.jp,city.tokai.aichi.jp,city.noda.c
 city.iwakura.aichi.jp,city.gose.nara.jp,city.inazawa.aichi.jp,city.kawasaki.jp,city.nagoya.jp,city.yao.osaka.jp,city.ikoma.lg.jp,city.higashiosaka.lg.jp,city.higashiomi.shiga.jp,city.ogaki.lg.jp,city.tama.lg.jp,city.inzai.lg.jp,city.kyotanabe.lg.jp,city.himeji.lg.jp,city.hirakata.osaka.jp,city.osaka.lg.jp,city.kyoto.lg.jp,city.maizuru.kyoto.jp,city.iga.lg.jp##.bana
 city.shiroishi.miyagi.jp,city.motomiya.lg.jp,city.sanyo-onoda.lg.jp,pref.hiroshima.lg.jp,city.fukuyama.hiroshima.jp,city.niiza.lg.jp,city.kure.lg.jp,city.hatsukaichi.hiroshima.jp,city.ebetsu.hokkaido.jp,city.shunan.lg.jp,city.tondabayashi.lg.jp,city.miki.lg.jp,city.ozu.ehime.jp,city.toda.saitama.jp,city.ageo.lg.jp,pref.fukushima.lg.jp,pref.okayama.jp,city.oyama.tochigi.jp,city.kimitsu.lg.jp,city.ishikari.hokkaido.jp,city.minamiawaji.hyogo.jp,city.yamaguchi.lg.jp###banner_footer1
 gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
+x.gd##div[data-label="広告"]
 gakkou.net##.side300bnrArea
 gakkou.net###head-banner
 ||liveidol.blog/ads/
@@ -1300,10 +1329,6 @@ goxfile.net##.ad-preview-overlay
 roboin.io##article > article > h1 ~ div[class^="_"]:has(> div > ins.adsbygoogle)
 kotaro269.com###pc-footer-ad
 eiga.com,kochinews.co.jp,libre-co.com,livedoor.com,living.jp,mobagate.net,news.infoseek.co.jp##.ad-box
-||com/assets/mv/*$image,media,domain=matomeantena.com|nullpoantenna.com
-/\.com\/[0-9a-z]+\/[A-Za-z]+\?z=[0-9]+$/$script,~third-party,match-case,domain=matomeantena.com|nullpoantenna.com
-matomeantena.com,nullpoantenna.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
-matomeantena.com,nullpoantenna.com###footer ~ div[data-u]
 ||kosei.hitorikoubou.com/assets/admax-result.js
 ||kosei.hitorikoubou.com/assets/interstitial.js
 ||hito.hitorikoubou.com/adstir.html
@@ -3707,11 +3732,6 @@ eow.alc.co.jp###pc-sticky-ad
 eow.alc.co.jp##.rectangle_right
 eow.alc.co.jp###eijiro_pc_top_01
 cyclesports.jp##.newsWrap > .banner
-||nullpoantenna.com/w/$script
-||nullpoantenna.com/*.json|$xmlhttprequest
-||matomeantena.com/w/$script
-||matomeantena.com/*.json|$xmlhttprequest
-matomeantena.com,nullpoantenna.com##li[data-exposure]
 yomiuri.co.jp###latest_list > .p-ad-list-item + li.p-list-item
 yomiuri.co.jp##.p-ad-txt-wrap
 yomiuri.co.jp##.p-ad-list-item
@@ -8779,7 +8799,7 @@ fx-koryaku.com##div[style*="text-align: center;"] > p[style="text-align: center;
 fx-koryaku.com##.textwidget > center > a[target="_blank"]
 ||gacraft.jp^$domain=mainichikirei.jp
 ||mainichikirei.jp/assets/css/*_ad.css
-||dmm.co.jp^$domain=exploader.net
+||dmm.co.jp^$domain=exploader.net|matomeantena.com|nullpoantenna.com
 ||exploader.net/d/$image
 ||dmm.co.jp^$popup,domain=exploader.net
 exploader.net##div[style^="display: flex;min-height: 232px;align-items: center;"]
@@ -9451,7 +9471,7 @@ netmile.co.jp,news.kakaku.com##.pr-bnr
 ||nijie.info/js/ad.js
 nijie.info###tieup_column
 nijie.info###header_bar_wrapper
-nijie.info##._banner_view
+nijie.info##._banner_view:not(#ti_bar ._banner_view)
 nijie.info##.bar_rand_block
 nijie.info##.view_top_bar
 nijie.info##a[href^="/ad_dl_site.php"][target="_blank"] > img
@@ -10093,6 +10113,8 @@ gadgetdamage.blog.fc2.com##.wrecbox
 gadgetdamage.blog.fc2.com##.topimg > .fc2aspace:empty
 ||gamefeat.net/js/api/requestAds.v*.js
 bakufu.jp,kobe-np.co.jp###prBox
+posfie.com##div[data-index]:not([class]):has(> div.type_markdown > p > strong):has(+ figure.list_box.type_amazon)
+posfie.com##div[data-index]:not([class]):has(> div.type_markdown > p > strong):has(+ div[data-index]:not([class]) + figure.list_box.type_amazon)
 posfie.com,togetter.com##.list_box.type_amazon
 posfie.com,togetter.com##.ad_custom
 posfie.com,togetter.com##.ad_list_top
@@ -10707,8 +10729,6 @@ itest.bbspink.com##.js-cardview_ad-320x50:not(:first-child)
 itest.5ch.io,itest.bbspink.com##.res_ad
 itest.bbspink.com##div[class^="sproutad_"]
 itest.5ch.io,itest.bbspink.com##[class*="js-ads-content-top_"]
-!+ NOT_PLATFORM(ios, ext_safari)
-/\.com\/[0-9a-f]{10}\/[0-9a-z]{4,6}\/[0-9a-f]{14}\.jpg/$image,~third-party,domain=matomeantena.com|nullpoantenna.com
 chichi-pui.com##section:has(> div.c-section-title-button > a[href^="/fanza/"])
 chichi-pui.com##section:has(> .c-section-title-button + .p-fanza-item-cards)
 chichi-pui.com##.p-image-cards__item:has(> a.gtm-event-click)
