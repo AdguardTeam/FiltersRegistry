@@ -1,9 +1,9 @@
-! Checksum: TeTXQR4r16/thhTF+CUNuw
-! Diff-Path: ../patches/7/7-s-1798700991-3600.patch
+! Checksum: ZdQC9b1KMw9j03YaHQm8rQ
+! Diff-Path: ../patches/7/7-s-1798726254-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.79
-! TimeUpdated: 2026-12-31T07:09:35+00:00
+! Version: 2.0.79.80
+! TimeUpdated: 2026-12-31T14:10:29+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -463,6 +463,7 @@
 $third-party,domain=matomeantena.com|nullpoantenna.com
 ||matomeantena.com^$image,media,xmlhttprequest
 ||nullpoantenna.com^$image,media,xmlhttprequest
+@@||matomeantena.com/api/antenna/updates|$xmlhttprequest,~third-party
 @@||matomeantena.com/apple-touch-icon.png|$image,~third-party
 @@||matomeantena.com/assets/matomeantena/img/parts/*.png|$image,~third-party
 @@||matomeantena.com/caches/img/capture/*.jpg?v=$image,~third-party
@@ -470,6 +471,7 @@ $third-party,domain=matomeantena.com|nullpoantenna.com
 @@||matomeantena.com/caches/img/p/matomeantena/*/*.gif|$image,~third-party
 @@||matomeantena.com/favicon.png|$image,~third-party
 @@||matomeantena.com/favicon.ico|$image,~third-party
+@@||nullpoantenna.com/api/antenna/updates|$xmlhttprequest,~third-party
 @@||nullpoantenna.com/apple-touch-icon.png|$image,~third-party
 @@||nullpoantenna.com/assets/nullpoantenna/img/parts/*.png|$image,~third-party
 @@||nullpoantenna.com/caches/img/capture/*.jpg?v=$image,~third-party
@@ -486,6 +488,7 @@ matomeantena.com,nullpoantenna.com#%#//scriptlet('prevent-fetch', 'mode:no-cors'
 matomeantena.com,nullpoantenna.com#%#//scriptlet('prevent-addEventListener', '', 'offsetHeight')
 matomeantena.com,nullpoantenna.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', '/(adu|wipe)\.js/')
 matomeantena.com,nullpoantenna.com#?#body *:not([data-count-query],[data-discover],[data-icons],[data-path],[data-updates],[data-visit-link]):matches-attr("/^data-/")
+matomeantena.com,nullpoantenna.com##.list-group-item[id]
 matomeantena.com,nullpoantenna.com##.bnr-box
 matomeantena.com,nullpoantenna.com##a[rel*="sponsored"]
 matomeantena.com,nullpoantenna.com##a[referrerpolicy]
@@ -2061,7 +2064,12 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+livedoor.blog##.plugin-memo:has(> div.side > div[style="margin:0;padding:5px;font-size:12px;word-break: break-all;"] > a[href^="https://al.dmm.co.jp"][rel="nofollow"])
+||pages.dev/ads/$image,~third-party
+pages.dev###adpair
+pages.dev##.adpair
 2chcopipe.com###pc-footer-ad
+||kasemato.net/blogframe/contents/content_bestbuy.html
 kasemato.net##.plugin-memo:has(> div.side > center > a[rel="sponsored noopener"])
 kasemato.net##.ad-widget-unit
 kasemato.net##.ad-fallback-unit
