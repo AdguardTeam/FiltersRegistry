@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/firefox/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.15.55",
-			"timeUpdated": "2026-12-31T20:09:45+0000",
+			"version": "2.5.15.56",
+			"timeUpdated": "2026-12-31T21:08:16+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.47.27",
-			"timeUpdated": "2026-12-31T19:07:07+0000",
+			"version": "2.1.47.28",
+			"timeUpdated": "2026-12-31T21:07:28+0000",
 			"languages": [],
 			"tags": [
 				45,
