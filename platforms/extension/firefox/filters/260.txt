@@ -1,9 +1,9 @@
-! Checksum: oGlFoBQ9mKSIXyI7kcQHKQ
-! Diff-Path: ../patches/260/260-s-1798662993-14400.patch
+! Checksum: eGuMiKez/UbN+EFli7DBHg
+! Diff-Path: ../patches/260/260-s-1798749403-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.32
-! TimeUpdated: 2026-12-30T20:36:11+00:00
+! Version: 2.0.4.33
+! TimeUpdated: 2026-12-31T20:36:21+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -539,8 +539,12 @@ search.brave.com#%#//scriptlet('ubo-set-cookie', 'summarizer', '0')
 ! * Only hide if setting is disabled
 search.brave.com##.settings-content > .card > section:has([href="/help/ai"]):has(input[type="checkbox"]:not(:checked))
 ! -- https://search.brave.com/ (Homepage)
-! Purple "Ask" button in search bar
+! Search bar - Plus button (+)
+search.brave.com##.ai-features-button-icon
+! Search bar - Ask button
 search.brave.com###submit-llm-button
+! Boards/Chats buttons below search bar
+search.brave.com##.home-quick-nav
 ! -- https://search.brave.com/search?q=Why+are+we+here (Search results)
 ! "Ask" tab in navbar
 search.brave.com##.tab-item:has(> a[href^="/ask"])
@@ -4633,6 +4637,7 @@ x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction
 x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="/i/premium_sign_up?referring_page=grok-bot-offer"])
 x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="/i/premium_sign_up?referring_page=grok-bot-offer"]) + [data-testid="cellInnerDiv"]:has(.r-gu4em3:empty)
 ! Right sidebar - Grok promos
+x.com##aside.css-g5y9jx.r-1867qdf.r-1phboty.r-rs99b7.r-1ifxtd0.r-1udh08x:has([href^="/i/premium_sign_up?referring_page=grok-bot-offer"])
 x.com##aside[aria-label="Get Grok Bot with X Premium"]
 x.com##.css-175oi2r:has(> .r-kemksi.r-1ifxtd0 > aside > [href="https://grok.com/imagine?referring_page=home_sidebar_grok_promo"])
 x.com##.css-g5y9jx.r-kemksi.r-1kqtdi0.r-1867qdf.r-1phboty.r-rs99b7.r-1ifxtd0.r-1udh08x:has(> aside [href^="https://grok.com/"])
