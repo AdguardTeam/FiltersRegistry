@@ -1,5 +1,5 @@
-! Checksum: oxk3IXPN4DshZ5j2WC/XSg
-! Diff-Path: ../patches/16_optimized/16_optimized-s-1798596756-3600.patch
+! Checksum: +2xZS+ffDlzNv2lnhD/l2g
+! Diff-Path: ../patches/16_optimized/16_optimized-s-1798683185-3600.patch
 ! Title: AdGuard French filter (Optimized)
 ! Description: Liste FR + AdGuard French filter. Filter list that specifically removes ads on websites in French language.
 ! Version: 2.0.58.64
@@ -425,7 +425,6 @@ femmeactuelle.fr,voici.fr##.coreads-skin-wrapper
 ||exposure.api.redbee.live/*/customer/RTBF/businessunit/Auvio/entitlement/$xmlhttprequest,removeparam=deviceType
 lematin.ch##section[class*="ad-content-wrapper"] > div[class*="-1"]:has(div[data-ad-unit-id])
 sudinfo.be##.r-immoweb
-lesoir.be##.gr-panel:has(> #ctrmedia_links)
 rtl.be,sudinfo.be,lesoir.be##.r-mini-panel--pub-bas-article
 pubeco.fr##.max-w-\[100vw\].justify-center
 webflix.art,nakastream.tv#%#//scriptlet('prevent-window-open')
@@ -462,6 +461,7 @@ hentaivost.fr#%#//scriptlet('remove-node-text', 'script', '__ADX_slot_id')
 hentaivost.fr$$script:contains(__ADX_slot_id)
 hentaivost.fr##.navbar-nav > li[id^="nav-menu-item-"] > a:not([href^="https://hentaivost.fr/"])
 qwant.com#%#//scriptlet('json-prune', 'data.result.items.sidebar.[-].type.[=].advertiser_ads', 'data.search_id')
+qwant.com##.is-sidebar > div[class*=" "]:has(img[data-testid="advertiserAdsImage"])
 gamekult.com##.gk__sidebar__list  > li:has(> .g2__a-dc)
 numerama.com##.opti-kyd[data-gtm-bic]
 dexerto.fr##div[class*="bg-custom-ad-background"]
@@ -662,7 +662,6 @@ science-et-vie.com,supersoluce.com,francoischarron.com,mariefrance.fr,lephoceen.
 lcd-compare.com##.page-head-ad
 media24.fr,blog-rct.com##body .code-block
 capital.fr##img[width="300"][height="250"]
-frandroid.com##.is-tricky-cheetah
 frandroid.com###products-archive-content .is-narrow > .sidebar
 ||vod.6cloud.fr/pub/*.mp4$media,redirect=noopmp3-0.1s,domain=m6.fr
 leboncoin.fr##div[class^="styles_ad_"]
@@ -800,7 +799,6 @@ latribunedelart.com##.encart_bandeau_haut
 iphonesoft.fr##.center.bigPub
 rtl.fr##.g-aside-ad
 ||tennisactu.net/pubs/300x125
-basketusa.com##.pub-1000x90-top
 meteox.com,presse-citron.net,journaldugeek.com,t411.al##.banner
 maisonapart.com###pub_MAP_ROTATION_PUB_EMPLACEMENT_TOPMAP
 onvasortir.com###pub_rectangle
@@ -1373,6 +1371,7 @@ alfresco-holidays.com,alfresco-holidays.nl,alfresco-camping.de,eurocamp.co.uk#@#
 /affiliates-landing-
 /amp-ad-exit-
 /api.*/ads?
+/api/publicities/*
 /bandeau-pub-
 /banner/*&site_id=
 /banner/*/300x250
@@ -1757,7 +1756,6 @@ _werbebanner_
 ||admysports.com^$third-party
 ||adn-performance.com^$third-party
 ||adnplay.com^$third-party
-||adnsolution.net^$third-party
 ||adnxtr.com^$third-party
 ||adoftheyear.com^$third-party
 ||adop.cc^$third-party
@@ -1777,7 +1775,6 @@ _werbebanner_
 ||adspsp.com^$third-party
 ||adstune.com^$third-party
 ||adsupplyads.net^$third-party
-||adswinner.com^$third-party
 ||adsximg.com^$third-party
 ||adten.eu^$third-party
 ||adultwork.com^$third-party
@@ -1793,7 +1790,6 @@ _werbebanner_
 ||affilinks.com^$third-party
 ||affility.com^$third-party
 ||afilio.com.br^$third-party
-||aleja.lt^$third-party
 ||algocashmaster.com^$third-party
 ||apypxl.com^$third-party
 ||aquaplatform.com^$third-party
@@ -1930,6 +1926,7 @@ _werbebanner_
 ||rederditium.com^$third-party
 ||regie24h00.com^$third-party
 ||rencontreshard.com^$third-party
+||rlnads.net^$third-party
 ||rutrk.org^$third-party
 ||sarmady.net^$third-party
 ||scriptutils.net^$third-party
@@ -2546,7 +2543,6 @@ _werbebanner_
 ||noxious-theme.com^
 ||nservw.net^
 ||nta1vb6cdlrl.com^
-||nutmeatdruxy.shop^
 ||nvjqm.com^
 ||nwmum.com^
 ||nyptububi.com^
@@ -3128,7 +3124,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||themasoftware.com/images/banners/$third-party
 ||tools.indecentes-voisines.com^
 ||tools.prnewswire.com^$third-party
-||topadultlinks.nl/banners/
 ||torah-box.com/upl/ban/
 ||tounet.com/button.php
 ||tripadvisor.*/partner/$third-party
@@ -3451,7 +3446,6 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||salaire-brut-en-net.fr/wp-content/*/img/banners/
 ||securite.01net.com^
 ||seneweb.com/dynamic/modules/banners/
-||sexparadisiac.net^*/img/pub.
 ||signification-prenom.com/Images/voyance-par-telephone.gif
 ||skitour.fr/divers/a/
 ||slideplayer.*/*/*/|$image
@@ -4527,18 +4521,15 @@ cbanque.com,clubpronostics.com,gratuiciel.com,lelogicielgratuit.com,logicielmac.
 realite-virtuelle.com##.halfpageAd
 medialot.fr##.header-sub
 tvanouvelles.ca##.header-topBar-sticky
-geek-malin.fr##.header-widget-area
 ouedkniss.com##.home-land-header
 ouedkniss.com##.home-promo-header
 xboxygen.com##.htpub
 2ememain.be##.hz-Banner
-vide-greniers.org##.iad
 hitek.fr##.incontent
 ##.incontent-promo-blitz-container
 quebeccoupongratuit.com##.inner-pub
 tchatche.com##.inside-banner
 maison-travaux.fr##.intersticiel_block
-numerama.com##.is-wrong-porcupine
 viamichelin.be,viamichelin.ch,viamichelin.com,viamichelin.fr##.itinerary-index-advertising
 trovit.fr##.js-loadPremium
 cdiscount.com##.jsNoPrdtBloc
@@ -4753,7 +4744,8 @@ petit-bulletin.fr##a[onclick^="_gaq.push(['_trackEvent'"]
 lejournaldelamaison.fr,maison-travaux.fr,mariefrance.fr,zoneadsl.com##a[rel="sponsored"]
 israelmagazine.co.il##a[target="_blank"] > img[src$=".gif"]
 maliweb.net##a[target="_blank"] > img[width="300"][height="100"]
-maison-travaux.fr##a[target="blank"] > img[width^="300"][height="160"]
+forexmt4indicators.com##a[target="_blank"] > img[width="300"][height="250"]
+forexmt4indicators.com##a[target="_blank"] > img[width="728"][height="90"]
 gamergen.com,generation-nt.com##article .product
 carrefour.fr##article[id^="data-advertising-sponsored-products-"]
 scan-manga.com##article[itemtype="https://schema.org/Product"]
