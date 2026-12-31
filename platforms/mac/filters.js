@@ -46,8 +46,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/1.txt",
-			"version": "2.1.10.58",
-			"timeUpdated": "2026-12-30T14:08:54+0000",
+			"version": "2.1.10.59",
+			"timeUpdated": "2026-12-31T15:08:39+0000",
 			"languages": [
 				"ru"
 			]
@@ -61,8 +61,8 @@
 			"displayNumber": 1,
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/2.txt",
-			"version": "2.5.15.49",
-			"timeUpdated": "2026-12-31T14:10:08+0000",
+			"version": "2.5.15.50",
+			"timeUpdated": "2026-12-31T15:09:12+0000",
 			"languages": []
 		},
 		{
@@ -74,8 +74,8 @@
 			"displayNumber": 1,
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/3.txt",
-			"version": "2.1.19.50",
-			"timeUpdated": "2026-12-31T14:10:18+0000",
+			"version": "2.1.19.51",
+			"timeUpdated": "2026-12-31T15:09:21+0000",
 			"languages": []
 		},
 		{
@@ -87,8 +87,8 @@
 			"displayNumber": 1,
 			"groupId": 3,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/4.txt",
-			"version": "2.1.37.28",
-			"timeUpdated": "2026-12-31T13:09:50+0000",
+			"version": "2.1.37.29",
+			"timeUpdated": "2026-12-31T15:09:26+0000",
 			"languages": []
 		},
 		{
@@ -238,8 +238,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.91.80",
-			"timeUpdated": "2026-12-31T14:08:58+0000",
+			"version": "2.2.91.81",
+			"timeUpdated": "2026-12-31T15:08:14+0000",
 			"languages": []
 		},
 		{
@@ -256,8 +256,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.47.24",
-			"timeUpdated": "2026-12-31T13:08:41+0000",
+			"version": "2.1.47.25",
+			"timeUpdated": "2026-12-31T15:08:21+0000",
 			"languages": []
 		},
 		{
@@ -302,8 +302,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/18.txt",
-			"version": "2.1.3.33",
-			"timeUpdated": "2026-12-31T14:09:17+0000",
+			"version": "2.1.3.34",
+			"timeUpdated": "2026-12-31T15:08:31+0000",
 			"languages": []
 		},
 		{
@@ -315,8 +315,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/19.txt",
-			"version": "2.0.90.87",
-			"timeUpdated": "2026-12-31T14:09:22+0000",
+			"version": "2.0.90.88",
+			"timeUpdated": "2026-12-31T15:08:35+0000",
 			"languages": []
 		},
 		{
@@ -341,8 +341,8 @@
 			"displayNumber": 2,
 			"groupId": 4,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/21.txt",
-			"version": "2.0.51.84",
-			"timeUpdated": "2026-12-31T11:08:21+0000",
+			"version": "2.0.51.85",
+			"timeUpdated": "2026-12-31T15:08:43+0000",
 			"languages": []
 		},
 		{
@@ -367,8 +367,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/23.txt",
-			"version": "2.0.9.82",
-			"timeUpdated": "2026-12-30T14:09:01+0000",
+			"version": "2.0.9.83",
+			"timeUpdated": "2026-12-31T15:08:47+0000",
 			"languages": [
 				"uk"
 			]
@@ -1204,8 +1204,8 @@
 			"displayNumber": 1,
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/mac/filters/224.txt",
-			"version": "2.1.72.32",
-			"timeUpdated": "2026-12-31T11:08:24+0000",
+			"version": "2.1.72.33",
+			"timeUpdated": "2026-12-31T15:08:46+0000",
 			"languages": [
 				"zh"
 			]
@@ -1422,7 +1422,7 @@
 			"expires": 432000,
 			"displayNumber": 2,
 			"groupId": 7,
-			"subscriptionUrl": "https://raw.githubusercontent.com/PolishFiltersTeam/PolishAnnoyanceFilters/master/PPB.txt",
+			"subscriptionUrl": "https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PPB.txt",
 			"platformsExcluded": [
 				"ext_chromium_mv3",
 				"ext_edge_mv3",
@@ -1697,7 +1697,7 @@
 			"expires": 432000,
 			"displayNumber": 2,
 			"groupId": 7,
-			"subscriptionUrl": "https://raw.githubusercontent.com/RandomAdversary/Macedonian-adBlock-Filters/master/Filters",
+			"subscriptionUrl": "https://raw.githubusercontent.com/DeepSpaceHarbor/Macedonian-adBlock-Filters/master/Filters",
 			"version": "2.0.0.16",
 			"timeUpdated": "2026-11-24T04:36:06+0000",
 			"languages": [
