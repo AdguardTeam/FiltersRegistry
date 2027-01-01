@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: 3Dj5+ZLjztp3P5+DrPTqtg
-! Diff-Path: ../patches/260/260-s-1798749410-14400.patch
+! Checksum: CkDYuE6ObKf9wmkV4411zw
+! Diff-Path: ../patches/260/260-s-1798764783-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.33
-! TimeUpdated: 2026-12-31T20:36:21+00:00
+! Version: 2.0.4.34
+! TimeUpdated: 2027-01-01T00:52:22+00:00
 ! Expires: 5 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -4888,7 +4888,9 @@ m.youtube.com##+js(json-edit, $..[?@.horizontalCardListRenderer.header.richListH
 ! * Player - Chapter tooltips when hovering progress bar
 www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-tooltip-progress-bar-pill-title
 ! * Player - Fix SponsorBlock re-adding the chapter tooltips
-www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-tooltip-title.sponsorCategoryTooltip
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .sponsorCategoryTooltipVisible:not(.sponsorTwoTooltips) .sponsorCategoryTooltip + .sponsorCategoryTooltip
+! ** Dual-labels for overlapping auto-chapters and SponsorBlock segments
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .sponsorCategoryTooltipVisible.sponsorTwoTooltips .sponsorCategoryTooltip:has(+ .sponsorCategoryTooltip)
 ! * Player - Chapter near video time
 www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-chapter-container
 ! * Description - Chapter cards
