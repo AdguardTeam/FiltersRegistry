@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.15.61",
-			"timeUpdated": "2027-01-01T02:11:55+0000",
+			"version": "2.5.15.62",
+			"timeUpdated": "2027-01-01T03:11:19+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1258,8 +1258,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/chromium-mv3/filters/224.txt",
 			"trustLevel": "full",
-			"version": "2.1.72.33",
-			"timeUpdated": "2026-12-31T15:08:46+0000",
+			"version": "2.1.72.34",
+			"timeUpdated": "2027-01-01T03:10:54+0000",
 			"deprecated": false,
 			"languages": [
 				"zh"
