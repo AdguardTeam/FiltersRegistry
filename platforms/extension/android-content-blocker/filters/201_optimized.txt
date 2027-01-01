@@ -1,5 +1,5 @@
-! Checksum: 4HqcI1g/y9kidGUPZa4gHA
-! Diff-Path: ../patches/201_optimized/201_optimized-s-1798691816-14400.patch
+! Checksum: F6aQcSbtKW2uBA/UyTv1MQ
+! Diff-Path: ../patches/201_optimized/201_optimized-s-1798778235-14400.patch
 ! Title: Web Annoyances Ultralist (Optimized)
 ! Description: Blocks annoying web elements and reclaims lost screen real estate.
 ! Version: 2.0.0.52
@@ -149,6 +149,7 @@ wired.com###paywall-growler, #wiredwidgetsecommerce-2, #wiredwidgetsecommerce-3,
 ##.cookie-popup
 ##.cookie-prompt
 ##.cookie-warning
+##.cookie_banner
 ##.cookie_message
 ##.cookie_notice
 ##.cookiealert
@@ -296,6 +297,7 @@ nytimes.com###in-story-masthead
 passwords.google.com##.vCJLQ
 pastebin.com##.popup-container > .-pro.popup-box
 people.com##.mntl-header__menu-top .mntl-utility-nav__subscribe
+pinterest.com##[data-test-id="more-like-this-button"]
 pixiv.net##.bottom-0.fixed
 pixivision.net##._floated-bottom-bar
 pubmed.ncbi.nlm.nih.gov##[aria-label="Provide feedback on webpage"], .current-page-label
@@ -615,8 +617,6 @@ youtube.com###frosted-glass
 ##.m-share
 ##.m-social
 ##.m-social-media
-##.mailmunch-forms-after-post
-##.mailmunch-forms-in-post-middle
 ##.mashsb-box
 ##.mashsb-container
 ##.menu-social-container
@@ -879,7 +879,6 @@ youtube.com###frosted-glass
 ##.socialLinks
 ##.sociallinks
 ##.socialMedia
-##.socialmedia
 ##.socialMediaLinks
 ##.SocialMediaShareButton
 ##.socialNetworks
@@ -1076,7 +1075,6 @@ asus.com###cookie-policy-info-bg
 bestbuy.com##.blue-assist, .v-shown.c-back-to-top, .left.popover, .modal-bg, .notifi_toastBtn.sign-in-toast.notification-toast
 cbc.ca##.privacyNotification
 codepen.io###modal-overlay, .modal-message
-dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com###exit-overlay, #exit-overlay-inline, #mb-bar, #optinform-container, #SecondaryPush, .mcwidget-overlay
 easeus.com##.iconfont.float_totop, .usernotice_pop
 fandom.com##.AgeGateDialog-module_modal__huX7o
 fastestvpn.com,feetfinder.com,livecamclips.com##.modal, .modal-backdrop
@@ -1090,7 +1088,6 @@ linkedin.com###artdeco-global-alert-container, #artdeco-toasts__wormhole, #sitef
 majorgeeks.com###fanback
 mit.edu,splendidtable.org###cboxContent, #cboxOverlay
 newegg.com##.newegg-feedback
-newrepublic.com###highlight-overlay, #read-next-flyout, .blink-sdk-widget-container, .simplemodal-close, .site-popup
 newyorker.com##.Failsafe__tny-failsafe___3NxXj, .bx-has-close-inside, .interstitial, .paywall-bar, .paywall-modal, .paywall-registration-gate
 notepad-plus-plus.org##[href="#main"]
 npr.org###global-modal-mount
@@ -1128,8 +1125,6 @@ cbc.ca##.newsletterWidget
 cbssports.com##.Newsletter-container
 cityam.com###footer-newsletter, #footer-newsletter-mobile, .signup-bar_wrapper.gform_wrapper, .subscription
 deadline.com##.widget-newsletter
-dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,mitchellmessenger.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com###BelowPostRegistrationEmail, [href^="/daily-email-updates-basic/"]
-dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com##.entry > div[style^="float:left;"], .sidebar-email, form[action*="marketbeat.com/newsletter"]
 disqus.com,punchdrink.com###email-signup
 eff.org##.pane-effector-signup
 express.co.uk##.newsletter-pure
@@ -1180,7 +1175,6 @@ breakingdefense.com##.ea-share-count-wrap
 cityam.com##.social__action--linkedin, .social__action--whatsapp
 deadline.com##.social-google, .social-linkedin, .social-twshare, button[title="Show more sharing options"]
 decider.com###highlight-share, .decider-sharedaddy-wrapper, .recirc__sticky, .story__meta__share-count, .widget_nypost_decider_social_connect_widget
-dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com##.mobile-hide
 espn.*##.article-social, .contentItem__footer--shareMenuVideo.contentItem__footer, .icon-twitter-solid-before, .mod-page-actions, .pickShare, .signin-social
 forum.piriform.com,linustechtips.com##.ipsClearfix.ipsList_noSpacing.ipsList_inline
 foxbusiness.com,foxnews.com###navbar-share, #node-share-top, .follow-buttons.section, .social-icons > ul > .fb, .social-icons > ul > .flipboard, .social-icons > ul > .gp, .social-icons > ul > .ig, .social-icons > ul > .tw, p a[href*="facebook.com/"]
@@ -1203,7 +1197,6 @@ politico.com,politico.eu###widgetConnect, #widgetFacebookRecommended, .announce-
 rbth.com###mailigenarticle, .follows-channel, .layout__footer, .rbth-fb-popup
 rt.com###js-banners-rotator, .follows-channel, .follows-channel_fb, .footer__social, .layout__social, .social-banner, .social-container, .socials, .sp_right.sp_ticker, .spot-im-registration-module
 science.org##.news-article__share-content
-seattletimes.com##.facebook-modal
 siliconangle.com##.m_social-icon-container
 soundcloud.com##.dropbar__content, .footer__appButtonContainer
 standard.co.uk##.follow-bar, .viafoura
@@ -1249,13 +1242,13 @@ flightaware.com###blockerDisclaimerContainer
 gimp.org##.headerlink
 marca.com##.tab-news
 mayoclinic.org##.mayoad
-medicalnewstoday.com##.print
 mybroadband.co.za##.next-previous-article
 openstreetmap.org,snapzu.com##.welcome
 repubblica.it###rep-slim-header
 techmeme.com##.ifsp
 wbur.org##.section--takeover
 whattomine.com##.centered-image-short
+zoho.com##.product-header-top
 ||4dsply.com$script,domain=realclearpolitics.com
 ||adage.com/article$~third-party,csp=script-src 'self' 'unsafe-eval' http: https: data: blob: mediastream: filesystem:
 ||amazonaws.com/*/264.js$script,domain=realclearpolitics.com

@@ -929,8 +929,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/easylist/EasyListHebrew/master/EasyListHebrew.txt",
 			"trustLevel": "high",
-			"version": "2.0.6.86",
-			"timeUpdated": "2026-12-30T00:47:27+0000",
+			"version": "2.0.6.87",
+			"timeUpdated": "2027-01-01T04:36:04+0000",
 			"deprecated": false,
 			"languages": [
 				"he"
@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.95",
-			"timeUpdated": "2027-01-01T00:51:20+0000",
+			"version": "2.2.3.96",
+			"timeUpdated": "2027-01-01T04:36:04+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.3.95",
-			"timeUpdated": "2027-01-01T00:51:21+0000",
+			"version": "2.2.3.96",
+			"timeUpdated": "2027-01-01T04:36:04+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.97.26",
-			"timeUpdated": "2027-01-01T00:52:16+0000",
+			"version": "2.0.97.27",
+			"timeUpdated": "2027-01-01T04:36:54+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
