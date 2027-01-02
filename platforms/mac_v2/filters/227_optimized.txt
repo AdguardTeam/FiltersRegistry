@@ -1,9 +1,9 @@
-! Checksum: vFqBD3LR3cl6JAHq9yYh5g
-! Diff-Path: ../patches/227_optimized/227_optimized-s-1798749413-14400.patch
+! Checksum: yjKyxhrHaBAilLTKJd4qtw
+! Diff-Path: ../patches/227_optimized/227_optimized-s-1798864667-14400.patch
 ! Title: filterslist-KO Classic filter list (Optimized)
 ! Description: The filterslist-KO Classic filter list for AdGuard blocks ads and disables anti-adblock scripts on Korean-language websites and apps.
-! Version: 2.0.26.88
-! TimeUpdated: 2026-12-31T20:36:05+00:00
+! Version: 2.0.26.89
+! TimeUpdated: 2027-01-02T04:36:33+00:00
 ! Expires: 12 hours (update frequency)
 ||media.by.camp^$third-party
 ||tblcontent.com^
@@ -719,6 +719,9 @@ nightofpeace.com,ilovebees.io##.e-grid.e-con-full.e-con.e-child:has(a[target="_b
 ||danawa.com/jehu/selectNBP.json
 ||prod.danawa.com/info/ajax/getPowerClickProductList.ajax.php
 ||prod.danawa.com/bridge/loadingBridgePowerClick.php$document
+||humoruniv.com/board/boardexp/place_ajax.html
+||humoruniv.com/board/boardexp/goods.html
+||humoruniv.com/board/boardexp/ad_count.html
 ||danawa.com/api/ad/
 ||mymuse.chat^$subdocument
 ||ilbe.com/dealcard$subdocument
@@ -3860,6 +3863,7 @@ m.bunjang.co.kr#?#div:has(> div > div > div:contains(연관상품) > div:has(> d
 m-emart.ssg.com#$?##content div[style*="contents"]:has(.chakra-stack + div[class] span:contains(AD)) { remove: true; }
 zum.com#%#//scriptlet('set-constant', '_ads_zum_main_initbanner_750_zum_main_br_widget_336', 'true')
 watchfreejavonline.co#%#//scriptlet('abort-current-inline-script', 'popMagic.init')
+m.humoruniv.com#%#//scriptlet('abort-current-inline-script', 'MutationObserver', 'setup_adsense_fallback')
 m.humoruniv.com#%#//scriptlet('set-constant', 'setup_adsense_fallback', 'noopFunc')
 m.humoruniv.com#%#//scriptlet('remove-node-text', 'script', '/=\WdisplayUrl\W[\w\W]+\$\( *document *\) *\.ready *\( *function *\( *\) *{[ \n\t]*setTimeout *\( *function *\( *\) *\{[\w\W]*document\.cookie *= *\W{1,2}\w+=ok; */')
 m.humoruniv.com#%#//scriptlet('remove-node-text', 'script', '/run[\s\S]*?data[\s\S]*?OnClick[\s\S]*?ad\d_/')

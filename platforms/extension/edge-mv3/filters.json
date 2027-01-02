@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.4.1",
-			"timeUpdated": "2027-01-02T00:44:29+0000",
+			"version": "2.2.4.2",
+			"timeUpdated": "2027-01-02T04:35:47+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.4.1",
-			"timeUpdated": "2027-01-02T00:44:30+0000",
+			"version": "2.2.4.2",
+			"timeUpdated": "2027-01-02T04:35:47+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1283,8 +1283,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard-classic.txt",
 			"trustLevel": "high",
-			"version": "2.0.26.88",
-			"timeUpdated": "2026-12-31T20:36:05+0000",
+			"version": "2.0.26.89",
+			"timeUpdated": "2027-01-02T04:36:33+0000",
 			"deprecated": false,
 			"languages": [
 				"ko"
@@ -1332,8 +1332,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://raw.githubusercontent.com/PersianBlocker/PersianBlocker/main/PersianBlocker.txt",
 			"trustLevel": "high",
-			"version": "2.0.6.44",
-			"timeUpdated": "2026-12-30T16:36:49+0000",
+			"version": "2.0.6.45",
+			"timeUpdated": "2027-01-02T04:36:36+0000",
 			"deprecated": false,
 			"languages": [
 				"fa",
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.97.32",
-			"timeUpdated": "2027-01-02T00:45:19+0000",
+			"version": "2.0.97.33",
+			"timeUpdated": "2027-01-02T04:36:53+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
