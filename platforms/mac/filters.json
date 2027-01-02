@@ -430,8 +430,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.81.6",
-			"timeUpdated": "2027-01-02T12:35:08+0000",
+			"version": "2.1.81.7",
+			"timeUpdated": "2027-01-02T16:35:24+0000",
 			"languages": []
 		},
 		{
@@ -448,8 +448,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.11.4",
-			"timeUpdated": "2026-12-28T04:41:08+0000",
+			"version": "2.0.11.5",
+			"timeUpdated": "2027-01-02T16:35:25+0000",
 			"languages": []
 		},
 		{
@@ -481,8 +481,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.72.17",
-			"timeUpdated": "2027-01-02T12:35:13+0000",
+			"version": "2.1.72.18",
+			"timeUpdated": "2027-01-02T16:35:28+0000",
 			"languages": []
 		},
 		{
@@ -515,8 +515,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.4.2",
-			"timeUpdated": "2027-01-02T12:35:13+0000",
+			"version": "2.2.4.3",
+			"timeUpdated": "2027-01-02T16:35:28+0000",
 			"languages": []
 		},
 		{
@@ -561,8 +561,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
-			"version": "2.2.4.4",
-			"timeUpdated": "2027-01-02T12:35:14+0000",
+			"version": "2.2.4.5",
+			"timeUpdated": "2027-01-02T16:35:29+0000",
 			"languages": []
 		},
 		{
@@ -604,8 +604,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
-			"version": "2.2.4.4",
-			"timeUpdated": "2027-01-02T12:35:14+0000",
+			"version": "2.2.4.5",
+			"timeUpdated": "2027-01-02T16:35:29+0000",
 			"languages": [
 				"ar"
 			]
@@ -624,8 +624,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.4.3",
-			"timeUpdated": "2027-01-02T12:35:17+0000",
+			"version": "2.2.4.4",
+			"timeUpdated": "2027-01-02T16:35:32+0000",
 			"languages": []
 		},
 		{
@@ -709,8 +709,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.77.75",
-			"timeUpdated": "2027-01-02T12:35:26+0000",
+			"version": "2.1.77.76",
+			"timeUpdated": "2027-01-02T16:35:40+0000",
 			"languages": []
 		},
 		{
@@ -796,8 +796,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.1.75.9",
-			"timeUpdated": "2027-01-02T12:35:36+0000",
+			"version": "2.1.75.10",
+			"timeUpdated": "2027-01-02T16:35:50+0000",
 			"languages": []
 		},
 		{
@@ -814,8 +814,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.75.78",
-			"timeUpdated": "2027-01-02T12:35:36+0000",
+			"version": "2.0.75.79",
+			"timeUpdated": "2027-01-02T16:35:51+0000",
 			"languages": []
 		},
 		{
@@ -934,8 +934,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.4.4",
-			"timeUpdated": "2027-01-02T12:35:40+0000",
+			"version": "2.2.4.5",
+			"timeUpdated": "2027-01-02T16:35:54+0000",
 			"languages": []
 		},
 		{
@@ -1014,8 +1014,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.3.30",
-			"timeUpdated": "2027-01-02T12:35:42+0000",
+			"version": "2.2.3.31",
+			"timeUpdated": "2027-01-02T16:35:57+0000",
 			"languages": []
 		},
 		{
@@ -1324,8 +1324,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.4.4",
-			"timeUpdated": "2027-01-02T12:35:52+0000",
+			"version": "2.2.4.5",
+			"timeUpdated": "2027-01-02T16:36:08+0000",
 			"languages": []
 		},
 		{
@@ -1342,8 +1342,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.0.91.22",
-			"timeUpdated": "2027-01-02T00:45:06+0000",
+			"version": "2.0.91.23",
+			"timeUpdated": "2027-01-02T16:36:08+0000",
 			"languages": []
 		},
 		{
@@ -1577,8 +1577,8 @@
 				"ext_edge_mv3",
 				"ext_opera_mv3"
 			],
-			"version": "2.2.0.10",
-			"timeUpdated": "2027-01-02T12:36:00+0000",
+			"version": "2.2.0.11",
+			"timeUpdated": "2027-01-02T16:36:17+0000",
 			"languages": []
 		},
 		{
@@ -1683,8 +1683,8 @@
 			"displayNumber": 2,
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
-			"version": "2.0.97.35",
-			"timeUpdated": "2027-01-02T12:36:03+0000",
+			"version": "2.0.97.36",
+			"timeUpdated": "2027-01-02T16:36:21+0000",
 			"languages": [
 				"hi"
 			]
