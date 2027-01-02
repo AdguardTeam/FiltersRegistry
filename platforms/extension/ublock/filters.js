@@ -366,8 +366,8 @@
 			"groupId": 1,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/2.txt",
 			"trustLevel": "full",
-			"version": "2.5.15.98",
-			"timeUpdated": "2027-01-02T16:09:15+0000",
+			"version": "2.5.15.99",
+			"timeUpdated": "2027-01-02T17:07:49+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -389,8 +389,8 @@
 			"groupId": 2,
 			"subscriptionUrl": "https://filters.adtidy.org/extension/ublock/filters/3.txt",
 			"trustLevel": "full",
-			"version": "2.1.19.70",
-			"timeUpdated": "2027-01-02T14:08:02+0000",
+			"version": "2.1.19.71",
+			"timeUpdated": "2027-01-02T17:07:57+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -651,8 +651,8 @@
 				"ext_opera_mv3"
 			],
 			"trustLevel": "full",
-			"version": "2.1.47.48",
-			"timeUpdated": "2027-01-02T15:07:23+0000",
+			"version": "2.1.47.49",
+			"timeUpdated": "2027-01-02T17:07:04+0000",
 			"languages": [],
 			"tags": [
 				45,
