@@ -954,8 +954,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
 			"trustLevel": "high",
-			"version": "2.2.4.0",
-			"timeUpdated": "2027-01-01T20:35:23+0000",
+			"version": "2.2.4.1",
+			"timeUpdated": "2027-01-02T00:44:29+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1026,8 +1026,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
 			"trustLevel": "high",
-			"version": "2.2.4.0",
-			"timeUpdated": "2027-01-01T20:35:23+0000",
+			"version": "2.2.4.1",
+			"timeUpdated": "2027-01-02T00:44:30+0000",
 			"deprecated": false,
 			"languages": [
 				"ar"
@@ -1444,8 +1444,8 @@
 			"groupId": 7,
 			"subscriptionUrl": "https://easylist-downloads.adblockplus.org/indianlist.txt",
 			"trustLevel": "low",
-			"version": "2.0.97.31",
-			"timeUpdated": "2027-01-01T20:36:22+0000",
+			"version": "2.0.97.32",
+			"timeUpdated": "2027-01-02T00:45:19+0000",
 			"deprecated": false,
 			"languages": [
 				"hi"
@@ -1492,8 +1492,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
 			"trustLevel": "low",
-			"version": "2.0.19.49",
-			"timeUpdated": "2027-01-01T12:39:19+0000",
+			"version": "2.0.19.50",
+			"timeUpdated": "2027-01-02T00:45:20+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
@@ -1532,8 +1532,8 @@
 			"groupId": 5,
 			"subscriptionUrl": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
 			"trustLevel": "low",
-			"version": "2.0.13.53",
-			"timeUpdated": "2026-12-30T16:37:08+0000",
+			"version": "2.0.13.54",
+			"timeUpdated": "2027-01-02T00:45:22+0000",
 			"deprecated": false,
 			"languages": [],
 			"tags": [
